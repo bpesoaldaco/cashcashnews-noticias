@@ -1,0 +1,584 @@
+{
+  "fecha": "2026-11-29",
+  "fechaTexto": "Domingo 29 nov 2026",
+  "actualizado": "04:58 (hora de Madrid)",
+  "aviso": "Contenido solo informativo y educativo. No es asesoramiento financiero ni una recomendación de compra o venta. Domingo: noticias económicas del mundo; los datos de bolsa son del cierre del viernes y el bitcoin, del sábado por la mañana.",
+  "indicadores": [
+    {
+      "id": "ibex",
+      "nombre": "IBEX 35",
+      "valor": "19.386,6",
+      "cambio": "+1,72%",
+      "tendencia": "up"
+    },
+    {
+      "id": "eurostoxx",
+      "nombre": "Euro Stoxx 50",
+      "valor": "6.089,20",
+      "cambio": "+1,24%",
+      "tendencia": "up"
+    },
+    {
+      "id": "dax",
+      "nombre": "DAX",
+      "valor": "—",
+      "cambio": "+0,9%",
+      "tendencia": "up"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "valor": "7.297,49",
+      "cambio": "+1,6%",
+      "tendencia": "up"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq",
+      "valor": "24.129,50",
+      "cambio": "+2,3%",
+      "tendencia": "up"
+    },
+    {
+      "id": "brent",
+      "nombre": "Brent",
+      "valor": "95,7 $",
+      "cambio": "—",
+      "tendencia": "flat"
+    },
+    {
+      "id": "oro",
+      "nombre": "Oro",
+      "valor": "3.635 $",
+      "cambio": "+2,8%",
+      "tendencia": "up"
+    },
+    {
+      "id": "eurusd",
+      "nombre": "EUR/USD",
+      "valor": "1,0936",
+      "cambio": "−0,3%",
+      "tendencia": "down"
+    },
+    {
+      "id": "bitcoin",
+      "nombre": "Bitcoin",
+      "valor": "59.600 $",
+      "cambio": "−3,4%",
+      "tendencia": "down"
+    }
+  ],
+  "stories": [
+    {
+      "id": "mercados",
+      "titulo": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "slides": [
+        {
+          "titulo": "Domingo: el mundo",
+          "texto": "Sin bolsa hoy: Argentina, China, Japón, cripto y lo que importa con elecciones y OPEP+ el mismo día."
+        },
+        {
+          "titulo": "Así cerró la semana",
+          "texto": "IBEX 35 19.386,6 (+2,72%). S&P 500 7.297,49 (+5,6%). Nasdaq +6,7%. Bitcoin 59.600 $ el sábado.",
+          "dato": "19.386,6",
+          "cambio": "+2,72%",
+          "tendencia": "up",
+          "valores": [
+            "IBEX 35",
+            "S&P 500",
+            "Nasdaq",
+            "Bitcoin"
+          ]
+        },
+        {
+          "titulo": "China: beneficios +16,0%",
+          "texto": "Beneficios industriales de enero a octubre. Shanghái subió casi un 3% el viernes.",
+          "dato": "+16,0%",
+          "tendencia": "up",
+          "valores": [
+            "China",
+            "Shanghái"
+          ]
+        },
+        {
+          "titulo": "Bitcoin: 8 días de salidas",
+          "texto": "Los ETF pierden 389 millones $ el viernes. Índice de miedo: 10.",
+          "dato": "59.600 $",
+          "cambio": "−3,4%",
+          "tendencia": "down",
+          "valores": [
+            "Bitcoin"
+          ]
+        },
+        {
+          "titulo": "Hoy decide la OPEP+",
+          "texto": "Se espera que mantenga su producción en el primer trimestre de 2027.",
+          "valores": [
+            "Brent",
+            "OPEP+",
+            "Repsol"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espana",
+      "titulo": "España",
+      "emoji": "🇪🇸",
+      "color": "#E11D48",
+      "slides": [
+        {
+          "titulo": "Hoy, elecciones generales",
+          "texto": "El mercado mira si sale una mayoría clara y qué pasa con banca, energía y vivienda. El IBEX abre mañana a las 9:00.",
+          "valores": [
+            "IBEX 35"
+          ]
+        },
+        {
+          "titulo": "Bolsa y elecciones",
+          "texto": "Lo que más pesa es la incertidumbre. Los sectores que dependen de leyes e impuestos son los más sensibles.",
+          "valores": [
+            "IBEX 35",
+            "Santander",
+            "Solaria",
+            "Indra"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "europa",
+      "titulo": "Europa",
+      "emoji": "🇪🇺",
+      "color": "#6366F1",
+      "slides": [
+        {
+          "titulo": "SAP confirma un ciberataque",
+          "texto": "Dice no ver accesos no autorizados a datos de clientes. Reino Unido también sufre un ciberincidente.",
+          "valores": [
+            "SAP",
+            "DAX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eeuu",
+      "titulo": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "slides": [
+        {
+          "titulo": "La cripto de Trump, −50%",
+          "texto": "WLFI cae más de un 50% y su moneda estable USD1 llega a 0,94 $.",
+          "dato": "−50%",
+          "tendencia": "down",
+          "valores": [
+            "Ethereum"
+          ]
+        },
+        {
+          "titulo": "Electrónica importada: +15%",
+          "texto": "El índice de precios de importación de ordenadores y electrónica, en máximos desde 2012.",
+          "dato": "+15%",
+          "tendencia": "up",
+          "valores": [
+            "S&P 500"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economia",
+      "titulo": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "slides": [
+        {
+          "titulo": "Argentina: riesgo país <1.000",
+          "texto": "Baja 107 puntos básicos. Dólar oficial: 1.625 pesos.",
+          "dato": "<1.000",
+          "cambio": "−107 pb",
+          "tendencia": "down",
+          "valores": [
+            "Argentina"
+          ]
+        },
+        {
+          "titulo": "Tierras raras: tregua hasta enero",
+          "texto": "China prorroga hasta el 10 de enero de 2027 la pausa en sus controles a la exportación.",
+          "valores": [
+            "China"
+          ]
+        },
+        {
+          "titulo": "Tokio: inflación del 2,9%",
+          "texto": "La más alta desde julio de 2025. El Banco de Japón decide el 18 de diciembre.",
+          "dato": "2,9%",
+          "tendencia": "up",
+          "valores": [
+            "Yen",
+            "Nikkei 225"
+          ]
+        },
+        {
+          "titulo": "EE. UU.: electrónica +15%",
+          "texto": "Los precios de importación de ordenadores y electrónica, en máximos desde 2012.",
+          "dato": "+15%",
+          "tendencia": "up",
+          "valores": [
+            "S&P 500"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "titulo": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "slides": [
+        {
+          "titulo": "Esto no son recomendaciones",
+          "texto": "Son ideas para investigar por tu cuenta, no consejos de compra o venta. Cada una tiene su riesgo.",
+          "aviso": true
+        },
+        {
+          "titulo": "Inditex antes de sus cuentas",
+          "texto": "Presenta resultados el miércoles 2, tras el Black Friday. Riesgo: si las ventas decepcionan, la acción puede moverse mucho ese día.",
+          "aviso": true,
+          "valores": [
+            "Inditex"
+          ]
+        },
+        {
+          "titulo": "SAP tras el ciberataque",
+          "texto": "Interesa ver si el ataque tiene coste o efecto en clientes. Riesgo: si aparecen daños mayores, puede pesar en la acción y en su reputación.",
+          "aviso": true,
+          "valores": [
+            "SAP"
+          ]
+        },
+        {
+          "titulo": "Japón y la subida de tipos",
+          "texto": "La inflación de Tokio sube al 2,9% antes del Banco de Japón del 18 de diciembre. Riesgo: un yen fuerte de golpe suele castigar a las exportadoras japonesas.",
+          "aviso": true,
+          "valores": [
+            "Nikkei 225",
+            "Yen"
+          ]
+        },
+        {
+          "titulo": "Bitcoin con miedo extremo",
+          "texto": "El índice de miedo marca 10 y los ETF suman ocho días de salidas. Riesgo: el miedo puede durar mucho y el precio seguir cayendo.",
+          "aviso": true,
+          "valores": [
+            "Bitcoin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agenda",
+      "titulo": "Agenda",
+      "emoji": "📅",
+      "color": "#8B5CF6",
+      "slides": [
+        {
+          "titulo": "Hoy: elecciones y OPEP+",
+          "texto": "Colegios abiertos de 9:00 a 20:00. La OPEP+ se reúne hoy (hora sin confirmar)."
+        },
+        {
+          "titulo": "Lunes 30 a miércoles 2",
+          "texto": "Lunes: PMI de China. Martes: IPC de la eurozona. Miércoles: paro en España y cuentas de Inditex."
+        },
+        {
+          "titulo": "Viernes 4 y después",
+          "texto": "Viernes 4, 14:30: empleo de EE. UU. La Fed decide el 9 de diciembre y el Banco de Japón el 18."
+        }
+      ]
+    }
+  ],
+  "reels": [
+    {
+      "categoria": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "titulo": "Así llegan las bolsas al lunes del 29N",
+      "texto": "Cierres del viernes: IBEX 35 en 19.386,6 (+2,72% en la semana), S&P 500 en 7.297,49 (+5,6%) y Nasdaq +6,7%. El bitcoin, en 59.600 $ el sábado.",
+      "dato": "19.386,6",
+      "cambio": "+2,72%",
+      "tendencia": "up",
+      "valores": [
+        "IBEX 35",
+        "S&P 500",
+        "Nasdaq",
+        "Bitcoin"
+      ],
+      "paraTi": "Si tienes un fondo indexado, la semana pasada recuperó parte de lo perdido. Lo que pase el lunes dependerá en buena parte del resultado de hoy.",
+      "fuente": "PressDigital",
+      "url": "https://www.pressdigital.es/articulo/economia/2026-11-27/6112249-ibex-35-sube-27-semana-crudo-95-dolares-vista-puesta-29n"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "titulo": "Argentina: el riesgo país baja de 1.000 puntos",
+      "texto": "Cae 107 puntos básicos, casi un 10%, tras tocar 1.108 esta semana, lo más alto desde octubre de 2025. El dólar oficial cierra en 1.625 pesos y el Banco Central compra 61 millones $.",
+      "tema": "global",
+      "dato": "<1.000",
+      "cambio": "−107 pb",
+      "tendencia": "down",
+      "valores": [
+        "Argentina"
+      ],
+      "paraTi": "Si tienes un fondo de bonos emergentes, Argentina pesa en algunos. Para tu día a día en España apenas cambia nada.",
+      "fuente": "El Despertador (Ámbito, Infobae, La Nación)",
+      "url": "https://eldespertador.substack.com/p/el-despertador-28-de-noviembre-2026"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "titulo": "China alarga la tregua de las tierras raras",
+      "texto": "Prorroga hasta el 10 de enero de 2027 la pausa en sus nuevos controles a la exportación de tierras raras, la misma fecha en que acaba la tregua arancelaria con EE. UU.",
+      "tema": "politica",
+      "valores": [
+        "China"
+      ],
+      "paraTi": "Las tierras raras van en móviles, coches eléctricos y molinos. Mientras dure la pausa, es menos probable que falten piezas o se encarezcan esos productos.",
+      "fuente": "SwissCham Asia",
+      "url": "https://www.swisscham.asia/post/swisschamasia_weeklyintelligencebrief_28november2026"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "titulo": "Tokio: la inflación sube al 2,9% y acerca otra subida de tipos",
+      "texto": "La inflación de Tokio sin alimentos frescos pasa del 2,6% al 2,9% en noviembre, la más alta desde julio de 2025, por el fin de las ayudas a la luz. El Banco de Japón decide el 18 de diciembre.",
+      "tema": "macro",
+      "dato": "2,9%",
+      "tendencia": "up",
+      "valores": [
+        "Yen",
+        "Nikkei 225"
+      ],
+      "paraTi": "Si los tipos suben en Japón, el yen puede ganar fuerza. Un viaje a Japón te saldría algo más caro en euros, pero en tu día a día apenas lo notas.",
+      "fuente": "Trading Economics",
+      "url": "https://tradingeconomics.com/japan/tokyo-core-cpi/news/604812"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "titulo": "La electrónica que compra EE. UU., un 15% más cara",
+      "texto": "El índice de precios de importación de ordenadores y electrónica sube casi un 15% en 2026, hasta su nivel más alto desde marzo de 2012. Entre 2006 y 2019 había caído más de un 28%.",
+      "tema": "bolsillo",
+      "dato": "+15%",
+      "tendencia": "up",
+      "valores": [
+        "S&P 500"
+      ],
+      "paraTi": "Es un dato de EE. UU., donde pesan los aranceles. En España los precios de móviles y ordenadores van por otro camino, pero muchas marcas fijan precios a escala mundial.",
+      "fuente": "The Motley Fool (datos BLS)",
+      "url": "https://www.fool.com/investing/2026/11/28/new-inflation-data-worrisome-news-donald-trump-economy-and-ai-fueled-stock-market/"
+    },
+    {
+      "categoria": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "titulo": "Las fábricas chinas ganan un 16% más en el año",
+      "texto": "Los beneficios industriales de China suben un 16,0% entre enero y octubre, frente al 15,5% hasta septiembre. El viernes la bolsa de Shanghái subió casi un 3%.",
+      "dato": "+16,0%",
+      "tendencia": "up",
+      "valores": [
+        "China",
+        "Shanghái"
+      ],
+      "paraTi": "Si tienes un fondo global o de emergentes, China pesa en él. Para tu bolsillo, el efecto es indirecto.",
+      "fuente": "The Rio Times",
+      "url": "https://riotimesonline.com/global-economy-briefing-november-28-2026"
+    },
+    {
+      "categoria": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "titulo": "La cripto de Trump se hunde un 50% en un día",
+      "texto": "El token WLFI de World Liberty Financial cae más de un 50%, hasta unos 0,016 $, y su moneda estable USD1 llega a 0,94 $ antes de volver cerca de 1 $. Una cartera ligada al proyecto vendió unos 12.121 ETH.",
+      "dato": "−50%",
+      "tendencia": "down",
+      "valores": [
+        "Ethereum"
+      ],
+      "paraTi": "Una «moneda estable» no es un depósito: puede perder su valor de 1 $ un rato. Si no tienes criptomonedas, no te afecta.",
+      "fuente": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/mercados/wlfi-trump-cae-mas-50-usd1-pierde-paridad/"
+    },
+    {
+      "categoria": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "titulo": "Bitcoin: ocho días seguidos de salidas de sus ETF",
+      "texto": "Los ETF de bitcoin al contado pierden 389 millones $ el viernes, el octavo día seguido de salidas. El precio cae a 59.600 $ el sábado (−3,4% en 24 h) y el índice de miedo marca 10.",
+      "dato": "59.600 $",
+      "cambio": "−3,4%",
+      "tendencia": "down",
+      "valores": [
+        "Bitcoin"
+      ],
+      "paraTi": "Si tienes bitcoin, la presión vendedora sigue. Un índice de miedo en 10 indica pánico; no dice qué pasará después.",
+      "fuente": "CryptoTicker",
+      "url": "https://cryptoticker.io/en/bitcoin-price-59600-eighth-day-etf-outflows-wall-street/"
+    },
+    {
+      "categoria": "Europa",
+      "emoji": "🇪🇺",
+      "color": "#6366F1",
+      "titulo": "SAP confirma un ciberataque",
+      "texto": "La mayor tecnológica europea confirma que ha sufrido un ataque informático y dice que no ve señales de acceso no autorizado a datos de clientes. En Reino Unido, el ministerio de Trabajo también cerró servicios online por otro ciberincidente.",
+      "valores": [
+        "SAP",
+        "DAX"
+      ],
+      "paraTi": "SAP gestiona sistemas de muchas empresas, no de particulares. Pesa en el DAX y en los fondos europeos, pero tus datos no corren riesgo directo según la empresa.",
+      "fuente": "El Despertador (prensa argentina)",
+      "url": "https://eldespertador.substack.com/p/el-despertador-28-de-noviembre-2026"
+    },
+    {
+      "categoria": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "titulo": "Qué es la OPEP+ y por qué decide tu gasolina",
+      "texto": "Es el grupo de la OPEP más otros productores como Rusia. Fija cuánto petróleo saca cada país. Hoy se reúne y, según Reuters, mantendría su producción en el primer trimestre de 2027.",
+      "valores": [
+        "Brent",
+        "OPEP+",
+        "Repsol"
+      ],
+      "paraTi": "Si la OPEP+ saca menos petróleo, el barril tiende a subir y, semanas después, la gasolina. Si mantiene la producción, como se espera, no debería cambiar nada de golpe.",
+      "fuente": "FinanceFeeds",
+      "url": "https://financefeeds.com/brent-crude-oil-price-96-30-friday-opec-plus-set-to-hold-q1-output-sunday-bull-100-bear-92-57/"
+    },
+    {
+      "categoria": "España",
+      "emoji": "🇪🇸",
+      "color": "#E11D48",
+      "titulo": "Cómo suele reaccionar la bolsa a unas elecciones",
+      "texto": "El mercado odia la incertidumbre más que a un partido u otro. Tras unas elecciones miran si hay mayoría clara, y los sectores que dependen de leyes e impuestos: banca, energía y vivienda.",
+      "valores": [
+        "IBEX 35",
+        "Santander",
+        "Solaria",
+        "Indra"
+      ],
+      "paraTi": "Un lunes movido tras unas elecciones no suele cambiar tu hipoteca ni tus ahorros. Lo que sí cuenta, a medio plazo, son las decisiones del Gobierno que salga.",
+      "fuente": "Bolsamanía",
+      "url": "https://www.bolsamania.com/noticias/cronica-ibex/27-noviembre-subidas-elecciones-29n-black-friday--24304866.html"
+    },
+    {
+      "categoria": "Agenda",
+      "emoji": "📅",
+      "color": "#8B5CF6",
+      "titulo": "Tras el 29N: OPEP+, IPC europeo, Inditex y la Fed",
+      "texto": "Hoy, elecciones y OPEP+. Lunes 30: PMI de China. Martes 1: IPC de la eurozona. Miércoles 2: paro en España y cuentas de Inditex. Viernes 4, 14:30: empleo de EE. UU.",
+      "valores": [
+        "Inditex",
+        "EUR/USD",
+        "S&P 500",
+        "IBEX 35"
+      ],
+      "paraTi": "El IPC europeo y el empleo de EE. UU. pesan en lo que decidan el BCE y la Fed en diciembre, y con ello en el euríbor y en lo que pagan los depósitos.",
+      "fuente": "Forbes España",
+      "url": "https://forbes.es/actualidad/1071769/agenda-semanal-forbes-las-citas-clave-del-30-de-noviembre-al-6-de-diciembre/"
+    }
+  ],
+  "agenda": [
+    {
+      "hora": "09:00",
+      "titulo": "Elecciones generales en España",
+      "texto": "Abren los colegios electorales; cierran a las 20:00. El resultado marcará cómo abre el IBEX el lunes.",
+      "tipo": "politica",
+      "importancia": "alta",
+      "pais": "España",
+      "valores": [
+        "IBEX 35"
+      ]
+    },
+    {
+      "hora": "",
+      "titulo": "Reunión de la OPEP+",
+      "texto": "Hora sin confirmar. Según Reuters, mantendría sus objetivos de producción en el primer trimestre de 2027.",
+      "tipo": "otro",
+      "importancia": "alta",
+      "pais": "Mundo",
+      "valores": [
+        "Brent",
+        "Repsol"
+      ]
+    },
+    {
+      "hora": "20:00",
+      "titulo": "Cierre de colegios y primeros datos",
+      "texto": "Cierran las urnas y empieza el recuento. El mercado mira si hay una mayoría clara.",
+      "tipo": "politica",
+      "importancia": "alta",
+      "pais": "España",
+      "valores": [
+        "IBEX 35",
+        "EUR/USD"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "nombre": "The Rio Times: economía global 28 nov",
+      "url": "https://riotimesonline.com/global-economy-briefing-november-28-2026"
+    },
+    {
+      "nombre": "SwissCham Asia: semana en Asia",
+      "url": "https://www.swisscham.asia/post/swisschamasia_weeklyintelligencebrief_28november2026"
+    },
+    {
+      "nombre": "El Despertador: Argentina 28 nov",
+      "url": "https://eldespertador.substack.com/p/el-despertador-28-de-noviembre-2026"
+    },
+    {
+      "nombre": "Trading Economics: inflación de Tokio",
+      "url": "https://tradingeconomics.com/japan/tokyo-core-cpi/news/604812"
+    },
+    {
+      "nombre": "The Motley Fool: precios de importación",
+      "url": "https://www.fool.com/investing/2026/11/28/new-inflation-data-worrisome-news-donald-trump-economy-and-ai-fueled-stock-market/"
+    },
+    {
+      "nombre": "CriptoNoticias: WLFI y USD1",
+      "url": "https://www.criptonoticias.com/mercados/wlfi-trump-cae-mas-50-usd1-pierde-paridad/"
+    },
+    {
+      "nombre": "CryptoTicker: bitcoin y ETF",
+      "url": "https://cryptoticker.io/en/bitcoin-price-59600-eighth-day-etf-outflows-wall-street/"
+    },
+    {
+      "nombre": "TMGM: desayuno financiero 27 nov",
+      "url": "https://www.tmgm.com/en/analysis/market-insight/morning-brief-2026-11-26"
+    },
+    {
+      "nombre": "FinanceFeeds: Brent y OPEP+",
+      "url": "https://financefeeds.com/brent-crude-oil-price-96-30-friday-opec-plus-set-to-hold-q1-output-sunday-bull-100-bear-92-57/"
+    },
+    {
+      "nombre": "Forbes España: agenda semanal",
+      "url": "https://forbes.es/actualidad/1071769/agenda-semanal-forbes-las-citas-clave-del-30-de-noviembre-al-6-de-diciembre/"
+    },
+    {
+      "nombre": "PressDigital: el IBEX en la semana",
+      "url": "https://www.pressdigital.es/articulo/economia/2026-11-27/6112249-ibex-35-sube-27-semana-crudo-95-dolares-vista-puesta-29n"
+    },
+    {
+      "nombre": "Bolsamanía: crónica y 29N",
+      "url": "https://www.bolsamania.com/noticias/cronica-ibex/27-noviembre-subidas-elecciones-29n-black-friday--24304866.html"
+    }
+  ]
+}

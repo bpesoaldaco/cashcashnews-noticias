@@ -1,6 +1,12 @@
 {
   "dias": [
     {
+      "fecha": "2026-11-29",
+      "fechaTexto": "Domingo 29 nov 2026",
+      "titular": "Así llegan las bolsas al lunes del 29N",
+      "noticias": 12
+    },
+    {
       "fecha": "2026-11-28",
       "fechaTexto": "Sábado 28 nov 2026",
       "titular": "Wall Street firma su mejor semana en más de un año",
