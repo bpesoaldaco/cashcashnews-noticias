@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28",
+ "actualizado": "2026-11-29",
  "aviso": "Solo informativo. No es asesoramiento financiero ni una recomendación de compra o venta.",
  "valores": {
   "IBEX 35": {
@@ -1813,13 +1813,233 @@
      "url": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-dram-inch-higher-overnight-after-mixed-week-japan-s-kioxia-plunges-after-cautious-memory-outlook/cNG9K4wR92O"
     }
    ]
+  },
+  "Satellogic": {
+   "revisado": "2026-11-29",
+   "resumen": "Ingresó unos 16 M$ en el tercer trimestre (+342%) y firmó un pedido de satélites de unos 37 M$ con un Gobierno.",
+   "titulares": [
+    {
+     "fecha": "2026-11-11",
+     "titulo": "Satellogic multiplica por más de cuatro sus ingresos trimestrales",
+     "fuente": "Business News Today",
+     "url": "https://business-news-today.com/satellogic-revenue-surges-342-but-28m-profit-masks-an-operating-loss/"
+    }
+   ]
+  },
+  "ServiceNow": {
+   "revisado": "2026-11-29"
+  },
+  "Shopify": {
+   "revisado": "2026-11-29",
+   "resumen": "Bajó un 8,7% el 3 de noviembre tras resultados y un 13% en el mes, aunque sus ingresos crecieron un 32%.",
+   "titulares": [
+    {
+     "fecha": "2026-11-17",
+     "titulo": "Shopify cae un 13% en un mes pese a crecer un 32% en ingresos",
+     "fuente": "TIKR",
+     "url": "https://www.tikr.com/blog/shopify-just-dropped-13-in-a-month-while-taking-nearly-half-of-us-e-commerce-growth"
+    }
+   ]
+  },
+  "Snowflake": {
+   "revisado": "2026-11-29"
+  },
+  "SoFi": {
+   "revisado": "2026-11-29"
+  },
+  "Spotify": {
+   "revisado": "2026-11-29"
+  },
+  "Stanley Black & Decker": {
+   "revisado": "2026-11-29",
+   "resumen": "Se disparó un 15,5% el 4 de noviembre tras sus resultados y una nueva recompra de acciones de 1.000 M$.",
+   "titulares": [
+    {
+     "fecha": "2026-11-04",
+     "titulo": "Stanley Black & Decker se dispara un 15,5% tras resultados y recompra",
+     "fuente": "StockStory",
+     "url": "https://stockstory.org/us/stocks/nyse/swk/news/why-up-down/why-is-stanley-black-and-decker-swk-stock-soaring-today"
+    }
+   ]
+  },
+  "Starbucks": {
+   "revisado": "2026-11-29"
+  },
+  "Strategy (MicroStrategy)": {
+   "revisado": "2026-11-29",
+   "resumen": "Compró 485 bitcoins entre el 9 y el 15 de noviembre y ya tiene 850.849; la acción cayó un 6,5% esa semana.",
+   "titulares": [
+    {
+     "fecha": "2026-11-16",
+     "titulo": "Strategy compra 485 bitcoins más y suma 850.849",
+     "fuente": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-11-16-this-dip-could-use-a-little-orange-michael-saylor-strategy-bitcoin-tumbles-440886"
+    }
+   ]
+  },
+  "Super Micro Computer": {
+   "revisado": "2026-11-29"
+  },
+  "Target": {
+   "revisado": "2026-11-29"
+  },
+  "Tesla": {
+   "revisado": "2026-11-29",
+   "resumen": "Subió un 15,6% en la semana hasta el 13 de noviembre; ese día abrió las reservas del Cybercab a 29.990 $.",
+   "titulares": [
+    {
+     "fecha": "2026-11-16",
+     "titulo": "Tesla abre las reservas del Cybercab a 29.990 $",
+     "fuente": "Gotrade",
+     "url": "https://www.heygotrade.com/en/news/tesla-tsla-stock-news-november-16-2026/"
+    },
+    {
+     "fecha": "2026-11-13",
+     "titulo": "Tesla sube un 15,6% en una semana por los planes del Cybercab",
+     "fuente": "TIKR",
+     "url": "https://www.tikr.com/blog/tesla-soars-16-in-a-week-as-musk-clears-room-for-increased-cybercab-production"
+    }
+   ]
+  },
+  "Texas Instruments": {
+   "revisado": "2026-11-29"
+  },
+  "TJX": {
+   "revisado": "2026-11-29"
+  },
+  "Uber": {
+   "revisado": "2026-11-29"
+  },
+  "UNFI": {
+   "revisado": "2026-11-29",
+   "resumen": "Subió cerca de un 7% el 17 de noviembre; presentará resultados trimestrales el 8 de diciembre."
+  },
+  "UnitedHealth": {
+   "revisado": "2026-11-29",
+   "resumen": "Cayó un 5,4% el 17 de noviembre y un 10,2% el 18, junto a otras aseguradoras de salud; en un mes pierde un 16,5%.",
+   "titulares": [
+    {
+     "fecha": "2026-11-19",
+     "titulo": "UnitedHealth se hunde un 10,2% sin noticias de la empresa",
+     "fuente": "Trefis",
+     "url": "https://www.trefis.com/stock/unh/articles/626878/what-just-happened-to-unitedhealth-stock/2026-11-19"
+    },
+    {
+     "fecha": "2026-11-18",
+     "titulo": "UnitedHealth cae un 5,4% junto a otras aseguradoras de salud",
+     "fuente": "Trefis",
+     "url": "https://www.trefis.com/articles/626290/why-is-unitedhealth-stock-falling/2026-11-18"
+    }
+   ]
+  },
+  "Verizon": {
+   "revisado": "2026-11-29"
+  },
+  "Visa": {
+   "revisado": "2026-11-29"
+  },
+  "Walmart": {
+   "revisado": "2026-11-29",
+   "resumen": "Vendió 188.800 M$ en el trimestre (+5,2%) y mejoró su previsión anual por tercera vez; la acción bajó un 2% ese día.",
+   "titulares": [
+    {
+     "fecha": "2026-11-19",
+     "titulo": "Walmart supera previsiones y mejora por tercera vez su previsión anual",
+     "fuente": "CoinCodex",
+     "url": "https://coincodex.com/article/95649/walmart-stock-slides-2-despite-beating-earnings-estimates/"
+    }
+   ]
+  },
+  "Wells Fargo": {
+   "revisado": "2026-11-29"
+  },
+  "Western Digital": {
+   "revisado": "2026-11-29"
+  },
+  "Alibaba": {
+   "revisado": "2026-11-29",
+   "resumen": "Cayó un 13,7% en la semana hasta el 13 de noviembre; el 19 presentó ingresos por encima de lo previsto y su nube con IA creció un 53%.",
+   "titulares": [
+    {
+     "fecha": "2026-11-19",
+     "titulo": "Alibaba supera previsiones de ingresos y su nube con IA crece un 53%",
+     "fuente": "The Edge Malaysia",
+     "url": "https://theedgemalaysia.com/node/826516"
+    },
+    {
+     "fecha": "2026-11-13",
+     "titulo": "Alibaba cae un 13,7% en la semana por el temor a límites a los chips",
+     "fuente": "FourWeekMBA",
+     "url": "https://fourweekmba.com/ai-alibaba-tencent-lose-749b-in-a-week-cambricon-gains-22/"
+    }
+   ]
+  },
+  "BYD": {
+   "revisado": "2026-11-29"
+  },
+  "Tencent": {
+   "revisado": "2026-11-29",
+   "resumen": "Ingresó 207.340 M de yuanes en el trimestre (+8%), menos de lo previsto; cayó un 7,9% en la semana hasta el 13 de noviembre.",
+   "titulares": [
+    {
+     "fecha": "2026-11-18",
+     "titulo": "Tencent ingresa menos de lo esperado y su beneficio ajustado baja un 5,7%",
+     "fuente": "The Standard",
+     "url": "https://www.thestandard.com.hk/finance/article/348892/Tencent-Q3-adjusted-profit-down-57pc"
+    },
+    {
+     "fecha": "2026-11-13",
+     "titulo": "Alibaba y Tencent pierden 74.900 M$ en bolsa en una semana",
+     "fuente": "FourWeekMBA",
+     "url": "https://fourweekmba.com/ai-alibaba-tencent-lose-749b-in-a-week-cambricon-gains-22/"
+    }
+   ]
+  },
+  "Xiaomi": {
+   "revisado": "2026-11-29"
+  },
+  "Samsung": {
+   "revisado": "2026-11-29",
+   "titulares": [
+    {
+     "fecha": "2026-11-17",
+     "titulo": "Samsung llega a caer un 1,7% por los nuevos límites de EE. UU. a chips de IA",
+     "fuente": "FourWeekMBA",
+     "url": "https://fourweekmba.com/ai-samsung-advantest-softbank-shed-25b-tsmc-up-pre-nvidia/"
+    }
+   ]
+  },
+  "Sony": {
+   "revisado": "2026-11-29"
+  },
+  "Toyota": {
+   "revisado": "2026-11-29"
+  },
+  "TSMC": {
+   "revisado": "2026-11-29",
+   "resumen": "Llegó a subir un 7,3% el 9 de noviembre en Taipéi y cayó un 2,3% el 12; prevé ingresos de 52.300-54.300 M$ en el cuarto trimestre.",
+   "titulares": [
+    {
+     "fecha": "2026-11-12",
+     "titulo": "TSMC cae un 2,3% y pierde 43.300 M$ de valor en bolsa",
+     "fuente": "FourWeekMBA",
+     "url": "https://fourweekmba.com/ai-tsmc-sheds-43b-at-the-close-as-quanta-and-wiwynn-fall-65/"
+    },
+    {
+     "fecha": "2026-11-10",
+     "titulo": "TSMC llega a subir un 7,3% en Taipéi tras activarse el fondo de estabilización",
+     "fuente": "TIKR",
+     "url": "https://www.tikr.com/ja/blog/tsmc-rallies-7-in-taipei-as-nvidia-reportedly-asks-it-to-draft-3d-dram-plans"
+    }
+   ]
   }
  },
  "enNuestrasNoticias": {
   "IBEX 35": {
-   "fecha": "2026-11-28",
-   "titulo": "El IBEX gana un 2,72% y se acerca a los 19.400",
-   "cambio": "+2,72% semana",
+   "fecha": "2026-11-29",
+   "titulo": "Así llegan las bolsas al lunes del 29N",
+   "frase": "Cierres del viernes: IBEX 35 en 19.386,6 (+2,72% en la semana), S&P 500 en 7.297,49 (+5,6%) y Nasdaq +6,7%.",
+   "cambio": "+2,72%",
    "tendencia": "up"
   },
   "Euro Stoxx 50": {
@@ -1829,9 +2049,8 @@
    "tendencia": "up"
   },
   "DAX": {
-   "fecha": "2026-11-28",
-   "titulo": "Euro Stoxx 50: +2,5% semanal",
-   "frase": "El DAX gana un 0,9% y el FTSE 100 un 0,84%."
+   "fecha": "2026-11-29",
+   "titulo": "SAP confirma un ciberataque"
   },
   "CAC 40": {
    "fecha": "2026-11-28",
@@ -1848,24 +2067,21 @@
    "frase": "FTSE MIB +2,36%, DAX +2,08%, Londres +1,75% y París +1,61%."
   },
   "S&P 500": {
-   "fecha": "2026-11-28",
-   "titulo": "Wall Street firma su mejor semana en más de un año",
-   "frase": "Tras la semana negra, el S&P 500 sube un 5,6% en cinco días, el Nasdaq un 6,7% y el Dow un 5,5%.",
-   "cambio": "+5,6% semana",
-   "tendencia": "up"
+   "fecha": "2026-11-29",
+   "titulo": "La electrónica que compra EE. UU., un 15% más cara"
   },
   "Nasdaq": {
-   "fecha": "2026-11-28",
-   "titulo": "Wall Street firma su mejor semana en más de un año",
-   "frase": "Tras la semana negra, el S&P 500 sube un 5,6% en cinco días, el Nasdaq un 6,7% y el Dow un 5,5%."
+   "fecha": "2026-11-29",
+   "titulo": "Así llegan las bolsas al lunes del 29N",
+   "frase": "Cierres del viernes: IBEX 35 en 19.386,6 (+2,72% en la semana), S&P 500 en 7.297,49 (+5,6%) y Nasdaq +6,7%."
   },
   "Dow Jones": {
    "fecha": "2026-11-28",
    "titulo": "Wall Street firma su mejor semana en más de un año"
   },
   "Nikkei 225": {
-   "fecha": "2026-11-27",
-   "titulo": "Asia sigue al alza"
+   "fecha": "2026-11-29",
+   "titulo": "Japón y la subida de tipos"
   },
   "Hang Seng": {
    "fecha": "2026-11-24",
@@ -1873,14 +2089,18 @@
    "frase": "Kospi +6,5% (5.014,41), Nikkei +3,9%, Shanghái +0,7% y Hang Seng +0,2% esta madrugada."
   },
   "Bitcoin": {
-   "fecha": "2026-11-28",
-   "titulo": "Bitcoin, por debajo de 60.000 $",
-   "cambio": "−1,3%",
+   "fecha": "2026-11-29",
+   "titulo": "Bitcoin: ocho días seguidos de salidas de sus ETF",
+   "cambio": "−3,4%",
    "tendencia": "down"
   },
+  "Ethereum": {
+   "fecha": "2026-11-29",
+   "titulo": "La cripto de Trump se hunde un 50% en un día"
+  },
   "Brent": {
-   "fecha": "2026-11-28",
-   "titulo": "El Brent corta tres semanas de caídas"
+   "fecha": "2026-11-29",
+   "titulo": "Qué es la OPEP+ y por qué decide tu gasolina"
   },
   "Oro": {
    "fecha": "2026-11-28",
@@ -1889,10 +2109,8 @@
    "tendencia": "up"
   },
   "EUR/USD": {
-   "fecha": "2026-11-28",
-   "titulo": "El euro, a 1,0936 $",
-   "cambio": "−0,3%",
-   "tendencia": "down"
+   "fecha": "2026-11-29",
+   "titulo": "Tras el 29N: OPEP+, IPC europeo, Inditex y la Fed"
   },
   "Acciona": {
    "fecha": "2026-11-28",
@@ -1934,9 +2152,8 @@
    "titulo": "Atresmedia reparte 0,83 € por acción"
   },
   "Santander": {
-   "fecha": "2026-11-28",
-   "titulo": "La banca tras las elecciones",
-   "frase": "Santander sube un 4,43% y el sector está en el foco del 29N."
+   "fecha": "2026-11-29",
+   "titulo": "Cómo suele reaccionar la bolsa a unas elecciones"
   },
   "Bankinter": {
    "fecha": "2026-11-26",
@@ -1995,12 +2212,12 @@
    "titulo": "Iberdrola, vía libre para comprar Caruna"
   },
   "Inditex": {
-   "fecha": "2026-11-28",
-   "titulo": "La semana que viene: Inditex, IPC europeo y empleo"
+   "fecha": "2026-11-29",
+   "titulo": "Tras el 29N: OPEP+, IPC europeo, Inditex y la Fed"
   },
   "Indra": {
-   "fecha": "2026-11-28",
-   "titulo": "Mañana, elecciones: lo que miran los inversores"
+   "fecha": "2026-11-29",
+   "titulo": "Cómo suele reaccionar la bolsa a unas elecciones"
   },
   "Logista": {
    "fecha": "2026-11-28",
@@ -2032,8 +2249,8 @@
    "frase": "Suben Cellnex (+3,02%), Telefónica (+2,56%) y Redeia (+2,44%)."
   },
   "Repsol": {
-   "fecha": "2026-11-28",
-   "titulo": "El Brent corta tres semanas de caídas"
+   "fecha": "2026-11-29",
+   "titulo": "Qué es la OPEP+ y por qué decide tu gasolina"
   },
   "Sabadell": {
    "fecha": "2026-11-26",
@@ -2047,8 +2264,8 @@
    "tendencia": "up"
   },
   "Solaria": {
-   "fecha": "2026-11-28",
-   "titulo": "Mañana, elecciones: lo que miran los inversores"
+   "fecha": "2026-11-29",
+   "titulo": "Cómo suele reaccionar la bolsa a unas elecciones"
   },
   "Telefónica": {
    "fecha": "2026-11-25",
@@ -2120,10 +2337,8 @@
    "titulo": "Sanofi, la peor"
   },
   "SAP": {
-   "fecha": "2026-11-19",
-   "titulo": "SAP vuelve a caer",
-   "cambio": "−3,56%",
-   "tendencia": "down"
+   "fecha": "2026-11-29",
+   "titulo": "SAP confirma un ciberataque"
   },
   "Siemens": {
    "fecha": "2026-11-19",
