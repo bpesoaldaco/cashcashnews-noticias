@@ -1,6 +1,12 @@
 {
   "dias": [
     {
+      "fecha": "2026-11-30",
+      "fechaTexto": "Lunes 30 nov 2026",
+      "titular": "PP y Vox suman mayoría absoluta: así abre el IBEX",
+      "noticias": 10
+    },
+    {
       "fecha": "2026-11-29",
       "fechaTexto": "Domingo 29 nov 2026",
       "titular": "Así llegan las bolsas al lunes del 29N",

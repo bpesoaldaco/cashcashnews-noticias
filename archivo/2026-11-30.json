@@ -1,0 +1,625 @@
+{
+ "fecha": "2026-11-30",
+ "fechaTexto": "Lunes 30 nov 2026",
+ "actualizado": "04:59 (hora de Madrid)",
+ "aviso": "Contenido solo informativo y educativo. No es asesoramiento financiero ni una recomendación de compra o venta. Los índices son del cierre del viernes; Asia, futuros, Brent, oro, euro y bitcoin, de esta madrugada. La bolsa española aún no ha abierto.",
+ "indicadores": [
+  {
+   "id": "ibex",
+   "nombre": "IBEX 35",
+   "valor": "19.386,6",
+   "cambio": "+1,72%",
+   "tendencia": "up"
+  },
+  {
+   "id": "eurostoxx",
+   "nombre": "Euro Stoxx 50",
+   "valor": "6.089,20",
+   "cambio": "+1,24%",
+   "tendencia": "up"
+  },
+  {
+   "id": "dax",
+   "nombre": "DAX",
+   "valor": "—",
+   "cambio": "+0,9%",
+   "tendencia": "up"
+  },
+  {
+   "id": "sp500",
+   "nombre": "S&P 500",
+   "valor": "7.297,49",
+   "cambio": "+1,6%",
+   "tendencia": "up"
+  },
+  {
+   "id": "nasdaq",
+   "nombre": "Nasdaq",
+   "valor": "24.129,50",
+   "cambio": "+2,3%",
+   "tendencia": "up"
+  },
+  {
+   "id": "brent",
+   "nombre": "Brent",
+   "valor": "95,13 $",
+   "cambio": "−0,3%",
+   "tendencia": "down"
+  },
+  {
+   "id": "oro",
+   "nombre": "Oro",
+   "valor": "3.675,56 $",
+   "cambio": "+0,6%",
+   "tendencia": "up"
+  },
+  {
+   "id": "eurusd",
+   "nombre": "EUR/USD",
+   "valor": "1,0909",
+   "cambio": "−0,2%",
+   "tendencia": "down"
+  },
+  {
+   "id": "bitcoin",
+   "nombre": "Bitcoin",
+   "valor": "59.838,71 $",
+   "cambio": "+0,7%",
+   "tendencia": "up"
+  }
+ ],
+ "stories": [
+  {
+   "id": "mercados",
+   "titulo": "Mercados",
+   "emoji": "📊",
+   "color": "#0EA5E9",
+   "slides": [
+    {
+     "titulo": "Lunes tras el 29N",
+     "texto": "Mayoría de PP y Vox en España, Asia en verde con la IA y futuros al alza antes de la apertura."
+    },
+    {
+     "titulo": "Asia sube",
+     "texto": "Nikkei +1,6%, Kospi +2,7%, Hang Seng +0,2% y Shanghái −0,4%.",
+     "cambio": "+1,6%",
+     "tendencia": "up",
+     "valores": [
+      "Nikkei 225",
+      "Kospi"
+     ]
+    },
+    {
+     "titulo": "Futuros",
+     "texto": "Euro Stoxx 50 +0,6%, DAX +0,5%, S&P 500 +0,5% y Nasdaq +0,8%.",
+     "cambio": "+0,6%",
+     "tendencia": "up",
+     "valores": [
+      "Euro Stoxx 50",
+      "S&P 500"
+     ]
+    },
+    {
+     "titulo": "Brent, 95,13 $",
+     "texto": "El petróleo apenas se mueve (−0,3%) tras la OPEP+, que no pacta cuotas de 2027.",
+     "dato": "95,13 $",
+     "cambio": "−0,3%",
+     "tendencia": "down",
+     "valores": [
+      "Brent"
+     ]
+    },
+    {
+     "titulo": "Oro, 3.675,56 $",
+     "texto": "Sube un 0,6%. El bitcoin, en 59.838,71 $ (+0,7%).",
+     "dato": "3.675,56 $",
+     "cambio": "+0,6%",
+     "tendencia": "up",
+     "valores": [
+      "Oro",
+      "Bitcoin"
+     ]
+    },
+    {
+     "titulo": "Euro, 1,0909 $",
+     "texto": "El euro cede un 0,2% y apenas reacciona a las elecciones. El dólar, cerca de 160 yenes.",
+     "dato": "1,0909",
+     "cambio": "−0,2%",
+     "tendencia": "down",
+     "valores": [
+      "EUR/USD"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espana",
+   "titulo": "España",
+   "emoji": "🇪🇸",
+   "color": "#E11D48",
+   "slides": [
+    {
+     "titulo": "PP 133, PSOE 116, Vox 52",
+     "texto": "PP y Vox suman mayoría absoluta (186 con UPN). Participación del 79,52%.",
+     "dato": "186",
+     "valores": [
+      "IBEX 35"
+     ]
+    },
+    {
+     "titulo": "El IBEX, a examen",
+     "texto": "Viene de 19.386,6 puntos (+2,72% en la semana). Hoy se ve cómo recibe el resultado.",
+     "dato": "19.386,6",
+     "cambio": "+1,72%",
+     "tendencia": "up",
+     "valores": [
+      "IBEX 35"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "europa",
+   "titulo": "Europa",
+   "emoji": "🇪🇺",
+   "color": "#6366F1",
+   "slides": [
+    {
+     "titulo": "El BCE, casi seguro",
+     "texto": "Los futuros dan un 95% a una subida de 0,25 puntos en diciembre.",
+     "valores": [
+      "EUR/USD",
+      "Euríbor"
+     ]
+    },
+    {
+     "titulo": "Futuros en verde",
+     "texto": "Euro Stoxx 50 +0,6% y DAX +0,5% antes de la apertura.",
+     "cambio": "+0,6%",
+     "tendencia": "up",
+     "valores": [
+      "Euro Stoxx 50",
+      "DAX"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eeuu",
+   "titulo": "EE. UU.",
+   "emoji": "🇺🇸",
+   "color": "#10B981",
+   "slides": [
+    {
+     "titulo": "Futuros al alza",
+     "texto": "S&P 500 +0,5% y Nasdaq +0,8%. El viernes, el S&P cerró en 7.297,49.",
+     "dato": "7.297,49",
+     "cambio": "+0,5%",
+     "tendencia": "up",
+     "valores": [
+      "S&P 500",
+      "Nasdaq"
+     ]
+    },
+    {
+     "titulo": "Huang, al Senado",
+     "texto": "Conferencia de Nvidia hoy; reunión con legisladores el martes y comparecencia el jueves.",
+     "valores": [
+      "Nvidia"
+     ]
+    },
+    {
+     "titulo": "La Fed, el 9 de diciembre",
+     "texto": "El mercado da un 99% a una subida. El viernes, empleo: se esperan +90.000.",
+     "valores": [
+      "S&P 500"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "economia",
+   "titulo": "Economía",
+   "emoji": "🏛",
+   "color": "#14B8A6",
+   "slides": [
+    {
+     "titulo": "Mayoría de PP y Vox",
+     "texto": "Habrá cambio de Gobierno. Banca, defensa, renovables y socimis, los sectores más sensibles."
+    },
+    {
+     "titulo": "OPEP+ sin cuotas de 2027",
+     "texto": "Mantiene el primer trimestre e Irak amenaza con salir.",
+     "valores": [
+      "Brent",
+      "OPEP+"
+     ]
+    },
+    {
+     "titulo": "Francia, en negativo",
+     "texto": "S&P cambia a negativa la perspectiva de su nota por el presupuesto.",
+     "valores": [
+      "CAC 40"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ideas",
+   "titulo": "Ideas",
+   "emoji": "💡",
+   "color": "#F59E0B",
+   "slides": [
+    {
+     "titulo": "Esto no son recomendaciones",
+     "texto": "Son ideas para investigar por tu cuenta, cada una con su riesgo. No es asesoramiento financiero.",
+     "aviso": true
+    },
+    {
+     "titulo": "Banca española tras el 29N",
+     "texto": "El mercado la ligaba al cambio de Gobierno. Riesgo: parte del movimiento ya pudo ir en las subidas de la semana pasada.",
+     "aviso": true,
+     "valores": [
+      "Santander",
+      "BBVA"
+     ]
+    },
+    {
+     "titulo": "Nvidia ante el Senado",
+     "texto": "Cae un 26% en noviembre y declara el jueves. Riesgo: S&P vigila su nota y la comparecencia puede traer más dudas.",
+     "aviso": true,
+     "valores": [
+      "Nvidia"
+     ]
+    },
+    {
+     "titulo": "El oro con tipos al alza",
+     "texto": "Sube un 0,6% hoy, aunque cede un 4,8% en el mes. Riesgo: subidas de tipos de Fed y BCE suelen restarle atractivo.",
+     "aviso": true,
+     "valores": [
+      "Oro"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "agenda",
+   "titulo": "Agenda",
+   "emoji": "📅",
+   "color": "#8B5CF6",
+   "slides": [
+    {
+     "titulo": "09:00 · Abre la bolsa española",
+     "texto": "Primera sesión tras las elecciones, con los futuros europeos al alza.",
+     "dato": "09:00",
+     "tendencia": "flat",
+     "valores": [
+      "IBEX 35"
+     ]
+    },
+    {
+     "titulo": "Hoy · IPC de Alemania",
+     "texto": "Dato de noviembre; hora sin confirmar.",
+     "tendencia": "flat",
+     "valores": [
+      "DAX",
+      "EUR/USD"
+     ]
+    },
+    {
+     "titulo": "15:30 · Abre Wall Street",
+     "texto": "Con Nvidia y su conferencia en Washington en el foco.",
+     "dato": "15:30",
+     "tendencia": "flat",
+     "valores": [
+      "S&P 500",
+      "Nvidia"
+     ]
+    },
+    {
+     "titulo": "Martes · IPC de la eurozona",
+     "texto": "Clave para la subida del BCE de diciembre.",
+     "tendencia": "flat",
+     "valores": [
+      "EUR/USD"
+     ]
+    }
+   ]
+  }
+ ],
+ "reels": [
+  {
+   "categoria": "España",
+   "emoji": "🇪🇸",
+   "color": "#E11D48",
+   "titulo": "PP y Vox suman mayoría absoluta: así abre el IBEX",
+   "texto": "Con el 99,94% escrutado, PP 133 escaños, PSOE 116 y Vox 52 (+19). Con UPN, el bloque suma 186, diez más de los 176 de la mayoría. Participación del 79,52%, récord desde 1982.",
+   "paraTi": "Un resultado claro quita incertidumbre, que es lo que menos le gusta a la bolsa. Si tienes un fondo del IBEX, hoy verás cómo lo recibe el mercado desde las 9:00.",
+   "valores": [
+    "IBEX 35",
+    "Santander",
+    "Solaria",
+    "Indra"
+   ],
+   "fuente": "Demócrata",
+   "url": "https://www.democrata.es/politica/el-escrutinio-roza-el-100-pp-y-vox-afianzan-su-mayoria-absoluta-con-185-escanos-y-el-psoe-baja-a-116/"
+  },
+  {
+   "categoria": "Mercados",
+   "emoji": "📊",
+   "color": "#0EA5E9",
+   "titulo": "Asia sube con el rebote de la IA",
+   "texto": "El Nikkei gana un 1,6% y el Kospi un 2,7% (llegó a +4,2%). Corea estudia ampliar su fondo de estabilización de 10,8 billones de wones. Hang Seng +0,2% y Shanghái −0,4%.",
+   "cambio": "+2,7%",
+   "tendencia": "up",
+   "paraTi": "Si tienes un fondo mundial o de mercados emergentes, Japón y Corea pesan en él. Un día bueno en Asia suele dar un buen tono a la apertura europea.",
+   "valores": [
+    "Nikkei 225",
+    "Kospi",
+    "Hang Seng"
+   ],
+   "fuente": "Bloomberg (Swissinfo)",
+   "url": "https://www.swissinfo.ch/eng/asian-stocks,-nasdaq-futures-rise-as-ai-rebounds:-markets-wrap/92458630"
+  },
+  {
+   "categoria": "Europa",
+   "emoji": "🇪🇺",
+   "color": "#6366F1",
+   "titulo": "Futuros en verde para estrenar la semana",
+   "texto": "Los futuros del Euro Stoxx 50 suben un 0,6% y los del DAX un 0,5%; los del S&P 500, un 0,5% y los del Nasdaq, un 0,8%. La semana pasada el MSCI mundial ganó un 4,8%, su mejor semana desde 2023.",
+   "cambio": "+0,6%",
+   "tendencia": "up",
+   "paraTi": "Los futuros anticipan la apertura, pero no la garantizan. Si tienes un fondo indexado europeo o mundial, la semana empieza con buen tono tras subidas fuertes.",
+   "valores": [
+    "Euro Stoxx 50",
+    "DAX",
+    "S&P 500",
+    "Nasdaq"
+   ],
+   "fuente": "Reuters (SRN News)",
+   "url": "https://srnnews.com/asia-shares-extend-rally-nvidia-remains-a-risk/"
+  },
+  {
+   "categoria": "EE. UU.",
+   "emoji": "🇺🇸",
+   "color": "#10B981",
+   "titulo": "Jensen Huang, ante el Senado esta semana",
+   "texto": "Nvidia abre hoy su conferencia para desarrolladores en Washington. Huang se reúne el martes a puerta cerrada con legisladores y el jueves declara ante el Comité de Banca del Senado. En noviembre la acción cae un 26%.",
+   "cambio": "−26%",
+   "tendencia": "down",
+   "paraTi": "Nvidia es una de las empresas que más pesa en el S&P 500 y el MSCI World: si tienes un fondo indexado, lo que pase con ella se nota en tu cartera.",
+   "valores": [
+    "Nvidia",
+    "Nasdaq",
+    "S&P 500"
+   ],
+   "fuente": "Reuters (SRN News)",
+   "url": "https://srnnews.com/asia-shares-extend-rally-nvidia-remains-a-risk/"
+  },
+  {
+   "categoria": "Europa",
+   "emoji": "🇪🇺",
+   "color": "#6366F1",
+   "titulo": "El mercado da casi por hecha una subida del BCE",
+   "texto": "Los futuros dan un 95% de probabilidad a que el BCE suba los tipos 0,25 puntos en diciembre. Para la Fed, el 99%: decide el 9 de diciembre.",
+   "paraTi": "Si tienes hipoteca variable, una subida del BCE tiende a empujar el euríbor y tu cuota en la próxima revisión. Los depósitos, en cambio, podrían pagar algo más.",
+   "valores": [
+    "EUR/USD",
+    "Euríbor",
+    "Euro Stoxx 50"
+   ],
+   "fuente": "Reuters (SRN News)",
+   "url": "https://srnnews.com/asia-shares-extend-rally-nvidia-remains-a-risk/"
+  },
+  {
+   "categoria": "Economía",
+   "emoji": "🏛",
+   "color": "#14B8A6",
+   "titulo": "Cambio de Gobierno: qué miran ahora los mercados",
+   "texto": "El PP gana y gobernará con Vox, dentro o fuera del Gobierno. Antes del 29N los analistas señalaban banca, defensa, renovables y socimis como los sectores más sensibles a un cambio de Gobierno.",
+   "tema": "politica",
+   "paraTi": "Los impuestos, la vivienda y la energía dependen de las leyes que vengan. Hasta que haya Gobierno y presupuestos, en tu bolsillo no cambia nada.",
+   "valores": [
+    "IBEX 35",
+    "Santander",
+    "Solaria",
+    "Indra"
+   ],
+   "fuente": "Euronews",
+   "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox"
+  },
+  {
+   "categoria": "Economía",
+   "emoji": "🏛",
+   "color": "#14B8A6",
+   "titulo": "La OPEP+ no logra pactar sus cuotas de 2027",
+   "texto": "Mantiene la producción del primer trimestre de 2027, pero aplaza las nuevas cuotas: Irak rechaza su estimación de capacidad y amenaza con salir. La revisión se alarga hasta finales de marzo.",
+   "tema": "global",
+   "paraTi": "Sin más barriles a la vista, el petróleo sigue caro y la gasolina tarda en bajar. Si el grupo se rompiera, podría haber más oferta, pero no es lo que hay hoy.",
+   "valores": [
+    "Brent",
+    "OPEP+",
+    "Repsol"
+   ],
+   "fuente": "The National",
+   "url": "https://www.thenationalnews.com/business/energy/2026/11/29/opec-set-to-hold-output-steady-as-capacity-audit-row-delays-2027-quotas/"
+  },
+  {
+   "categoria": "Economía",
+   "emoji": "🏛",
+   "color": "#14B8A6",
+   "titulo": "S&P pone en negativo la nota de Francia",
+   "texto": "La agencia S&P cambia a negativa la perspectiva de la nota de crédito de Francia por la presión de su presupuesto. Los futuros del bono francés caen.",
+   "tema": "macro",
+   "paraTi": "Si Francia paga más por su deuda, la española suele notarlo algo en la prima de riesgo. Para tu día a día el efecto es pequeño, salvo que dure.",
+   "valores": [
+    "CAC 40",
+    "Euro Stoxx 50"
+   ],
+   "fuente": "Reuters (SRN News)",
+   "url": "https://srnnews.com/asia-shares-extend-rally-nvidia-remains-a-risk/"
+  },
+  {
+   "categoria": "Agenda",
+   "emoji": "📅",
+   "color": "#8B5CF6",
+   "titulo": "La semana que viene: Inditex, IPC europeo y empleo",
+   "texto": "Hoy: PMI de China e IPC alemán. Martes 1: IPC de la eurozona. Miércoles 2: paro en España y cuentas de Inditex. Jueves 3: Huang ante el Senado. Viernes 4, 14:30: empleo de EE. UU. (se esperan +90.000).",
+   "formato": "semana_que_viene",
+   "paraTi": "El IPC europeo y el empleo de EE. UU. pesan en lo que decidan el BCE y la Fed en diciembre, y con ello en tu euríbor y en lo que pagan tus depósitos.",
+   "valores": [
+    "Inditex",
+    "EUR/USD",
+    "S&P 500",
+    "IBEX 35"
+   ],
+   "fuente": "Forbes España",
+   "url": "https://forbes.es/actualidad/1071769/agenda-semanal-forbes-las-citas-clave-del-30-de-noviembre-al-6-de-diciembre/"
+  },
+  {
+   "categoria": "Ideas",
+   "emoji": "💡",
+   "color": "#F59E0B",
+   "titulo": "Idea: la banca española tras el 29N",
+   "texto": "Es uno de los sectores que el mercado ligaba al cambio de Gobierno, y la mayoría es clara. Riesgo: buena parte del movimiento pudo ir ya en el +4,11% de Santander el jueves y en las subidas de la semana.",
+   "aviso": true,
+   "valores": [
+    "Santander",
+    "BBVA",
+    "CaixaBank",
+    "IBEX 35"
+   ],
+   "fuente": "Bolsamanía",
+   "url": "https://www.bolsamania.com/noticias/cronica-ibex/27-noviembre-subidas-elecciones-29n-black-friday--24304866.html"
+  }
+ ],
+ "agenda": [
+  {
+   "hora": "",
+   "titulo": "PMI oficiales de China (noviembre)",
+   "texto": "Manufacturero, no manufacturero y compuesto. Hora sin confirmar; suele salir de madrugada. Mide si las fábricas chinas crecen o se frenan.",
+   "tipo": "macro",
+   "importancia": "media",
+   "pais": "China",
+   "valores": [
+    "Shanghái",
+    "Hang Seng"
+   ]
+  },
+  {
+   "hora": "09:00",
+   "titulo": "Abre la bolsa tras el 29N",
+   "texto": "Primera sesión con mayoría absoluta de PP y Vox. Futuros europeos al alza.",
+   "tipo": "bolsa",
+   "importancia": "alta",
+   "pais": "España",
+   "valores": [
+    "IBEX 35"
+   ]
+  },
+  {
+   "hora": "",
+   "titulo": "Cuenta corriente de España",
+   "texto": "Hora sin confirmar. Dice si España ingresa del exterior más de lo que paga.",
+   "tipo": "macro",
+   "importancia": "baja",
+   "pais": "España",
+   "valores": [
+    "IBEX 35"
+   ]
+  },
+  {
+   "hora": "",
+   "titulo": "IPC y ventas minoristas de Alemania",
+   "texto": "Hora sin confirmar. Inflación de noviembre, antes del IPC de la eurozona del martes.",
+   "tipo": "macro",
+   "importancia": "media",
+   "pais": "Alemania",
+   "valores": [
+    "DAX",
+    "EUR/USD"
+   ]
+  },
+  {
+   "hora": "",
+   "titulo": "IPC de Italia y PIB de Portugal",
+   "texto": "Hora sin confirmar. Más pistas sobre la inflación europea antes del BCE.",
+   "tipo": "macro",
+   "importancia": "baja",
+   "pais": "Europa",
+   "valores": [
+    "Euro Stoxx 50"
+   ]
+  },
+  {
+   "hora": "",
+   "titulo": "Consejo de Comercio de la UE",
+   "texto": "Ministros de Comercio de la UE, con los aranceles de EE. UU. de fondo.",
+   "tipo": "politica",
+   "importancia": "media",
+   "pais": "UE",
+   "valores": [
+    "Euro Stoxx 50"
+   ]
+  },
+  {
+   "hora": "",
+   "titulo": "PIB de Canadá",
+   "texto": "Hora sin confirmar.",
+   "tipo": "macro",
+   "importancia": "baja",
+   "pais": "Canadá",
+   "valores": []
+  },
+  {
+   "hora": "",
+   "titulo": "Conferencia de Nvidia en Washington",
+   "texto": "Empieza hoy, antes de que Jensen Huang declare el jueves ante el Senado.",
+   "tipo": "otro",
+   "importancia": "media",
+   "pais": "EE. UU.",
+   "valores": [
+    "Nvidia",
+    "Nasdaq"
+   ]
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Demócrata: escrutinio del 29N",
+   "url": "https://www.democrata.es/politica/el-escrutinio-roza-el-100-pp-y-vox-afianzan-su-mayoria-absoluta-con-185-escanos-y-el-psoe-baja-a-116/"
+  },
+  {
+   "nombre": "Euronews: resultado de las elecciones",
+   "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox"
+  },
+  {
+   "nombre": "Infobae: las elecciones en gráficos",
+   "url": "https://www.infobae.com/espana/2026/11/30/las-elecciones-generales-de-espana-en-graficos-la-victoria-del-pp-el-crecimiento-de-vox-la-caida-del-psoe-y-la-izquerda-la-desaparicion-de-podemos/"
+  },
+  {
+   "nombre": "Bloomberg (Swissinfo): Asia y futuros",
+   "url": "https://www.swissinfo.ch/eng/asian-stocks,-nasdaq-futures-rise-as-ai-rebounds:-markets-wrap/92458630"
+  },
+  {
+   "nombre": "Reuters (SRN News): Asia, Nvidia y bancos centrales",
+   "url": "https://srnnews.com/asia-shares-extend-rally-nvidia-remains-a-risk/"
+  },
+  {
+   "nombre": "The National: OPEP+",
+   "url": "https://www.thenationalnews.com/business/energy/2026/11/29/opec-set-to-hold-output-steady-as-capacity-audit-row-delays-2027-quotas/"
+  },
+  {
+   "nombre": "FXEmpire: OPEP+ e Irak",
+   "url": "https://fxempire.com/forecasts/article/oil-news-opec-holds-output-steady-as-iraq-dispute-clouds-2027-outlook-1648355"
+  },
+  {
+   "nombre": "Forbes España: agenda semanal",
+   "url": "https://forbes.es/actualidad/1071769/agenda-semanal-forbes-las-citas-clave-del-30-de-noviembre-al-6-de-diciembre/"
+  },
+  {
+   "nombre": "Bolsamanía: crónica del 27 nov",
+   "url": "https://www.bolsamania.com/noticias/cronica-ibex/27-noviembre-subidas-elecciones-29n-black-friday--24304866.html"
+  }
+ ]
+}
