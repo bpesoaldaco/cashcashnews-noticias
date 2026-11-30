@@ -1,18 +1,24 @@
 {
- "actualizado": "2026-11-29",
+ "actualizado": "2026-11-30",
  "aviso": "Solo informativo. No es asesoramiento financiero ni una recomendación de compra o venta.",
  "valores": {
   "IBEX 35": {
-   "revisado": "2026-11-22",
-   "resumen": "Cinco caídas seguidas: cerró el viernes 20 en 18.873,1 puntos y perdió un 5,73% en la semana.",
+   "revisado": "2026-11-30",
+   "resumen": "Cerró el viernes 27 en 19.386,6 puntos tras subir un 1,72%, y ganó un 2,72% en la semana antes de las elecciones del 29N.",
    "variacion": {
-    "cambio": "−5,73%",
-    "tendencia": "down",
+    "cambio": "+2,72%",
+    "tendencia": "up",
     "periodo": "7 días",
-    "hasta": "2026-11-20",
-    "fuente": "Europa Press"
+    "hasta": "2026-11-27",
+    "fuente": "Bolsamanía"
    },
    "titulares": [
+    {
+     "fecha": "2026-11-27",
+     "titulo": "El IBEX sube un 1,72% y gana un 2,72% en la semana",
+     "fuente": "Bolsamanía",
+     "url": "https://www.bolsamania.com/noticias/cronica-ibex/27-noviembre-subidas-elecciones-29n-black-friday--24304866.html"
+    },
     {
      "fecha": "2026-11-20",
      "titulo": "El IBEX cae un 5,7% en la semana y pierde los 19.000 puntos",
@@ -22,7 +28,7 @@
    ]
   },
   "Euro Stoxx 50": {
-   "revisado": "2026-11-22",
+   "revisado": "2026-11-30",
    "resumen": "Cerró el viernes 20 en 5.952,45 puntos tras caer un 2,64%, su quinta bajada seguida.",
    "titulares": [
     {
@@ -34,7 +40,7 @@
    ]
   },
   "DAX": {
-   "revisado": "2026-11-22",
+   "revisado": "2026-11-30",
    "resumen": "Seis sesiones a la baja: el viernes 20 cayó un 2,6%, hasta 24.802,78, y perdió más de un 7% en la semana.",
    "titulares": [
     {
@@ -46,20 +52,20 @@
    ]
   },
   "CAC 40": {
-   "revisado": "2026-11-22",
+   "revisado": "2026-11-30",
    "resumen": "El viernes 20 cayó un 1,89%, en una jornada de pérdidas en todas las bolsas europeas."
   },
   "FTSE 100": {
-   "revisado": "2026-11-22",
+   "revisado": "2026-11-30",
    "resumen": "El viernes 20 cayó un 1,02%, menos que el resto de grandes bolsas europeas."
   },
   "FTSE MIB": {
-   "revisado": "2026-11-22",
+   "revisado": "2026-11-30",
    "resumen": "El viernes 20 cayó un 2,48%, en una jornada de pérdidas en todas las bolsas europeas."
   },
   "S&P 500": {
-   "revisado": "2026-11-22",
-   "resumen": "Siete sesiones en rojo: el viernes 20 cayó un 3,7%, hasta 6.910,39, y perdió un 8,6% en la semana.",
+   "revisado": "2026-11-30",
+   "resumen": "Tras el desplome del día 20, la semana pasada fue la mejor desde abril de 2025 por el rebote de la IA.",
    "variacion": {
     "cambio": "−8,6%",
     "tendencia": "down",
@@ -69,6 +75,12 @@
    },
    "titulares": [
     {
+     "fecha": "2026-11-30",
+     "titulo": "El S&P 500 firma su mejor semana desde abril de 2025",
+     "fuente": "Bloomberg (Swissinfo)",
+     "url": "https://www.swissinfo.ch/eng/asian-stocks,-nasdaq-futures-rise-as-ai-rebounds:-markets-wrap/92458630"
+    },
+    {
      "fecha": "2026-11-20",
      "titulo": "El S&P 500 se hunde un 3,7% y sufre su peor semana en más de 18 meses",
      "fuente": "AP",
@@ -77,7 +89,7 @@
    ]
   },
   "Nasdaq": {
-   "revisado": "2026-11-22",
+   "revisado": "2026-11-30",
    "resumen": "El viernes 20 cayó un 5,3%, hasta 22.617,73, y ya pierde en el año. En la semana se dejó un 10%.",
    "variacion": {
     "cambio": "−10%",
@@ -96,7 +108,7 @@
    ]
   },
   "Dow Jones": {
-   "revisado": "2026-11-22",
+   "revisado": "2026-11-30",
    "resumen": "El viernes 20 cayó un 1,9%, hasta 48.147,33. Perdió un 8% en la semana, la peor desde marzo de 2020.",
    "variacion": {
     "cambio": "−8%",
@@ -115,7 +127,7 @@
    ]
   },
   "Russell 2000": {
-   "revisado": "2026-11-22",
+   "revisado": "2026-11-30",
    "resumen": "Perdió un 7,5% en la semana que acabó el 20 de noviembre, la peor desde abril de 2025.",
    "variacion": {
     "cambio": "−7,5%",
@@ -134,7 +146,7 @@
    ]
   },
   "Nikkei 225": {
-   "revisado": "2026-11-22",
+   "revisado": "2026-11-30",
    "resumen": "Noviembre muy volátil: el lunes 16 cayó un 2,42% por los chips y en la semana del 6 perdió más de un 9%.",
    "titulares": [
     {
@@ -142,6 +154,12 @@
      "titulo": "La bolsa de Tokio cae un 2,42% por la venta de tecnológicas",
      "fuente": "Trading Economics",
      "url": "https://tradingeconomics.com/japan/stock-market/news/601436"
+    },
+    {
+     "fecha": "2026-11-13",
+     "titulo": "El Nikkei sube un 6,46% en su mejor semana desde junio",
+     "fuente": "Trading Economics",
+     "url": "https://tradingeconomics.com/japan/stock-market/news/601004"
     },
     {
      "fecha": "2026-11-06",
@@ -152,11 +170,11 @@
    ]
   },
   "Hang Seng": {
-   "revisado": "2026-11-22"
+   "revisado": "2026-11-30"
   },
   "Bitcoin": {
-   "revisado": "2026-11-22",
-   "resumen": "Cayó casi un 10% el 20-21 de noviembre, hasta 55.796 $, y el domingo 22 rebotó hasta 58.944 $.",
+   "revisado": "2026-11-30",
+   "resumen": "Sigue por debajo de 60.000 $: el lunes 30 estaba en 59.838,71 $ (+0,7%).",
    "titulares": [
     {
      "fecha": "2026-11-22",
@@ -173,7 +191,7 @@
    ]
   },
   "Ethereum": {
-   "revisado": "2026-11-22",
+   "revisado": "2026-11-30",
    "resumen": "Cayó un 10,4% hasta 1.559 $ el 21 de noviembre y al día siguiente subió un 6,1%, hasta 1.654 $.",
    "titulares": [
     {
@@ -191,10 +209,10 @@
    ]
   },
   "Solana": {
-   "revisado": "2026-11-22"
+   "revisado": "2026-11-30"
   },
   "XRP": {
-   "revisado": "2026-11-21",
+   "revisado": "2026-11-30",
    "resumen": "Lleva semanas a la baja: el 15 de noviembre tocó 0,89 $, su nivel más bajo desde noviembre de 2024. Después volvió a rondar 1 $.",
    "variacion": {
     "cambio": "−12,4%",
@@ -225,9 +243,15 @@
    ]
   },
   "Brent": {
-   "revisado": "2026-11-22",
-   "resumen": "Ronda los 92 $ y encadena su tercera semana de caídas. La OPEP+ se reúne el domingo 29 de noviembre.",
+   "revisado": "2026-11-30",
+   "resumen": "El lunes 30 estaba en 95,13 $ (−0,3%) después de que la OPEP+ mantuviera la producción y aplazara las cuotas de 2027.",
    "titulares": [
+    {
+     "fecha": "2026-11-29",
+     "titulo": "La OPEP+ mantiene la producción y aplaza las cuotas de 2027",
+     "fuente": "The National",
+     "url": "https://www.thenationalnews.com/business/energy/2026/11/29/opec-set-to-hold-output-steady-as-capacity-audit-row-delays-2027-quotas/"
+    },
     {
      "fecha": "2026-11-20",
      "titulo": "El Brent va camino de su tercera semana de caídas antes de la OPEP+",
@@ -237,12 +261,12 @@
    ]
   },
   "Petróleo WTI": {
-   "revisado": "2026-11-22",
-   "resumen": "Cerró el jueves 19 en 83,21 $ y el viernes 20 bajaba un 0,6%, hasta unos 82,7 $."
+   "revisado": "2026-11-30",
+   "resumen": "El lunes 30 subía un 0,3%, hasta 83,33 $, tras la reunión de la OPEP+."
   },
   "Oro": {
-   "revisado": "2026-11-22",
-   "resumen": "Sigue a la baja por las apuestas de subidas de tipos: el viernes 20 cayó más de un 2%, hasta rozar los 3.500 $.",
+   "revisado": "2026-11-30",
+   "resumen": "Rebota: el viernes 27 subió más de un 2% y el lunes 30 estaba en 3.675,56 $ (+0,6%).",
    "titulares": [
     {
      "fecha": "2026-11-13",
@@ -253,7 +277,7 @@
    ]
   },
   "Plata": {
-   "revisado": "2026-11-22",
+   "revisado": "2026-11-30",
    "resumen": "El 13 de noviembre cayó un 2,6%, hasta unos 48,6 $ la onza, y siguió bajando a mediados de mes.",
    "titulares": [
     {
@@ -265,10 +289,10 @@
    ]
   },
   "Cobre": {
-   "revisado": "2026-11-22"
+   "revisado": "2026-11-30"
   },
   "Gas natural": {
-   "revisado": "2026-11-22",
+   "revisado": "2026-11-30",
    "resumen": "El futuro de Henry Hub cerró el 11 de noviembre en 3,22 $, casi un 13% más que a principios de mes.",
    "titulares": [
     {
@@ -280,8 +304,8 @@
    ]
   },
   "EUR/USD": {
-   "revisado": "2026-11-22",
-   "resumen": "El dólar se fortalece por las apuestas de subida de tipos de la Fed: el euro cerró el 13 de noviembre en 1,1023 $.",
+   "revisado": "2026-11-30",
+   "resumen": "El euro sigue débil frente al dólar: el lunes 30 bajaba un 0,2%, hasta 1,0909 $, tras cerrar el viernes cerca de 1,094.",
    "titulares": [
     {
      "fecha": "2026-11-16",
@@ -292,22 +316,28 @@
    ]
   },
   "EUR/GBP": {
-   "revisado": "2026-11-22"
+   "revisado": "2026-11-30"
   },
   "USD/JPY": {
-   "revisado": "2026-11-22",
-   "resumen": "Superó brevemente los 160 yenes por dólar y cerró el 13 de noviembre en 159,69.",
+   "revisado": "2026-11-30",
+   "resumen": "Sigue cerca de 160 yenes por dólar: el lunes 30 estaba en 159,46. Japón recuerda que puede volver a intervenir.",
    "titulares": [
     {
      "fecha": "2026-11-16",
      "titulo": "El dólar se dispara frente al yen y roza los 160",
      "fuente": "RTTNews",
      "url": "https://www.rttnews.com/3715050/dollar-surges-on-increased-fed-rate-hike-bets.aspx"
+    },
+    {
+     "fecha": "2026-11-12",
+     "titulo": "Japón avisa de que puede intervenir con el yen cerca de 160",
+     "fuente": "NST (Reuters)",
+     "url": "https://www.nst.com.my/amp/business/economy/2026/11/1575983/japans-mimura-says-markets-shouldnt-forget-intervention-risks-yen"
     }
    ]
   },
   "Acciona": {
-   "revisado": "2026-11-22",
+   "revisado": "2026-11-30",
    "resumen": "El 13 de noviembre cayó un 7,98%, hasta 203 €, tras reiterar sus objetivos de 2026 y un revés en una venta en México.",
    "titulares": [
     {
@@ -319,27 +349,33 @@
    ]
   },
   "Acciona Energía": {
-   "revisado": "2026-11-22",
+   "revisado": "2026-11-30",
    "resumen": "El 13 de noviembre cayó un 6,89%, hasta 20,26 €, arrastrada por Acciona. En el año baja un 9,55%.",
    "titulares": [
+    {
+     "fecha": "2026-11-13",
+     "titulo": "Acciona Energía recorta su inversión neta de 2026 a 700-750 millones",
+     "fuente": "Energías Renovables",
+     "url": "https://www.energias-renovables.com/panorama/acciona-energ-a-un-gigavatio-de-potencia-20261113"
+    },
     {
      "fecha": "2026-11-13",
      "titulo": "Acciona Energía cae un 6,9% arrastrada por Acciona",
      "fuente": "Demócrata",
      "url": "https://www.democrata.es/economia/acciona-se-hunde-casi-un-8-tras-reiterar-sus-objetivos-para-2026-y-arrastra-a-acciona-energia/"
-    },
-    {
-     "fecha": "2026-11-13",
-     "titulo": "Acciona Energía prevé superar 1 GW en construcción a final de año",
-     "fuente": "Energías Renovables",
-     "url": "https://www.energias-renovables.com/panorama/acciona-energ-a-un-gigavatio-de-potencia-20261113"
     }
    ]
   },
   "Acerinox": {
-   "revisado": "2026-11-22",
+   "revisado": "2026-11-30",
    "resumen": "El viernes 20 cayó un 4,28%, de los peores del IBEX. Hasta septiembre ganó 162 millones, frente a 7 un año antes.",
    "titulares": [
+    {
+     "fecha": "2026-11-02",
+     "titulo": "Acerinox gana 85 millones en el tercer trimestre gracias a EE. UU.",
+     "fuente": "SteelOrbis",
+     "url": "https://www.steelorbis.com/steel-news/latest-news/acerinoxs-profit-jumps-in-q3-2026-as-us-business-boosts-results-despite-weak-european-demand-1487564.htm"
+    },
     {
      "fecha": "2026-10-30",
      "titulo": "Acerinox multiplica por 23 su beneficio hasta septiembre: 162 millones",
@@ -2032,29 +2068,58 @@
      "url": "https://www.tikr.com/ja/blog/tsmc-rallies-7-in-taipei-as-nvidia-reportedly-asks-it-to-draft-3d-dram-plans"
     }
    ]
+  },
+  "Mercado Libre": {
+   "revisado": "2026-11-30",
+   "resumen": "Cayó más de un 13% el 5 de noviembre: sus ingresos del tercer trimestre subieron un 45%, pero el margen operativo bajó al 6,3%.",
+   "titulares": [
+    {
+     "fecha": "2026-11-05",
+     "titulo": "Mercado Libre se hunde más de un 13% en Wall Street",
+     "fuente": "Forbes Argentina",
+     "url": "https://www.forbesargentina.com/money/mercado-libre-profundiza-su-caida-wall-street-sus-acciones-pierden-mas-13-su-valor-dia-n101871"
+    },
+    {
+     "fecha": "2026-11-04",
+     "titulo": "Mercado Libre vende más de lo esperado, pero gana menos",
+     "fuente": "StockStory",
+     "url": "https://stockstory.org/us/stocks/nasdaq/meli/news/earnings/mercadolibres-nasdaqmeli-q3-2026-sales-top-estimates-but-stock-drops"
+    }
+   ]
+  },
+  "Petrobras": {
+   "revisado": "2026-11-30",
+   "resumen": "Ganó 39.700 millones de reales en el tercer trimestre (+21,5%), pero el dividendo decepcionó y el 11 de noviembre cayó un 2,3%.",
+   "titulares": [
+    {
+     "fecha": "2026-11-11",
+     "titulo": "Petrobras cae un 2% tras un dividendo menor de lo esperado",
+     "fuente": "Times Brasil (CNBC)",
+     "url": "https://timesbrasil.com.br/empresas-e-negocios/acoes-da-petrobras-caem-2-apos-divulgacao-de-resultados-do-terceiro-trimestre/"
+    }
+   ]
   }
  },
  "enNuestrasNoticias": {
   "IBEX 35": {
-   "fecha": "2026-11-29",
-   "titulo": "Así llegan las bolsas al lunes del 29N",
-   "frase": "Cierres del viernes: IBEX 35 en 19.386,6 (+2,72% en la semana), S&P 500 en 7.297,49 (+5,6%) y Nasdaq +6,7%.",
-   "cambio": "+2,72%",
-   "tendencia": "up"
+   "fecha": "2026-11-30",
+   "titulo": "PP y Vox suman mayoría absoluta: así abre el IBEX"
   },
   "Euro Stoxx 50": {
-   "fecha": "2026-11-28",
-   "titulo": "Euro Stoxx 50: +2,5% semanal",
-   "cambio": "+1,24%",
+   "fecha": "2026-11-30",
+   "titulo": "Futuros en verde para estrenar la semana",
+   "frase": "Los futuros del Euro Stoxx 50 suben un 0,6% y los del DAX un 0,5%; los del S&P 500, un 0,5% y los del Nasdaq, un 0,8%.",
+   "cambio": "+0,6%",
    "tendencia": "up"
   },
   "DAX": {
-   "fecha": "2026-11-29",
-   "titulo": "SAP confirma un ciberataque"
+   "fecha": "2026-11-30",
+   "titulo": "Futuros en verde para estrenar la semana",
+   "frase": "Los futuros del Euro Stoxx 50 suben un 0,6% y los del DAX un 0,5%; los del S&P 500, un 0,5% y los del Nasdaq, un 0,8%."
   },
   "CAC 40": {
-   "fecha": "2026-11-28",
-   "titulo": "Francia se contrae"
+   "fecha": "2026-11-30",
+   "titulo": "S&P pone en negativo la nota de Francia"
   },
   "FTSE 100": {
    "fecha": "2026-11-28",
@@ -2067,50 +2132,55 @@
    "frase": "FTSE MIB +2,36%, DAX +2,08%, Londres +1,75% y París +1,61%."
   },
   "S&P 500": {
-   "fecha": "2026-11-29",
-   "titulo": "La electrónica que compra EE. UU., un 15% más cara"
+   "fecha": "2026-11-30",
+   "titulo": "Futuros al alza",
+   "frase": "S&P 500 +0,5% y Nasdaq +0,8%.",
+   "cambio": "+0,5%",
+   "tendencia": "up"
   },
   "Nasdaq": {
-   "fecha": "2026-11-29",
-   "titulo": "Así llegan las bolsas al lunes del 29N",
-   "frase": "Cierres del viernes: IBEX 35 en 19.386,6 (+2,72% en la semana), S&P 500 en 7.297,49 (+5,6%) y Nasdaq +6,7%."
+   "fecha": "2026-11-30",
+   "titulo": "Futuros en verde para estrenar la semana",
+   "frase": "Los futuros del Euro Stoxx 50 suben un 0,6% y los del DAX un 0,5%; los del S&P 500, un 0,5% y los del Nasdaq, un 0,8%."
   },
   "Dow Jones": {
    "fecha": "2026-11-28",
    "titulo": "Wall Street firma su mejor semana en más de un año"
   },
   "Nikkei 225": {
-   "fecha": "2026-11-29",
-   "titulo": "Japón y la subida de tipos"
+   "fecha": "2026-11-30",
+   "titulo": "Asia sube con el rebote de la IA",
+   "cambio": "+2,7%",
+   "tendencia": "up"
   },
   "Hang Seng": {
-   "fecha": "2026-11-24",
-   "titulo": "Asia sigue subiendo",
-   "frase": "Kospi +6,5% (5.014,41), Nikkei +3,9%, Shanghái +0,7% y Hang Seng +0,2% esta madrugada."
+   "fecha": "2026-11-30",
+   "titulo": "Asia sube con el rebote de la IA",
+   "frase": "Hang Seng +0,2% y Shanghái −0,4%."
   },
   "Bitcoin": {
-   "fecha": "2026-11-29",
-   "titulo": "Bitcoin: ocho días seguidos de salidas de sus ETF",
-   "cambio": "−3,4%",
-   "tendencia": "down"
+   "fecha": "2026-11-30",
+   "titulo": "Oro, 3.675,56 $"
   },
   "Ethereum": {
    "fecha": "2026-11-29",
    "titulo": "La cripto de Trump se hunde un 50% en un día"
   },
   "Brent": {
-   "fecha": "2026-11-29",
-   "titulo": "Qué es la OPEP+ y por qué decide tu gasolina"
+   "fecha": "2026-11-30",
+   "titulo": "Brent, 95,13 $",
+   "cambio": "−0,3%",
+   "tendencia": "down"
   },
   "Oro": {
-   "fecha": "2026-11-28",
-   "titulo": "El oro rebota con fuerza",
-   "cambio": "+2,8%",
+   "fecha": "2026-11-30",
+   "titulo": "Oro, 3.675,56 $",
+   "cambio": "+0,6%",
    "tendencia": "up"
   },
   "EUR/USD": {
-   "fecha": "2026-11-29",
-   "titulo": "Tras el 29N: OPEP+, IPC europeo, Inditex y la Fed"
+   "fecha": "2026-11-30",
+   "titulo": "El mercado da casi por hecha una subida del BCE"
   },
   "Acciona": {
    "fecha": "2026-11-28",
@@ -2152,8 +2222,9 @@
    "titulo": "Atresmedia reparte 0,83 € por acción"
   },
   "Santander": {
-   "fecha": "2026-11-29",
-   "titulo": "Cómo suele reaccionar la bolsa a unas elecciones"
+   "fecha": "2026-11-30",
+   "titulo": "Idea: la banca española tras el 29N",
+   "frase": "Riesgo: buena parte del movimiento pudo ir ya en el +4,11% de Santander el jueves y en las subidas de la semana."
   },
   "Bankinter": {
    "fecha": "2026-11-26",
@@ -2161,14 +2232,12 @@
    "frase": "CaixaBank −4,19%, Santander −3,96%, Sabadell −3,47%, Bankinter −3,19%, BBVA −3,01%."
   },
   "BBVA": {
-   "fecha": "2026-11-26",
-   "titulo": "La banca arrastra al IBEX un 2%",
-   "frase": "CaixaBank cae un 4,19%, Santander un 3,96% y BBVA un 3,01%, el día que el BOE publica la prórroga del impuesto a la banca."
+   "fecha": "2026-11-30",
+   "titulo": "Idea: la banca española tras el 29N"
   },
   "CaixaBank": {
-   "fecha": "2026-11-26",
-   "titulo": "Bancos, en rojo",
-   "frase": "CaixaBank −4,19%, Santander −3,96%, Sabadell −3,47%, Bankinter −3,19%, BBVA −3,01%."
+   "fecha": "2026-11-30",
+   "titulo": "Idea: la banca española tras el 29N"
   },
   "Cellnex": {
    "fecha": "2026-11-25",
@@ -2212,12 +2281,12 @@
    "titulo": "Iberdrola, vía libre para comprar Caruna"
   },
   "Inditex": {
-   "fecha": "2026-11-29",
-   "titulo": "Tras el 29N: OPEP+, IPC europeo, Inditex y la Fed"
+   "fecha": "2026-11-30",
+   "titulo": "La semana que viene: Inditex, IPC europeo y empleo"
   },
   "Indra": {
-   "fecha": "2026-11-29",
-   "titulo": "Cómo suele reaccionar la bolsa a unas elecciones"
+   "fecha": "2026-11-30",
+   "titulo": "PP y Vox suman mayoría absoluta: así abre el IBEX"
   },
   "Logista": {
    "fecha": "2026-11-28",
@@ -2249,8 +2318,8 @@
    "frase": "Suben Cellnex (+3,02%), Telefónica (+2,56%) y Redeia (+2,44%)."
   },
   "Repsol": {
-   "fecha": "2026-11-29",
-   "titulo": "Qué es la OPEP+ y por qué decide tu gasolina"
+   "fecha": "2026-11-30",
+   "titulo": "La OPEP+ no logra pactar sus cuotas de 2027"
   },
   "Sabadell": {
    "fecha": "2026-11-26",
@@ -2264,8 +2333,8 @@
    "tendencia": "up"
   },
   "Solaria": {
-   "fecha": "2026-11-29",
-   "titulo": "Cómo suele reaccionar la bolsa a unas elecciones"
+   "fecha": "2026-11-30",
+   "titulo": "PP y Vox suman mayoría absoluta: así abre el IBEX"
   },
   "Telefónica": {
    "fecha": "2026-11-25",
@@ -2479,11 +2548,8 @@
    "tendencia": "down"
   },
   "Nvidia": {
-   "fecha": "2026-11-28",
-   "titulo": "Los chips de memoria lideran el rebote del viernes",
-   "frase": "Nvidia gana un 0,8% y cierra la semana con cerca de un +19,6%, aunque aún está un 37% bajo su máximo.",
-   "cambio": "SanDisk",
-   "tendencia": "up"
+   "fecha": "2026-11-30",
+   "titulo": "Nvidia ante el Senado"
   },
   "Palo Alto Networks": {
    "fecha": "2026-11-20",
