@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02",
+ "actualizado": "2026-12-03",
  "aviso": "Solo informativo. No es asesoramiento financiero ni una recomendación de compra o venta.",
  "valores": {
   "IBEX 35": {
@@ -1202,8 +1202,14 @@
    "revisado": "2026-11-25"
   },
   "Intesa Sanpaolo": {
-   "revisado": "2026-11-25",
+   "revisado": "2026-12-03",
    "titulares": [
+    {
+     "fecha": "2026-12-03",
+     "titulo": "Competencia italiana autoriza a Intesa Sanpaolo a controlar Banca MPS",
+     "fuente": "Newsquawk",
+     "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---3rd-december-2026"
+    },
     {
      "fecha": "2026-11-18",
      "titulo": "Intesa Sanpaolo cae un 2% en un mal día para la banca italiana",
@@ -1243,9 +1249,15 @@
    ]
   },
   "Novo Nordisk": {
-   "revisado": "2026-11-25",
+   "revisado": "2026-12-03",
    "resumen": "En el tercer trimestre el beneficio operativo ajustado subió un 27% y mejoró sus previsiones de 2026; bajará precios de Wegovy y Ozempic en EE. UU. en 2027.",
    "titulares": [
+    {
+     "fecha": "2026-12-03",
+     "titulo": "La FDA aprueba el Ozempic oral de 25 mg; llegará a EE. UU. en enero de 2027",
+     "fuente": "Newsquawk",
+     "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---3rd-december-2026"
+    },
     {
      "fecha": "2026-11-13",
      "titulo": "Novo Nordisk mejora previsiones de 2026, pero bajará precios en EE. UU.",
@@ -1287,7 +1299,22 @@
    ]
   },
   "Safran": {
-   "revisado": "2026-11-25"
+   "revisado": "2026-12-03",
+   "resumen": "Ha acordado comprar la griega Theon International a 47 € por acción, una operación que disparó a Theon más de un 40%.",
+   "titulares": [
+    {
+     "fecha": "2026-12-03",
+     "titulo": "Safran comprará Theon International a 47 € por acción",
+     "fuente": "Newsquawk",
+     "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---3rd-december-2026"
+    },
+    {
+     "fecha": "2026-12-02",
+     "titulo": "Safran negocia el control de Theon, que se dispara un 44%",
+     "fuente": "El Folio",
+     "url": "https://elfolio.es/bolsa-hoy-2-diciembre-2026/"
+    }
+   ]
   },
   "Sanofi": {
    "revisado": "2026-11-25"
@@ -2271,27 +2298,32 @@
  },
  "enNuestrasNoticias": {
   "IBEX 35": {
-   "fecha": "2026-12-02",
-   "titulo": "IBEX 35: +0,39%",
-   "cambio": "+0,39%",
+   "fecha": "2026-12-03",
+   "titulo": "IBEX 35: +0,91%",
+   "cambio": "+0,91%",
    "tendencia": "up"
   },
   "Euro Stoxx 50": {
-   "fecha": "2026-12-02",
-   "titulo": "La industria europea sigue creciendo"
+   "fecha": "2026-12-03",
+   "titulo": "Europa: +1,16%",
+   "frase": "El Euro Stoxx 50 cerró en 6.209 con la defensa al alza.",
+   "cambio": "+1,16%",
+   "tendencia": "up"
   },
   "DAX": {
-   "fecha": "2026-12-02",
-   "titulo": "La industria europea sigue creciendo"
+   "fecha": "2026-12-03",
+   "titulo": "DAX: +1%",
+   "cambio": "+1,00%",
+   "tendencia": "up"
   },
   "CAC 40": {
    "fecha": "2026-11-30",
    "titulo": "S&P pone en negativo la nota de Francia"
   },
   "FTSE 100": {
-   "fecha": "2026-11-28",
-   "titulo": "Euro Stoxx 50: +2,5% semanal",
-   "frase": "El DAX gana un 0,9% y el FTSE 100 un 0,84%."
+   "fecha": "2026-12-03",
+   "titulo": "Europa: +1,16%",
+   "frase": "El FTSE 100 marcó récord."
   },
   "FTSE MIB": {
    "fecha": "2026-11-27",
@@ -2299,21 +2331,25 @@
    "frase": "FTSE MIB +2,36%, DAX +2,08%, Londres +1,75% y París +1,61%."
   },
   "S&P 500": {
-   "fecha": "2026-12-02",
-   "titulo": "EE. UU. tiene 7,7 millones de empleos sin cubrir"
+   "fecha": "2026-12-03",
+   "titulo": "Los chips frenan al Nasdaq; el Dow suma siete subidas",
+   "frase": "Nasdaq −0,45%, S&P 500 −0,04% y Dow +0,63%.",
+   "cambio": "−0,04%",
+   "tendencia": "flat"
   },
   "Nasdaq": {
-   "fecha": "2026-12-02",
-   "titulo": "Huang niega ante el Congreso vínculos con espionaje chino"
+   "fecha": "2026-12-03",
+   "titulo": "Los chips frenan al Nasdaq; el Dow suma siete subidas",
+   "cambio": "−0,04%",
+   "tendencia": "flat"
   },
   "Dow Jones": {
-   "fecha": "2026-12-02",
-   "titulo": "Wall Street, tercer día al alza",
-   "frase": "S&P 500 +0,8%, Nasdaq +1,3% y Dow Jones +0,22% (50.935)."
+   "fecha": "2026-12-03",
+   "titulo": "Los chips frenan al Nasdaq; el Dow suma siete subidas"
   },
   "Nikkei 225": {
-   "fecha": "2026-12-01",
-   "titulo": "Corea sigue al alza tras ganar un 6,2% el lunes"
+   "fecha": "2026-12-03",
+   "titulo": "El dólar supera los 160 yenes y Japón vuelve a amenazar"
   },
   "Hang Seng": {
    "fecha": "2026-12-01",
@@ -2321,28 +2357,28 @@
    "frase": "El Nikkei cede un 0,2% y el Hang Seng un 1,1%."
   },
   "Bitcoin": {
-   "fecha": "2026-12-02",
-   "titulo": "Oro, euro y bitcoin",
-   "frase": "Bitcoin, unos 61.200 $ el martes por la tarde."
+   "fecha": "2026-12-03",
+   "titulo": "Bitcoin: −10%",
+   "cambio": "−9,96%",
+   "tendencia": "down"
   },
   "Ethereum": {
    "fecha": "2026-11-29",
    "titulo": "La cripto de Trump se hunde un 50% en un día"
   },
   "Brent": {
-   "fecha": "2026-12-02",
-   "titulo": "Vuelve el miedo a Irán: el petróleo sube un 4%",
-   "frase": "El Brent subió más de un 4% el martes por el temor a una nueva escalada de la guerra entre EE.",
-   "cambio": "+4%",
+   "fecha": "2026-12-03",
+   "titulo": "Brent, en 95 $",
+   "cambio": "+0,28%",
    "tendencia": "up"
   },
   "Oro": {
-   "fecha": "2026-12-02",
-   "titulo": "Oro, euro y bitcoin"
+   "fecha": "2026-12-03",
+   "titulo": "Brent, en 95 $"
   },
   "EUR/USD": {
-   "fecha": "2026-12-02",
-   "titulo": "La inflación de la eurozona baja al 3,7%"
+   "fecha": "2026-12-03",
+   "titulo": "Fed: subida casi segura"
   },
   "Acciona": {
    "fecha": "2026-11-28",
@@ -2419,18 +2455,19 @@
    "titulo": "RBC sube el precio objetivo de Endesa"
   },
   "Ferrovial": {
-   "fecha": "2026-11-16",
-   "titulo": "Solaria cae un 5%",
-   "frase": "Suben Aena, Amadeus y Ferrovial."
+   "fecha": "2026-12-03",
+   "titulo": "Indra y Ferrovial, arriba"
   },
   "Fluidra": {
-   "fecha": "2026-11-02",
-   "titulo": "Fluidra, Solaria y Amadeus suben"
+   "fecha": "2026-12-03",
+   "titulo": "Hoy, apertura plana",
+   "frase": "Fluidra cae tras una rebaja de JP Morgan."
   },
   "Grifols": {
-   "fecha": "2026-12-02",
-   "titulo": "El IBEX sube un 0,4% con la inflación europea a la baja",
-   "frase": "ArcelorMittal, al alza; Grifols cayó con fuerza sin causa clara."
+   "fecha": "2026-12-03",
+   "titulo": "Grifols se hunde un 9% por la salida de su jefe",
+   "cambio": "−9,17%",
+   "tendencia": "down"
   },
   "IAG": {
    "fecha": "2026-12-01",
@@ -2441,12 +2478,14 @@
    "titulo": "Iberdrola, vía libre para comprar Caruna"
   },
   "Inditex": {
-   "fecha": "2026-12-02",
-   "titulo": "Hoy: Inditex y el paro"
+   "fecha": "2026-12-03",
+   "titulo": "Inditex gana más de 2.000 millones en un trimestre",
+   "cambio": "+9,3%",
+   "tendencia": "up"
   },
   "Indra": {
-   "fecha": "2026-12-01",
-   "titulo": "Repsol e Indra suben"
+   "fecha": "2026-12-03",
+   "titulo": "Indra y Ferrovial, arriba"
   },
   "Logista": {
    "fecha": "2026-11-28",
@@ -2565,6 +2604,14 @@
    "fecha": "2026-11-19",
    "titulo": "Evonik se hunde un 16%",
    "frase": "Lanxess pierde un 4,14%."
+  },
+  "Novo Nordisk": {
+   "fecha": "2026-12-03",
+   "titulo": "Novo Nordisk logra el sí al Ozempic en pastilla"
+  },
+  "Safran": {
+   "fecha": "2026-12-03",
+   "titulo": "Safran compra Theon y la acción vuela más de un 40%"
   },
   "Sanofi": {
    "fecha": "2026-11-28",
@@ -2716,11 +2763,9 @@
    "tendencia": "down"
   },
   "Nvidia": {
-   "fecha": "2026-12-02",
-   "titulo": "Huang niega ante el Congreso vínculos con espionaje chino",
-   "frase": "El jefe de Nvidia declaró a puerta cerrada ante la Cámara de Representantes y defendió los controles de exportación.",
-   "cambio": "+2,70%",
-   "tendencia": "up"
+   "fecha": "2026-12-03",
+   "titulo": "Los chips caen",
+   "frase": "Nvidia −2,2%, Analog Devices −4,7% y Lam Research −3,9%."
   },
   "Palo Alto Networks": {
    "fecha": "2026-11-20",
