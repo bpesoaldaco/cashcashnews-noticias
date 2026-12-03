@@ -1,55 +1,70 @@
 {
-  "fecha": "2026-12-02",
-  "fechaTexto": "Miércoles 2 dic 2026",
-  "actualizado": "04:58 (hora de Madrid)",
-  "aviso": "Contenido solo informativo y educativo. No es asesoramiento financiero ni una recomendación de compra o venta. Los índices son del cierre del martes; Brent, oro, euro y bitcoin, del martes por la tarde. La bolsa española aún no ha abierto.",
+  "fecha": "2026-12-03",
+  "fechaTexto": "Jueves 3 dic 2026",
+  "actualizado": "16:10 (hora de Madrid)",
+  "aviso": "Contenido solo informativo y educativo. No es asesoramiento financiero ni una recomendación de compra o venta. Índices, Brent y oro, del cierre del miércoles; euro, de la apertura de hoy; bitcoin, de hoy a media mañana.",
   "indicadores": [
     {
       "id": "ibex",
       "nombre": "IBEX 35",
-      "valor": "19.469,3",
-      "cambio": "+0,39%",
+      "valor": "19.647,1",
+      "cambio": "+0,91%",
+      "tendencia": "up"
+    },
+    {
+      "id": "eurostoxx",
+      "nombre": "Euro Stoxx 50",
+      "valor": "6.209",
+      "cambio": "+1,16%",
+      "tendencia": "up"
+    },
+    {
+      "id": "dax",
+      "nombre": "DAX",
+      "valor": "25.815",
+      "cambio": "+1,00%",
       "tendencia": "up"
     },
     {
       "id": "sp500",
       "nombre": "S&P 500",
-      "valor": "—",
-      "cambio": "+0,8%",
-      "tendencia": "up"
+      "valor": "7.401,26",
+      "cambio": "−0,04%",
+      "tendencia": "flat"
     },
     {
       "id": "nasdaq",
       "nombre": "Nasdaq",
-      "valor": "—",
-      "cambio": "+1,3%",
-      "tendencia": "up"
+      "valor": "24.689,01",
+      "cambio": "−0,45%",
+      "tendencia": "down"
     },
     {
       "id": "brent",
       "nombre": "Brent",
-      "valor": "—",
-      "cambio": "+4%",
+      "valor": "95,06 $",
+      "cambio": "+0,28%",
       "tendencia": "up"
     },
     {
       "id": "oro",
       "nombre": "Oro",
-      "valor": "3.635 $",
-      "cambio": "+0,2%",
+      "valor": "3.671 $",
+      "cambio": "+1,22%",
       "tendencia": "up"
     },
     {
       "id": "eurusd",
       "nombre": "EUR/USD",
-      "valor": "1,0919",
-      "tendencia": "up"
+      "valor": "1,0819",
+      "tendencia": "down"
     },
     {
       "id": "bitcoin",
       "nombre": "Bitcoin",
-      "valor": "61.241 $",
-      "tendencia": "up"
+      "valor": "52.845 $",
+      "cambio": "−9,96%",
+      "tendencia": "down"
     }
   ],
   "stories": [
@@ -60,50 +75,58 @@
       "color": "#0EA5E9",
       "slides": [
         {
-          "titulo": "Miércoles 2 de diciembre",
-          "texto": "Muere Warren Buffett. El IBEX subió un 0,4%, Wall Street sumó su tercer día al alza y el petróleo saltó un 4% por Irán."
+          "titulo": "Jueves 3 de diciembre",
+          "texto": "Inditex gana más de 2.000 M€ en un trimestre, el IBEX sube cinco días seguidos y el bitcoin se hunde un 10%."
         },
         {
-          "titulo": "IBEX 35: +0,39%",
-          "texto": "Cerró el martes en 19.469,3 con la inflación europea a la baja.",
-          "dato": "19.469",
-          "cambio": "+0,39%",
+          "titulo": "IBEX 35: +0,91%",
+          "texto": "Cerró el miércoles en 19.647,1, quinta subida seguida. Hoy abrió plano.",
+          "dato": "19.647",
+          "cambio": "+0,91%",
           "tendencia": "up",
           "valores": [
             "IBEX 35"
           ]
         },
         {
-          "titulo": "Wall Street, tercer día al alza",
-          "texto": "S&P 500 +0,8%, Nasdaq +1,3% y Dow Jones +0,22% (50.935). Tiraron los chips.",
-          "cambio": "+0,8%",
+          "titulo": "Europa: +1,16%",
+          "texto": "El Euro Stoxx 50 cerró en 6.209 con la defensa al alza. El FTSE 100 marcó récord.",
+          "dato": "6.209",
+          "cambio": "+1,16%",
           "tendencia": "up",
+          "valores": [
+            "Euro Stoxx 50"
+          ]
+        },
+        {
+          "titulo": "Wall Street, dividida",
+          "texto": "S&P 500 −0,04% y Nasdaq −0,45% por los chips; Dow +0,63%, séptima subida seguida.",
+          "dato": "7.401",
+          "cambio": "−0,04%",
+          "tendencia": "flat",
           "valores": [
             "S&P 500",
-            "Nasdaq",
-            "Dow Jones"
+            "Nasdaq"
           ]
         },
         {
-          "titulo": "Petróleo: +4%",
-          "texto": "El Brent sube por el miedo a una nueva escalada entre EE. UU. e Irán.",
-          "cambio": "+4%",
+          "titulo": "Brent, en 95 $",
+          "texto": "Sube un 0,28% por las tensiones en Ormuz. El oro, a 3.671 $ (+1,22%).",
+          "dato": "95,06 $",
+          "cambio": "+0,28%",
           "tendencia": "up",
           "valores": [
-            "Brent"
+            "Brent",
+            "Oro"
           ]
         },
         {
-          "titulo": "Bono de EE. UU., por encima del 5%",
-          "texto": "El rendimiento a 10 años volvió a superar el 5% por primera vez en casi dos semanas.",
-          "tendencia": "up"
-        },
-        {
-          "titulo": "Oro, euro y bitcoin",
-          "texto": "Oro, unos 3.635 $. EUR/USD, 1,0919. Bitcoin, unos 61.200 $ el martes por la tarde.",
+          "titulo": "Bitcoin: −10%",
+          "texto": "Cae a unos 52.845 $ por el miedo a que la IA y la cuántica rompan su criptografía.",
+          "dato": "52.845 $",
+          "cambio": "−9,96%",
+          "tendencia": "down",
           "valores": [
-            "Oro",
-            "EUR/USD",
             "Bitcoin"
           ]
         }
@@ -116,34 +139,38 @@
       "color": "#E11D48",
       "slides": [
         {
-          "titulo": "El IBEX recupera terreno",
-          "texto": "Subió un 0,39% hasta 19.469,3. ArcelorMittal, al alza; Grifols cayó con fuerza sin causa clara.",
-          "dato": "19.469",
-          "cambio": "+0,39%",
+          "titulo": "Inditex, récord",
+          "texto": "2.002 M€ de beneficio en el trimestre, por primera vez más de 2.000 M€. Subió un 1,8%.",
+          "dato": "2.002 M€",
+          "cambio": "+9,3%",
           "tendencia": "up",
           "valores": [
-            "IBEX 35",
-            "ArcelorMittal",
+            "Inditex"
+          ]
+        },
+        {
+          "titulo": "Grifols: −9,17%",
+          "texto": "Su consejero delegado, Nacho Abia, no renovará en marzo de 2027.",
+          "cambio": "−9,17%",
+          "tendencia": "down",
+          "valores": [
             "Grifols"
           ]
         },
         {
-          "titulo": "Airtificial se desploma",
-          "texto": "Su filial Manresa Automation Systems ha pedido el concurso de acreedores."
-        },
-        {
-          "titulo": "Bankinter paga dividendo",
-          "texto": "0,337 € por acción, que se descuenta y se paga hoy.",
-          "dato": "0,337 €",
+          "titulo": "Indra y Ferrovial, arriba",
+          "texto": "Indra +3,29% y Ferrovial +2,53%, las que más subieron del IBEX el miércoles.",
           "valores": [
-            "Bankinter"
+            "Indra",
+            "Ferrovial"
           ]
         },
         {
-          "titulo": "Hoy: Inditex y el paro",
-          "texto": "Inditex presenta sus cuentas de nueve meses y se publican el paro y la afiliación de noviembre.",
+          "titulo": "Hoy, apertura plana",
+          "texto": "El IBEX abrió en 19.640,5 (−0,03%). Fluidra cae tras una rebaja de JP Morgan.",
           "valores": [
-            "Inditex"
+            "IBEX 35",
+            "Fluidra"
           ]
         }
       ]
@@ -155,26 +182,27 @@
       "color": "#6366F1",
       "slides": [
         {
-          "titulo": "Inflación de la eurozona: 3,7%",
-          "texto": "Baja desde el 4,0% por la energía. Se esperaba un 3,9%. La subyacente, 2,4%.",
-          "dato": "3,7%",
-          "tendencia": "down",
+          "titulo": "Defensa, al alza",
+          "texto": "Safran comprará Theon a 47 € por acción; Theon se disparó más de un 40%.",
           "valores": [
-            "Euríbor",
-            "EUR/USD"
+            "Safran",
+            "Theon International"
           ]
         },
         {
-          "titulo": "Qué es la subyacente",
-          "texto": "La inflación sin energía ni alimentos frescos: la tendencia de fondo que más mira el BCE."
+          "titulo": "Ozempic en pastilla",
+          "texto": "La FDA aprueba el Ozempic oral de 25 mg de Novo Nordisk. Llegará a EE. UU. en enero.",
+          "valores": [
+            "Novo Nordisk"
+          ]
         },
         {
-          "titulo": "Industria: PMI de 53,0",
-          "texto": "Eurozona 53,0, Alemania 55,1, España 52,3 (se esperaba 52,5).",
-          "dato": "53,0",
+          "titulo": "DAX: +1%",
+          "texto": "Cerró el miércoles en 25.815. Hoy abrió con un +0,3%.",
+          "dato": "25.815",
+          "cambio": "+1,00%",
           "tendencia": "up",
           "valores": [
-            "Euro Stoxx 50",
             "DAX"
           ]
         }
@@ -187,33 +215,34 @@
       "color": "#10B981",
       "slides": [
         {
-          "titulo": "Muere Warren Buffett",
-          "texto": "Tenía 96 años. Greg Abel dirige Berkshire Hathaway como consejero delegado.",
+          "titulo": "Los chips caen",
+          "texto": "Nvidia −2,2%, Analog Devices −4,7% y Lam Research −3,9%. El dinero fue a salud.",
           "valores": [
-            "Berkshire Hathaway"
+            "Nvidia",
+            "Nasdaq"
           ]
         },
         {
-          "titulo": "Huang, ante el Congreso",
-          "texto": "Niega vínculos con espionaje chino y defiende los controles de exportación. Nvidia +2,7%.",
-          "cambio": "+2,70%",
-          "tendencia": "up",
+          "titulo": "Huang, hoy en el Senado",
+          "texto": "El jefe de Nvidia comparece ante el Comité Bancario por los controles a la exportación de chips.",
           "valores": [
             "Nvidia"
           ]
         },
         {
-          "titulo": "Marvell: +52% en ventas",
-          "texto": "3.155 M$ en el trimestre y previsión de 3.900 M$. Cayó tras el cierre.",
-          "dato": "3.155 M$",
+          "titulo": "Empleo privado: 76.000",
+          "texto": "El ADP de noviembre se quedó algo por debajo de lo esperado (80.000).",
+          "dato": "76.000",
           "valores": [
-            "Marvell"
+            "S&P 500"
           ]
         },
         {
-          "titulo": "Empleo e industria",
-          "texto": "Vacantes JOLTS: 7,7 millones. ISM manufacturero: 55,4.",
-          "dato": "7,7 M"
+          "titulo": "Fed: subida casi segura",
+          "texto": "El mercado da un 91% de opciones a una subida de 0,25 puntos el 9 de diciembre.",
+          "valores": [
+            "EUR/USD"
+          ]
         }
       ]
     },
@@ -224,24 +253,31 @@
       "color": "#14B8A6",
       "slides": [
         {
-          "titulo": "La inflación europea baja al 3,7%",
-          "texto": "Menos presión para que el BCE suba tipos y para el euríbor.",
-          "dato": "3,7%",
+          "titulo": "Paro: −4.234",
+          "texto": "2.418.399 parados en noviembre. La afiliación pierde 11.036 por la hostelería.",
+          "dato": "2.418.399",
           "tendencia": "down"
         },
         {
-          "titulo": "Irán vuelve a subir el petróleo",
-          "texto": "El Brent gana un 4%: si dura, se notará en la gasolinera en una o dos semanas.",
-          "cambio": "+4%",
-          "tendencia": "up",
+          "titulo": "La luz del viernes",
+          "texto": "239,18 €/MWh de media (+1,96%). Lo más caro, de 19:00 a 20:00.",
+          "dato": "239,18 €",
+          "cambio": "+1,96%",
+          "tendencia": "up"
+        },
+        {
+          "titulo": "La Fed y tu cartera",
+          "texto": "Con una subida casi segura el día 9, el dólar se mantiene fuerte frente al euro.",
           "valores": [
-            "Brent"
+            "EUR/USD"
           ]
         },
         {
-          "titulo": "7,7 millones de vacantes en EE. UU.",
-          "texto": "Empleo fuerte: más argumentos para que la Fed suba tipos el 9 de diciembre.",
-          "dato": "7,7 M"
+          "titulo": "Yen por encima de 160",
+          "texto": "El dólar supera los 160 yenes y Japón amenaza con intervenir.",
+          "valores": [
+            "Yen"
+          ]
         }
       ]
     },
@@ -257,24 +293,8 @@
           "aviso": true
         },
         {
-          "titulo": "Berkshire sin Buffett",
-          "texto": "Primera etapa sin su fundador, con Greg Abel al mando. Riesgo: dudas del mercado con la nueva dirección.",
-          "aviso": true,
-          "valores": [
-            "Berkshire Hathaway"
-          ]
-        },
-        {
-          "titulo": "Marvell y los centros de datos",
-          "texto": "Ventas +52% y previsión por encima de lo esperado. Riesgo: ya cayó tras el cierre; mucho optimismo en el precio.",
-          "aviso": true,
-          "valores": [
-            "Marvell"
-          ]
-        },
-        {
-          "titulo": "Inditex, hoy resultados",
-          "texto": "Presenta sus cuentas de nueve meses. Riesgo: si no cumple lo que espera el mercado, la acción puede caer fuerte.",
+          "titulo": "Inditex tras el récord",
+          "texto": "Beneficio récord y noviembre un 8% arriba. Riesgo: costes de transporte al alza y mucho optimismo en el precio.",
           "aviso": true,
           "valores": [
             "Inditex"
@@ -289,220 +309,229 @@
       "color": "#8B5CF6",
       "slides": [
         {
-          "titulo": "Hoy, miércoles 2",
-          "texto": "Inditex, paro de noviembre en España, paro de la eurozona (11:00) y empleo privado ADP de EE. UU. (14:15)."
+          "titulo": "Hoy, jueves 3",
+          "texto": "PMI de servicios, Banco de España, peticiones de paro de EE. UU. (14:30) e ISM de servicios (16:00)."
         },
         {
-          "titulo": "Esta noche",
-          "texto": "Salesforce y Snowflake presentan cuentas tras el cierre de Wall Street."
+          "titulo": "Y en Washington",
+          "texto": "Jensen Huang (Nvidia) comparece ante el Comité Bancario del Senado."
         },
         {
-          "titulo": "Resto de la semana",
-          "texto": "Jueves: ISM de servicios (16:00). Viernes: empleo de EE. UU. (14:30), se esperan unos 90.000. Fed: 9 de diciembre."
+          "titulo": "Mañana, viernes 4",
+          "texto": "Empleo oficial de EE. UU. (14:30). Se esperan unos 92.000 empleos."
         }
       ]
     }
   ],
   "reels": [
     {
-      "categoria": "EE. UU.",
-      "emoji": "🇺🇸",
-      "color": "#10B981",
-      "titulo": "Muere Warren Buffett a los 96 años",
-      "texto": "Berkshire Hathaway anunció que su fundador murió el martes. Greg Abel, su consejero delegado y sucesor elegido por Buffett, lo despidió como «el mejor inversor de todos los tiempos».",
+      "categoria": "España",
+      "emoji": "🇪🇸",
+      "color": "#E11D48",
+      "titulo": "Inditex gana más de 2.000 millones en un trimestre",
+      "texto": "Primera vez que lo logra: 2.002 M€ entre agosto y octubre (+9,3%). En nueve meses, 4.982 M€ (+7,8%) y ventas de 30.525 M€. En noviembre vende un 8% más. La acción subió un 1,8%.",
+      "dato": "2.002 M€",
+      "cambio": "+9,3%",
+      "tendencia": "up",
       "valores": [
-        "Berkshire Hathaway",
-        "S&P 500"
+        "Inditex",
+        "IBEX 35"
       ],
-      "paraTi": "Si tienes un fondo indexado al S&P 500, tienes un poco de Berkshire, pero tu fondo no cambia por esto. La empresa ya estaba en manos de Abel.",
-      "fuente": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
+      "paraTi": "Inditex es de lo que más pesa en el IBEX: si tienes un fondo de bolsa española, sus cuentas te llegan algo. Como cliente de Zara, nada cambia.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/espana/2026/12/02/inditex-rompe-otro-record-historico-y-gana-mas-de-2000-millones-en-el-tercer-trimestre/"
     },
     {
       "categoria": "España",
       "emoji": "🇪🇸",
       "color": "#E11D48",
-      "titulo": "El IBEX sube un 0,4% con la inflación europea a la baja",
-      "texto": "Cerró el martes en 19.469,3 (+0,39%) tras el plano del lunes. Ayudó que el IPC de la eurozona bajara más de lo esperado. ArcelorMittal, al alza; Grifols cayó con fuerza sin causa clara.",
-      "dato": "19.469",
-      "cambio": "+0,39%",
+      "titulo": "Quinta subida seguida del IBEX, ya en 19.647",
+      "texto": "Cerró el miércoles con un +0,91% gracias a Inditex. En cinco sesiones gana un 5,3%. Indra (+3,3%) y Ferrovial (+2,5%), arriba; Grifols, la peor.",
+      "dato": "19.647",
+      "cambio": "+0,91%",
       "tendencia": "up",
+      "grafica": {
+        "valores": [
+          19469.3,
+          19647.1
+        ],
+        "etiquetas": [
+          "1 dic",
+          "2 dic"
+        ]
+      },
       "valores": [
         "IBEX 35",
-        "ArcelorMittal",
-        "Grifols"
+        "Inditex",
+        "Indra",
+        "Ferrovial"
       ],
-      "paraTi": "Si tienes un fondo que sigue al IBEX, el martes ganó un poco. Un día suelto apenas cambia lo que llevas en el año.",
-      "fuente": "Bolsamanía",
-      "url": "https://www.bolsamania.com/noticias/cronica-ibex/ibex-europa-diciembre-positivo-nvidia--24331966.html"
+      "paraTi": "Si tienes un fondo que sigue al IBEX, lleva una buena semana. Cinco días son poco para sacar conclusiones sobre tus ahorros.",
+      "fuente": "Capital",
+      "url": "https://capital.es/economia/mercados-e-inversion/el-ibex-35-sube-un-091-y-mantiene-los-19-600-puntos-tras-los-resultados-de-inditex/240168/"
     },
     {
-      "categoria": "Economía",
-      "emoji": "🏛",
-      "color": "#14B8A6",
-      "tema": "macro",
-      "titulo": "La inflación de la eurozona baja al 3,7%",
-      "texto": "El IPC de noviembre cayó al 3,7% (4,0% en octubre) por la energía más barata. Se esperaba un 3,9%. La subyacente, sin energía ni alimentos, bajó al 2,4% (2,6% antes).",
-      "dato": "3,7%",
+      "categoria": "España",
+      "emoji": "🇪🇸",
+      "color": "#E11D48",
+      "titulo": "Grifols se hunde un 9% por la salida de su jefe",
+      "texto": "Su consejero delegado, Nacho Abia, no renovará cuando su contrato acabe en marzo de 2027. Ese día también descontó un dividendo de 0,15 €, que explica parte de la caída.",
+      "cambio": "−9,17%",
       "tendencia": "down",
       "valores": [
-        "EUR/USD",
-        "Euríbor",
-        "Euro Stoxx 50"
+        "Grifols",
+        "IBEX 35"
       ],
-      "paraTi": "Si los precios suben más despacio, el BCE tiene menos motivos para subir tipos. Eso frena el euríbor y, con él, la cuota de las hipotecas variables.",
-      "fuente": "Bolsamanía",
-      "url": "https://www.bolsamania.com/agenda/01122026"
+      "paraTi": "Solo afecta de verdad a quien tiene acciones de Grifols. En un fondo del IBEX pesa poco, así que apenas lo notas.",
+      "fuente": "El Folio",
+      "url": "https://elfolio.es/bolsa-hoy-2-diciembre-2026/"
+    },
+    {
+      "categoria": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "titulo": "El bitcoin se desploma un 10% por miedo a la IA y la cuántica",
+      "texto": "Cayó hasta unos 52.845 $ (−9,96%), según DiarioBitcoin. El temor: que la IA y la computación cuántica rompan su criptografía. Está casi un 60% por debajo de su máximo de 2025.",
+      "dato": "52.845 $",
+      "cambio": "−9,96%",
+      "tendencia": "down",
+      "valores": [
+        "Bitcoin"
+      ],
+      "paraTi": "Si tienes criptomonedas, hoy valen bastante menos. Recuerda que no están cubiertas por el fondo de garantía de 100.000 € como los depósitos.",
+      "fuente": "DiarioBitcoin",
+      "url": "https://www.diariobitcoin.com/analisis/bitcoin-cae-996-el-3-de-diciembre-de-2026-y-la-inquietud-cuantica-sacude-al-mercado/"
+    },
+    {
+      "categoria": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "titulo": "Los chips frenan al Nasdaq; el Dow suma siete subidas",
+      "texto": "El dinero salió de los chips (Nvidia −2,2%, Analog Devices −4,7%) y fue a salud y valores defensivos. Nasdaq −0,45%, S&P 500 −0,04% y Dow +0,63%. Hoy Huang declara ante el Senado.",
+      "dato": "7.401",
+      "cambio": "−0,04%",
+      "tendencia": "flat",
+      "valores": [
+        "S&P 500",
+        "Nasdaq",
+        "Nvidia",
+        "Dow Jones"
+      ],
+      "paraTi": "Si tienes un fondo del S&P 500 o MSCI World, el día fue casi plano. Los fondos muy cargados de tecnología lo notan más.",
+      "fuente": "N Globe",
+      "url": "https://nglobenews.com/en/article/us-stocks-close-dec2-dow-nasdaq-split-2026-12-02"
     },
     {
       "categoria": "Europa",
       "emoji": "🇪🇺",
       "color": "#6366F1",
-      "formato": "concepto",
-      "titulo": "Un concepto: la inflación subyacente",
-      "texto": "Es la inflación sin la energía ni los alimentos frescos, que suben y bajan mucho. Muestra la tendencia de fondo. Ayer: general 3,7% y subyacente 2,4% en la eurozona.",
-      "dato": "2,4%",
+      "titulo": "Safran compra Theon y la acción vuela más de un 40%",
+      "texto": "El grupo francés de defensa ofrece 47 € por acción por la empresa griega de visión nocturna. Ayudó a que la defensa liderara las subidas en Europa el miércoles.",
+      "valores": [
+        "Safran",
+        "Theon International",
+        "Euro Stoxx 50"
+      ],
+      "paraTi": "Solo importa directamente a quien tiene acciones de estas empresas. Muestra que el gasto en defensa sigue moviendo la bolsa europea.",
+      "fuente": "Newsquawk",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---3rd-december-2026"
+    },
+    {
+      "categoria": "Europa",
+      "emoji": "🇪🇺",
+      "color": "#6366F1",
+      "titulo": "Novo Nordisk logra el sí al Ozempic en pastilla",
+      "texto": "La FDA de EE. UU. aprueba la versión oral de 25 mg. Novo Nordisk prevé lanzarla allí en enero de 2027.",
+      "valores": [
+        "Novo Nordisk"
+      ],
+      "paraTi": "Es una aprobación de EE. UU.: en España no cambia nada por ahora. Novo pesa en muchos fondos europeos y mundiales.",
+      "fuente": "Newsquawk",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---3rd-december-2026"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "titulo": "El paro baja en noviembre, pero se pierden afiliados",
+      "texto": "Hay 2.418.399 parados (−4.234). La Seguridad Social pierde 11.036 afiliados por el fin de temporada en hostelería, aunque suma 787.895 en un año. Solo la construcción sube en paro.",
+      "tema": "empleo_vivienda",
+      "dato": "2.418.399",
+      "cambio": "−4.234",
       "tendencia": "down",
       "valores": [
-        "Euríbor",
-        "EUR/USD"
+        "IBEX 35"
       ],
-      "paraTi": "La general es la que notas en el súper y la gasolinera. La subyacente es la que más mira el BCE para decidir los tipos de tu hipoteca.",
-      "fuente": "Bolsamanía: agenda del 1 dic",
-      "url": "https://www.bolsamania.com/agenda/01122026"
+      "paraTi": "Si trabajas en hostelería, el invierno sigue siendo flojo para contratar. El empleo en general crece frente a hace un año.",
+      "fuente": "Actualidad",
+      "url": "https://www.actualidad.es/economia/2026/12/02/noviembre-de-2026-pierden-11036-afiliados-y-baja-el-paro-en-4234-personas/"
     },
     {
       "categoria": "Economía",
       "emoji": "🏛",
       "color": "#14B8A6",
-      "tema": "global",
-      "titulo": "Vuelve el miedo a Irán: el petróleo sube un 4%",
-      "texto": "El Brent subió más de un 4% el martes por el temor a una nueva escalada de la guerra entre EE. UU. e Irán. El bono de EE. UU. a 10 años volvió a superar el 5%.",
-      "cambio": "+4%",
+      "titulo": "La luz del viernes, a 239 €/MWh: la tarde, lo más caro",
+      "texto": "El mercado mayorista marca 239,18 €/MWh para el viernes, un 1,96% más que el jueves. La hora más cara, de 19:00 a 20:00; la más barata, de 14:00 a 15:00.",
+      "tema": "bolsillo",
+      "dato": "239,18 €",
+      "cambio": "+1,96%",
       "tendencia": "up",
       "valores": [
-        "Brent",
-        "Repsol"
+        "Luz"
       ],
-      "paraTi": "Si el crudo se mantiene arriba, la gasolina y el gasóleo suben, pero tarda una o dos semanas en notarse en la gasolinera.",
-      "fuente": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
+      "paraTi": "Si tienes tarifa regulada (PVPC), poner la lavadora a mediodía y no a las 19:00 se nota. Con tarifa fija del mercado libre, no te afecta.",
+      "fuente": "Noticias Trabajo",
+      "url": "https://www.noticiastrabajo.es/economia/consumo/precio-luz-por-horas-4-diciembre-2026/"
     },
     {
       "categoria": "Economía",
       "emoji": "🏛",
       "color": "#14B8A6",
-      "tema": "empleo_vivienda",
-      "titulo": "EE. UU. tiene 7,7 millones de empleos sin cubrir",
-      "texto": "Las vacantes de octubre (encuesta JOLTS) se quedaron en 7,7 millones, más de lo previsto. La industria (ISM) marcó 55,4 y suma 11 meses creciendo.",
-      "dato": "7,7 M",
-      "tendencia": "flat",
+      "titulo": "La Fed, a un paso de subir tipos el 9 de diciembre",
+      "texto": "El empleo privado ADP sumó 76.000 puestos en noviembre, algo menos de lo esperado (80.000). Aun así, el mercado da un 91% de opciones a una subida de 0,25 puntos.",
+      "tema": "macro",
       "valores": [
         "S&P 500",
         "EUR/USD"
       ],
-      "paraTi": "Un empleo fuerte en EE. UU. da argumentos a la Fed para subir tipos el 9 de diciembre. Eso suele fortalecer el dólar y encarecer lo que compras en dólares.",
-      "fuente": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
+      "paraTi": "Tipos más altos en EE. UU. suelen fortalecer el dólar: lo que compras en dólares sale más caro. El euríbor depende del BCE, no de la Fed.",
+      "fuente": "ANC Stock Investments",
+      "url": "https://ancstockinvestments.com/blog/2026/12/03/gold-holds-above-3650-after-adp-jobs-data"
     },
     {
-      "categoria": "EE. UU.",
-      "emoji": "🇺🇸",
-      "color": "#10B981",
-      "titulo": "Huang niega ante el Congreso vínculos con espionaje chino",
-      "texto": "El jefe de Nvidia declaró a puerta cerrada ante la Cámara de Representantes y defendió los controles de exportación. Nvidia subió un 2,7% y los chips tiraron de Wall Street.",
-      "dato": "156,67 $",
-      "cambio": "+2,70%",
-      "tendencia": "up",
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "titulo": "El dólar supera los 160 yenes y Japón vuelve a amenazar",
+      "texto": "La moneda japonesa vuelve a mínimos y reaparece el riesgo de que Tokio intervenga, como ya hizo varias veces este año.",
+      "tema": "global",
       "valores": [
-        "Nvidia",
-        "Nasdaq",
-        "S&P 500"
+        "Yen",
+        "Nikkei 225"
       ],
-      "paraTi": "Nvidia es de las empresas que más pesan en el S&P 500 y en el MSCI World, así que lo que pase con ella se nota en muchos fondos indexados.",
+      "paraTi": "Si viajas a Japón, el yen débil hace el viaje más barato en euros. Si tienes fondos con bolsa japonesa, el cambio pesa en lo que ganas.",
       "fuente": "Bolsamanía",
-      "url": "https://www.bolsamania.com/noticias/empresas/huang-nvidia-niega-vinculos-espionaje-chino-defiende-controles-exportacion--24338300.html"
-    },
-    {
-      "categoria": "EE. UU.",
-      "emoji": "🇺🇸",
-      "color": "#10B981",
-      "titulo": "Marvell vende un 52% más y promete más",
-      "texto": "Ingresó 3.155 M$ en el trimestre gracias a los centros de datos. Prevé 3.900 M$ para el próximo, por encima de lo que esperaban los analistas, pero tras subir un 6% el martes cayó tras el cierre.",
-      "dato": "3.155 M$",
-      "cambio": "+52%",
-      "tendencia": "up",
-      "valores": [
-        "Marvell",
-        "Nasdaq"
-      ],
-      "paraTi": "Solo importa de verdad a quien tiene sus acciones. Pesa poco en los fondos indexados grandes.",
-      "fuente": "Regards of Wall Street",
-      "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-november-30-2026"
-    },
-    {
-      "categoria": "Europa",
-      "emoji": "🇪🇺",
-      "color": "#6366F1",
-      "titulo": "La industria europea sigue creciendo",
-      "texto": "El PMI manufacturero de la eurozona subió a 53,0 en noviembre y el alemán a 55,1. El español, 52,3, mejoró pero quedó por debajo del 52,5 esperado.",
-      "dato": "53,0",
-      "tendencia": "up",
-      "valores": [
-        "Euro Stoxx 50",
-        "DAX",
-        "IBEX 35"
-      ],
-      "paraTi": "Por encima de 50, las fábricas crecen. Es buena señal para el empleo industrial, aunque en tu día a día apenas se nota de un mes a otro.",
-      "fuente": "Bolsamanía",
-      "url": "https://www.bolsamania.com/noticias/cronica-ibex/ibex-europa-diciembre-positivo-nvidia--24331966.html"
-    },
-    {
-      "categoria": "España",
-      "emoji": "🇪🇸",
-      "color": "#E11D48",
-      "titulo": "Bankinter paga hoy 0,337 € por acción",
-      "texto": "El dividendo se descuenta y se paga este miércoles 2 de diciembre. El lunes la acción ya cayó un 3,12%, en parte por este ajuste.",
-      "dato": "0,337 €",
-      "tendencia": "flat",
-      "valores": [
-        "Bankinter"
-      ],
-      "paraTi": "Solo te afecta si tienes acciones de Bankinter: hoy cobras el dividendo. Si eres cliente, tus cuentas e hipoteca no cambian.",
-      "fuente": "El Folio",
-      "url": "https://elfolio.es/bolsa-30-noviembre-2026-ibex-35-europa-wall-street-asia/"
+      "url": "https://www.bolsamania.com/noticias/economia/cinco-noticias-mas-importantes-jueves-3-diciembre--24360940.html"
     },
     {
       "categoria": "Ideas",
       "emoji": "💡",
       "color": "#F59E0B",
       "aviso": true,
-      "titulo": "Idea: Berkshire Hathaway sin Buffett",
-      "texto": "Por qué es interesante: primera etapa sin su fundador, ya con Greg Abel al mando. Riesgo: que el mercado dude de la nueva dirección y la acción sufra.",
+      "titulo": "Idea: Inditex tras su trimestre récord",
+      "texto": "Por qué es interesante: beneficio récord y ventas de noviembre un 8% arriba. Riesgo: los costes de transporte suben por Oriente Medio y el precio ya recoge mucho optimismo.",
       "valores": [
-        "Berkshire Hathaway"
+        "Inditex"
       ],
-      "fuente": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/espana/2026/12/02/inditex-rompe-otro-record-historico-y-gana-mas-de-2000-millones-en-el-tercer-trimestre/"
     }
   ],
   "agenda": [
     {
-      "hora": "",
-      "titulo": "Resultados de Inditex (nueve meses)",
-      "texto": "Presenta sus cuentas antes de la apertura (hora sin confirmar). Es uno de los valores que más pesa en el IBEX.",
-      "tipo": "resultados",
-      "importancia": "alta",
-      "pais": "España",
-      "valores": [
-        "Inditex",
-        "IBEX 35"
-      ]
-    },
-    {
-      "hora": "",
-      "titulo": "Paro registrado y afiliación (noviembre)",
-      "texto": "Datos de empleo de España del mes de noviembre. Hora sin confirmar en nuestras fuentes.",
+      "hora": "09:15",
+      "titulo": "PMI de servicios de España (noviembre)",
+      "texto": "Se esperaba en torno a 56, tras 57,2. Las primeras lecturas hablan de una desaceleración sorprendente por la huelga general y las elecciones.",
       "tipo": "macro",
       "importancia": "media",
       "pais": "España",
@@ -511,43 +540,43 @@
       ]
     },
     {
-      "hora": "",
-      "titulo": "Bankinter paga dividendo",
-      "texto": "0,337 € por acción, que se descuenta y se paga hoy.",
-      "tipo": "bolsa",
-      "importancia": "baja",
-      "pais": "España",
-      "valores": [
-        "Bankinter"
-      ]
-    },
-    {
-      "hora": "09:00",
-      "titulo": "Abre la bolsa española",
-      "texto": "Tras subir un 0,39% el martes, hasta 19.469,3.",
-      "tipo": "bolsa",
-      "importancia": "media",
-      "pais": "España",
-      "valores": [
-        "IBEX 35"
-      ]
-    },
-    {
-      "hora": "11:00",
-      "titulo": "Paro de la eurozona (octubre)",
-      "texto": "El dato anterior fue un 6,5%.",
+      "hora": "10:00",
+      "titulo": "PMI de servicios de la eurozona y Lagarde",
+      "texto": "Dato final, se esperaba 51,2. A la misma hora habla la presidenta del BCE.",
       "tipo": "macro",
       "importancia": "media",
       "pais": "Eurozona",
       "valores": [
-        "EUR/USD",
-        "Euro Stoxx 50"
+        "Euro Stoxx 50",
+        "EUR/USD"
       ]
     },
     {
-      "hora": "14:15",
-      "titulo": "Empleo privado ADP (noviembre)",
-      "texto": "Anticipa el informe oficial del viernes. El dato anterior fue de 86.000 empleos.",
+      "hora": "11:00",
+      "titulo": "Precios de productor de la eurozona",
+      "texto": "Datos de octubre: se esperaba un +12,6% anual (11,1% el mes anterior).",
+      "tipo": "macro",
+      "importancia": "baja",
+      "pais": "Eurozona",
+      "valores": [
+        "EUR/USD"
+      ]
+    },
+    {
+      "hora": "13:00",
+      "titulo": "Banco de España: estabilidad financiera",
+      "texto": "Informe de otoño. El banco ve la deuda pública como una vulnerabilidad.",
+      "tipo": "banco_central",
+      "importancia": "media",
+      "pais": "España",
+      "valores": [
+        "IBEX 35"
+      ]
+    },
+    {
+      "hora": "14:30",
+      "titulo": "Peticiones de paro de EE. UU.",
+      "texto": "Se esperaban entre 190.000 y 195.000, tras 189.000. Pistas antes del empleo oficial del viernes.",
       "tipo": "macro",
       "importancia": "media",
       "pais": "EE. UU.",
@@ -559,7 +588,7 @@
     {
       "hora": "15:30",
       "titulo": "Abre Wall Street",
-      "texto": "Tras tres días al alza y la muerte de Warren Buffett. Antes de la apertura presentan Macy's y Signet.",
+      "texto": "Tras un miércoles dividido: Dow al alza y chips a la baja.",
       "tipo": "bolsa",
       "importancia": "media",
       "pais": "EE. UU.",
@@ -569,69 +598,98 @@
       ]
     },
     {
+      "hora": "16:00",
+      "titulo": "ISM de servicios de EE. UU. (noviembre)",
+      "texto": "El dato más importante del día. Se espera 54,6 (54,5 antes). Si sale fuerte, refuerza la subida de tipos de la Fed.",
+      "tipo": "macro",
+      "importancia": "alta",
+      "pais": "EE. UU.",
+      "valores": [
+        "S&P 500",
+        "EUR/USD"
+      ]
+    },
+    {
       "hora": "",
-      "titulo": "Nvidia: su jefe jurídico, ante el Congreso",
-      "texto": "Tim Teter comparece ante los mismos comités que Jensen Huang el martes. Sin hora publicada.",
+      "titulo": "Jensen Huang, ante el Senado",
+      "texto": "El jefe de Nvidia declara ante el Comité Bancario sobre controles de exportación de chips. Sin hora confirmada en nuestras fuentes.",
       "tipo": "politica",
       "importancia": "media",
       "pais": "EE. UU.",
       "valores": [
-        "Nvidia"
-      ]
-    },
-    {
-      "hora": "22:00",
-      "titulo": "Resultados de Salesforce y Snowflake",
-      "texto": "Tras el cierre de Wall Street. A Salesforce se le pide un beneficio de 3,45 $ por acción e ingresos de unos 11.460 M$.",
-      "tipo": "resultados",
-      "importancia": "media",
-      "pais": "EE. UU.",
-      "valores": [
-        "Salesforce",
+        "Nvidia",
         "Nasdaq"
       ]
     }
   ],
   "fuentes": [
     {
-      "nombre": "Bolsamanía: crónica del IBEX, 1 dic",
-      "url": "https://www.bolsamania.com/noticias/cronica-ibex/ibex-europa-diciembre-positivo-nvidia--24331966.html"
+      "nombre": "Capital: cierre del IBEX, 2 dic",
+      "url": "https://capital.es/economia/mercados-e-inversion/el-ibex-35-sube-un-091-y-mantiene-los-19-600-puntos-tras-los-resultados-de-inditex/240168/"
     },
     {
-      "nombre": "Bolsamanía: agenda del 1 dic (IPC y PMI)",
-      "url": "https://www.bolsamania.com/agenda/01122026"
+      "nombre": "El Folio: bolsa del 2 dic",
+      "url": "https://elfolio.es/bolsa-hoy-2-diciembre-2026/"
     },
     {
-      "nombre": "Bolsamanía: agenda del 2 dic",
-      "url": "https://www.bolsamania.com/agenda/02122026"
+      "nombre": "Infobae: resultados de Inditex",
+      "url": "https://www.infobae.com/espana/2026/12/02/inditex-rompe-otro-record-historico-y-gana-mas-de-2000-millones-en-el-tercer-trimestre/"
     },
     {
-      "nombre": "Bolsamanía: Wall Street y Huang, 1 dic",
-      "url": "https://www.bolsamania.com/noticias/mercados/wall-street-martes-1-diciembre-nvidia-comparecencias-huang--24335238.html"
+      "nombre": "PressDigital: Inditex en bolsa",
+      "url": "https://www.pressdigital.es/articulo/economia/2026-12-02/6118699-inditex-sube-casi-2-presentar-resultados-record-beneficios-ventas"
     },
     {
-      "nombre": "Bolsamanía: Huang niega vínculos con espionaje",
-      "url": "https://www.bolsamania.com/noticias/empresas/huang-nvidia-niega-vinculos-espionaje-chino-defiende-controles-exportacion--24338300.html"
+      "nombre": "PressDigital: apertura del IBEX, 3 dic",
+      "url": "https://www.pressdigital.es/articulo/economia/2026-12-03/6119184-ibex-35-abre-plano-19640-puntos-crudo-95-dolares"
     },
     {
-      "nombre": "Yahoo Finance: Wall Street y Buffett, 1 dic",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
+      "nombre": "N Globe: cierre de Wall Street, 2 dic",
+      "url": "https://nglobenews.com/en/article/us-stocks-close-dec2-dow-nasdaq-split-2026-12-02"
     },
     {
-      "nombre": "Trading Economics: Wall Street, 1 dic",
-      "url": "https://tradingeconomics.com/united-states/stock-market/news/606035"
+      "nombre": "Newsquawk: Europa, 3 dic",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---3rd-december-2026"
     },
     {
-      "nombre": "Trading Economics: mercados, 1 dic",
-      "url": "https://tradingeconomics.com/indu:ind/news/605973"
+      "nombre": "Saxo: Morning Brew, 3 dic",
+      "url": "https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-3-2026-03122026"
     },
     {
-      "nombre": "Regards of Wall Street: Marvell y la semana",
-      "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-november-30-2026"
+      "nombre": "DiarioBitcoin: caída del bitcoin",
+      "url": "https://www.diariobitcoin.com/analisis/bitcoin-cae-996-el-3-de-diciembre-de-2026-y-la-inquietud-cuantica-sacude-al-mercado/"
     },
     {
-      "nombre": "El Folio: bolsa del 30 nov (Bankinter)",
-      "url": "https://elfolio.es/bolsa-30-noviembre-2026-ibex-35-europa-wall-street-asia/"
+      "nombre": "CriptoNoticias: bitcoin en mínimos",
+      "url": "https://criptonoticias.com/mercados/bitcoin-desploma-minimos-2026-incertidumbre"
+    },
+    {
+      "nombre": "Actualidad: paro y afiliación de noviembre",
+      "url": "https://www.actualidad.es/economia/2026/12/02/noviembre-de-2026-pierden-11036-afiliados-y-baja-el-paro-en-4234-personas/"
+    },
+    {
+      "nombre": "Moncloa.com: paro de noviembre",
+      "url": "https://www.moncloa.com/2026/12/02/paro-noviembre-2026-minimo-afiliacion-3479820"
+    },
+    {
+      "nombre": "Noticias Trabajo: precio de la luz, 4 dic",
+      "url": "https://www.noticiastrabajo.es/economia/consumo/precio-luz-por-horas-4-diciembre-2026/"
+    },
+    {
+      "nombre": "ANC: ADP, oro y Fed",
+      "url": "https://ancstockinvestments.com/blog/2026/12/03/gold-holds-above-3650-after-adp-jobs-data"
+    },
+    {
+      "nombre": "Veda Investing: agenda del 3 dic",
+      "url": "https://vedainvesting.com/en/economic-calendar-today-3-december-2026/"
+    },
+    {
+      "nombre": "Bolsamanía: cinco noticias del 3 dic",
+      "url": "https://www.bolsamania.com/noticias/economia/cinco-noticias-mas-importantes-jueves-3-diciembre--24360940.html"
+    },
+    {
+      "nombre": "EFE (Infobae): temas del día",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/03/temas-del-dia-de-efe-espana-del-jueves-3-de-diciembre-de-2026-1330-horas/"
     }
   ]
 }

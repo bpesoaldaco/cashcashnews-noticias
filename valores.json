@@ -703,6 +703,46 @@
    "sector": "Semiconductores",
    "pais": "EE. UU.",
    "descripcion": "Fabrica chips de memoria (DRAM y NAND), muy usados en servidores de IA."
+  },
+  {
+   "nombre": "Fluidra",
+   "ticker": "FDR",
+   "mercado": "Bolsa de Madrid",
+   "sector": "Equipamiento para piscinas",
+   "pais": "España",
+   "descripcion": "Empresa catalana de equipos y productos para piscinas y tratamiento del agua."
+  },
+  {
+   "nombre": "Novo Nordisk",
+   "ticker": "NOVO-B",
+   "mercado": "Bolsa de Copenhague",
+   "sector": "Farmacéutica",
+   "pais": "Dinamarca",
+   "descripcion": "Farmacéutica danesa de tratamientos para la diabetes y la obesidad, como Ozempic y Wegovy."
+  },
+  {
+   "nombre": "Safran",
+   "ticker": "SAF",
+   "mercado": "Euronext París",
+   "sector": "Aeroespacial y defensa",
+   "pais": "Francia",
+   "descripcion": "Grupo francés de motores de avión, equipos aeronáuticos y defensa."
+  },
+  {
+   "nombre": "Theon International",
+   "ticker": "THEON",
+   "mercado": "Euronext Ámsterdam",
+   "sector": "Defensa",
+   "pais": "Grecia",
+   "descripcion": "Empresa griega de sistemas de visión nocturna y térmica para defensa."
+  },
+  {
+   "nombre": "Nikkei 225",
+   "ticker": "N225",
+   "mercado": "Bolsa de Tokio",
+   "sector": "Índice",
+   "pais": "Japón",
+   "descripcion": "Índice de 225 grandes empresas de la Bolsa de Tokio."
   }
  ]
 }

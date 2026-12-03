@@ -1,6 +1,12 @@
 {
   "dias": [
     {
+      "fecha": "2026-12-03",
+      "fechaTexto": "Jueves 3 dic 2026",
+      "titular": "Inditex gana más de 2.000 millones en un trimestre",
+      "noticias": 12
+    },
+    {
       "fecha": "2026-12-02",
       "fechaTexto": "Miércoles 2 dic 2026",
       "titular": "Muere Warren Buffett a los 96 años",
