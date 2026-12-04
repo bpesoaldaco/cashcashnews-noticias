@@ -1,6 +1,12 @@
 {
   "dias": [
     {
+      "fecha": "2026-12-04",
+      "fechaTexto": "Viernes 4 dic 2026",
+      "titular": "El IBEX corta su racha: la banca pesa por el aviso del cifrado",
+      "noticias": 12
+    },
+    {
       "fecha": "2026-12-03",
       "fechaTexto": "Jueves 3 dic 2026",
       "titular": "Inditex gana más de 2.000 millones en un trimestre",
