@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04",
+ "actualizado": "2026-12-05",
  "aviso": "Solo informativo. No es asesoramiento financiero ni una recomendación de compra o venta.",
  "valores": {
   "IBEX 35": {
@@ -66,13 +66,6 @@
   "S&P 500": {
    "revisado": "2026-11-30",
    "resumen": "Tras el desplome del día 20, la semana pasada fue la mejor desde abril de 2025 por el rebote de la IA.",
-   "variacion": {
-    "cambio": "−8,6%",
-    "tendencia": "down",
-    "periodo": "7 días",
-    "hasta": "2026-11-20",
-    "fuente": "Yahoo Finance"
-   },
    "titulares": [
     {
      "fecha": "2026-11-30",
@@ -91,13 +84,6 @@
   "Nasdaq": {
    "revisado": "2026-11-30",
    "resumen": "El viernes 20 cayó un 5,3%, hasta 22.617,73, y ya pierde en el año. En la semana se dejó un 10%.",
-   "variacion": {
-    "cambio": "−10%",
-    "tendencia": "down",
-    "periodo": "7 días",
-    "hasta": "2026-11-20",
-    "fuente": "Yahoo Finance"
-   },
    "titulares": [
     {
      "fecha": "2026-11-20",
@@ -110,13 +96,6 @@
   "Dow Jones": {
    "revisado": "2026-11-30",
    "resumen": "El viernes 20 cayó un 1,9%, hasta 48.147,33. Perdió un 8% en la semana, la peor desde marzo de 2020.",
-   "variacion": {
-    "cambio": "−8%",
-    "tendencia": "down",
-    "periodo": "7 días",
-    "hasta": "2026-11-20",
-    "fuente": "Yahoo Finance"
-   },
    "titulares": [
     {
      "fecha": "2026-11-20",
@@ -129,13 +108,6 @@
   "Russell 2000": {
    "revisado": "2026-11-30",
    "resumen": "Perdió un 7,5% en la semana que acabó el 20 de noviembre, la peor desde abril de 2025.",
-   "variacion": {
-    "cambio": "−7,5%",
-    "tendencia": "down",
-    "periodo": "7 días",
-    "hasta": "2026-11-20",
-    "fuente": "Yahoo Finance"
-   },
    "titulares": [
     {
      "fecha": "2026-11-20",
@@ -1430,25 +1402,73 @@
    "revisado": "2026-12-04"
   },
   "Antofagasta": {
-   "revisado": "2026-11-26"
+   "revisado": "2026-12-05",
+   "resumen": "Muy castigada por la caída del cobre en noviembre: bajó un 15,6% entre el 13 y el 20 de noviembre y un 21% en lo que va de 2026.",
+   "titulares": [
+    {
+     "fecha": "2026-11-24",
+     "titulo": "Antofagasta cae un 6,6% en otro día malo para las mineras de cobre",
+     "fuente": "Interactive Investor",
+     "url": "https://www.ii.co.uk/analysis-commentary/new-broker-view-glencore-and-uk-mining-sector-ii540986"
+    },
+    {
+     "fecha": "2026-11-18",
+     "titulo": "El cobre toca mínimos de seis meses y Antofagasta lidera las caídas del FTSE",
+     "fuente": "Interactive Investor",
+     "url": "https://www.ii.co.uk/analysis-commentary/what-do-after-copper-mining-stocks-plunge-ii540930"
+    }
+   ]
   },
   "AstraZeneca": {
-   "revisado": "2026-11-26"
+   "revisado": "2026-12-05",
+   "resumen": "Subió un 3,24% el 24 de noviembre, con el mercado animado por su cartera de fármacos contra el cáncer.",
+   "titulares": [
+    {
+     "fecha": "2026-11-24",
+     "titulo": "AstraZeneca sube un 3,24% por el optimismo con sus fármacos oncológicos",
+     "fuente": "TradingKey",
+     "url": "https://www.tradingkey.com/news/market-movers/262320449-market-movers-azn-20261124"
+    }
+   ]
   },
   "Barclays": {
-   "revisado": "2026-11-26"
+   "revisado": "2026-12-05"
   },
   "BP": {
-   "revisado": "2026-11-26"
+   "revisado": "2026-12-05",
+   "resumen": "Pagará el 18 de diciembre un dividendo de 8,66 centavos de dólar por acción, un 4,9% más que hace un año.",
+   "titulares": [
+    {
+     "fecha": "2026-11-26",
+     "titulo": "BP pagará 8,66 centavos por acción de dividendo el 18 de diciembre",
+     "fuente": "Interactive Investor",
+     "url": "https://www.ii.co.uk/analysis-commentary/festive-payday-bp-shell-and-hsbc-promise-dividend-windfall-ii541010"
+    }
+   ]
   },
   "Experian": {
-   "revisado": "2026-11-26"
+   "revisado": "2026-12-05"
   },
   "Glencore": {
-   "revisado": "2026-11-26"
+   "revisado": "2026-12-05",
+   "resumen": "Ha caído más de un 25% desde los 629 peniques de septiembre por la bajada del cobre; aun así sube un 9,9% en 2026.",
+   "titulares": [
+    {
+     "fecha": "2026-11-24",
+     "titulo": "Glencore cae un 3,6% y acumula un 11,9% de bajada en una semana",
+     "fuente": "Interactive Investor",
+     "url": "https://www.ii.co.uk/analysis-commentary/new-broker-view-glencore-and-uk-mining-sector-ii540986"
+    },
+    {
+     "fecha": "2026-11-18",
+     "titulo": "Glencore marca su nivel más bajo desde enero por el desplome del cobre",
+     "fuente": "Interactive Investor",
+     "url": "https://www.ii.co.uk/analysis-commentary/what-do-after-copper-mining-stocks-plunge-ii540930"
+    }
+   ]
   },
   "GSK": {
-   "revisado": "2026-11-26",
+   "revisado": "2026-12-05",
    "resumen": "En su tercer trimestre las ventas subieron un 5%, hasta 8.900 M£, y confirmó sus previsiones para 2026.",
    "titulares": [
     {
@@ -1460,15 +1480,39 @@
    ]
   },
   "HSBC": {
-   "revisado": "2026-11-26"
+   "revisado": "2026-12-05",
+   "resumen": "Pagará el 17 de diciembre un dividendo trimestral de 10 centavos de dólar por acción.",
+   "titulares": [
+    {
+     "fecha": "2026-11-26",
+     "titulo": "HSBC pagará 10 centavos de dividendo por acción el 17 de diciembre",
+     "fuente": "Interactive Investor",
+     "url": "https://www.ii.co.uk/analysis-commentary/festive-payday-bp-shell-and-hsbc-promise-dividend-windfall-ii541010"
+    }
+   ]
   },
   "Rio Tinto": {
-   "revisado": "2026-11-26"
+   "revisado": "2026-12-05",
+   "resumen": "Bajó un 10,4% entre el 13 y el 20 de noviembre con el resto de mineras; pierde un 6,4% en 2026.",
+   "titulares": [
+    {
+     "fecha": "2026-11-24",
+     "titulo": "Rio Tinto cae un 2,7% en una nueva jornada de ventas en la minería",
+     "fuente": "Interactive Investor",
+     "url": "https://www.ii.co.uk/analysis-commentary/new-broker-view-glencore-and-uk-mining-sector-ii540986"
+    }
+   ]
   },
   "Rolls-Royce": {
-   "revisado": "2026-11-26",
-   "resumen": "El 12 de noviembre mantuvo sus previsiones de beneficio para 2026 (4.700-4.900 M£) y anunció una recompra de acciones de 1.500 M£.",
+   "revisado": "2026-12-05",
+   "resumen": "Mantiene su previsión de 4.700-4.900 millones de libras de beneficio operativo en 2026 y anunció recompras de 1.500 millones.",
    "titulares": [
+    {
+     "fecha": "2026-11-12",
+     "titulo": "Rolls-Royce confirma previsiones y lanza recompras por 1.500 millones de libras",
+     "fuente": "Rolls-Royce",
+     "url": "https://www.rolls-royce.com/media/press-releases/2026/12-11-2026-rr-holdings-plc-trading-update.aspx"
+    },
     {
      "fecha": "2026-11-12",
      "titulo": "Rolls-Royce mantiene previsiones y anuncia recompra de 1.500 M£",
@@ -1478,18 +1522,42 @@
    ]
   },
   "Shell": {
-   "revisado": "2026-11-26"
+   "revisado": "2026-12-05",
+   "resumen": "Pagará el 21 de diciembre un dividendo de 39,06 centavos de dólar, un 9,1% más que el año pasado.",
+   "titulares": [
+    {
+     "fecha": "2026-11-26",
+     "titulo": "Shell sube un 9,1% su dividendo y lo paga el 21 de diciembre",
+     "fuente": "Interactive Investor",
+     "url": "https://www.ii.co.uk/analysis-commentary/festive-payday-bp-shell-and-hsbc-promise-dividend-windfall-ii541010"
+    }
+   ]
   },
   "Unilever": {
-   "revisado": "2026-11-26"
+   "revisado": "2026-12-05",
+   "resumen": "Pagará el 18 de diciembre un dividendo de 46,64 céntimos de euro; el pago total baja a 840 millones de libras.",
+   "titulares": [
+    {
+     "fecha": "2026-11-26",
+     "titulo": "Unilever pagará 46,64 céntimos de dividendo el 18 de diciembre",
+     "fuente": "Interactive Investor",
+     "url": "https://www.ii.co.uk/analysis-commentary/festive-payday-bp-shell-and-hsbc-promise-dividend-windfall-ii541010"
+    }
+   ]
   },
   "Nestlé": {
-   "revisado": "2026-11-26"
+   "revisado": "2026-12-05"
   },
   "Novartis": {
-   "revisado": "2026-11-26",
-   "resumen": "Sus ventas del tercer trimestre subieron un 4% y elevó previsiones, pero apuntó un deterioro de 1.900 M$ por un ensayo fallido.",
+   "revisado": "2026-12-05",
+   "resumen": "Cayó un 3,2% el 19 de noviembre al rebajar su objetivo de crecimiento de ventas al 5% anual para 2026-2031.",
    "titulares": [
+    {
+     "fecha": "2026-11-19",
+     "titulo": "Novartis cae un 3,2% al prever un crecimiento de ventas del 5% anual hasta 2031",
+     "fuente": "RTTNews",
+     "url": "https://www.finanzen.at/nachrichten/aktien/swiss-market-ends-lower-again-1036785107"
+    },
     {
      "fecha": "2026-10-27",
      "titulo": "Novartis eleva previsiones pero anota 1.900 M$ por un ensayo fallido",
@@ -1499,12 +1567,18 @@
    ]
   },
   "Roche": {
-   "revisado": "2026-11-26"
+   "revisado": "2026-12-05"
   },
   "UBS": {
-   "revisado": "2026-11-26",
-   "resumen": "El fondo Cevian vendió una cuarta parte de su participación; la acción llegó a caer un 2,75% el 17 de noviembre.",
+   "revisado": "2026-12-05",
+   "resumen": "Una comisión del Parlamento suizo apoyó exigirle unos 16.000 millones de $ más de capital; la Cámara baja vota el 16 de diciembre.",
    "titulares": [
+    {
+     "fecha": "2026-11-26",
+     "titulo": "Una comisión suiza respalda exigir a UBS unos 16.000 millones de $ más de capital",
+     "fuente": "Swissinfo",
+     "url": "https://www.swissinfo.ch/eng/ubs-vows-to-remain-global-as-swiss-capital-outlook-darkens/92443557"
+    },
     {
      "fecha": "2026-11-17",
      "titulo": "Cevian vende una cuarta parte de su participación en UBS",
@@ -1514,22 +1588,31 @@
    ]
   },
   "3M": {
-   "revisado": "2026-11-26"
+   "revisado": "2026-12-05"
   },
   "Abbott": {
-   "revisado": "2026-11-26"
+   "revisado": "2026-12-05"
   },
   "AbbVie": {
-   "revisado": "2026-11-26"
+   "revisado": "2026-12-05"
   },
   "Adobe": {
-   "revisado": "2026-11-26"
+   "revisado": "2026-12-05"
   },
   "AMD": {
-   "revisado": "2026-11-26"
+   "revisado": "2026-12-05",
+   "resumen": "Subió con fuerza el 1 de diciembre tras un acuerdo con Waymo para llevar sus procesadores a coches autónomos.",
+   "titulares": [
+    {
+     "fecha": "2026-12-01",
+     "titulo": "AMD sube un 7,65% tras un acuerdo plurianual con Waymo",
+     "fuente": "Journal Arta",
+     "url": "https://journalarta.com/en/2026/12/02/amd-stock-gains-7-65-as-waymo-deal-lifts-shares/"
+    }
+   ]
   },
   "Airbnb": {
-   "revisado": "2026-11-26",
+   "revisado": "2026-12-05",
    "resumen": "Sus ingresos del tercer trimestre subieron un 19%, mejoró la previsión anual y anunció recompras de hasta 12.000 M$; la acción saltó un 11%.",
    "titulares": [
     {
@@ -1541,12 +1624,33 @@
    ]
   },
   "Alphabet (Google)": {
-   "revisado": "2026-11-26"
+   "revisado": "2026-12-05",
+   "resumen": "Encabezó el rebote de las tecnológicas de IA el 30 de noviembre con una subida de más del 7%.",
+   "titulares": [
+    {
+     "fecha": "2026-12-01",
+     "titulo": "Alphabet sube más de un 7% y lidera el rebote de la IA en Wall Street",
+     "fuente": "Business Today",
+     "url": "https://www.businesstoday.com.my/2026/12/01/wall-street-ends-higher-as-alphabet-leads-ai-stock-rebound/"
+    },
+    {
+     "fecha": "2026-12-01",
+     "titulo": "Waymo, de Alphabet, usará procesadores de AMD en sus coches autónomos",
+     "fuente": "Journal Arta",
+     "url": "https://journalarta.com/en/2026/12/02/amd-stock-gains-7-65-as-waymo-deal-lifts-shares/"
+    }
+   ]
   },
   "Amazon": {
-   "revisado": "2026-11-26",
+   "revisado": "2026-12-05",
    "resumen": "Tras unos resultados con beneficio por debajo de lo esperado, rebotó un 5% el 2 de noviembre gracias al crecimiento de AWS.",
    "titulares": [
+    {
+     "fecha": "2026-12-01",
+     "titulo": "Amazon sube un 1,45% en una jornada de recuperación de la IA",
+     "fuente": "Devdiscourse",
+     "url": "https://www.devdiscourse.com/article/international/4014877-us-stocks-wall-st-ends-higher-as-bruised-ai-trade-steadies"
+    },
     {
      "fecha": "2026-11-02",
      "titulo": "Amazon sube un 5% gracias a la fuerza de AWS",
@@ -1556,7 +1660,7 @@
    ]
   },
   "Amer Sports": {
-   "revisado": "2026-11-26",
+   "revisado": "2026-12-05",
    "resumen": "Sus ingresos del tercer trimestre crecieron un 24%, hasta 2.170 M$; subió la previsión de beneficio para 2026 y aprobó recompras de hasta 1.000 M$.",
    "titulares": [
     {
@@ -1568,7 +1672,7 @@
    ]
   },
   "American Express": {
-   "revisado": "2026-11-26",
+   "revisado": "2026-12-05",
    "resumen": "A 4 de noviembre la acción bajaba un 12% en 2026, aunque subía un 7,5% en el último mes; elevó su previsión de beneficio anual.",
    "titulares": [
     {
@@ -1580,22 +1684,56 @@
    ]
   },
   "Anthropic": {
-   "revisado": "2026-11-26"
+   "revisado": "2026-12-05",
+   "resumen": "Salió a bolsa en el Nasdaq el 19 de noviembre a 83 $; llegó a caer por debajo de ese precio y luego rebotó hasta unos 110 $ a principios de diciembre.",
+   "titulares": [
+    {
+     "fecha": "2026-12-01",
+     "titulo": "Anthropic sube un 16% hasta 106,45 $ en un rebote de las tecnológicas de IA",
+     "fuente": "Business Today",
+     "url": "https://www.businesstoday.com.my/2026/12/01/wall-street-ends-higher-as-alphabet-leads-ai-stock-rebound/"
+    },
+    {
+     "fecha": "2026-11-25",
+     "titulo": "Anthropic cae un 36% desde su máximo y baja de 1 billón de $ de valor",
+     "fuente": "Coinpaper",
+     "url": "https://coinpaper.com/39421/anthropic-stock-crashes-36-from-record-high-as-market-cap-falls-below-1-trillion"
+    },
+    {
+     "fecha": "2026-11-19",
+     "titulo": "Anthropic debuta en el Nasdaq a 83 $ por acción y cierra en 97,17 $",
+     "fuente": "ABC7",
+     "url": "https://abc7.com/story/what-know-before-anthropic-goes-public/20054746/"
+    }
+   ]
   },
   "Apple": {
-   "revisado": "2026-11-26",
-   "resumen": "Logró ventas récord en su trimestre, pero la acción bajó por el temor a que la subida del precio de la memoria reduzca sus márgenes.",
+   "revisado": "2026-12-05",
+   "resumen": "Cerca de máximos: el 27 de noviembre marcó 358,54 $. Amplía su demanda contra OpenAI por secretos comerciales.",
    "titulares": [
+    {
+     "fecha": "2026-12-01",
+     "titulo": "Apple amplía a 481 los secretos comerciales que acusa a OpenAI de llevarse",
+     "fuente": "Journal Arta",
+     "url": "https://journalarta.com/en/2026/12/02/apple-stock-holds-above-its-50-day-average-as-lawsuit-expands/"
+    },
     {
      "fecha": "2026-11-11",
      "titulo": "Apple baja pese a un trimestre de ventas récord",
      "fuente": "The Motley Fool",
      "url": "https://fool.com/investing/2026/11/11/why-apple-stock-fell-despite-a-record-quarter"
     }
-   ]
+   ],
+   "variacion": {
+    "cambio": "+3,70%",
+    "tendencia": "up",
+    "periodo": "1 mes",
+    "hasta": "2026-12-01",
+    "fuente": "Journal Arta"
+   }
   },
   "Applied Materials": {
-   "revisado": "2026-11-26",
+   "revisado": "2026-12-05",
    "resumen": "Superó previsiones en su cuarto trimestre (ingresos de unos 10.400 M$) y espera ingresos de 10.600-11.600 M$ el próximo.",
    "titulares": [
     {
@@ -1613,7 +1751,7 @@
    ]
   },
   "Arm": {
-   "revisado": "2026-11-26",
+   "revisado": "2026-12-05",
    "resumen": "Batió previsiones en su trimestre (ingresos de unos 1.440 M$), pero la acción cayó un 5% tras el cierre por una previsión poco ambiciosa.",
    "titulares": [
     {
@@ -2328,32 +2466,30 @@
  },
  "enNuestrasNoticias": {
   "IBEX 35": {
-   "fecha": "2026-12-04",
-   "titulo": "IBEX 35",
-   "cambio": "−0,29%",
-   "tendencia": "down"
+   "fecha": "2026-12-05",
+   "titulo": "El IBEX salva la semana pese al viernes de la IA",
+   "cambio": "+0,41% semana",
+   "tendencia": "up"
   },
   "Euro Stoxx 50": {
-   "fecha": "2026-12-04",
-   "titulo": "Europa, plana",
-   "frase": "Euro Stoxx 50 +0,17%, DAX +0,04% y CAC 40 +0,08%.",
-   "cambio": "+0,17%",
-   "tendencia": "flat"
+   "fecha": "2026-12-05",
+   "titulo": "Europa aguanta mejor",
+   "frase": "En la semana, el Euro Stoxx 50 sube cerca de un 2%."
   },
   "DAX": {
-   "fecha": "2026-12-04",
-   "titulo": "Europa, plana",
-   "frase": "Euro Stoxx 50 +0,17%, DAX +0,04% y CAC 40 +0,08%."
+   "fecha": "2026-12-05",
+   "titulo": "Europa aguanta mejor",
+   "frase": "DAX +0,4% y FTSE 100 +0,46% el viernes; CAC −0,22% y MIB −0,4%."
   },
   "CAC 40": {
-   "fecha": "2026-12-04",
-   "titulo": "Europa, plana",
-   "frase": "Euro Stoxx 50 +0,17%, DAX +0,04% y CAC 40 +0,08%."
+   "fecha": "2026-12-05",
+   "titulo": "Buena semana en Europa",
+   "frase": "Según El Demócrata, el Euro Stoxx 50 sube cerca de un 2% en la semana, el DAX un 2% y el CAC 40 y el FTSE cerca de un 3%."
   },
   "FTSE 100": {
-   "fecha": "2026-12-04",
-   "titulo": "Día sin rumbo",
-   "frase": "Euro Stoxx 50 +0,17%, DAX +0,04%, CAC 40 +0,08% y FTSE 100 +0,02%."
+   "fecha": "2026-12-05",
+   "titulo": "Europa aguanta mejor",
+   "frase": "DAX +0,4% y FTSE 100 +0,46% el viernes; CAC −0,22% y MIB −0,4%."
   },
   "FTSE MIB": {
    "fecha": "2026-11-27",
@@ -2361,16 +2497,24 @@
    "frase": "FTSE MIB +2,36%, DAX +2,08%, Londres +1,75% y París +1,61%."
   },
   "S&P 500": {
-   "fecha": "2026-12-04",
-   "titulo": "Hoy, el empleo de EE. UU.: se esperan 90.000 puestos"
+   "fecha": "2026-12-05",
+   "titulo": "S&P 500: −1,5% el viernes",
+   "cambio": "−1,5%",
+   "tendencia": "down"
   },
   "Nasdaq": {
-   "fecha": "2026-12-04",
-   "titulo": "Huang admite que sus chips pudieron llegar a China"
+   "fecha": "2026-12-05",
+   "titulo": "Nvidia se hunde un 8% por el retraso de sus cuentas",
+   "frase": "La acción cae casi un 8% y arrastra al Nasdaq, que pierde un 2,4%."
   },
   "Dow Jones": {
-   "fecha": "2026-12-04",
-   "titulo": "Cierre mixto"
+   "fecha": "2026-12-05",
+   "titulo": "Wall Street borra en un día lo ganado en la semana"
+  },
+  "Russell 2000": {
+   "fecha": "2026-12-05",
+   "titulo": "Wall Street, plano en la semana",
+   "frase": "S&P 500 prácticamente plano; Nasdaq +0,2%; Russell 2000 +0,8%."
   },
   "Nikkei 225": {
    "fecha": "2026-12-04",
@@ -2382,20 +2526,17 @@
    "frase": "El Nikkei cede un 0,2% y el Hang Seng un 1,1%."
   },
   "Bitcoin": {
-   "fecha": "2026-12-04",
-   "titulo": "El bitcoin pierde los 52.000 $ y arrastra a Coinbase",
-   "cambio": "−2,5%",
-   "tendencia": "down"
+   "fecha": "2026-12-05",
+   "titulo": "El bitcoin toca los 50.000 $, como en febrero de 2024"
   },
   "Ethereum": {
    "fecha": "2026-11-29",
    "titulo": "La cripto de Trump se hunde un 50% en un día"
   },
   "Brent": {
-   "fecha": "2026-12-04",
-   "titulo": "Más reservas en EE. UU.: el petróleo cae un 3%",
-   "frase": "El Brent cerró en 93,82 $ (−1,58%) y Repsol cayó un 1,29%.",
-   "cambio": "−1,58%",
+   "fecha": "2026-12-05",
+   "titulo": "El Brent pierde más de un 5% en la semana",
+   "cambio": "−2,5%",
    "tendencia": "down"
   },
   "Oro": {
@@ -2405,16 +2546,13 @@
    "tendencia": "up"
   },
   "EUR/USD": {
-   "fecha": "2026-12-04",
-   "titulo": "Euro y bitcoin",
-   "frase": "EUR/USD en 1,0814 (−0,22%).",
-   "cambio": "−0,22%",
-   "tendencia": "down"
+   "fecha": "2026-12-05",
+   "titulo": "EE. UU. pierde 6.000 empleos en noviembre"
   },
   "Acciona": {
-   "fecha": "2026-12-04",
-   "titulo": "Indra lidera",
-   "frase": "Indra +3,70%, Acciona +1,92% y Enagás +1,86%."
+   "fecha": "2026-12-05",
+   "titulo": "Abajo: ACS y la banca",
+   "frase": "ACS −2,96%, Ferrovial −1,97%, BBVA −1,76% y Acciona −1,73%."
   },
   "Acciona Energía": {
    "fecha": "2026-11-28",
@@ -2427,9 +2565,8 @@
    "frase": "ArcelorMittal se hunde un 7,65%, con Acerinox y Solaria por encima del −4%."
   },
   "ACS": {
-   "fecha": "2026-11-25",
-   "titulo": "Los que más bajan",
-   "frase": "ArcelorMittal −7,65%, Acerinox −4,36%, Solaria −4,28%, ACS −3,89%."
+   "fecha": "2026-12-05",
+   "titulo": "Abajo: ACS y la banca"
   },
   "Aena": {
    "fecha": "2026-11-17",
@@ -2451,8 +2588,8 @@
    "titulo": "Atresmedia reparte 0,83 € por acción"
   },
   "Santander": {
-   "fecha": "2026-12-04",
-   "titulo": "Hipoteca fija: casi 20.000 € más de intereses"
+   "fecha": "2026-12-05",
+   "titulo": "El IBEX salva la semana pese al viernes de la IA"
   },
   "Bankinter": {
    "fecha": "2026-12-04",
@@ -2460,8 +2597,8 @@
    "frase": "Sabadell (−2,07%), Bankinter y CaixaBank bajaron tras el aviso de la NSA sobre la IA y el cifrado."
   },
   "BBVA": {
-   "fecha": "2026-11-30",
-   "titulo": "Idea: la banca española tras el 29N"
+   "fecha": "2026-12-05",
+   "titulo": "El IBEX salva la semana pese al viernes de la IA"
   },
   "CaixaBank": {
    "fecha": "2026-12-04",
@@ -2487,13 +2624,14 @@
    "titulo": "RBC sube el precio objetivo de Endesa"
   },
   "Ferrovial": {
-   "fecha": "2026-12-03",
-   "titulo": "Indra y Ferrovial, arriba"
+   "fecha": "2026-12-05",
+   "titulo": "Abajo: ACS y la banca",
+   "frase": "ACS −2,96%, Ferrovial −1,97%, BBVA −1,76% y Acciona −1,73%."
   },
   "Fluidra": {
-   "fecha": "2026-12-03",
-   "titulo": "Hoy, apertura plana",
-   "frase": "Fluidra cae tras una rebaja de JP Morgan."
+   "fecha": "2026-12-05",
+   "titulo": "Arriba: Indra y Rovi",
+   "frase": "Indra +2,45%, Rovi +2,35%, Fluidra +1,57% y Telefónica +1,28% el viernes."
   },
   "Grifols": {
    "fecha": "2026-12-04",
@@ -2513,8 +2651,8 @@
    "frase": "3) Inditex gana más de 2.000 M€ en un trimestre."
   },
   "Indra": {
-   "fecha": "2026-12-04",
-   "titulo": "Idea: Indra en el día de caídas"
+   "fecha": "2026-12-05",
+   "titulo": "Arriba: Indra y Rovi"
   },
   "Logista": {
    "fecha": "2026-11-28",
@@ -2548,9 +2686,8 @@
    "tendencia": "down"
   },
   "Repsol": {
-   "fecha": "2026-12-04",
-   "titulo": "Más reservas en EE. UU.: el petróleo cae un 3%",
-   "frase": "El Brent cerró en 93,82 $ (−1,58%) y Repsol cayó un 1,29%."
+   "fecha": "2026-12-05",
+   "titulo": "El Brent pierde más de un 5% en la semana"
   },
   "Sabadell": {
    "fecha": "2026-12-04",
@@ -2568,8 +2705,9 @@
    "titulo": "El IBEX se desinfla tras el 29N: de +1,6% a plano"
   },
   "Telefónica": {
-   "fecha": "2026-12-04",
-   "titulo": "Telefónica y Grifols"
+   "fecha": "2026-12-05",
+   "titulo": "Arriba: Indra y Rovi",
+   "frase": "Indra +2,45%, Rovi +2,35%, Fluidra +1,57% y Telefónica +1,28% el viernes."
   },
   "Unicaja": {
    "fecha": "2026-10-30",
@@ -2694,9 +2832,9 @@
    "frase": "Aixtron −16,3% tras una rebaja de UBS; STMicro −10,22%, Infineon más de −9%."
   },
   "AMD": {
-   "fecha": "2026-12-04",
-   "titulo": "Huang admite que sus chips pudieron llegar a China",
-   "frase": "Nvidia bajó un 0,8%; AMD subió un 7%."
+   "fecha": "2026-12-05",
+   "titulo": "OpenAI ingresa un 20% menos de lo que esperaba",
+   "frase": "AMD cae un 8%, Broadcom casi un 8% y CoreWeave un 12%."
   },
   "Amazon": {
    "fecha": "2026-11-22",
@@ -2708,9 +2846,8 @@
    "frase": "Amer Sports anuncia una recompra de 1.000 M$."
   },
   "Anthropic": {
-   "fecha": "2026-12-01",
-   "titulo": "Alphabet vuela un 7,4% por la potencia de cálculo de SpaceX",
-   "frase": "Alphabet subió un 7,4% y Anthropic un 15,9%."
+   "fecha": "2026-12-05",
+   "titulo": "Anthropic, a contracorriente"
   },
   "Apple": {
    "fecha": "2026-11-03",
@@ -2727,9 +2864,9 @@
    "tendencia": "up"
   },
   "Broadcom": {
-   "fecha": "2026-12-01",
-   "titulo": "Chips de memoria",
-   "frase": "Micron +6,7%, SanDisk +5,2%, Broadcom +3,8%."
+   "fecha": "2026-12-05",
+   "titulo": "OpenAI ingresa un 20% menos de lo que esperaba",
+   "frase": "AMD cae un 8%, Broadcom casi un 8% y CoreWeave un 12%."
   },
   "Cisco": {
    "fecha": "2026-11-13",
@@ -2808,8 +2945,12 @@
    "tendencia": "down"
   },
   "Nvidia": {
-   "fecha": "2026-12-04",
-   "titulo": "Nvidia y el Senado"
+   "fecha": "2026-12-05",
+   "titulo": "Nvidia se hunde un 8% por el retraso de sus cuentas"
+  },
+  "OpenAI": {
+   "fecha": "2026-12-05",
+   "titulo": "OpenAI ingresa un 20% menos de lo que esperaba"
   },
   "Palo Alto Networks": {
    "fecha": "2026-12-04",
