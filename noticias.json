@@ -1,71 +1,50 @@
 {
-  "fecha": "2026-12-04",
-  "fechaTexto": "Viernes 4 dic 2026",
-  "actualizado": "04:58 (hora de Madrid)",
-  "aviso": "Contenido solo informativo y educativo. No es asesoramiento financiero ni una recomendación de compra o venta. Índices, Brent, oro y euro, del cierre del jueves; Asia y bitcoin, de esta madrugada. La bolsa española aún no ha abierto.",
+  "fecha": "2026-12-05",
+  "fechaTexto": "Sábado 5 dic 2026",
+  "actualizado": "04:57 (hora de Madrid)",
+  "aviso": "Contenido solo informativo y educativo. No es asesoramiento financiero ni una recomendación de compra o venta. Fin de semana: los datos son del cierre del viernes 4 de diciembre.",
   "indicadores": [
     {
       "id": "ibex",
       "nombre": "IBEX 35",
-      "valor": "19.590",
-      "cambio": "−0,29%",
+      "valor": "19.466,3",
+      "cambio": "−0,63%",
       "tendencia": "down"
-    },
-    {
-      "id": "eurostoxx",
-      "nombre": "Euro Stoxx 50",
-      "valor": "—",
-      "cambio": "+0,17%",
-      "tendencia": "up"
     },
     {
       "id": "dax",
       "nombre": "DAX",
       "valor": "—",
-      "cambio": "+0,04%",
-      "tendencia": "flat"
+      "cambio": "+0,4%",
+      "tendencia": "up"
     },
     {
       "id": "sp500",
       "nombre": "S&P 500",
-      "valor": "7.405,70",
-      "cambio": "+0,06%",
-      "tendencia": "flat"
+      "valor": "7.297,07",
+      "cambio": "−1,5%",
+      "tendencia": "down"
     },
     {
       "id": "nasdaq",
       "nombre": "Nasdaq",
-      "valor": "24.772,97",
-      "cambio": "+0,34%",
-      "tendencia": "up"
+      "valor": "24.186,78",
+      "cambio": "−2,4%",
+      "tendencia": "down"
     },
     {
       "id": "brent",
       "nombre": "Brent",
-      "valor": "93,82 $",
-      "cambio": "−1,58%",
+      "valor": "90,58 $",
+      "cambio": "−2,5%",
       "tendencia": "down"
-    },
-    {
-      "id": "oro",
-      "nombre": "Oro",
-      "valor": "3.772 $",
-      "cambio": "+2,52%",
-      "tendencia": "up"
     },
     {
       "id": "eurusd",
       "nombre": "EUR/USD",
-      "valor": "1,0814",
-      "cambio": "−0,22%",
-      "tendencia": "down"
-    },
-    {
-      "id": "bitcoin",
-      "nombre": "Bitcoin",
-      "valor": "52.358 $",
-      "cambio": "−2,5%",
-      "tendencia": "down"
+      "valor": "1,0838",
+      "cambio": "+0,16%",
+      "tendencia": "up"
     }
   ],
   "stories": [
@@ -76,60 +55,37 @@
       "color": "#0EA5E9",
       "slides": [
         {
-          "titulo": "Viernes 4 de diciembre",
-          "texto": "El IBEX corta su racha, la ciberseguridad se dispara por el miedo cuántico y hoy llega el empleo de EE. UU."
+          "titulo": "Semana con final amargo",
+          "texto": "El IBEX gana un 0,41% en la semana y el Nasdaq un 0,2%; el S&P 500 acaba plano. El viernes lo tumban la IA y Nvidia.",
+          "dato": "+0,41%",
+          "tendencia": "up"
         },
         {
-          "titulo": "IBEX 35",
-          "texto": "Cayó un 0,29% el jueves tras cinco subidas seguidas, lastrado por la banca.",
-          "dato": "19.590",
-          "cambio": "−0,29%",
-          "tendencia": "down",
-          "valores": [
-            "IBEX 35"
-          ]
+          "titulo": "S&P 500: −1,5% el viernes",
+          "texto": "Cierra en 7.297,07 tras caer 108,91 puntos. El Nasdaq pierde un 2,4% (24.186,78) y el Dow un 0,8%.",
+          "dato": "7.297,07",
+          "cambio": "−1,5%",
+          "tendencia": "down"
         },
         {
-          "titulo": "Europa, plana",
-          "texto": "Euro Stoxx 50 +0,17%, DAX +0,04% y CAC 40 +0,08%. Milán cayó un 0,66%.",
-          "cambio": "+0,17%",
-          "tendencia": "flat",
-          "valores": [
-            "Euro Stoxx 50",
-            "DAX"
-          ]
+          "titulo": "Europa aguanta mejor",
+          "texto": "DAX +0,4% y FTSE 100 +0,46% el viernes; CAC −0,22% y MIB −0,4%. En la semana, el Euro Stoxx 50 sube cerca de un 2%.",
+          "dato": "+0,4%",
+          "tendencia": "up"
         },
         {
-          "titulo": "Asia esta madrugada",
-          "texto": "Kospi +1,70%, Shanghái +0,20% y Nikkei −0,20%.",
-          "dato": "+1,70%",
-          "tendencia": "up",
-          "valores": [
-            "Kospi",
-            "Nikkei 225"
-          ]
+          "titulo": "Brent, a 90,58 $",
+          "texto": "Cae un 2,5% el viernes y más de un 5% en la semana. El WTI, a 82,16 $.",
+          "dato": "90,58 $",
+          "cambio": "−2,5%",
+          "tendencia": "down"
         },
         {
-          "titulo": "Oro y petróleo",
-          "texto": "El oro subió un 2,52% hasta 3.772 $. El Brent bajó a 93,82 $ (−1,58%).",
-          "dato": "3.772 $",
-          "cambio": "+2,52%",
-          "tendencia": "up",
-          "valores": [
-            "Oro",
-            "Brent"
-          ]
-        },
-        {
-          "titulo": "Euro y bitcoin",
-          "texto": "EUR/USD en 1,0814 (−0,22%). El bitcoin, en 52.358 $ esta madrugada (−2,5%).",
-          "dato": "1,0814",
-          "cambio": "−0,22%",
-          "tendencia": "down",
-          "valores": [
-            "EUR/USD",
-            "Bitcoin"
-          ]
+          "titulo": "Euro a 1,0838 $ y bitcoin a 50.000 $",
+          "texto": "El euro sube un 0,16%. El bitcoin toca los 50.000 $, como en febrero de 2024.",
+          "dato": "1,0838",
+          "cambio": "+0,16%",
+          "tendencia": "up"
         }
       ]
     },
@@ -140,41 +96,23 @@
       "color": "#E11D48",
       "slides": [
         {
-          "titulo": "Banca a la baja",
-          "texto": "Sabadell −2,07%, Bankinter −1,87%, CaixaBank −1,68% y Santander −1,45%.",
-          "tendencia": "down",
-          "valores": [
-            "Sabadell",
-            "Santander",
-            "CaixaBank"
-          ]
+          "titulo": "IBEX: 19.466,3 (−0,63%)",
+          "texto": "Pierde los 19.500 el viernes, pero sube un 0,41% en la semana del 29N. En el año, +12,47%.",
+          "dato": "19.466,3",
+          "cambio": "−0,63%",
+          "tendencia": "down"
         },
         {
-          "titulo": "Indra lidera",
-          "texto": "Indra +3,70%, Acciona +1,92% y Enagás +1,86%. Inditex sumó otro 1,56%.",
-          "dato": "+3,70%",
-          "tendencia": "up",
-          "valores": [
-            "Indra",
-            "Inditex"
-          ]
+          "titulo": "Arriba: Indra y Rovi",
+          "texto": "Indra +2,45%, Rovi +2,35%, Fluidra +1,57% y Telefónica +1,28% el viernes.",
+          "dato": "+2,45%",
+          "tendencia": "up"
         },
         {
-          "titulo": "Telefónica y Grifols",
-          "texto": "Telefónica cayó un 2,35%. Grifols, −1,95%, sigue bajando tras la salida de su jefe.",
-          "tendencia": "down",
-          "valores": [
-            "Telefónica",
-            "Grifols"
-          ]
-        },
-        {
-          "titulo": "Amper compra ART",
-          "texto": "El 80% de Advanced Radar Technologies, con Hyperion, por 32 M€.",
-          "dato": "32 M€",
-          "valores": [
-            "Amper"
-          ]
+          "titulo": "Abajo: ACS y la banca",
+          "texto": "ACS −2,96%, Ferrovial −1,97%, BBVA −1,76% y Acciona −1,73%. Santander también cae cerca de un 2%.",
+          "dato": "−2,96%",
+          "tendencia": "down"
         }
       ]
     },
@@ -185,31 +123,16 @@
       "color": "#6366F1",
       "slides": [
         {
-          "titulo": "Día sin rumbo",
-          "texto": "Euro Stoxx 50 +0,17%, DAX +0,04%, CAC 40 +0,08% y FTSE 100 +0,02%.",
-          "cambio": "+0,17%",
-          "tendencia": "flat",
-          "valores": [
-            "Euro Stoxx 50",
-            "DAX"
-          ]
+          "titulo": "Alemania y Londres, en verde",
+          "texto": "El DAX sube un 0,4% y el FTSE 100 un 0,46% el viernes, pese a la caída de la tecnología en EE. UU.",
+          "dato": "+0,4%",
+          "tendencia": "up"
         },
         {
-          "titulo": "PMI de la eurozona: 51,9",
-          "texto": "Mejor dato en dos meses; apunta a un PIB del 0,3% en el cuarto trimestre.",
-          "dato": "51,9",
-          "tendencia": "up",
-          "valores": [
-            "Euro Stoxx 50"
-          ]
-        },
-        {
-          "titulo": "Prima de riesgo",
-          "texto": "El bono español a 10 años, en el 3,831%. Prima de riesgo de 50,82 puntos.",
-          "dato": "3,831%",
-          "valores": [
-            "IBEX 35"
-          ]
+          "titulo": "Buena semana en Europa",
+          "texto": "Según El Demócrata, el Euro Stoxx 50 sube cerca de un 2% en la semana, el DAX un 2% y el CAC 40 y el FTSE cerca de un 3%.",
+          "dato": "≈+2%",
+          "tendencia": "up"
         }
       ]
     },
@@ -220,45 +143,27 @@
       "color": "#10B981",
       "slides": [
         {
-          "titulo": "Cierre mixto",
-          "texto": "Nasdaq +0,34% (24.772,97), S&P 500 +0,06% (7.405,70) y Dow −0,19%.",
-          "dato": "7.405,70",
-          "cambio": "+0,06%",
-          "tendencia": "flat",
-          "valores": [
-            "S&P 500",
-            "Nasdaq",
-            "Dow Jones"
-          ]
+          "titulo": "Nvidia, −8%",
+          "texto": "Probablemente no llegaba a tiempo al plazo de su informe trimestral a la SEC, según Semafor.",
+          "dato": "−8%",
+          "tendencia": "down"
         },
         {
-          "titulo": "Ciberseguridad, al alza",
-          "texto": "Palo Alto +14,2%, CrowdStrike +13,5%, Cloudflare +13% tras el aviso de la NSA.",
-          "dato": "+14,2%",
-          "tendencia": "up",
-          "valores": [
-            "Palo Alto Networks",
-            "CrowdStrike",
-            "Cloudflare"
-          ]
+          "titulo": "OpenAI, por debajo de lo previsto",
+          "texto": "Factura a ritmo de 50.000 M$ al año, casi un 20% menos de lo esperado (WSJ). AMD −8%, CoreWeave −12%.",
+          "dato": "50.000 M$"
         },
         {
-          "titulo": "Nvidia y el Senado",
-          "texto": "Huang admite que sus chips pudieron llegar a China. Nvidia −0,8%; AMD +7%.",
-          "tendencia": "down",
-          "valores": [
-            "Nvidia",
-            "AMD"
-          ]
+          "titulo": "Empleo: −6.000 en noviembre",
+          "texto": "Se esperaban unos 86.000. El paro baja al 4,0% y los salarios suben un 3% en el año.",
+          "dato": "−6.000",
+          "tendencia": "down"
         },
         {
-          "titulo": "Salesforce decepciona",
-          "texto": "Cayó un 4,9% por sus previsiones para el próximo trimestre.",
-          "dato": "−4,9%",
-          "tendencia": "down",
-          "valores": [
-            "Salesforce"
-          ]
+          "titulo": "Wall Street, plano en la semana",
+          "texto": "S&P 500 prácticamente plano; Nasdaq +0,2%; Russell 2000 +0,8%.",
+          "dato": "≈0%",
+          "tendencia": "flat"
         }
       ]
     },
@@ -269,38 +174,22 @@
       "color": "#14B8A6",
       "slides": [
         {
-          "titulo": "Vivienda: +8,7%",
-          "texto": "Banco de España: la vivienda sube mucho más que la renta (+2,1%). No ve burbuja de crédito.",
-          "dato": "+8,7%",
-          "tendencia": "up"
+          "titulo": "EE. UU. pierde 6.000 empleos",
+          "texto": "Dato muy por debajo de lo esperado y revisiones a la baja de 78.000 en septiembre y octubre.",
+          "dato": "−6.000",
+          "tendencia": "down"
         },
         {
-          "titulo": "Hipoteca fija, más cara",
-          "texto": "Tipo medio del 3,193% (2,803% hace un año): 19.760 € más de intereses.",
-          "dato": "3,193%",
-          "tendencia": "up",
-          "valores": [
-            "Euríbor"
-          ]
+          "titulo": "El Brent, −5% en la semana",
+          "texto": "Cierra el viernes en 90,58 $. Una buena noticia que tarda semanas en llegar a la gasolinera.",
+          "dato": "90,58 $",
+          "tendencia": "down"
         },
         {
-          "titulo": "PMI de España: 51,8",
-          "texto": "Peor dato en seis meses, por la huelga y la incertidumbre política.",
-          "dato": "51,8",
-          "tendencia": "down",
-          "valores": [
-            "IBEX 35"
-          ]
-        },
-        {
-          "titulo": "Petróleo a la baja",
-          "texto": "El WTI cayó un 3% por más inventarios en EE. UU.; el Brent, a 93,82 $.",
-          "dato": "93,82 $",
-          "cambio": "−1,58%",
-          "tendencia": "down",
-          "valores": [
-            "Brent"
-          ]
+          "titulo": "Bono español al 3,757%",
+          "texto": "Baja desde el 3,831%. Prima de riesgo: 54 puntos.",
+          "dato": "3,757%",
+          "tendencia": "down"
         }
       ]
     },
@@ -316,21 +205,19 @@
           "aviso": true
         },
         {
-          "titulo": "Ciberseguridad",
-          "texto": "Se pide acelerar el cifrado poscuántico. Riesgo: tras subidas tan rápidas, las caídas pueden ser bruscas.",
-          "aviso": true,
-          "valores": [
-            "Palo Alto Networks",
-            "CrowdStrike"
-          ]
+          "titulo": "Nvidia y su 10-Q",
+          "texto": "Cae casi un 8% por el retraso de su informe. Interesa ver qué dice cuando se publique. Riesgo: que revele problemas contables.",
+          "aviso": true
         },
         {
-          "titulo": "Indra",
-          "texto": "La que más subió del IBEX en un día de caídas. Riesgo: sin motivo concreto y con mucha subida acumulada.",
-          "aviso": true,
-          "valores": [
-            "Indra"
-          ]
+          "titulo": "Anthropic, a contracorriente",
+          "texto": "Sube un 4% el día que cae casi toda la IA. Riesgo: poco historial en bolsa y movimientos muy bruscos.",
+          "aviso": true
+        },
+        {
+          "titulo": "Indra en la semana",
+          "texto": "Lidera las subidas del IBEX el viernes (+2,45%). Riesgo: depende mucho de contratos públicos de defensa.",
+          "aviso": true
         }
       ]
     },
@@ -341,340 +228,260 @@
       "color": "#8B5CF6",
       "slides": [
         {
-          "titulo": "Hoy, viernes 4",
-          "texto": "Precio de la vivienda en España, apertura a las 9:00 y empleo de EE. UU. a las 14:30."
+          "titulo": "Hoy y mañana",
+          "texto": "Bolsas cerradas. Domingo 6: Día de la Constitución."
         },
         {
-          "titulo": "14:30 · Empleo de EE. UU.",
-          "texto": "Se esperan unos 90.000 empleos y paro en el 4,1%.",
-          "dato": "90.000",
-          "valores": [
-            "S&P 500",
-            "EUR/USD"
-          ]
+          "titulo": "Miércoles 9, 20:00",
+          "texto": "La Fed decide los tipos. Se espera una subida de 0,25 puntos desde el 3,75%-4,0%."
         },
         {
-          "titulo": "Próxima semana",
-          "texto": "La Fed decide los tipos el miércoles 9 a las 20:00; el IPC de EE. UU., el jueves 10 a las 14:30.",
-          "valores": [
-            "S&P 500",
-            "EUR/USD"
-          ]
+          "titulo": "Jueves 10, 14:30",
+          "texto": "IPC de EE. UU. de noviembre."
+        },
+        {
+          "titulo": "Jueves 17",
+          "texto": "Reunión del BCE: el mercado espera otra subida de tipos."
         }
       ]
     }
   ],
   "reels": [
     {
-      "categoria": "España",
-      "emoji": "🇪🇸",
-      "color": "#E11D48",
-      "titulo": "El IBEX corta su racha: la banca pesa por el aviso del cifrado",
-      "texto": "Tras cinco subidas seguidas, el IBEX cayó un 0,29% hasta 19.590. Sabadell (−2,07%), Bankinter y CaixaBank bajaron tras el aviso de la NSA sobre la IA y el cifrado. Indra subió un 3,70%.",
-      "dato": "19.590",
-      "cambio": "−0,29%",
-      "tendencia": "down",
-      "valores": [
-        "IBEX 35",
-        "Sabadell",
-        "Indra",
-        "Telefónica"
-      ],
-      "grafica": {
-        "valores": [
-          19386.6,
-          19394.1,
-          19469.3,
-          19647.1,
-          19590
-        ],
-        "etiquetas": [
-          "27 nov",
-          "30 nov",
-          "1 dic",
-          "2 dic",
-          "3 dic"
-        ]
-      },
-      "paraTi": "Si tienes un fondo de bolsa española, ayer restó un poco tras una buena semana. Para tu cuenta del banco no cambia nada: es un temor de bolsa, no de tus depósitos.",
-      "fuente": "El Folio",
-      "url": "https://elfolio.es/bolsa-hoy-3-diciembre-2026-ibex-35/"
-    },
-    {
       "categoria": "EE. UU.",
       "emoji": "🇺🇸",
       "color": "#10B981",
-      "titulo": "La ciberseguridad vuela por el miedo a la IA cuántica",
-      "texto": "La NSA avisó de que la IA y la computación cuántica podrían romper el cifrado actual, aunque sin amenaza inmediata. Palo Alto subió un 14,2%, CrowdStrike un 13,5%, Cloudflare un 13% e IBM un 8,7%.",
-      "dato": "+14,2%",
-      "tendencia": "up",
-      "valores": [
-        "Palo Alto Networks",
-        "CrowdStrike",
-        "Cloudflare",
-        "IBM"
-      ],
-      "paraTi": "Tu banca online y tus pagos siguen igual de protegidos hoy: las autoridades dicen que no hay riesgo inmediato. Estas empresas pesan poco en un fondo del S&P 500.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/estados-unidos/2026/12/03/los-indices-de-wall-street-cierran-mixtos-con-alzas-de-la-ciberseguridad-y-retroceso-de-nvidia/"
-    },
-    {
-      "categoria": "Mercados",
-      "emoji": "📊",
-      "color": "#0EA5E9",
-      "titulo": "El bitcoin pierde los 52.000 $ y arrastra a Coinbase",
-      "texto": "Sigue la caída: el bitcoin bajó un 13% el jueves y llegó a perder los 52.000 $, mínimo en dos años. Esta madrugada, 52.358 $ (−2,5%). Coinbase cayó un 9,9% y Strategy, un 15,5%.",
-      "dato": "52.358 $",
-      "cambio": "−2,5%",
-      "tendencia": "down",
-      "valores": [
-        "Bitcoin",
-        "Coinbase",
-        "Strategy"
-      ],
-      "paraTi": "Solo te afecta si tienes bitcoin o fondos de cripto: a comienzos de año rondaba los 97.000 $. Tus ahorros en euros y depósitos no tienen relación con esto.",
-      "fuente": "EFE (Infobae)",
-      "url": "https://www.infobae.com/america/agencias/2026/12/03/wall-street-cierra-mixto-y-el-nasdaq-sube-034-pese-a-alertas-sobre-seguridad-de-la-ia/"
-    },
-    {
-      "categoria": "EE. UU.",
-      "emoji": "🇺🇸",
-      "color": "#10B981",
-      "titulo": "Huang admite que sus chips pudieron llegar a China",
-      "texto": "Ante el Senado, el jefe de Nvidia reconoció que equipos con sus chips podrían haber acabado en China por una cadena de suministro compleja, pero sin intención. Nvidia bajó un 0,8%; AMD subió un 7%.",
-      "dato": "−0,8%",
+      "titulo": "Nvidia se hunde un 8% por el retraso de sus cuentas",
+      "texto": "Según Semafor, Nvidia probablemente no llegaba a tiempo al plazo del viernes para entregar su informe trimestral (10-Q) a la SEC. La acción cae casi un 8% y arrastra al Nasdaq, que pierde un 2,4%.",
+      "dato": "−8%",
       "tendencia": "down",
       "valores": [
         "Nvidia",
-        "AMD",
-        "Nasdaq"
+        "Nasdaq",
+        "S&P 500"
       ],
-      "paraTi": "Nvidia es de lo que más pesa en el S&P 500 y el MSCI World: si tienes un fondo indexado, lo que pase con ella se nota algo. Como usuario, no te cambia nada.",
-      "fuente": "La Nación (AFP)",
-      "url": "https://www.lanacion.com.ar/estados-unidos/wall-street-cierra-sin-rumbo-claro-a-la-espera-de-datos-de-empleo-en-eeuu-nid03122026/"
+      "paraTi": "Nvidia es de las empresas que más pesan en el S&P 500 y el MSCI World: si tienes un fondo indexado, su caída se nota en tu saldo, aunque sea un día.",
+      "fuente": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower"
     },
     {
       "categoria": "EE. UU.",
       "emoji": "🇺🇸",
       "color": "#10B981",
-      "titulo": "Hoy, el empleo de EE. UU.: se esperan 90.000 puestos",
-      "texto": "A las 14:30 se publica el empleo de noviembre. El consenso espera unos 90.000 empleos y paro en el 4,1%. Un dato fuerte reforzaría la subida de tipos de la Fed del 9 de diciembre.",
-      "dato": "90.000",
+      "titulo": "OpenAI ingresa un 20% menos de lo que esperaba",
+      "texto": "Según el Wall Street Journal, OpenAI facturaba a ritmo de 50.000 M$ al año a finales de noviembre, casi un 20% por debajo de su previsión. AMD cae un 8%, Broadcom casi un 8% y CoreWeave un 12%. Anthropic, en cambio, sube un 4%.",
+      "dato": "50.000 M$",
+      "valores": [
+        "AMD",
+        "Broadcom",
+        "Anthropic"
+      ],
+      "paraTi": "Si tienes un fondo tecnológico o del Nasdaq, es otra señal de que el negocio de la IA no crece tan rápido como se esperaba, y por eso la bolsa se mueve tanto con estas noticias.",
+      "fuente": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower"
+    },
+    {
+      "categoria": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "titulo": "Wall Street borra en un día lo ganado en la semana",
+      "texto": "El viernes, el S&P 500 cae un 1,5% (7.297,07) y el Nasdaq un 2,4% (24.186,78). En la semana, el S&P acaba prácticamente plano y el Nasdaq sube un 0,2%. El Dow cierra en 50.760,79.",
+      "dato": "7.297,07",
+      "cambio": "−1,5%",
+      "tendencia": "down",
+      "grafica": {
+        "valores": [
+          7297.49,
+          7405.7,
+          7297.07
+        ],
+        "etiquetas": [
+          "27 nov",
+          "3 dic",
+          "4 dic"
+        ]
+      },
       "valores": [
         "S&P 500",
-        "EUR/USD",
-        "Nasdaq"
+        "Nasdaq",
+        "Dow Jones"
       ],
-      "paraTi": "Si la Fed sube tipos, el dólar suele ganar fuerza: lo que compres en dólares o tus viajes a EE. UU. podrían encarecerse un poco. A tu hipoteca le afecta más el BCE.",
-      "fuente": "Admiral Markets",
-      "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/nonfarm-payrolls-preview-4-december-2026"
+      "paraTi": "Si tienes un fondo del S&P 500, terminas la semana casi igual que empezaste: la subida de los primeros días se fue el viernes con la caída de la IA.",
+      "fuente": "AP (La Nación)",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
     },
     {
-      "categoria": "Economía",
-      "emoji": "🏛",
-      "color": "#14B8A6",
-      "tema": "empleo_vivienda",
-      "titulo": "La vivienda sube cuatro veces más que la renta",
-      "texto": "El Banco de España ve la vivienda un 8,7% más cara en términos reales, frente a un 2,1% de la renta. En el 38% de los municipios sube más de un 10%. Descarta una burbuja de crédito.",
-      "dato": "+8,7%",
+      "categoria": "España",
+      "emoji": "🇪🇸",
+      "color": "#E11D48",
+      "titulo": "El IBEX salva la semana pese al viernes de la IA",
+      "texto": "El IBEX cae un 0,63% el viernes, hasta 19.466,3, y pierde los 19.500, pero suma un 0,41% en la semana del 29N: segunda semana seguida al alza. En el año gana un 12,47%.",
+      "dato": "19.466,3",
+      "cambio": "+0,41% semana",
       "tendencia": "up",
-      "valores": [
-        "IBEX 35"
-      ],
-      "paraTi": "Si buscas casa, el precio sube mucho más rápido que los sueldos y cuesta más ahorrar la entrada. Si ya tienes piso, vale más, aunque eso no cambia tu cuota.",
-      "fuente": "Qué!",
-      "url": "https://www.que.es/2026/12/03/precio-vivienda-banco-espana-municipios/"
-    },
-    {
-      "categoria": "Economía",
-      "emoji": "🏛",
-      "color": "#14B8A6",
-      "tema": "bolsillo",
-      "titulo": "Hipoteca fija: casi 20.000 € más de intereses",
-      "texto": "El tipo fijo medio pasa del 2,803% al 3,193% en un año, según Kelisto. Eso suma 19.760 € más de intereses en toda la hipoteca. El euríbor cerró noviembre en el 3,314%.",
-      "dato": "3,193%",
-      "tendencia": "up",
-      "valores": [
-        "Euríbor",
-        "Santander",
-        "CaixaBank"
-      ],
-      "paraTi": "Si ya tienes hipoteca fija, tu cuota no cambia. Si vas a firmar una ahora, pagarás más intereses que hace un año; en las variables, el euríbor alto se nota en cada revisión.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/espana/2026/12/03/el-euribor-aprieta-y-las-hipotecas-fijas-se-disparan-comprar-casa-cuesta-casi-20000-euros-mas-en-intereses-que-hace-un-ano/"
-    },
-    {
-      "categoria": "Economía",
-      "emoji": "🏛",
-      "color": "#14B8A6",
-      "tema": "macro",
-      "titulo": "La actividad en España se frena: PMI de 51,8",
-      "texto": "El PMI compuesto cayó de 56,2 a 51,8 en noviembre, su peor dato en seis meses, en parte por la huelga general y la incertidumbre política. La eurozona mejoró a 51,9.",
-      "dato": "51,8",
-      "tendencia": "down",
+      "grafica": {
+        "valores": [
+          19386.6,
+          19647,
+          19590,
+          19466.3
+        ],
+        "etiquetas": [
+          "27 nov",
+          "2 dic",
+          "3 dic",
+          "4 dic"
+        ]
+      },
       "valores": [
         "IBEX 35",
-        "Euro Stoxx 50"
+        "Santander",
+        "BBVA",
+        "Indra"
       ],
-      "paraTi": "Por encima de 50 la economía sigue creciendo, solo que más despacio. En tu día a día apenas se nota; si se repite varios meses, podría frenar la contratación.",
-      "fuente": "PressDigital",
-      "url": "https://www.pressdigital.es/articulo/economia/2026-12-03/6120280-ibex-35-retrocede-029-roza-19600-puntos-ante-riesgos-ia-cifrado"
+      "paraTi": "Si tienes un fondo de bolsa española, cierra la semana en positivo y el año va claramente en verde. El susto de la IA en EE. UU. aquí pesa menos.",
+      "fuente": "EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/04/el-ibex-35-pierde-el-063-por-las-dudas-sobre-la-ia-y-la-caida-en-wall-street/"
     },
     {
       "categoria": "Economía",
       "emoji": "🏛",
       "color": "#14B8A6",
-      "tema": "global",
-      "titulo": "Más reservas en EE. UU.: el petróleo cae un 3%",
-      "texto": "El WTI bajó un 3% hasta 84,36 $ tras otro aumento de los inventarios en EE. UU. El Brent cerró en 93,82 $ (−1,58%) y Repsol cayó un 1,29%.",
-      "dato": "93,82 $",
-      "cambio": "−1,58%",
+      "titulo": "EE. UU. pierde 6.000 empleos en noviembre",
+      "texto": "Se esperaban unos 86.000 puestos nuevos y el dato sale en −6.000. Además, septiembre y octubre se revisan a la baja en 78.000. El paro baja al 4,0%, pero sobre todo porque menos gente busca trabajo.",
+      "tema": "empleo_vivienda",
+      "dato": "−6.000",
+      "cambio": "paro 4,0%",
       "tendencia": "down",
+      "valores": [
+        "S&P 500",
+        "EUR/USD"
+      ],
+      "paraTi": "Un empleo flojo en EE. UU. puede hacer que la Fed suba tipos con menos fuerza. Eso suele frenar al dólar: lo que compras en dólares o un viaje allí no se encarece tanto.",
+      "fuente": "Deseret News (BLS)",
+      "url": "https://www.deseret.com/business/2026/12/04/employment-market-us-jobs-sector-losses-wages-inflation-interest-rates-federal-reserve/"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "titulo": "El Brent pierde más de un 5% en la semana",
+      "texto": "El barril de Brent cae un 2,5% el viernes, hasta 90,58 $, después de rondar los 95,7 $ hace una semana. Pesan el aumento de reservas en EE. UU. y los datos flojos de empleo.",
+      "tema": "bolsillo",
+      "dato": "90,58 $",
+      "cambio": "−2,5%",
+      "tendencia": "down",
+      "grafica": {
+        "valores": [
+          95.7,
+          93.82,
+          90.58
+        ],
+        "etiquetas": [
+          "27 nov",
+          "3 dic",
+          "4 dic"
+        ]
+      },
       "valores": [
         "Brent",
         "Repsol"
       ],
-      "paraTi": "Un petróleo algo más barato tarda semanas en llegar a la gasolinera, y solo si dura. Por un día de caída no notarás nada al repostar.",
-      "fuente": "EFE (Infobae)",
-      "url": "https://www.infobae.com/america/agencias/2026/12/03/wall-street-cierra-mixto-y-el-nasdaq-sube-034-pese-a-alertas-sobre-seguridad-de-la-ia/"
+      "paraTi": "Un petróleo más barato tarda unas semanas en notarse en la gasolinera, pero va en la buena dirección para llenar el depósito y para la inflación.",
+      "fuente": "Capital",
+      "url": "https://capital.es/economia/mercados-e-inversion/el-ibex-cae-un-0-63-y-pierde-los-19-500-puntos-aunque-cierra-la-semana-un-0-4-al-alza/240829"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "titulo": "Baja el interés de la deuda española: 3,76%",
+      "texto": "La rentabilidad del bono español a 10 años cae al 3,757% desde el 3,831% del jueves, y la prima de riesgo queda en 54 puntos. En EE. UU., el bono a 10 años baja unos 9 puntos básicos, hasta cerca del 5%.",
+      "tema": "macro",
+      "dato": "3,757%",
+      "cambio": "−0,07 pts",
+      "tendencia": "down",
+      "valores": [
+        "IBEX 35",
+        "Euríbor"
+      ],
+      "paraTi": "Si los tipos de la deuda bajan, las hipotecas fijas nuevas tienden a abaratarse un poco y las Letras y bonos que salgan pagarán algo menos. Un solo día apenas cambia nada.",
+      "fuente": "Capital",
+      "url": "https://capital.es/economia/mercados-e-inversion/el-ibex-cae-un-0-63-y-pierde-los-19-500-puntos-aunque-cierra-la-semana-un-0-4-al-alza/240829"
     },
     {
       "categoria": "Mercados",
       "emoji": "📊",
       "color": "#0EA5E9",
-      "formato": "semana_pasada",
-      "titulo": "Lo que ha pasado esta semana",
-      "texto": "1) PP y Vox, mayoría absoluta el 29N. 2) Muere Warren Buffett. 3) Inditex gana más de 2.000 M€ en un trimestre. 4) El bitcoin cae a mínimos de dos años por el miedo cuántico. El IBEX gana un 1,05% hasta el jueves.",
-      "dato": "+1,05%",
-      "tendencia": "up",
+      "titulo": "El bitcoin toca los 50.000 $, como en febrero de 2024",
+      "texto": "Tras desplomarse el jueves, el bitcoin llega a tocar los 50.000 $ el viernes, un nivel que no veía desde febrero de 2024. Sigue pesando el miedo a que la computación cuántica rompa su cifrado.",
+      "dato": "50.000 $",
+      "tendencia": "down",
       "valores": [
-        "IBEX 35",
-        "Inditex",
-        "Bitcoin",
-        "Berkshire Hathaway"
+        "Bitcoin"
       ],
-      "paraTi": "Si tienes un fondo de bolsa española, la semana va en positivo pese al susto del jueves. Lo que más puede moverte ahora es la Fed del día 9 y el BCE.",
-      "fuente": "El Folio",
-      "url": "https://elfolio.es/bolsa-hoy-3-diciembre-2026-ibex-35/"
+      "paraTi": "Si tienes bitcoin, ya acumula una caída muy fuerte. Recuerda que no tiene garantía como un depósito: su precio puede moverse un 10% en un solo día.",
+      "fuente": "Capital",
+      "url": "https://capital.es/economia/mercados-e-inversion/el-ibex-cae-un-0-63-y-pierde-los-19-500-puntos-aunque-cierra-la-semana-un-0-4-al-alza/240829"
     },
     {
-      "categoria": "Ideas",
-      "emoji": "💡",
-      "color": "#F59E0B",
-      "aviso": true,
-      "titulo": "Idea: la ciberseguridad tras el aviso cuántico",
-      "texto": "Por qué es interesante: gobiernos y tecnológicas piden acelerar el cifrado poscuántico, y Palo Alto, CrowdStrike y Cloudflare subieron más de un 13%. Riesgo: tras subidas así de rápidas, las caídas también pueden ser bruscas.",
-      "valores": [
-        "Palo Alto Networks",
-        "CrowdStrike",
-        "Cloudflare"
-      ],
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/estados-unidos/2026/12/03/los-indices-de-wall-street-cierran-mixtos-con-alzas-de-la-ciberseguridad-y-retroceso-de-nvidia/"
-    },
-    {
-      "categoria": "Ideas",
-      "emoji": "💡",
-      "color": "#F59E0B",
-      "aviso": true,
-      "titulo": "Idea: Indra en el día de caídas",
-      "texto": "Por qué es interesante: fue la que más subió del IBEX (+3,70%, 64,38 €) en una sesión negativa. Riesgo: las fuentes no dan un motivo concreto y la defensa ya acumula mucha subida.",
-      "valores": [
-        "Indra"
-      ],
-      "fuente": "El Folio",
-      "url": "https://elfolio.es/bolsa-hoy-3-diciembre-2026-ibex-35/"
-    }
-  ],
-  "agenda": [
-    {
-      "hora": "",
-      "titulo": "Precio de la vivienda en España",
-      "texto": "Dato de precios de la vivienda, uno de los temas del día según la agenda (hora sin confirmar).",
-      "tipo": "macro",
-      "importancia": "media",
-      "pais": "España",
-      "valores": [
-        "IBEX 35"
-      ]
-    },
-    {
-      "hora": "09:00",
-      "titulo": "Abre la bolsa española",
-      "texto": "El IBEX viene de cortar cinco subidas seguidas (19.590, −0,29%).",
-      "tipo": "bolsa",
-      "importancia": "media",
-      "pais": "España",
-      "valores": [
-        "IBEX 35"
-      ]
-    },
-    {
-      "hora": "14:30",
-      "titulo": "Empleo de EE. UU. (noviembre)",
-      "texto": "Se esperan unos 90.000 empleos (165.000 en octubre), paro en el 4,1% y salarios +0,2-0,3% al mes. Clave antes de la Fed del 9 de diciembre.",
-      "tipo": "macro",
-      "importancia": "alta",
-      "pais": "EE. UU.",
+      "categoria": "Agenda",
+      "emoji": "📅",
+      "color": "#8B5CF6",
+      "titulo": "Próxima semana: Fed el miércoles e IPC el jueves",
+      "texto": "Miércoles 9, 20:00: la Fed decide los tipos (actual 3,75%-4,0%; se da por hecha una subida de 0,25). Jueves 10, 14:30: IPC de EE. UU. Y el BCE, el día 17. Ojo también al 10-Q de Nvidia.",
       "valores": [
         "S&P 500",
         "EUR/USD",
-        "Nasdaq"
-      ]
+        "Nvidia",
+        "Euríbor"
+      ],
+      "paraTi": "La Fed mueve el dólar y las bolsas; tu hipoteca depende más del BCE, que decide la semana siguiente. Si el euríbor sube, tu cuota variable lo notará en la próxima revisión.",
+      "fuente": "Deseret News",
+      "url": "https://www.deseret.com/business/2026/12/04/employment-market-us-jobs-sector-losses-wages-inflation-interest-rates-federal-reserve/"
     },
     {
-      "hora": "15:30",
-      "titulo": "Abre Wall Street",
-      "texto": "Tras un jueves mixto: Nasdaq +0,34%, S&P 500 +0,06% y Dow −0,19%.",
-      "tipo": "bolsa",
-      "importancia": "media",
-      "pais": "EE. UU.",
+      "categoria": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "titulo": "Idea: Nvidia tras el retraso de su 10-Q",
+      "texto": "La acción cae casi un 8% por el retraso de su informe trimestral, ligado a una investigación interna. Es interesante seguir qué dice el documento cuando llegue. Riesgo: si revela problemas contables, la caída podría ir a más.",
+      "aviso": true,
       "valores": [
-        "S&P 500",
-        "Nasdaq"
-      ]
+        "Nvidia"
+      ],
+      "fuente": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower"
     }
   ],
   "fuentes": [
     {
-      "nombre": "El Folio: cierre del IBEX, 3 dic",
-      "url": "https://elfolio.es/bolsa-hoy-3-diciembre-2026-ibex-35/"
+      "nombre": "EFE (Infobae): cierre del IBEX, 4 dic",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/04/el-ibex-35-pierde-el-063-por-las-dudas-sobre-la-ia-y-la-caida-en-wall-street/"
     },
     {
-      "nombre": "PressDigital: IBEX, Europa y PMI, 3 dic",
-      "url": "https://www.pressdigital.es/articulo/economia/2026-12-03/6120280-ibex-35-retrocede-029-roza-19600-puntos-ante-riesgos-ia-cifrado"
+      "nombre": "Capital: IBEX, Europa, Brent, euro y deuda, 4 dic",
+      "url": "https://capital.es/economia/mercados-e-inversion/el-ibex-cae-un-0-63-y-pierde-los-19-500-puntos-aunque-cierra-la-semana-un-0-4-al-alza/240829"
     },
     {
-      "nombre": "EFE (Infobae): cierre de Wall Street, 3 dic",
-      "url": "https://www.infobae.com/america/agencias/2026/12/03/wall-street-cierra-mixto-y-el-nasdaq-sube-034-pese-a-alertas-sobre-seguridad-de-la-ia/"
+      "nombre": "El Demócrata: cierre semanal y Nvidia",
+      "url": "https://www.democrata.es/economia/economia-ibex-35-cierre-semanal-4-diciembre-2026-nvidia/"
     },
     {
-      "nombre": "Infobae: ciberseguridad y Nvidia",
-      "url": "https://www.infobae.com/estados-unidos/2026/12/03/los-indices-de-wall-street-cierran-mixtos-con-alzas-de-la-ciberseguridad-y-retroceso-de-nvidia/"
+      "nombre": "AP (La Nación): Wall Street, 4 dic",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
     },
     {
-      "nombre": "La Nación (AFP): Wall Street y empleo",
-      "url": "https://www.lanacion.com.ar/estados-unidos/wall-street-cierra-sin-rumbo-claro-a-la-espera-de-datos-de-empleo-en-eeuu-nid03122026/"
+      "nombre": "SiliconANGLE: Nvidia y OpenAI",
+      "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower"
     },
     {
-      "nombre": "Business Upturn: Asia, 4 dic",
-      "url": "https://businessupturn.com/finance/stock-market/asian-markets/asian-markets-today-december-4-kospi-jumps-1-70-asx-200-gains-0-56-nikkei-slips-0-20/"
+      "nombre": "BLS: empleo de noviembre",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
     },
     {
-      "nombre": "IUX24: Asia y bitcoin, 4 dic",
-      "url": "https://www.iux24.com/news/asian-shares-rise-as-tech-rally-calms-fears-while-bitcoin-extends-decline-on-cryptography-concerns-20261204/"
-    },
-    {
-      "nombre": "Admiral Markets: previa del empleo de EE. UU.",
-      "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/nonfarm-payrolls-preview-4-december-2026"
-    },
-    {
-      "nombre": "Qué!: Banco de España y vivienda",
-      "url": "https://www.que.es/2026/12/03/precio-vivienda-banco-espana-municipios/"
-    },
-    {
-      "nombre": "Infobae: euríbor e hipotecas fijas",
-      "url": "https://www.infobae.com/espana/2026/12/03/el-euribor-aprieta-y-las-hipotecas-fijas-se-disparan-comprar-casa-cuesta-casi-20000-euros-mas-en-intereses-que-hace-un-ano/"
+      "nombre": "Deseret News: empleo y Fed",
+      "url": "https://www.deseret.com/business/2026/12/04/employment-market-us-jobs-sector-losses-wages-inflation-interest-rates-federal-reserve/"
     }
   ]
 }

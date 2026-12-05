@@ -1,6 +1,12 @@
 {
   "dias": [
     {
+      "fecha": "2026-12-05",
+      "fechaTexto": "Sábado 5 dic 2026",
+      "titular": "Nvidia se hunde un 8% por el retraso de sus cuentas",
+      "noticias": 10
+    },
+    {
       "fecha": "2026-12-04",
       "fechaTexto": "Viernes 4 dic 2026",
       "titular": "El IBEX corta su racha: la banca pesa por el aviso del cifrado",
