@@ -1,6 +1,12 @@
 {
   "dias": [
     {
+      "fecha": "2026-12-06",
+      "fechaTexto": "Domingo 6 dic 2026",
+      "titular": "Domingo sin bolsa: las cifras para el lunes",
+      "noticias": 9
+    },
+    {
       "fecha": "2026-12-05",
       "fechaTexto": "Sábado 5 dic 2026",
       "titular": "Nvidia se hunde un 8% por el retraso de sus cuentas",

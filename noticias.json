@@ -1,8 +1,8 @@
 {
-  "fecha": "2026-12-05",
-  "fechaTexto": "Sábado 5 dic 2026",
+  "fecha": "2026-12-06",
+  "fechaTexto": "Domingo 6 dic 2026",
   "actualizado": "04:57 (hora de Madrid)",
-  "aviso": "Contenido solo informativo y educativo. No es asesoramiento financiero ni una recomendación de compra o venta. Fin de semana: los datos son del cierre del viernes 4 de diciembre.",
+  "aviso": "Contenido solo informativo y educativo. No es asesoramiento financiero ni una recomendación de compra o venta. Domingo: los índices son del cierre del viernes 4 de diciembre.",
   "indicadores": [
     {
       "id": "ibex",
@@ -10,13 +10,6 @@
       "valor": "19.466,3",
       "cambio": "−0,63%",
       "tendencia": "down"
-    },
-    {
-      "id": "dax",
-      "nombre": "DAX",
-      "valor": "—",
-      "cambio": "+0,4%",
-      "tendencia": "up"
     },
     {
       "id": "sp500",
@@ -45,6 +38,13 @@
       "valor": "1,0838",
       "cambio": "+0,16%",
       "tendencia": "up"
+    },
+    {
+      "id": "bitcoin",
+      "nombre": "Bitcoin",
+      "valor": "44.227 $",
+      "cambio": "−15,78%",
+      "tendencia": "down"
     }
   ],
   "stories": [
@@ -55,84 +55,39 @@
       "color": "#0EA5E9",
       "slides": [
         {
-          "titulo": "Semana con final amargo",
-          "texto": "El IBEX gana un 0,41% en la semana y el Nasdaq un 0,2%; el S&P 500 acaba plano. El viernes lo tumban la IA y Nvidia.",
-          "dato": "+0,41%",
-          "tendencia": "up"
+          "titulo": "Domingo: economía del mundo",
+          "texto": "Sin bolsa (y festivo en España): gas en Argentina, pensiones en EE. UU., el negocio de la animación y la semana de bancos centrales."
         },
         {
-          "titulo": "S&P 500: −1,5% el viernes",
-          "texto": "Cierra en 7.297,07 tras caer 108,91 puntos. El Nasdaq pierde un 2,4% (24.186,78) y el Dow un 0,8%.",
-          "dato": "7.297,07",
-          "cambio": "−1,5%",
-          "tendencia": "down"
-        },
-        {
-          "titulo": "Europa aguanta mejor",
-          "texto": "DAX +0,4% y FTSE 100 +0,46% el viernes; CAC −0,22% y MIB −0,4%. En la semana, el Euro Stoxx 50 sube cerca de un 2%.",
-          "dato": "+0,4%",
-          "tendencia": "up"
-        },
-        {
-          "titulo": "Brent, a 90,58 $",
-          "texto": "Cae un 2,5% el viernes y más de un 5% en la semana. El WTI, a 82,16 $.",
-          "dato": "90,58 $",
-          "cambio": "−2,5%",
-          "tendencia": "down"
-        },
-        {
-          "titulo": "Euro a 1,0838 $ y bitcoin a 50.000 $",
-          "texto": "El euro sube un 0,16%. El bitcoin toca los 50.000 $, como en febrero de 2024.",
-          "dato": "1,0838",
-          "cambio": "+0,16%",
-          "tendencia": "up"
-        }
-      ]
-    },
-    {
-      "id": "espana",
-      "titulo": "España",
-      "emoji": "🇪🇸",
-      "color": "#E11D48",
-      "slides": [
-        {
-          "titulo": "IBEX: 19.466,3 (−0,63%)",
-          "texto": "Pierde los 19.500 el viernes, pero sube un 0,41% en la semana del 29N. En el año, +12,47%.",
+          "titulo": "Cierres del viernes",
+          "texto": "IBEX 35 19.466,3 (−0,63%). S&P 500 7.297,07 (−1,5%). Nasdaq 24.186,78 (−2,4%). Brent 90,58 $.",
           "dato": "19.466,3",
           "cambio": "−0,63%",
-          "tendencia": "down"
+          "tendencia": "down",
+          "valores": [
+            "IBEX 35",
+            "S&P 500",
+            "Nasdaq",
+            "Brent"
+          ]
         },
         {
-          "titulo": "Arriba: Indra y Rovi",
-          "texto": "Indra +2,45%, Rovi +2,35%, Fluidra +1,57% y Telefónica +1,28% el viernes.",
-          "dato": "+2,45%",
-          "tendencia": "up"
+          "titulo": "Bitcoin, a 44.227 $",
+          "texto": "El sábado de madrugada, un 15,78% menos en un día y un 26,85% menos en una semana (Lemon, vía La Nación).",
+          "dato": "44.227 $",
+          "cambio": "−15,78%",
+          "tendencia": "down",
+          "valores": [
+            "Bitcoin"
+          ]
         },
         {
-          "titulo": "Abajo: ACS y la banca",
-          "texto": "ACS −2,96%, Ferrovial −1,97%, BBVA −1,76% y Acciona −1,73%. Santander también cae cerca de un 2%.",
-          "dato": "−2,96%",
-          "tendencia": "down"
-        }
-      ]
-    },
-    {
-      "id": "europa",
-      "titulo": "Europa",
-      "emoji": "🇪🇺",
-      "color": "#6366F1",
-      "slides": [
-        {
-          "titulo": "Alemania y Londres, en verde",
-          "texto": "El DAX sube un 0,4% y el FTSE 100 un 0,46% el viernes, pese a la caída de la tecnología en EE. UU.",
-          "dato": "+0,4%",
-          "tendencia": "up"
-        },
-        {
-          "titulo": "Buena semana en Europa",
-          "texto": "Según El Demócrata, el Euro Stoxx 50 sube cerca de un 2% en la semana, el DAX un 2% y el CAC 40 y el FTSE cerca de un 3%.",
-          "dato": "≈+2%",
-          "tendencia": "up"
+          "titulo": "Por qué suben los tipos",
+          "texto": "Encarecer el crédito frena el gasto y, con él, los precios. La Fed decide el miércoles 9.",
+          "valores": [
+            "S&P 500",
+            "Euríbor"
+          ]
         }
       ]
     },
@@ -143,27 +98,21 @@
       "color": "#10B981",
       "slides": [
         {
-          "titulo": "Nvidia, −8%",
-          "texto": "Probablemente no llegaba a tiempo al plazo de su informe trimestral a la SEC, según Semafor.",
-          "dato": "−8%",
-          "tendencia": "down"
+          "titulo": "Pensiones: fondo agotado en 2032",
+          "texto": "Sin reformas, la Seguridad Social pagaría en torno al 78% de lo previsto.",
+          "dato": "2032",
+          "valores": [
+            "S&P 500"
+          ]
         },
         {
-          "titulo": "OpenAI, por debajo de lo previsto",
-          "texto": "Factura a ritmo de 50.000 M$ al año, casi un 20% menos de lo esperado (WSJ). AMD −8%, CoreWeave −12%.",
-          "dato": "50.000 M$"
-        },
-        {
-          "titulo": "Empleo: −6.000 en noviembre",
-          "texto": "Se esperaban unos 86.000. El paro baja al 4,0% y los salarios suben un 3% en el año.",
-          "dato": "−6.000",
-          "tendencia": "down"
-        },
-        {
-          "titulo": "Wall Street, plano en la semana",
-          "texto": "S&P 500 prácticamente plano; Nasdaq +0,2%; Russell 2000 +0,8%.",
-          "dato": "≈0%",
-          "tendencia": "flat"
+          "titulo": "Los dibujos salvan el año a Hollywood",
+          "texto": "Toy Story 5: 1.149 M$. Super Mario Galaxy: 1.012 M$. Spider-Man lidera con 2.524 M$.",
+          "dato": "1.149 M$",
+          "valores": [
+            "Disney",
+            "Nintendo"
+          ]
         }
       ]
     },
@@ -174,22 +123,23 @@
       "color": "#14B8A6",
       "slides": [
         {
-          "titulo": "EE. UU. pierde 6.000 empleos",
-          "texto": "Dato muy por debajo de lo esperado y revisiones a la baja de 78.000 en septiembre y octubre.",
-          "dato": "−6.000",
-          "tendencia": "down"
+          "titulo": "Argentina LNG: 50.750 M$",
+          "texto": "YPF, ENI y XRG aprueban el mayor proyecto privado de la historia argentina. Primer barco, a mediados de 2030.",
+          "dato": "50.750 M$",
+          "valores": [
+            "YPF",
+            "Eni"
+          ]
         },
         {
-          "titulo": "El Brent, −5% en la semana",
-          "texto": "Cierra el viernes en 90,58 $. Una buena noticia que tarda semanas en llegar a la gasolinera.",
-          "dato": "90,58 $",
-          "tendencia": "down"
+          "titulo": "Qué es un «sudden stop»",
+          "texto": "Un parón brusco del dinero extranjero. Argentina: cero bonos fuera en noviembre y riesgo país en 977.",
+          "dato": "977 pb"
         },
         {
-          "titulo": "Bono español al 3,757%",
-          "texto": "Baja desde el 3,831%. Prima de riesgo: 54 puntos.",
-          "dato": "3,757%",
-          "tendencia": "down"
+          "titulo": "EE. UU. y sus pensiones",
+          "texto": "El fondo de jubilación se agotaría a finales de 2032; podría pagar en torno al 78%.",
+          "dato": "78%"
         }
       ]
     },
@@ -201,23 +151,24 @@
       "slides": [
         {
           "titulo": "Esto no son recomendaciones",
-          "texto": "Son ideas para investigar por tu cuenta, cada una con su riesgo. No es asesoramiento financiero.",
+          "texto": "Son ideas para investigar por tu cuenta, no consejos de compra o venta. Cada una tiene su riesgo.",
           "aviso": true
         },
         {
-          "titulo": "Nvidia y su 10-Q",
-          "texto": "Cae casi un 8% por el retraso de su informe. Interesa ver qué dice cuando se publique. Riesgo: que revele problemas contables.",
-          "aviso": true
+          "titulo": "YPF y Argentina LNG",
+          "texto": "Podría exportar unos 9.000 M$ al año desde 2033. Riesgo: avales de 7.600 M$ y exceso de gas en el mundo hacia 2030.",
+          "aviso": true,
+          "valores": [
+            "YPF"
+          ]
         },
         {
-          "titulo": "Anthropic, a contracorriente",
-          "texto": "Sube un 4% el día que cae casi toda la IA. Riesgo: poco historial en bolsa y movimientos muy bruscos.",
-          "aviso": true
-        },
-        {
-          "titulo": "Indra en la semana",
-          "texto": "Lidera las subidas del IBEX el viernes (+2,45%). Riesgo: depende mucho de contratos públicos de defensa.",
-          "aviso": true
+          "titulo": "Disney y la animación",
+          "texto": "Toy Story 5 multiplica por 4,6 su presupuesto. Riesgo: sus otras grandes películas, como The Mandalorian & Grogu, decepcionaron.",
+          "aviso": true,
+          "valores": [
+            "Disney"
+          ]
         }
       ]
     },
@@ -228,260 +179,199 @@
       "color": "#8B5CF6",
       "slides": [
         {
-          "titulo": "Hoy y mañana",
-          "texto": "Bolsas cerradas. Domingo 6: Día de la Constitución."
+          "titulo": "Hoy, domingo 6",
+          "texto": "Bolsas cerradas. Día de la Constitución en España."
         },
         {
           "titulo": "Miércoles 9, 20:00",
-          "texto": "La Fed decide los tipos. Se espera una subida de 0,25 puntos desde el 3,75%-4,0%."
+          "texto": "La Fed decide los tipos. Se espera +0,25 puntos desde el 3,75%-4,0%."
         },
         {
-          "titulo": "Jueves 10, 14:30",
-          "texto": "IPC de EE. UU. de noviembre."
-        },
-        {
-          "titulo": "Jueves 17",
-          "texto": "Reunión del BCE: el mercado espera otra subida de tipos."
+          "titulo": "Toda la semana",
+          "texto": "Bancos centrales de Australia, Canadá, Nueva Zelanda y Suiza; IPC de EE. UU. y de China, y PIB británico."
         }
       ]
     }
   ],
   "reels": [
     {
-      "categoria": "EE. UU.",
-      "emoji": "🇺🇸",
-      "color": "#10B981",
-      "titulo": "Nvidia se hunde un 8% por el retraso de sus cuentas",
-      "texto": "Según Semafor, Nvidia probablemente no llegaba a tiempo al plazo del viernes para entregar su informe trimestral (10-Q) a la SEC. La acción cae casi un 8% y arrastra al Nasdaq, que pierde un 2,4%.",
-      "dato": "−8%",
-      "tendencia": "down",
-      "valores": [
-        "Nvidia",
-        "Nasdaq",
-        "S&P 500"
-      ],
-      "paraTi": "Nvidia es de las empresas que más pesan en el S&P 500 y el MSCI World: si tienes un fondo indexado, su caída se nota en tu saldo, aunque sea un día.",
-      "fuente": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower"
-    },
-    {
-      "categoria": "EE. UU.",
-      "emoji": "🇺🇸",
-      "color": "#10B981",
-      "titulo": "OpenAI ingresa un 20% menos de lo que esperaba",
-      "texto": "Según el Wall Street Journal, OpenAI facturaba a ritmo de 50.000 M$ al año a finales de noviembre, casi un 20% por debajo de su previsión. AMD cae un 8%, Broadcom casi un 8% y CoreWeave un 12%. Anthropic, en cambio, sube un 4%.",
-      "dato": "50.000 M$",
-      "valores": [
-        "AMD",
-        "Broadcom",
-        "Anthropic"
-      ],
-      "paraTi": "Si tienes un fondo tecnológico o del Nasdaq, es otra señal de que el negocio de la IA no crece tan rápido como se esperaba, y por eso la bolsa se mueve tanto con estas noticias.",
-      "fuente": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower"
-    },
-    {
-      "categoria": "EE. UU.",
-      "emoji": "🇺🇸",
-      "color": "#10B981",
-      "titulo": "Wall Street borra en un día lo ganado en la semana",
-      "texto": "El viernes, el S&P 500 cae un 1,5% (7.297,07) y el Nasdaq un 2,4% (24.186,78). En la semana, el S&P acaba prácticamente plano y el Nasdaq sube un 0,2%. El Dow cierra en 50.760,79.",
-      "dato": "7.297,07",
-      "cambio": "−1,5%",
-      "tendencia": "down",
-      "grafica": {
-        "valores": [
-          7297.49,
-          7405.7,
-          7297.07
-        ],
-        "etiquetas": [
-          "27 nov",
-          "3 dic",
-          "4 dic"
-        ]
-      },
-      "valores": [
-        "S&P 500",
-        "Nasdaq",
-        "Dow Jones"
-      ],
-      "paraTi": "Si tienes un fondo del S&P 500, terminas la semana casi igual que empezaste: la subida de los primeros días se fue el viernes con la caída de la IA.",
-      "fuente": "AP (La Nación)",
-      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
-    },
-    {
-      "categoria": "España",
-      "emoji": "🇪🇸",
-      "color": "#E11D48",
-      "titulo": "El IBEX salva la semana pese al viernes de la IA",
-      "texto": "El IBEX cae un 0,63% el viernes, hasta 19.466,3, y pierde los 19.500, pero suma un 0,41% en la semana del 29N: segunda semana seguida al alza. En el año gana un 12,47%.",
+      "categoria": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "titulo": "Domingo sin bolsa: las cifras para el lunes",
+      "texto": "Cierres del viernes 4: IBEX 35 en 19.466,3 (−0,63%), S&P 500 en 7.297,07 (−1,5%) y Nasdaq en 24.186,78 (−2,4%). El Brent, en 90,58 $.",
       "dato": "19.466,3",
-      "cambio": "+0,41% semana",
-      "tendencia": "up",
-      "grafica": {
-        "valores": [
-          19386.6,
-          19647,
-          19590,
-          19466.3
-        ],
-        "etiquetas": [
-          "27 nov",
-          "2 dic",
-          "3 dic",
-          "4 dic"
-        ]
-      },
-      "valores": [
-        "IBEX 35",
-        "Santander",
-        "BBVA",
-        "Indra"
-      ],
-      "paraTi": "Si tienes un fondo de bolsa española, cierra la semana en positivo y el año va claramente en verde. El susto de la IA en EE. UU. aquí pesa menos.",
-      "fuente": "EFE (Infobae)",
-      "url": "https://www.infobae.com/espana/agencias/2026/12/04/el-ibex-35-pierde-el-063-por-las-dudas-sobre-la-ia-y-la-caida-en-wall-street/"
-    },
-    {
-      "categoria": "Economía",
-      "emoji": "🏛",
-      "color": "#14B8A6",
-      "titulo": "EE. UU. pierde 6.000 empleos en noviembre",
-      "texto": "Se esperaban unos 86.000 puestos nuevos y el dato sale en −6.000. Además, septiembre y octubre se revisan a la baja en 78.000. El paro baja al 4,0%, pero sobre todo porque menos gente busca trabajo.",
-      "tema": "empleo_vivienda",
-      "dato": "−6.000",
-      "cambio": "paro 4,0%",
+      "cambio": "−0,63%",
       "tendencia": "down",
       "valores": [
+        "IBEX 35",
         "S&P 500",
-        "EUR/USD"
+        "Nasdaq",
+        "Brent"
       ],
-      "paraTi": "Un empleo flojo en EE. UU. puede hacer que la Fed suba tipos con menos fuerza. Eso suele frenar al dólar: lo que compras en dólares o un viaje allí no se encarece tanto.",
-      "fuente": "Deseret News (BLS)",
-      "url": "https://www.deseret.com/business/2026/12/04/employment-market-us-jobs-sector-losses-wages-inflation-interest-rates-federal-reserve/"
-    },
-    {
-      "categoria": "Economía",
-      "emoji": "🏛",
-      "color": "#14B8A6",
-      "titulo": "El Brent pierde más de un 5% en la semana",
-      "texto": "El barril de Brent cae un 2,5% el viernes, hasta 90,58 $, después de rondar los 95,7 $ hace una semana. Pesan el aumento de reservas en EE. UU. y los datos flojos de empleo.",
-      "tema": "bolsillo",
-      "dato": "90,58 $",
-      "cambio": "−2,5%",
-      "tendencia": "down",
-      "grafica": {
-        "valores": [
-          95.7,
-          93.82,
-          90.58
-        ],
-        "etiquetas": [
-          "27 nov",
-          "3 dic",
-          "4 dic"
-        ]
-      },
-      "valores": [
-        "Brent",
-        "Repsol"
-      ],
-      "paraTi": "Un petróleo más barato tarda unas semanas en notarse en la gasolinera, pero va en la buena dirección para llenar el depósito y para la inflación.",
-      "fuente": "Capital",
-      "url": "https://capital.es/economia/mercados-e-inversion/el-ibex-cae-un-0-63-y-pierde-los-19-500-puntos-aunque-cierra-la-semana-un-0-4-al-alza/240829"
-    },
-    {
-      "categoria": "Economía",
-      "emoji": "🏛",
-      "color": "#14B8A6",
-      "titulo": "Baja el interés de la deuda española: 3,76%",
-      "texto": "La rentabilidad del bono español a 10 años cae al 3,757% desde el 3,831% del jueves, y la prima de riesgo queda en 54 puntos. En EE. UU., el bono a 10 años baja unos 9 puntos básicos, hasta cerca del 5%.",
-      "tema": "macro",
-      "dato": "3,757%",
-      "cambio": "−0,07 pts",
-      "tendencia": "down",
-      "valores": [
-        "IBEX 35",
-        "Euríbor"
-      ],
-      "paraTi": "Si los tipos de la deuda bajan, las hipotecas fijas nuevas tienden a abaratarse un poco y las Letras y bonos que salgan pagarán algo menos. Un solo día apenas cambia nada.",
-      "fuente": "Capital",
-      "url": "https://capital.es/economia/mercados-e-inversion/el-ibex-cae-un-0-63-y-pierde-los-19-500-puntos-aunque-cierra-la-semana-un-0-4-al-alza/240829"
+      "paraTi": "Si tienes un fondo indexado, esta es la foto con la que arranca la semana. Un día malo no cambia una inversión a largo plazo.",
+      "fuente": "Infobae (Europa Press)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/04/el-ibex-35-pierde-el-063-por-las-dudas-sobre-la-ia-y-la-caida-en-wall-street/"
     },
     {
       "categoria": "Mercados",
       "emoji": "📊",
       "color": "#0EA5E9",
-      "titulo": "El bitcoin toca los 50.000 $, como en febrero de 2024",
-      "texto": "Tras desplomarse el jueves, el bitcoin llega a tocar los 50.000 $ el viernes, un nivel que no veía desde febrero de 2024. Sigue pesando el miedo a que la computación cuántica rompa su cifrado.",
-      "dato": "50.000 $",
+      "titulo": "El bitcoin sigue cayendo: 44.227 $ el sábado",
+      "texto": "De madrugada el bitcoin cotizaba a 44.227 $, un 15,78% menos que el día anterior y un 26,85% menos que hace una semana, según los datos de Lemon que recoge La Nación.",
+      "dato": "44.227 $",
+      "cambio": "−15,78%",
       "tendencia": "down",
       "valores": [
         "Bitcoin"
       ],
-      "paraTi": "Si tienes bitcoin, ya acumula una caída muy fuerte. Recuerda que no tiene garantía como un depósito: su precio puede moverse un 10% en un solo día.",
-      "fuente": "Capital",
-      "url": "https://capital.es/economia/mercados-e-inversion/el-ibex-cae-un-0-63-y-pierde-los-19-500-puntos-aunque-cierra-la-semana-un-0-4-al-alza/240829"
+      "paraTi": "Si tienes bitcoin, has perdido más de una cuarta parte en una semana. No tiene la garantía de 100.000 € que sí tienen los depósitos.",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/economia/IA/bitcoin-hoy-la-cotizacion-al-5-de-diciembre-nid05122026/"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "global",
+      "titulo": "Argentina firma un megaproyecto de gas de 50.000 M$",
+      "texto": "YPF (36%), la italiana ENI (32%) y XRG, de Abu Dabi (32%), aprueban Argentina LNG: unos 50.750 M$ para exportar gas licuado. El primer barco llegaría a mediados de 2030.",
+      "dato": "50.750 M$",
+      "valores": [
+        "YPF",
+        "Eni"
+      ],
+      "paraTi": "Apenas te afecta hoy. A largo plazo, más gas en el mundo ayuda a que su precio, y el de la luz y la calefacción en Europa, no se dispare.",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/economia/como-se-reparten-los-us50000-millones-de-argentina-lng-nid05122026/"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "macro",
+      "titulo": "Un concepto: qué es un «sudden stop»",
+      "texto": "Es un parón brusco de la entrada de dinero extranjero en un país. En Argentina, empresas y provincias no colocaron ni un bono fuera en noviembre y el riesgo país subió casi 200 puntos, hasta 977.",
+      "dato": "977 pb",
+      "tendencia": "up",
+      "valores": [
+        "YPF"
+      ],
+      "paraTi": "Cuando el dinero huye de un país, su moneda cae y todo se encarece allí. Si viajas o envías dinero a Latinoamérica, el cambio puede moverse mucho.",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/economia/entro-la-argentina-en-un-sudden-stop-de-capitales-nid06122026/"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "politica",
+      "titulo": "EE. UU.: las pensiones, sin fondos completos en 2032",
+      "texto": "El informe de 2026 de la Seguridad Social prevé que su fondo de jubilación se agote a finales de 2032. Sin reformas, solo podría pagar en torno al 78% de las pensiones.",
+      "dato": "2032",
+      "tendencia": "down",
+      "valores": [
+        "S&P 500"
+      ],
+      "paraTi": "No afecta a las pensiones españolas, que van por otro sistema. Sí muestra por qué tantos países debaten cómo pagar las jubilaciones del futuro.",
+      "fuente": "Gestión",
+      "url": "https://gestion.pe/mix/usa/por-que-los-jubilados-de-estos-15-estados-podrian-perder-mas-de-us500-al-mes-del-seguro-social-estados-unidos-nnda-nnlt-noticia/"
+    },
+    {
+      "categoria": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "titulo": "Toy Story 5 y Mario: los dibujos sostienen a Hollywood",
+      "texto": "Toy Story 5 recauda 1.149 M$ con un presupuesto de 250 M$ y Super Mario Galaxy, 1.012 M$ con 110 M$. Mientras, varias superproducciones de acción no recuperan lo que costaron.",
+      "dato": "1.149 M$",
+      "tendencia": "up",
+      "valores": [
+        "Disney",
+        "Nintendo"
+      ],
+      "paraTi": "Disney pesa en el S&P 500 y en muchos fondos globales. Como cliente, los éxitos de cine acaban en las plataformas: Toy Story 5 llegó a Disney+ a los 96 días.",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/economia/negocios/los-dibujitos-que-sostienen-a-hollywood-nid05122026/"
+    },
+    {
+      "categoria": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "titulo": "Por qué subir los tipos frena los precios",
+      "texto": "Si el dinero prestado cuesta más, familias y empresas piden menos créditos y gastan menos, y los precios suben más despacio. Es lo que se espera que haga la Fed el miércoles 9: +0,25 puntos.",
+      "valores": [
+        "S&P 500",
+        "EUR/USD",
+        "Euríbor"
+      ],
+      "paraTi": "Tu hipoteca variable depende del euríbor, que sigue al BCE, no a la Fed. Pero si los tipos suben, también pagan algo más los depósitos.",
+      "fuente": "Deseret News",
+      "url": "https://www.deseret.com/business/2026/12/04/employment-market-us-jobs-sector-losses-wages-inflation-interest-rates-federal-reserve/"
     },
     {
       "categoria": "Agenda",
       "emoji": "📅",
       "color": "#8B5CF6",
-      "titulo": "Próxima semana: Fed el miércoles e IPC el jueves",
-      "texto": "Miércoles 9, 20:00: la Fed decide los tipos (actual 3,75%-4,0%; se da por hecha una subida de 0,25). Jueves 10, 14:30: IPC de EE. UU. Y el BCE, el día 17. Ojo también al 10-Q de Nvidia.",
+      "titulo": "Semana de bancos centrales: no solo la Fed",
+      "texto": "Además de la Fed, deciden esta semana los bancos centrales de Australia, Canadá, Nueva Zelanda y Suiza. También se publican la inflación de China y el PIB británico de octubre.",
       "valores": [
         "S&P 500",
-        "EUR/USD",
-        "Nvidia",
-        "Euríbor"
+        "EUR/USD"
       ],
-      "paraTi": "La Fed mueve el dólar y las bolsas; tu hipoteca depende más del BCE, que decide la semana siguiente. Si el euríbor sube, tu cuota variable lo notará en la próxima revisión.",
-      "fuente": "Deseret News",
-      "url": "https://www.deseret.com/business/2026/12/04/employment-market-us-jobs-sector-losses-wages-inflation-interest-rates-federal-reserve/"
+      "paraTi": "Si compras en dólares o francos suizos, o viajas fuera de la zona euro, estas decisiones mueven el cambio que te aplican.",
+      "fuente": "Newsquawk",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-calendar-of-key-events---december-2026"
     },
     {
       "categoria": "Ideas",
       "emoji": "💡",
       "color": "#F59E0B",
-      "titulo": "Idea: Nvidia tras el retraso de su 10-Q",
-      "texto": "La acción cae casi un 8% por el retraso de su informe trimestral, ligado a una investigación interna. Es interesante seguir qué dice el documento cuando llegue. Riesgo: si revela problemas contables, la caída podría ir a más.",
       "aviso": true,
+      "titulo": "Idea: YPF tras su gran proyecto de gas",
+      "texto": "Lidera Argentina LNG, que podría exportar unos 9.000 M$ al año desde 2033. Riesgo: ha avalado unos 7.600 M$ (más del 15% de su patrimonio) y el gas llegará cuando EE. UU. y Catar también inunden el mercado.",
       "valores": [
-        "Nvidia"
+        "YPF"
       ],
-      "fuente": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower"
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/economia/como-se-reparten-los-us50000-millones-de-argentina-lng-nid05122026/"
     }
   ],
   "fuentes": [
     {
-      "nombre": "EFE (Infobae): cierre del IBEX, 4 dic",
+      "nombre": "La Nación – Argentina LNG",
+      "url": "https://www.lanacion.com.ar/economia/como-se-reparten-los-us50000-millones-de-argentina-lng-nid05122026/"
+    },
+    {
+      "nombre": "La Nación – Sudden stop",
+      "url": "https://www.lanacion.com.ar/economia/entro-la-argentina-en-un-sudden-stop-de-capitales-nid06122026/"
+    },
+    {
+      "nombre": "La Nación – Bitcoin 5 dic",
+      "url": "https://www.lanacion.com.ar/economia/IA/bitcoin-hoy-la-cotizacion-al-5-de-diciembre-nid05122026/"
+    },
+    {
+      "nombre": "La Nación – Animación y Hollywood",
+      "url": "https://www.lanacion.com.ar/economia/negocios/los-dibujitos-que-sostienen-a-hollywood-nid05122026/"
+    },
+    {
+      "nombre": "Gestión – Seguridad Social EE. UU.",
+      "url": "https://gestion.pe/mix/usa/por-que-los-jubilados-de-estos-15-estados-podrian-perder-mas-de-us500-al-mes-del-seguro-social-estados-unidos-nnda-nnlt-noticia/"
+    },
+    {
+      "nombre": "Infobae – Cierre IBEX 4 dic",
       "url": "https://www.infobae.com/espana/agencias/2026/12/04/el-ibex-35-pierde-el-063-por-las-dudas-sobre-la-ia-y-la-caida-en-wall-street/"
     },
     {
-      "nombre": "Capital: IBEX, Europa, Brent, euro y deuda, 4 dic",
-      "url": "https://capital.es/economia/mercados-e-inversion/el-ibex-cae-un-0-63-y-pierde-los-19-500-puntos-aunque-cierra-la-semana-un-0-4-al-alza/240829"
-    },
-    {
-      "nombre": "El Demócrata: cierre semanal y Nvidia",
-      "url": "https://www.democrata.es/economia/economia-ibex-35-cierre-semanal-4-diciembre-2026-nvidia/"
-    },
-    {
-      "nombre": "AP (La Nación): Wall Street, 4 dic",
+      "nombre": "La Nación – Wall Street 4 dic",
       "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
     },
     {
-      "nombre": "SiliconANGLE: Nvidia y OpenAI",
-      "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower"
-    },
-    {
-      "nombre": "BLS: empleo de noviembre",
-      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
-    },
-    {
-      "nombre": "Deseret News: empleo y Fed",
+      "nombre": "Deseret News – Fed",
       "url": "https://www.deseret.com/business/2026/12/04/employment-market-us-jobs-sector-losses-wages-inflation-interest-rates-federal-reserve/"
+    },
+    {
+      "nombre": "Newsquawk – Calendario diciembre",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-calendar-of-key-events---december-2026"
     }
   ]
 }

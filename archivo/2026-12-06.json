@@ -1,0 +1,377 @@
+{
+  "fecha": "2026-12-06",
+  "fechaTexto": "Domingo 6 dic 2026",
+  "actualizado": "04:57 (hora de Madrid)",
+  "aviso": "Contenido solo informativo y educativo. No es asesoramiento financiero ni una recomendación de compra o venta. Domingo: los índices son del cierre del viernes 4 de diciembre.",
+  "indicadores": [
+    {
+      "id": "ibex",
+      "nombre": "IBEX 35",
+      "valor": "19.466,3",
+      "cambio": "−0,63%",
+      "tendencia": "down"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "valor": "7.297,07",
+      "cambio": "−1,5%",
+      "tendencia": "down"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq",
+      "valor": "24.186,78",
+      "cambio": "−2,4%",
+      "tendencia": "down"
+    },
+    {
+      "id": "brent",
+      "nombre": "Brent",
+      "valor": "90,58 $",
+      "cambio": "−2,5%",
+      "tendencia": "down"
+    },
+    {
+      "id": "eurusd",
+      "nombre": "EUR/USD",
+      "valor": "1,0838",
+      "cambio": "+0,16%",
+      "tendencia": "up"
+    },
+    {
+      "id": "bitcoin",
+      "nombre": "Bitcoin",
+      "valor": "44.227 $",
+      "cambio": "−15,78%",
+      "tendencia": "down"
+    }
+  ],
+  "stories": [
+    {
+      "id": "mercados",
+      "titulo": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "slides": [
+        {
+          "titulo": "Domingo: economía del mundo",
+          "texto": "Sin bolsa (y festivo en España): gas en Argentina, pensiones en EE. UU., el negocio de la animación y la semana de bancos centrales."
+        },
+        {
+          "titulo": "Cierres del viernes",
+          "texto": "IBEX 35 19.466,3 (−0,63%). S&P 500 7.297,07 (−1,5%). Nasdaq 24.186,78 (−2,4%). Brent 90,58 $.",
+          "dato": "19.466,3",
+          "cambio": "−0,63%",
+          "tendencia": "down",
+          "valores": [
+            "IBEX 35",
+            "S&P 500",
+            "Nasdaq",
+            "Brent"
+          ]
+        },
+        {
+          "titulo": "Bitcoin, a 44.227 $",
+          "texto": "El sábado de madrugada, un 15,78% menos en un día y un 26,85% menos en una semana (Lemon, vía La Nación).",
+          "dato": "44.227 $",
+          "cambio": "−15,78%",
+          "tendencia": "down",
+          "valores": [
+            "Bitcoin"
+          ]
+        },
+        {
+          "titulo": "Por qué suben los tipos",
+          "texto": "Encarecer el crédito frena el gasto y, con él, los precios. La Fed decide el miércoles 9.",
+          "valores": [
+            "S&P 500",
+            "Euríbor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eeuu",
+      "titulo": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "slides": [
+        {
+          "titulo": "Pensiones: fondo agotado en 2032",
+          "texto": "Sin reformas, la Seguridad Social pagaría en torno al 78% de lo previsto.",
+          "dato": "2032",
+          "valores": [
+            "S&P 500"
+          ]
+        },
+        {
+          "titulo": "Los dibujos salvan el año a Hollywood",
+          "texto": "Toy Story 5: 1.149 M$. Super Mario Galaxy: 1.012 M$. Spider-Man lidera con 2.524 M$.",
+          "dato": "1.149 M$",
+          "valores": [
+            "Disney",
+            "Nintendo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economia",
+      "titulo": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "slides": [
+        {
+          "titulo": "Argentina LNG: 50.750 M$",
+          "texto": "YPF, ENI y XRG aprueban el mayor proyecto privado de la historia argentina. Primer barco, a mediados de 2030.",
+          "dato": "50.750 M$",
+          "valores": [
+            "YPF",
+            "Eni"
+          ]
+        },
+        {
+          "titulo": "Qué es un «sudden stop»",
+          "texto": "Un parón brusco del dinero extranjero. Argentina: cero bonos fuera en noviembre y riesgo país en 977.",
+          "dato": "977 pb"
+        },
+        {
+          "titulo": "EE. UU. y sus pensiones",
+          "texto": "El fondo de jubilación se agotaría a finales de 2032; podría pagar en torno al 78%.",
+          "dato": "78%"
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "titulo": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "slides": [
+        {
+          "titulo": "Esto no son recomendaciones",
+          "texto": "Son ideas para investigar por tu cuenta, no consejos de compra o venta. Cada una tiene su riesgo.",
+          "aviso": true
+        },
+        {
+          "titulo": "YPF y Argentina LNG",
+          "texto": "Podría exportar unos 9.000 M$ al año desde 2033. Riesgo: avales de 7.600 M$ y exceso de gas en el mundo hacia 2030.",
+          "aviso": true,
+          "valores": [
+            "YPF"
+          ]
+        },
+        {
+          "titulo": "Disney y la animación",
+          "texto": "Toy Story 5 multiplica por 4,6 su presupuesto. Riesgo: sus otras grandes películas, como The Mandalorian & Grogu, decepcionaron.",
+          "aviso": true,
+          "valores": [
+            "Disney"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agenda",
+      "titulo": "Agenda",
+      "emoji": "📅",
+      "color": "#8B5CF6",
+      "slides": [
+        {
+          "titulo": "Hoy, domingo 6",
+          "texto": "Bolsas cerradas. Día de la Constitución en España."
+        },
+        {
+          "titulo": "Miércoles 9, 20:00",
+          "texto": "La Fed decide los tipos. Se espera +0,25 puntos desde el 3,75%-4,0%."
+        },
+        {
+          "titulo": "Toda la semana",
+          "texto": "Bancos centrales de Australia, Canadá, Nueva Zelanda y Suiza; IPC de EE. UU. y de China, y PIB británico."
+        }
+      ]
+    }
+  ],
+  "reels": [
+    {
+      "categoria": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "titulo": "Domingo sin bolsa: las cifras para el lunes",
+      "texto": "Cierres del viernes 4: IBEX 35 en 19.466,3 (−0,63%), S&P 500 en 7.297,07 (−1,5%) y Nasdaq en 24.186,78 (−2,4%). El Brent, en 90,58 $.",
+      "dato": "19.466,3",
+      "cambio": "−0,63%",
+      "tendencia": "down",
+      "valores": [
+        "IBEX 35",
+        "S&P 500",
+        "Nasdaq",
+        "Brent"
+      ],
+      "paraTi": "Si tienes un fondo indexado, esta es la foto con la que arranca la semana. Un día malo no cambia una inversión a largo plazo.",
+      "fuente": "Infobae (Europa Press)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/04/el-ibex-35-pierde-el-063-por-las-dudas-sobre-la-ia-y-la-caida-en-wall-street/"
+    },
+    {
+      "categoria": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "titulo": "El bitcoin sigue cayendo: 44.227 $ el sábado",
+      "texto": "De madrugada el bitcoin cotizaba a 44.227 $, un 15,78% menos que el día anterior y un 26,85% menos que hace una semana, según los datos de Lemon que recoge La Nación.",
+      "dato": "44.227 $",
+      "cambio": "−15,78%",
+      "tendencia": "down",
+      "valores": [
+        "Bitcoin"
+      ],
+      "paraTi": "Si tienes bitcoin, has perdido más de una cuarta parte en una semana. No tiene la garantía de 100.000 € que sí tienen los depósitos.",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/economia/IA/bitcoin-hoy-la-cotizacion-al-5-de-diciembre-nid05122026/"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "global",
+      "titulo": "Argentina firma un megaproyecto de gas de 50.000 M$",
+      "texto": "YPF (36%), la italiana ENI (32%) y XRG, de Abu Dabi (32%), aprueban Argentina LNG: unos 50.750 M$ para exportar gas licuado. El primer barco llegaría a mediados de 2030.",
+      "dato": "50.750 M$",
+      "valores": [
+        "YPF",
+        "Eni"
+      ],
+      "paraTi": "Apenas te afecta hoy. A largo plazo, más gas en el mundo ayuda a que su precio, y el de la luz y la calefacción en Europa, no se dispare.",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/economia/como-se-reparten-los-us50000-millones-de-argentina-lng-nid05122026/"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "macro",
+      "titulo": "Un concepto: qué es un «sudden stop»",
+      "texto": "Es un parón brusco de la entrada de dinero extranjero en un país. En Argentina, empresas y provincias no colocaron ni un bono fuera en noviembre y el riesgo país subió casi 200 puntos, hasta 977.",
+      "dato": "977 pb",
+      "tendencia": "up",
+      "valores": [
+        "YPF"
+      ],
+      "paraTi": "Cuando el dinero huye de un país, su moneda cae y todo se encarece allí. Si viajas o envías dinero a Latinoamérica, el cambio puede moverse mucho.",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/economia/entro-la-argentina-en-un-sudden-stop-de-capitales-nid06122026/"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "politica",
+      "titulo": "EE. UU.: las pensiones, sin fondos completos en 2032",
+      "texto": "El informe de 2026 de la Seguridad Social prevé que su fondo de jubilación se agote a finales de 2032. Sin reformas, solo podría pagar en torno al 78% de las pensiones.",
+      "dato": "2032",
+      "tendencia": "down",
+      "valores": [
+        "S&P 500"
+      ],
+      "paraTi": "No afecta a las pensiones españolas, que van por otro sistema. Sí muestra por qué tantos países debaten cómo pagar las jubilaciones del futuro.",
+      "fuente": "Gestión",
+      "url": "https://gestion.pe/mix/usa/por-que-los-jubilados-de-estos-15-estados-podrian-perder-mas-de-us500-al-mes-del-seguro-social-estados-unidos-nnda-nnlt-noticia/"
+    },
+    {
+      "categoria": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "titulo": "Toy Story 5 y Mario: los dibujos sostienen a Hollywood",
+      "texto": "Toy Story 5 recauda 1.149 M$ con un presupuesto de 250 M$ y Super Mario Galaxy, 1.012 M$ con 110 M$. Mientras, varias superproducciones de acción no recuperan lo que costaron.",
+      "dato": "1.149 M$",
+      "tendencia": "up",
+      "valores": [
+        "Disney",
+        "Nintendo"
+      ],
+      "paraTi": "Disney pesa en el S&P 500 y en muchos fondos globales. Como cliente, los éxitos de cine acaban en las plataformas: Toy Story 5 llegó a Disney+ a los 96 días.",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/economia/negocios/los-dibujitos-que-sostienen-a-hollywood-nid05122026/"
+    },
+    {
+      "categoria": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "titulo": "Por qué subir los tipos frena los precios",
+      "texto": "Si el dinero prestado cuesta más, familias y empresas piden menos créditos y gastan menos, y los precios suben más despacio. Es lo que se espera que haga la Fed el miércoles 9: +0,25 puntos.",
+      "valores": [
+        "S&P 500",
+        "EUR/USD",
+        "Euríbor"
+      ],
+      "paraTi": "Tu hipoteca variable depende del euríbor, que sigue al BCE, no a la Fed. Pero si los tipos suben, también pagan algo más los depósitos.",
+      "fuente": "Deseret News",
+      "url": "https://www.deseret.com/business/2026/12/04/employment-market-us-jobs-sector-losses-wages-inflation-interest-rates-federal-reserve/"
+    },
+    {
+      "categoria": "Agenda",
+      "emoji": "📅",
+      "color": "#8B5CF6",
+      "titulo": "Semana de bancos centrales: no solo la Fed",
+      "texto": "Además de la Fed, deciden esta semana los bancos centrales de Australia, Canadá, Nueva Zelanda y Suiza. También se publican la inflación de China y el PIB británico de octubre.",
+      "valores": [
+        "S&P 500",
+        "EUR/USD"
+      ],
+      "paraTi": "Si compras en dólares o francos suizos, o viajas fuera de la zona euro, estas decisiones mueven el cambio que te aplican.",
+      "fuente": "Newsquawk",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-calendar-of-key-events---december-2026"
+    },
+    {
+      "categoria": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "aviso": true,
+      "titulo": "Idea: YPF tras su gran proyecto de gas",
+      "texto": "Lidera Argentina LNG, que podría exportar unos 9.000 M$ al año desde 2033. Riesgo: ha avalado unos 7.600 M$ (más del 15% de su patrimonio) y el gas llegará cuando EE. UU. y Catar también inunden el mercado.",
+      "valores": [
+        "YPF"
+      ],
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/economia/como-se-reparten-los-us50000-millones-de-argentina-lng-nid05122026/"
+    }
+  ],
+  "fuentes": [
+    {
+      "nombre": "La Nación – Argentina LNG",
+      "url": "https://www.lanacion.com.ar/economia/como-se-reparten-los-us50000-millones-de-argentina-lng-nid05122026/"
+    },
+    {
+      "nombre": "La Nación – Sudden stop",
+      "url": "https://www.lanacion.com.ar/economia/entro-la-argentina-en-un-sudden-stop-de-capitales-nid06122026/"
+    },
+    {
+      "nombre": "La Nación – Bitcoin 5 dic",
+      "url": "https://www.lanacion.com.ar/economia/IA/bitcoin-hoy-la-cotizacion-al-5-de-diciembre-nid05122026/"
+    },
+    {
+      "nombre": "La Nación – Animación y Hollywood",
+      "url": "https://www.lanacion.com.ar/economia/negocios/los-dibujitos-que-sostienen-a-hollywood-nid05122026/"
+    },
+    {
+      "nombre": "Gestión – Seguridad Social EE. UU.",
+      "url": "https://gestion.pe/mix/usa/por-que-los-jubilados-de-estos-15-estados-podrian-perder-mas-de-us500-al-mes-del-seguro-social-estados-unidos-nnda-nnlt-noticia/"
+    },
+    {
+      "nombre": "Infobae – Cierre IBEX 4 dic",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/04/el-ibex-35-pierde-el-063-por-las-dudas-sobre-la-ia-y-la-caida-en-wall-street/"
+    },
+    {
+      "nombre": "La Nación – Wall Street 4 dic",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
+    },
+    {
+      "nombre": "Deseret News – Fed",
+      "url": "https://www.deseret.com/business/2026/12/04/employment-market-us-jobs-sector-losses-wages-inflation-interest-rates-federal-reserve/"
+    },
+    {
+      "nombre": "Newsquawk – Calendario diciembre",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-calendar-of-key-events---december-2026"
+    }
+  ]
+}
