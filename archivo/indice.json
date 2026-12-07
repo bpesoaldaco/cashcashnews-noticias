@@ -1,6 +1,12 @@
 {
   "dias": [
     {
+      "fecha": "2026-12-07",
+      "fechaTexto": "Lunes 7 dic 2026",
+      "titular": "Asia y los futuros, en rojo a dos días de la Fed",
+      "noticias": 9
+    },
+    {
       "fecha": "2026-12-06",
       "fechaTexto": "Domingo 6 dic 2026",
       "titular": "Domingo sin bolsa: las cifras para el lunes",

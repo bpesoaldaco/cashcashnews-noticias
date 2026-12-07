@@ -1,8 +1,8 @@
 {
-  "fecha": "2026-12-06",
-  "fechaTexto": "Domingo 6 dic 2026",
+  "fecha": "2026-12-07",
+  "fechaTexto": "Lunes 7 dic 2026",
   "actualizado": "04:57 (hora de Madrid)",
-  "aviso": "Contenido solo informativo y educativo. No es asesoramiento financiero ni una recomendación de compra o venta. Domingo: los índices son del cierre del viernes 4 de diciembre.",
+  "aviso": "Contenido solo informativo y educativo. No es asesoramiento financiero ni una recomendación de compra o venta. IBEX, S&P 500 y Nasdaq, del cierre del viernes; Asia, futuros, Brent, oro, euro y bitcoin, de esta madrugada. La bolsa española aún no ha abierto.",
   "indicadores": [
     {
       "id": "ibex",
@@ -15,36 +15,43 @@
       "id": "sp500",
       "nombre": "S&P 500",
       "valor": "7.297,07",
-      "cambio": "−1,5%",
+      "cambio": "−1,47%",
       "tendencia": "down"
     },
     {
       "id": "nasdaq",
       "nombre": "Nasdaq",
       "valor": "24.186,78",
-      "cambio": "−2,4%",
+      "cambio": "−2,37%",
       "tendencia": "down"
     },
     {
       "id": "brent",
       "nombre": "Brent",
-      "valor": "90,58 $",
-      "cambio": "−2,5%",
-      "tendencia": "down"
+      "valor": "91,95 $",
+      "cambio": "+0,3%",
+      "tendencia": "up"
+    },
+    {
+      "id": "oro",
+      "nombre": "Oro",
+      "valor": "3.788 $",
+      "cambio": "0%",
+      "tendencia": "flat"
     },
     {
       "id": "eurusd",
       "nombre": "EUR/USD",
-      "valor": "1,0838",
-      "cambio": "+0,16%",
-      "tendencia": "up"
+      "valor": "1,0821",
+      "cambio": "−0,16%",
+      "tendencia": "down"
     },
     {
       "id": "bitcoin",
       "nombre": "Bitcoin",
-      "valor": "44.227 $",
-      "cambio": "−15,78%",
-      "tendencia": "down"
+      "valor": "46.070 $",
+      "cambio": "+4,2%",
+      "tendencia": "up"
     }
   ],
   "stories": [
@@ -55,38 +62,127 @@
       "color": "#0EA5E9",
       "slides": [
         {
-          "titulo": "Domingo: economía del mundo",
-          "texto": "Sin bolsa (y festivo en España): gas en Argentina, pensiones en EE. UU., el negocio de la animación y la semana de bancos centrales."
+          "titulo": "Lunes 7 de diciembre",
+          "texto": "Semana de bancos centrales: Asia y los futuros bajan a dos días de la Fed, y Nvidia sigue en el foco."
         },
         {
-          "titulo": "Cierres del viernes",
-          "texto": "IBEX 35 19.466,3 (−0,63%). S&P 500 7.297,07 (−1,5%). Nasdaq 24.186,78 (−2,4%). Brent 90,58 $.",
-          "dato": "19.466,3",
-          "cambio": "−0,63%",
+          "titulo": "Asia, esta madrugada",
+          "texto": "Kospi −1,4% (tras subir un 6,6% la semana pasada) y Nikkei −0,3%.",
+          "cambio": "−1,4%",
           "tendencia": "down",
           "valores": [
-            "IBEX 35",
+            "Kospi",
+            "Nikkei 225"
+          ]
+        },
+        {
+          "titulo": "Futuros",
+          "texto": "Euro Stoxx 50 −0,4%, DAX −0,5%, S&P 500 −0,2% y Nasdaq −0,5%.",
+          "cambio": "−0,4%",
+          "tendencia": "down",
+          "valores": [
+            "Euro Stoxx 50",
+            "DAX",
             "S&P 500",
-            "Nasdaq",
+            "Nasdaq"
+          ]
+        },
+        {
+          "titulo": "Brent",
+          "texto": "Sube un 0,3% esta madrugada.",
+          "dato": "91,95 $",
+          "cambio": "+0,3%",
+          "tendencia": "up",
+          "valores": [
             "Brent"
           ]
         },
         {
-          "titulo": "Bitcoin, a 44.227 $",
-          "texto": "El sábado de madrugada, un 15,78% menos en un día y un 26,85% menos en una semana (Lemon, vía La Nación).",
-          "dato": "44.227 $",
-          "cambio": "−15,78%",
-          "tendencia": "down",
+          "titulo": "Oro",
+          "texto": "Sin cambios esta madrugada.",
+          "dato": "3.788 $",
+          "cambio": "0%",
+          "tendencia": "flat",
           "valores": [
-            "Bitcoin"
+            "Oro"
           ]
         },
         {
-          "titulo": "Por qué suben los tipos",
-          "texto": "Encarecer el crédito frena el gasto y, con él, los precios. La Fed decide el miércoles 9.",
+          "titulo": "Bitcoin",
+          "texto": "Rebota tras perder casi un 22% la semana pasada.",
+          "dato": "46.070 $",
+          "cambio": "+4,2%",
+          "tendencia": "up",
           "valores": [
-            "S&P 500",
+            "Bitcoin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espana",
+      "titulo": "España",
+      "emoji": "🇪🇸",
+      "color": "#E11D48",
+      "slides": [
+        {
+          "titulo": "IBEX 35 (viernes)",
+          "texto": "Cerró la semana en 19.466,3 puntos tras caer un 0,63% el viernes. Hoy los futuros europeos apuntan a una apertura en rojo.",
+          "dato": "19.466,3",
+          "cambio": "−0,63%",
+          "tendencia": "down",
+          "valores": [
+            "IBEX 35"
+          ]
+        },
+        {
+          "titulo": "Mañana, festivo",
+          "texto": "El 8 de diciembre es festivo nacional: la luz con PVPC va en tramo valle las 24 horas.",
+          "valores": [
+            "Luz"
+          ]
+        },
+        {
+          "titulo": "Un español para el BCE",
+          "texto": "Pablo Hernández de Cos comparece hoy en la Eurocámara; votación a las 19:15.",
+          "valores": [
             "Euríbor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "europa",
+      "titulo": "Europa",
+      "emoji": "🇪🇺",
+      "color": "#6366F1",
+      "slides": [
+        {
+          "titulo": "Futuros a la baja",
+          "texto": "Euro Stoxx 50 −0,4% y DAX −0,5% antes de la apertura.",
+          "cambio": "−0,4%",
+          "tendencia": "down",
+          "valores": [
+            "Euro Stoxx 50",
+            "DAX"
+          ]
+        },
+        {
+          "titulo": "Euro",
+          "texto": "En 1,0821 $, cerca de su mínimo en 19 meses (1,0789).",
+          "dato": "1,0821",
+          "cambio": "−0,16%",
+          "tendencia": "down",
+          "valores": [
+            "EUR/USD"
+          ]
+        },
+        {
+          "titulo": "Hoy, PIB de la eurozona",
+          "texto": "Eurostat publica el PIB del tercer trimestre y Alemania, los pedidos industriales de octubre.",
+          "valores": [
+            "Euro Stoxx 50",
+            "DAX"
           ]
         }
       ]
@@ -98,20 +194,38 @@
       "color": "#10B981",
       "slides": [
         {
-          "titulo": "Pensiones: fondo agotado en 2032",
-          "texto": "Sin reformas, la Seguridad Social pagaría en torno al 78% de lo previsto.",
-          "dato": "2032",
+          "titulo": "Wall Street (viernes)",
+          "texto": "S&P 500 −1,47% y Nasdaq −2,37%, con la IA castigada.",
+          "dato": "7.297,07",
+          "cambio": "−1,47%",
+          "tendencia": "down",
           "valores": [
-            "S&P 500"
+            "S&P 500",
+            "Nasdaq"
           ]
         },
         {
-          "titulo": "Los dibujos salvan el año a Hollywood",
-          "texto": "Toy Story 5: 1.149 M$. Super Mario Galaxy: 1.012 M$. Spider-Man lidera con 2.524 M$.",
-          "dato": "1.149 M$",
+          "titulo": "Nvidia",
+          "texto": "Debe presentar su 10-Q como tarde el miércoles; Huang declara el jueves a puerta cerrada.",
           "valores": [
-            "Disney",
-            "Nintendo"
+            "Nvidia"
+          ]
+        },
+        {
+          "titulo": "Fed, el miércoles",
+          "texto": "Los futuros dan un 100% de probabilidad a una subida de 0,25 puntos.",
+          "valores": [
+            "S&P 500",
+            "EUR/USD"
+          ]
+        },
+        {
+          "titulo": "Bono a 10 años",
+          "texto": "El interés sigue por encima del 5%.",
+          "dato": "5,016%",
+          "tendencia": "up",
+          "valores": [
+            "S&P 500"
           ]
         }
       ]
@@ -123,23 +237,27 @@
       "color": "#14B8A6",
       "slides": [
         {
-          "titulo": "Argentina LNG: 50.750 M$",
-          "texto": "YPF, ENI y XRG aprueban el mayor proyecto privado de la historia argentina. Primer barco, a mediados de 2030.",
-          "dato": "50.750 M$",
+          "titulo": "Hernández de Cos, ante la Eurocámara",
+          "texto": "Examen hoy para presidir el BCE tras Lagarde; votación a las 19:15.",
           "valores": [
-            "YPF",
-            "Eni"
+            "Euríbor",
+            "EUR/USD"
           ]
         },
         {
-          "titulo": "Qué es un «sudden stop»",
-          "texto": "Un parón brusco del dinero extranjero. Argentina: cero bonos fuera en noviembre y riesgo país en 977.",
-          "dato": "977 pb"
+          "titulo": "Luz: mañana, todo valle",
+          "texto": "Festivo del 8 de diciembre: las 24 horas en el tramo más barato de peajes del PVPC.",
+          "valores": [
+            "Luz"
+          ]
         },
         {
-          "titulo": "EE. UU. y sus pensiones",
-          "texto": "El fondo de jubilación se agotaría a finales de 2032; podría pagar en torno al 78%.",
-          "dato": "78%"
+          "titulo": "Deuda de EE. UU. al 5%",
+          "texto": "El bono a 10 años paga un 5,016% y el mercado espera 89 puntos básicos de subidas hasta julio.",
+          "valores": [
+            "S&P 500",
+            "EUR/USD"
+          ]
         }
       ]
     },
@@ -151,23 +269,24 @@
       "slides": [
         {
           "titulo": "Esto no son recomendaciones",
-          "texto": "Son ideas para investigar por tu cuenta, no consejos de compra o venta. Cada una tiene su riesgo.",
+          "texto": "Son ideas para investigar por tu cuenta, cada una con su riesgo. No es asesoramiento financiero.",
           "aviso": true
         },
         {
-          "titulo": "YPF y Argentina LNG",
-          "texto": "Podría exportar unos 9.000 M$ al año desde 2033. Riesgo: avales de 7.600 M$ y exceso de gas en el mundo hacia 2030.",
+          "titulo": "Infraestructura de IA",
+          "texto": "Cae un 22% desde octubre. Riesgo: las cuentas de Nvidia y los tipos pueden alargar la caída.",
           "aviso": true,
           "valores": [
-            "YPF"
+            "Nvidia",
+            "Broadcom"
           ]
         },
         {
-          "titulo": "Disney y la animación",
-          "texto": "Toy Story 5 multiplica por 4,6 su presupuesto. Riesgo: sus otras grandes películas, como The Mandalorian & Grogu, decepcionaron.",
+          "titulo": "Euro débil",
+          "texto": "Cerca de su mínimo en 19 meses. Riesgo: un giro de la Fed o del BCE puede darle la vuelta rápido.",
           "aviso": true,
           "valores": [
-            "Disney"
+            "EUR/USD"
           ]
         }
       ]
@@ -179,16 +298,38 @@
       "color": "#8B5CF6",
       "slides": [
         {
-          "titulo": "Hoy, domingo 6",
-          "texto": "Bolsas cerradas. Día de la Constitución en España."
+          "titulo": "09:00 · Abre la bolsa española",
+          "texto": "Con los futuros europeos a la baja.",
+          "dato": "09:00",
+          "tendencia": "flat",
+          "valores": [
+            "IBEX 35"
+          ]
         },
         {
-          "titulo": "Miércoles 9, 20:00",
-          "texto": "La Fed decide los tipos. Se espera +0,25 puntos desde el 3,75%-4,0%."
+          "titulo": "Hoy · PIB de la eurozona",
+          "texto": "Tercer trimestre, de Eurostat; hora sin confirmar.",
+          "tendencia": "flat",
+          "valores": [
+            "Euro Stoxx 50"
+          ]
         },
         {
-          "titulo": "Toda la semana",
-          "texto": "Bancos centrales de Australia, Canadá, Nueva Zelanda y Suiza; IPC de EE. UU. y de China, y PIB británico."
+          "titulo": "19:15 · Votación sobre Hernández de Cos",
+          "texto": "En la comisión de Asuntos Económicos de la Eurocámara.",
+          "dato": "19:15",
+          "tendencia": "flat",
+          "valores": [
+            "Euríbor"
+          ]
+        },
+        {
+          "titulo": "Tras el cierre · Toll Brothers",
+          "texto": "Resultados de la constructora de viviendas de EE. UU.",
+          "tendencia": "flat",
+          "valores": [
+            "S&P 500"
+          ]
         }
       ]
     }
@@ -198,180 +339,272 @@
       "categoria": "Mercados",
       "emoji": "📊",
       "color": "#0EA5E9",
-      "titulo": "Domingo sin bolsa: las cifras para el lunes",
-      "texto": "Cierres del viernes 4: IBEX 35 en 19.466,3 (−0,63%), S&P 500 en 7.297,07 (−1,5%) y Nasdaq en 24.186,78 (−2,4%). El Brent, en 90,58 $.",
-      "dato": "19.466,3",
-      "cambio": "−0,63%",
+      "titulo": "Asia y los futuros, en rojo a dos días de la Fed",
+      "texto": "El Kospi coreano cae un 1,4% y el Nikkei un 0,3%. Los futuros del Euro Stoxx 50 bajan un 0,4%, los del DAX un 0,5% y los del Nasdaq un 0,5%: pesa el castigo del viernes a la IA.",
+      "dato": "−1,4%",
+      "cambio": "−1,4%",
       "tendencia": "down",
       "valores": [
-        "IBEX 35",
-        "S&P 500",
-        "Nasdaq",
-        "Brent"
+        "Kospi",
+        "Nikkei 225",
+        "Euro Stoxx 50",
+        "Nasdaq"
       ],
-      "paraTi": "Si tienes un fondo indexado, esta es la foto con la que arranca la semana. Un día malo no cambia una inversión a largo plazo.",
-      "fuente": "Infobae (Europa Press)",
-      "url": "https://www.infobae.com/espana/agencias/2026/12/04/el-ibex-35-pierde-el-063-por-las-dudas-sobre-la-ia-y-la-caida-en-wall-street/"
+      "paraTi": "Si tienes un fondo indexado, la semana arranca con dudas. Un día así apenas cambia nada a largo plazo; lo que más puede moverlo esta semana es la Fed del miércoles.",
+      "fuente": "Reuters (The Star)",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
+    },
+    {
+      "categoria": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "titulo": "Nvidia, ante su semana clave: cuentas antes del miércoles",
+      "texto": "Nvidia tiene hasta el miércoles para presentar su informe trimestral (10-Q), que retrasó por «debilidades materiales» en sus controles. El jueves, Huang declara a puerta cerrada ante el comité de Inteligencia de la Cámara.",
+      "valores": [
+        "Nvidia",
+        "Nasdaq",
+        "S&P 500"
+      ],
+      "paraTi": "Nvidia es de las empresas que más pesan en el S&P 500 y el MSCI World, así que lo que pase con sus cuentas se nota en muchos fondos indexados y planes de pensiones.",
+      "fuente": "Reuters (The Star)",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
     },
     {
       "categoria": "Mercados",
       "emoji": "📊",
       "color": "#0EA5E9",
-      "titulo": "El bitcoin sigue cayendo: 44.227 $ el sábado",
-      "texto": "De madrugada el bitcoin cotizaba a 44.227 $, un 15,78% menos que el día anterior y un 26,85% menos que hace una semana, según los datos de Lemon que recoge La Nación.",
-      "dato": "44.227 $",
-      "cambio": "−15,78%",
-      "tendencia": "down",
+      "titulo": "El bitcoin respira: vuelve a 46.070 $ tras su peor semana",
+      "texto": "Tras perder casi un 22% la semana pasada y tocar 44.227 $ el sábado, el bitcoin recupera algo de terreno esta madrugada y cotiza en 46.070 $.",
+      "dato": "46.070 $",
+      "cambio": "+4,2%",
+      "tendencia": "up",
       "valores": [
         "Bitcoin"
       ],
-      "paraTi": "Si tienes bitcoin, has perdido más de una cuarta parte en una semana. No tiene la garantía de 100.000 € que sí tienen los depósitos.",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/economia/IA/bitcoin-hoy-la-cotizacion-al-5-de-diciembre-nid05122026/"
-    },
-    {
-      "categoria": "Economía",
-      "emoji": "🏛",
-      "color": "#14B8A6",
-      "tema": "global",
-      "titulo": "Argentina firma un megaproyecto de gas de 50.000 M$",
-      "texto": "YPF (36%), la italiana ENI (32%) y XRG, de Abu Dabi (32%), aprueban Argentina LNG: unos 50.750 M$ para exportar gas licuado. El primer barco llegaría a mediados de 2030.",
-      "dato": "50.750 M$",
-      "valores": [
-        "YPF",
-        "Eni"
-      ],
-      "paraTi": "Apenas te afecta hoy. A largo plazo, más gas en el mundo ayuda a que su precio, y el de la luz y la calefacción en Europa, no se dispare.",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/economia/como-se-reparten-los-us50000-millones-de-argentina-lng-nid05122026/"
-    },
-    {
-      "categoria": "Economía",
-      "emoji": "🏛",
-      "color": "#14B8A6",
-      "tema": "macro",
-      "titulo": "Un concepto: qué es un «sudden stop»",
-      "texto": "Es un parón brusco de la entrada de dinero extranjero en un país. En Argentina, empresas y provincias no colocaron ni un bono fuera en noviembre y el riesgo país subió casi 200 puntos, hasta 977.",
-      "dato": "977 pb",
-      "tendencia": "up",
-      "valores": [
-        "YPF"
-      ],
-      "paraTi": "Cuando el dinero huye de un país, su moneda cae y todo se encarece allí. Si viajas o envías dinero a Latinoamérica, el cambio puede moverse mucho.",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/economia/entro-la-argentina-en-un-sudden-stop-de-capitales-nid06122026/"
+      "grafica": {
+        "valores": [
+          52358,
+          44227,
+          46070
+        ],
+        "etiquetas": [
+          "4 dic",
+          "5 dic",
+          "7 dic"
+        ]
+      },
+      "paraTi": "Solo te afecta si tienes cripto. Un rebote tras una caída tan grande no significa que haya pasado el riesgo: el bitcoin puede moverse un 10% en un día.",
+      "fuente": "Reuters (The Star)",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
     },
     {
       "categoria": "Economía",
       "emoji": "🏛",
       "color": "#14B8A6",
       "tema": "politica",
-      "titulo": "EE. UU.: las pensiones, sin fondos completos en 2032",
-      "texto": "El informe de 2026 de la Seguridad Social prevé que su fondo de jubilación se agote a finales de 2032. Sin reformas, solo podría pagar en torno al 78% de las pensiones.",
-      "dato": "2032",
-      "tendencia": "down",
+      "titulo": "Hernández de Cos se examina hoy en la Eurocámara para presidir el BCE",
+      "texto": "El español, elegido por los líderes de la UE para sustituir a Lagarde, comparece hoy ante la comisión de Asuntos Económicos del Parlamento Europeo. La votación está prevista a las 19:15.",
       "valores": [
-        "S&P 500"
+        "Euríbor",
+        "EUR/USD",
+        "Euro Stoxx 50"
       ],
-      "paraTi": "No afecta a las pensiones españolas, que van por otro sistema. Sí muestra por qué tantos países debaten cómo pagar las jubilaciones del futuro.",
-      "fuente": "Gestión",
-      "url": "https://gestion.pe/mix/usa/por-que-los-jubilados-de-estos-15-estados-podrian-perder-mas-de-us500-al-mes-del-seguro-social-estados-unidos-nnda-nnlt-noticia/"
+      "paraTi": "Quien presida el BCE dirige las decisiones de tipos que mueven el euríbor, y con él tu hipoteca variable y lo que te pagan por los depósitos. Hoy no cambia nada de eso.",
+      "fuente": "EFE (Infobae)",
+      "url": "https://www.infobae.com/america/agencias/2026/12/07/lunes-7-de-diciembre-de-2026-0200-gmt/"
     },
     {
-      "categoria": "EE. UU.",
-      "emoji": "🇺🇸",
-      "color": "#10B981",
-      "titulo": "Toy Story 5 y Mario: los dibujos sostienen a Hollywood",
-      "texto": "Toy Story 5 recauda 1.149 M$ con un presupuesto de 250 M$ y Super Mario Galaxy, 1.012 M$ con 110 M$. Mientras, varias superproducciones de acción no recuperan lo que costaron.",
-      "dato": "1.149 M$",
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "bolsillo",
+      "titulo": "Mañana es festivo: la luz, en horario valle las 24 horas",
+      "texto": "El 8 de diciembre es festivo nacional, así que todas las horas del PVPC van en tramo valle, como el domingo. Hoy lunes, las más caras son de 10 a 14 h y de 18 a 22 h. El domingo, el kWh medio salió a 0,2117 €.",
+      "dato": "24 h valle",
+      "tendencia": "flat",
+      "valores": [
+        "Luz"
+      ],
+      "paraTi": "Si tienes la tarifa regulada (PVPC), mañana los peajes son los más bajos todo el día. En tarifa fija del mercado libre no cambia nada.",
+      "fuente": "Tarifaluzhora",
+      "url": "https://tarifaluzhora.es/noticias/festivo-diciembre-2026-luz-pvpc-domingo"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "global",
+      "titulo": "EE. UU. paga más de un 5% por su deuda a 10 años",
+      "texto": "El interés del bono estadounidense a 10 años está en el 5,016%, pese a bajar 5 puntos básicos el viernes. Los futuros dan por hecha una subida de tipos de la Fed esta semana y 89 puntos básicos de subidas hasta julio.",
+      "dato": "5,016%",
       "tendencia": "up",
       "valores": [
-        "Disney",
-        "Nintendo"
-      ],
-      "paraTi": "Disney pesa en el S&P 500 y en muchos fondos globales. Como cliente, los éxitos de cine acaban en las plataformas: Toy Story 5 llegó a Disney+ a los 96 días.",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/economia/negocios/los-dibujitos-que-sostienen-a-hollywood-nid05122026/"
-    },
-    {
-      "categoria": "Mercados",
-      "emoji": "📊",
-      "color": "#0EA5E9",
-      "titulo": "Por qué subir los tipos frena los precios",
-      "texto": "Si el dinero prestado cuesta más, familias y empresas piden menos créditos y gastan menos, y los precios suben más despacio. Es lo que se espera que haga la Fed el miércoles 9: +0,25 puntos.",
-      "valores": [
         "S&P 500",
-        "EUR/USD",
-        "Euríbor"
+        "EUR/USD"
       ],
-      "paraTi": "Tu hipoteca variable depende del euríbor, que sigue al BCE, no a la Fed. Pero si los tipos suben, también pagan algo más los depósitos.",
-      "fuente": "Deseret News",
-      "url": "https://www.deseret.com/business/2026/12/04/employment-market-us-jobs-sector-losses-wages-inflation-interest-rates-federal-reserve/"
+      "paraTi": "Cuando EE. UU. paga tanto por su deuda, el dinero tiende a ir hacia el dólar: el euro se abarata y lo que compras en dólares (viajes, compras online) te sale algo más caro.",
+      "fuente": "Reuters (The Star)",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
     },
     {
       "categoria": "Agenda",
       "emoji": "📅",
       "color": "#8B5CF6",
-      "titulo": "Semana de bancos centrales: no solo la Fed",
-      "texto": "Además de la Fed, deciden esta semana los bancos centrales de Australia, Canadá, Nueva Zelanda y Suiza. También se publican la inflación de China y el PIB británico de octubre.",
+      "formato": "semana_que_viene",
+      "titulo": "La semana que viene: Fed, IPC de EE. UU. y Broadcom",
+      "texto": "Martes 8, 04:30: banco central de Australia. Miércoles 9, 20:00: Fed (se espera subida de 0,25 puntos), y tras el cierre, Broadcom y Adobe. Jueves 10, 14:30: IPC de EE. UU. (previsión 3,7%). El BCE decide el 17.",
       "valores": [
         "S&P 500",
-        "EUR/USD"
+        "EUR/USD",
+        "Broadcom",
+        "Euríbor"
       ],
-      "paraTi": "Si compras en dólares o francos suizos, o viajas fuera de la zona euro, estas decisiones mueven el cambio que te aplican.",
-      "fuente": "Newsquawk",
-      "url": "https://www.newsquawk.com/headlines/newsquawk-calendar-of-key-events---december-2026"
+      "paraTi": "Si la Fed sube tipos y el IPC sale alto, el dólar puede seguir fuerte y el BCE notar más presión para subir el 17 de diciembre, lo que acabaría llegando al euríbor de tu hipoteca.",
+      "fuente": "Pound Sterling Live",
+      "url": "https://www.poundsterlinglive.com/gbp-live-today/24000-a-week-dominated-by-central-banks-looms-for-fx"
     },
     {
       "categoria": "Ideas",
       "emoji": "💡",
       "color": "#F59E0B",
+      "titulo": "Idea: la infraestructura de IA tras caer un 22%",
+      "texto": "Las empresas de infraestructura de IA del S&P 500 caen un 22% desde octubre y Nvidia ha perdido 2,6 billones $ de valor. Riesgo: las dudas sobre las cuentas de Nvidia y la subida de tipos pueden alargar la caída.",
       "aviso": true,
-      "titulo": "Idea: YPF tras su gran proyecto de gas",
-      "texto": "Lidera Argentina LNG, que podría exportar unos 9.000 M$ al año desde 2033. Riesgo: ha avalado unos 7.600 M$ (más del 15% de su patrimonio) y el gas llegará cuando EE. UU. y Catar también inunden el mercado.",
       "valores": [
-        "YPF"
+        "Nvidia",
+        "Broadcom",
+        "Nasdaq"
       ],
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/economia/como-se-reparten-los-us50000-millones-de-argentina-lng-nid05122026/"
+      "fuente": "Reuters (The Star)",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
+    },
+    {
+      "categoria": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "titulo": "Idea: el euro cerca de su mínimo en 19 meses",
+      "texto": "El euro está en 1,0821 $, cerca del mínimo de 19 meses (1,0789). Interesa a empresas europeas que venden mucho en dólares. Riesgo: si la Fed se modera o el BCE sube más de lo esperado, el euro puede girar rápido.",
+      "aviso": true,
+      "valores": [
+        "EUR/USD"
+      ],
+      "fuente": "Reuters (The Star)",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
+    }
+  ],
+  "agenda": [
+    {
+      "hora": "",
+      "titulo": "Pedidos industriales de Alemania",
+      "texto": "Dato de octubre de Destatis (hora sin confirmar). Mide la salud de la industria alemana.",
+      "tipo": "macro",
+      "importancia": "media",
+      "pais": "Alemania",
+      "valores": [
+        "DAX"
+      ]
+    },
+    {
+      "hora": "",
+      "titulo": "Reservas de divisas de China",
+      "texto": "Dato de noviembre de la SAFE (hora sin confirmar).",
+      "tipo": "macro",
+      "importancia": "baja",
+      "pais": "China",
+      "valores": [
+        "EUR/USD"
+      ]
+    },
+    {
+      "hora": "09:00",
+      "titulo": "Abre la bolsa española",
+      "texto": "Con los futuros del Euro Stoxx 50 a la baja (−0,4%) tras la caída de Wall Street del viernes.",
+      "tipo": "bolsa",
+      "importancia": "media",
+      "pais": "España",
+      "valores": [
+        "IBEX 35"
+      ]
+    },
+    {
+      "hora": "",
+      "titulo": "PIB de la eurozona (3T)",
+      "texto": "Eurostat publica el PIB del tercer trimestre de la UE y la eurozona (hora sin confirmar).",
+      "tipo": "macro",
+      "importancia": "media",
+      "pais": "Eurozona",
+      "valores": [
+        "Euro Stoxx 50",
+        "EUR/USD"
+      ]
+    },
+    {
+      "hora": "",
+      "titulo": "Habla Bailey (Banco de Inglaterra)",
+      "texto": "Discurso del gobernador; el mercado da un 83% de probabilidad a una subida del BoE el 17 de diciembre (hora sin confirmar).",
+      "tipo": "discurso",
+      "importancia": "baja",
+      "pais": "Reino Unido",
+      "valores": [
+        "EUR/USD"
+      ]
+    },
+    {
+      "hora": "19:15",
+      "titulo": "Votación sobre Hernández de Cos",
+      "texto": "La comisión de Asuntos Económicos de la Eurocámara vota tras examinar al candidato español a presidir el BCE.",
+      "tipo": "banco_central",
+      "importancia": "media",
+      "pais": "UE",
+      "valores": [
+        "Euríbor",
+        "EUR/USD"
+      ]
+    },
+    {
+      "hora": "",
+      "titulo": "Toll Brothers presenta resultados",
+      "texto": "La constructora de viviendas de EE. UU. publica cuentas tras el cierre de Wall Street.",
+      "tipo": "resultados",
+      "importancia": "baja",
+      "pais": "EE. UU.",
+      "valores": [
+        "S&P 500"
+      ]
     }
   ],
   "fuentes": [
     {
-      "nombre": "La Nación – Argentina LNG",
-      "url": "https://www.lanacion.com.ar/economia/como-se-reparten-los-us50000-millones-de-argentina-lng-nid05122026/"
+      "nombre": "Reuters (The Star): Asia shares edge down, with wary eye on Nvidia",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
     },
     {
-      "nombre": "La Nación – Sudden stop",
-      "url": "https://www.lanacion.com.ar/economia/entro-la-argentina-en-un-sudden-stop-de-capitales-nid06122026/"
+      "nombre": "Business Standard: Asian stocks slip as Nvidia selloff and rate decisions weigh",
+      "url": "https://www.business-standard.com/amp/markets/news/asian-stocks-slip-as-nvidia-selloff-and-rate-decisions-weigh-on-sentiment-126120700054_1.html"
     },
     {
-      "nombre": "La Nación – Bitcoin 5 dic",
-      "url": "https://www.lanacion.com.ar/economia/IA/bitcoin-hoy-la-cotizacion-al-5-de-diciembre-nid05122026/"
+      "nombre": "EFE (Infobae): temas del lunes 7 de diciembre",
+      "url": "https://www.infobae.com/america/agencias/2026/12/07/lunes-7-de-diciembre-de-2026-0200-gmt/"
     },
     {
-      "nombre": "La Nación – Animación y Hollywood",
-      "url": "https://www.lanacion.com.ar/economia/negocios/los-dibujitos-que-sostienen-a-hollywood-nid05122026/"
+      "nombre": "investingLive: Hernández de Cos, elegido para presidir el BCE",
+      "url": "https://investinglive.com/es/bancos-centrales/el-bce-nombra-presidente-al-espanol-hernandez-de-cos-con-3-retos-desde-el-primer-dia/"
     },
     {
-      "nombre": "Gestión – Seguridad Social EE. UU.",
-      "url": "https://gestion.pe/mix/usa/por-que-los-jubilados-de-estos-15-estados-podrian-perder-mas-de-us500-al-mes-del-seguro-social-estados-unidos-nnda-nnlt-noticia/"
+      "nombre": "Tarifaluzhora: festivos de diciembre y PVPC",
+      "url": "https://tarifaluzhora.es/noticias/festivo-diciembre-2026-luz-pvpc-domingo"
     },
     {
-      "nombre": "Infobae – Cierre IBEX 4 dic",
-      "url": "https://www.infobae.com/espana/agencias/2026/12/04/el-ibex-35-pierde-el-063-por-las-dudas-sobre-la-ia-y-la-caida-en-wall-street/"
+      "nombre": "Tarifaluzhora: precio de la luz",
+      "url": "https://tarifaluzhora.es/"
     },
     {
-      "nombre": "La Nación – Wall Street 4 dic",
-      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
+      "nombre": "Pound Sterling Live: semana de bancos centrales",
+      "url": "https://www.poundsterlinglive.com/gbp-live-today/24000-a-week-dominated-by-central-banks-looms-for-fx"
     },
     {
-      "nombre": "Deseret News – Fed",
-      "url": "https://www.deseret.com/business/2026/12/04/employment-market-us-jobs-sector-losses-wages-inflation-interest-rates-federal-reserve/"
-    },
-    {
-      "nombre": "Newsquawk – Calendario diciembre",
-      "url": "https://www.newsquawk.com/headlines/newsquawk-calendar-of-key-events---december-2026"
+      "nombre": "Earnings Watcher: resultados del 7 al 10 de diciembre",
+      "url": "https://earnings-watcher.com/wiki/earnings-implied-moves-2026-12-07"
     }
   ]
 }

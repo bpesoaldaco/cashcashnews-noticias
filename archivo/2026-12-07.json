@@ -1,0 +1,610 @@
+{
+  "fecha": "2026-12-07",
+  "fechaTexto": "Lunes 7 dic 2026",
+  "actualizado": "04:57 (hora de Madrid)",
+  "aviso": "Contenido solo informativo y educativo. No es asesoramiento financiero ni una recomendación de compra o venta. IBEX, S&P 500 y Nasdaq, del cierre del viernes; Asia, futuros, Brent, oro, euro y bitcoin, de esta madrugada. La bolsa española aún no ha abierto.",
+  "indicadores": [
+    {
+      "id": "ibex",
+      "nombre": "IBEX 35",
+      "valor": "19.466,3",
+      "cambio": "−0,63%",
+      "tendencia": "down"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "valor": "7.297,07",
+      "cambio": "−1,47%",
+      "tendencia": "down"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq",
+      "valor": "24.186,78",
+      "cambio": "−2,37%",
+      "tendencia": "down"
+    },
+    {
+      "id": "brent",
+      "nombre": "Brent",
+      "valor": "91,95 $",
+      "cambio": "+0,3%",
+      "tendencia": "up"
+    },
+    {
+      "id": "oro",
+      "nombre": "Oro",
+      "valor": "3.788 $",
+      "cambio": "0%",
+      "tendencia": "flat"
+    },
+    {
+      "id": "eurusd",
+      "nombre": "EUR/USD",
+      "valor": "1,0821",
+      "cambio": "−0,16%",
+      "tendencia": "down"
+    },
+    {
+      "id": "bitcoin",
+      "nombre": "Bitcoin",
+      "valor": "46.070 $",
+      "cambio": "+4,2%",
+      "tendencia": "up"
+    }
+  ],
+  "stories": [
+    {
+      "id": "mercados",
+      "titulo": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "slides": [
+        {
+          "titulo": "Lunes 7 de diciembre",
+          "texto": "Semana de bancos centrales: Asia y los futuros bajan a dos días de la Fed, y Nvidia sigue en el foco."
+        },
+        {
+          "titulo": "Asia, esta madrugada",
+          "texto": "Kospi −1,4% (tras subir un 6,6% la semana pasada) y Nikkei −0,3%.",
+          "cambio": "−1,4%",
+          "tendencia": "down",
+          "valores": [
+            "Kospi",
+            "Nikkei 225"
+          ]
+        },
+        {
+          "titulo": "Futuros",
+          "texto": "Euro Stoxx 50 −0,4%, DAX −0,5%, S&P 500 −0,2% y Nasdaq −0,5%.",
+          "cambio": "−0,4%",
+          "tendencia": "down",
+          "valores": [
+            "Euro Stoxx 50",
+            "DAX",
+            "S&P 500",
+            "Nasdaq"
+          ]
+        },
+        {
+          "titulo": "Brent",
+          "texto": "Sube un 0,3% esta madrugada.",
+          "dato": "91,95 $",
+          "cambio": "+0,3%",
+          "tendencia": "up",
+          "valores": [
+            "Brent"
+          ]
+        },
+        {
+          "titulo": "Oro",
+          "texto": "Sin cambios esta madrugada.",
+          "dato": "3.788 $",
+          "cambio": "0%",
+          "tendencia": "flat",
+          "valores": [
+            "Oro"
+          ]
+        },
+        {
+          "titulo": "Bitcoin",
+          "texto": "Rebota tras perder casi un 22% la semana pasada.",
+          "dato": "46.070 $",
+          "cambio": "+4,2%",
+          "tendencia": "up",
+          "valores": [
+            "Bitcoin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espana",
+      "titulo": "España",
+      "emoji": "🇪🇸",
+      "color": "#E11D48",
+      "slides": [
+        {
+          "titulo": "IBEX 35 (viernes)",
+          "texto": "Cerró la semana en 19.466,3 puntos tras caer un 0,63% el viernes. Hoy los futuros europeos apuntan a una apertura en rojo.",
+          "dato": "19.466,3",
+          "cambio": "−0,63%",
+          "tendencia": "down",
+          "valores": [
+            "IBEX 35"
+          ]
+        },
+        {
+          "titulo": "Mañana, festivo",
+          "texto": "El 8 de diciembre es festivo nacional: la luz con PVPC va en tramo valle las 24 horas.",
+          "valores": [
+            "Luz"
+          ]
+        },
+        {
+          "titulo": "Un español para el BCE",
+          "texto": "Pablo Hernández de Cos comparece hoy en la Eurocámara; votación a las 19:15.",
+          "valores": [
+            "Euríbor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "europa",
+      "titulo": "Europa",
+      "emoji": "🇪🇺",
+      "color": "#6366F1",
+      "slides": [
+        {
+          "titulo": "Futuros a la baja",
+          "texto": "Euro Stoxx 50 −0,4% y DAX −0,5% antes de la apertura.",
+          "cambio": "−0,4%",
+          "tendencia": "down",
+          "valores": [
+            "Euro Stoxx 50",
+            "DAX"
+          ]
+        },
+        {
+          "titulo": "Euro",
+          "texto": "En 1,0821 $, cerca de su mínimo en 19 meses (1,0789).",
+          "dato": "1,0821",
+          "cambio": "−0,16%",
+          "tendencia": "down",
+          "valores": [
+            "EUR/USD"
+          ]
+        },
+        {
+          "titulo": "Hoy, PIB de la eurozona",
+          "texto": "Eurostat publica el PIB del tercer trimestre y Alemania, los pedidos industriales de octubre.",
+          "valores": [
+            "Euro Stoxx 50",
+            "DAX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eeuu",
+      "titulo": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "slides": [
+        {
+          "titulo": "Wall Street (viernes)",
+          "texto": "S&P 500 −1,47% y Nasdaq −2,37%, con la IA castigada.",
+          "dato": "7.297,07",
+          "cambio": "−1,47%",
+          "tendencia": "down",
+          "valores": [
+            "S&P 500",
+            "Nasdaq"
+          ]
+        },
+        {
+          "titulo": "Nvidia",
+          "texto": "Debe presentar su 10-Q como tarde el miércoles; Huang declara el jueves a puerta cerrada.",
+          "valores": [
+            "Nvidia"
+          ]
+        },
+        {
+          "titulo": "Fed, el miércoles",
+          "texto": "Los futuros dan un 100% de probabilidad a una subida de 0,25 puntos.",
+          "valores": [
+            "S&P 500",
+            "EUR/USD"
+          ]
+        },
+        {
+          "titulo": "Bono a 10 años",
+          "texto": "El interés sigue por encima del 5%.",
+          "dato": "5,016%",
+          "tendencia": "up",
+          "valores": [
+            "S&P 500"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economia",
+      "titulo": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "slides": [
+        {
+          "titulo": "Hernández de Cos, ante la Eurocámara",
+          "texto": "Examen hoy para presidir el BCE tras Lagarde; votación a las 19:15.",
+          "valores": [
+            "Euríbor",
+            "EUR/USD"
+          ]
+        },
+        {
+          "titulo": "Luz: mañana, todo valle",
+          "texto": "Festivo del 8 de diciembre: las 24 horas en el tramo más barato de peajes del PVPC.",
+          "valores": [
+            "Luz"
+          ]
+        },
+        {
+          "titulo": "Deuda de EE. UU. al 5%",
+          "texto": "El bono a 10 años paga un 5,016% y el mercado espera 89 puntos básicos de subidas hasta julio.",
+          "valores": [
+            "S&P 500",
+            "EUR/USD"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "titulo": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "slides": [
+        {
+          "titulo": "Esto no son recomendaciones",
+          "texto": "Son ideas para investigar por tu cuenta, cada una con su riesgo. No es asesoramiento financiero.",
+          "aviso": true
+        },
+        {
+          "titulo": "Infraestructura de IA",
+          "texto": "Cae un 22% desde octubre. Riesgo: las cuentas de Nvidia y los tipos pueden alargar la caída.",
+          "aviso": true,
+          "valores": [
+            "Nvidia",
+            "Broadcom"
+          ]
+        },
+        {
+          "titulo": "Euro débil",
+          "texto": "Cerca de su mínimo en 19 meses. Riesgo: un giro de la Fed o del BCE puede darle la vuelta rápido.",
+          "aviso": true,
+          "valores": [
+            "EUR/USD"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agenda",
+      "titulo": "Agenda",
+      "emoji": "📅",
+      "color": "#8B5CF6",
+      "slides": [
+        {
+          "titulo": "09:00 · Abre la bolsa española",
+          "texto": "Con los futuros europeos a la baja.",
+          "dato": "09:00",
+          "tendencia": "flat",
+          "valores": [
+            "IBEX 35"
+          ]
+        },
+        {
+          "titulo": "Hoy · PIB de la eurozona",
+          "texto": "Tercer trimestre, de Eurostat; hora sin confirmar.",
+          "tendencia": "flat",
+          "valores": [
+            "Euro Stoxx 50"
+          ]
+        },
+        {
+          "titulo": "19:15 · Votación sobre Hernández de Cos",
+          "texto": "En la comisión de Asuntos Económicos de la Eurocámara.",
+          "dato": "19:15",
+          "tendencia": "flat",
+          "valores": [
+            "Euríbor"
+          ]
+        },
+        {
+          "titulo": "Tras el cierre · Toll Brothers",
+          "texto": "Resultados de la constructora de viviendas de EE. UU.",
+          "tendencia": "flat",
+          "valores": [
+            "S&P 500"
+          ]
+        }
+      ]
+    }
+  ],
+  "reels": [
+    {
+      "categoria": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "titulo": "Asia y los futuros, en rojo a dos días de la Fed",
+      "texto": "El Kospi coreano cae un 1,4% y el Nikkei un 0,3%. Los futuros del Euro Stoxx 50 bajan un 0,4%, los del DAX un 0,5% y los del Nasdaq un 0,5%: pesa el castigo del viernes a la IA.",
+      "dato": "−1,4%",
+      "cambio": "−1,4%",
+      "tendencia": "down",
+      "valores": [
+        "Kospi",
+        "Nikkei 225",
+        "Euro Stoxx 50",
+        "Nasdaq"
+      ],
+      "paraTi": "Si tienes un fondo indexado, la semana arranca con dudas. Un día así apenas cambia nada a largo plazo; lo que más puede moverlo esta semana es la Fed del miércoles.",
+      "fuente": "Reuters (The Star)",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
+    },
+    {
+      "categoria": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "titulo": "Nvidia, ante su semana clave: cuentas antes del miércoles",
+      "texto": "Nvidia tiene hasta el miércoles para presentar su informe trimestral (10-Q), que retrasó por «debilidades materiales» en sus controles. El jueves, Huang declara a puerta cerrada ante el comité de Inteligencia de la Cámara.",
+      "valores": [
+        "Nvidia",
+        "Nasdaq",
+        "S&P 500"
+      ],
+      "paraTi": "Nvidia es de las empresas que más pesan en el S&P 500 y el MSCI World, así que lo que pase con sus cuentas se nota en muchos fondos indexados y planes de pensiones.",
+      "fuente": "Reuters (The Star)",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
+    },
+    {
+      "categoria": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "titulo": "El bitcoin respira: vuelve a 46.070 $ tras su peor semana",
+      "texto": "Tras perder casi un 22% la semana pasada y tocar 44.227 $ el sábado, el bitcoin recupera algo de terreno esta madrugada y cotiza en 46.070 $.",
+      "dato": "46.070 $",
+      "cambio": "+4,2%",
+      "tendencia": "up",
+      "valores": [
+        "Bitcoin"
+      ],
+      "grafica": {
+        "valores": [
+          52358,
+          44227,
+          46070
+        ],
+        "etiquetas": [
+          "4 dic",
+          "5 dic",
+          "7 dic"
+        ]
+      },
+      "paraTi": "Solo te afecta si tienes cripto. Un rebote tras una caída tan grande no significa que haya pasado el riesgo: el bitcoin puede moverse un 10% en un día.",
+      "fuente": "Reuters (The Star)",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "politica",
+      "titulo": "Hernández de Cos se examina hoy en la Eurocámara para presidir el BCE",
+      "texto": "El español, elegido por los líderes de la UE para sustituir a Lagarde, comparece hoy ante la comisión de Asuntos Económicos del Parlamento Europeo. La votación está prevista a las 19:15.",
+      "valores": [
+        "Euríbor",
+        "EUR/USD",
+        "Euro Stoxx 50"
+      ],
+      "paraTi": "Quien presida el BCE dirige las decisiones de tipos que mueven el euríbor, y con él tu hipoteca variable y lo que te pagan por los depósitos. Hoy no cambia nada de eso.",
+      "fuente": "EFE (Infobae)",
+      "url": "https://www.infobae.com/america/agencias/2026/12/07/lunes-7-de-diciembre-de-2026-0200-gmt/"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "bolsillo",
+      "titulo": "Mañana es festivo: la luz, en horario valle las 24 horas",
+      "texto": "El 8 de diciembre es festivo nacional, así que todas las horas del PVPC van en tramo valle, como el domingo. Hoy lunes, las más caras son de 10 a 14 h y de 18 a 22 h. El domingo, el kWh medio salió a 0,2117 €.",
+      "dato": "24 h valle",
+      "tendencia": "flat",
+      "valores": [
+        "Luz"
+      ],
+      "paraTi": "Si tienes la tarifa regulada (PVPC), mañana los peajes son los más bajos todo el día. En tarifa fija del mercado libre no cambia nada.",
+      "fuente": "Tarifaluzhora",
+      "url": "https://tarifaluzhora.es/noticias/festivo-diciembre-2026-luz-pvpc-domingo"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "global",
+      "titulo": "EE. UU. paga más de un 5% por su deuda a 10 años",
+      "texto": "El interés del bono estadounidense a 10 años está en el 5,016%, pese a bajar 5 puntos básicos el viernes. Los futuros dan por hecha una subida de tipos de la Fed esta semana y 89 puntos básicos de subidas hasta julio.",
+      "dato": "5,016%",
+      "tendencia": "up",
+      "valores": [
+        "S&P 500",
+        "EUR/USD"
+      ],
+      "paraTi": "Cuando EE. UU. paga tanto por su deuda, el dinero tiende a ir hacia el dólar: el euro se abarata y lo que compras en dólares (viajes, compras online) te sale algo más caro.",
+      "fuente": "Reuters (The Star)",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
+    },
+    {
+      "categoria": "Agenda",
+      "emoji": "📅",
+      "color": "#8B5CF6",
+      "formato": "semana_que_viene",
+      "titulo": "La semana que viene: Fed, IPC de EE. UU. y Broadcom",
+      "texto": "Martes 8, 04:30: banco central de Australia. Miércoles 9, 20:00: Fed (se espera subida de 0,25 puntos), y tras el cierre, Broadcom y Adobe. Jueves 10, 14:30: IPC de EE. UU. (previsión 3,7%). El BCE decide el 17.",
+      "valores": [
+        "S&P 500",
+        "EUR/USD",
+        "Broadcom",
+        "Euríbor"
+      ],
+      "paraTi": "Si la Fed sube tipos y el IPC sale alto, el dólar puede seguir fuerte y el BCE notar más presión para subir el 17 de diciembre, lo que acabaría llegando al euríbor de tu hipoteca.",
+      "fuente": "Pound Sterling Live",
+      "url": "https://www.poundsterlinglive.com/gbp-live-today/24000-a-week-dominated-by-central-banks-looms-for-fx"
+    },
+    {
+      "categoria": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "titulo": "Idea: la infraestructura de IA tras caer un 22%",
+      "texto": "Las empresas de infraestructura de IA del S&P 500 caen un 22% desde octubre y Nvidia ha perdido 2,6 billones $ de valor. Riesgo: las dudas sobre las cuentas de Nvidia y la subida de tipos pueden alargar la caída.",
+      "aviso": true,
+      "valores": [
+        "Nvidia",
+        "Broadcom",
+        "Nasdaq"
+      ],
+      "fuente": "Reuters (The Star)",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
+    },
+    {
+      "categoria": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "titulo": "Idea: el euro cerca de su mínimo en 19 meses",
+      "texto": "El euro está en 1,0821 $, cerca del mínimo de 19 meses (1,0789). Interesa a empresas europeas que venden mucho en dólares. Riesgo: si la Fed se modera o el BCE sube más de lo esperado, el euro puede girar rápido.",
+      "aviso": true,
+      "valores": [
+        "EUR/USD"
+      ],
+      "fuente": "Reuters (The Star)",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
+    }
+  ],
+  "agenda": [
+    {
+      "hora": "",
+      "titulo": "Pedidos industriales de Alemania",
+      "texto": "Dato de octubre de Destatis (hora sin confirmar). Mide la salud de la industria alemana.",
+      "tipo": "macro",
+      "importancia": "media",
+      "pais": "Alemania",
+      "valores": [
+        "DAX"
+      ]
+    },
+    {
+      "hora": "",
+      "titulo": "Reservas de divisas de China",
+      "texto": "Dato de noviembre de la SAFE (hora sin confirmar).",
+      "tipo": "macro",
+      "importancia": "baja",
+      "pais": "China",
+      "valores": [
+        "EUR/USD"
+      ]
+    },
+    {
+      "hora": "09:00",
+      "titulo": "Abre la bolsa española",
+      "texto": "Con los futuros del Euro Stoxx 50 a la baja (−0,4%) tras la caída de Wall Street del viernes.",
+      "tipo": "bolsa",
+      "importancia": "media",
+      "pais": "España",
+      "valores": [
+        "IBEX 35"
+      ]
+    },
+    {
+      "hora": "",
+      "titulo": "PIB de la eurozona (3T)",
+      "texto": "Eurostat publica el PIB del tercer trimestre de la UE y la eurozona (hora sin confirmar).",
+      "tipo": "macro",
+      "importancia": "media",
+      "pais": "Eurozona",
+      "valores": [
+        "Euro Stoxx 50",
+        "EUR/USD"
+      ]
+    },
+    {
+      "hora": "",
+      "titulo": "Habla Bailey (Banco de Inglaterra)",
+      "texto": "Discurso del gobernador; el mercado da un 83% de probabilidad a una subida del BoE el 17 de diciembre (hora sin confirmar).",
+      "tipo": "discurso",
+      "importancia": "baja",
+      "pais": "Reino Unido",
+      "valores": [
+        "EUR/USD"
+      ]
+    },
+    {
+      "hora": "19:15",
+      "titulo": "Votación sobre Hernández de Cos",
+      "texto": "La comisión de Asuntos Económicos de la Eurocámara vota tras examinar al candidato español a presidir el BCE.",
+      "tipo": "banco_central",
+      "importancia": "media",
+      "pais": "UE",
+      "valores": [
+        "Euríbor",
+        "EUR/USD"
+      ]
+    },
+    {
+      "hora": "",
+      "titulo": "Toll Brothers presenta resultados",
+      "texto": "La constructora de viviendas de EE. UU. publica cuentas tras el cierre de Wall Street.",
+      "tipo": "resultados",
+      "importancia": "baja",
+      "pais": "EE. UU.",
+      "valores": [
+        "S&P 500"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "nombre": "Reuters (The Star): Asia shares edge down, with wary eye on Nvidia",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
+    },
+    {
+      "nombre": "Business Standard: Asian stocks slip as Nvidia selloff and rate decisions weigh",
+      "url": "https://www.business-standard.com/amp/markets/news/asian-stocks-slip-as-nvidia-selloff-and-rate-decisions-weigh-on-sentiment-126120700054_1.html"
+    },
+    {
+      "nombre": "EFE (Infobae): temas del lunes 7 de diciembre",
+      "url": "https://www.infobae.com/america/agencias/2026/12/07/lunes-7-de-diciembre-de-2026-0200-gmt/"
+    },
+    {
+      "nombre": "investingLive: Hernández de Cos, elegido para presidir el BCE",
+      "url": "https://investinglive.com/es/bancos-centrales/el-bce-nombra-presidente-al-espanol-hernandez-de-cos-con-3-retos-desde-el-primer-dia/"
+    },
+    {
+      "nombre": "Tarifaluzhora: festivos de diciembre y PVPC",
+      "url": "https://tarifaluzhora.es/noticias/festivo-diciembre-2026-luz-pvpc-domingo"
+    },
+    {
+      "nombre": "Tarifaluzhora: precio de la luz",
+      "url": "https://tarifaluzhora.es/"
+    },
+    {
+      "nombre": "Pound Sterling Live: semana de bancos centrales",
+      "url": "https://www.poundsterlinglive.com/gbp-live-today/24000-a-week-dominated-by-central-banks-looms-for-fx"
+    },
+    {
+      "nombre": "Earnings Watcher: resultados del 7 al 10 de diciembre",
+      "url": "https://earnings-watcher.com/wiki/earnings-implied-moves-2026-12-07"
+    }
+  ]
+}
