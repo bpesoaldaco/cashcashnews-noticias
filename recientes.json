@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-08",
  "aviso": "Solo informativo. No es asesoramiento financiero ni una recomendación de compra o venta.",
  "valores": {
   "IBEX 35": {
@@ -1889,14 +1889,7 @@
      "fuente": "Zacks",
      "url": "https://finviz.com/news/413860/chevron-exxon-mobil-stocks-retreat-from-52-week-highs-buy-the-dip"
     }
-   ],
-   "variacion": {
-    "cambio": "−12%",
-    "tendencia": "down",
-    "periodo": "1 mes",
-    "hasta": "2026-11-23",
-    "fuente": "TIKR"
-   }
+   ]
   },
   "Cisco": {
    "revisado": "2026-12-06"
@@ -2041,14 +2034,7 @@
      "fuente": "Zacks",
      "url": "https://finviz.com/news/413860/chevron-exxon-mobil-stocks-retreat-from-52-week-highs-buy-the-dip"
     }
-   ],
-   "variacion": {
-    "cambio": "−14%",
-    "tendencia": "down",
-    "periodo": "1 mes",
-    "hasta": "2026-11-23",
-    "fuente": "TIKR"
-   }
+   ]
   },
   "Ford": {
    "revisado": "2026-12-06",
@@ -2582,22 +2568,28 @@
    }
   },
   "Satellogic": {
-   "revisado": "2026-11-29",
+   "revisado": "2026-12-08",
    "resumen": "Ingresó unos 16 M$ en el tercer trimestre (+342%) y firmó un pedido de satélites de unos 37 M$ con un Gobierno.",
    "titulares": [
     {
      "fecha": "2026-11-11",
-     "titulo": "Satellogic multiplica por más de cuatro sus ingresos trimestrales",
-     "fuente": "Business News Today",
-     "url": "https://business-news-today.com/satellogic-revenue-surges-342-but-28m-profit-masks-an-operating-loss/"
+     "titulo": "Satellogic entrega un satélite a Portugal y firma una venta de 37 M$",
+     "fuente": "NewSpace Economy",
+     "url": "https://newspaceeconomy.ca/2026/11/11/satellogic-portugal-delivery-37-million-satellite-sale/"
+    },
+    {
+     "fecha": "2026-11-10",
+     "titulo": "Satellogic presenta resultados del tercer trimestre de 2026",
+     "fuente": "Finviz",
+     "url": "https://finviz.com/news/420504/satellogic-reports-third-quarter-2026-financial-results"
     }
    ]
   },
   "ServiceNow": {
-   "revisado": "2026-11-29"
+   "revisado": "2026-12-08"
   },
   "Shopify": {
-   "revisado": "2026-11-29",
+   "revisado": "2026-12-08",
    "resumen": "Bajó un 8,7% el 3 de noviembre tras resultados y un 13% en el mes, aunque sus ingresos crecieron un 32%.",
    "titulares": [
     {
@@ -2609,16 +2601,31 @@
    ]
   },
   "Snowflake": {
-   "revisado": "2026-11-29"
+   "revisado": "2026-12-08",
+   "resumen": "El 2 de diciembre presentó ventas de producto un 45% mayores y elevó su previsión anual a 6.230 M$, aunque el beneficio por acción quedó bajo lo esperado.",
+   "titulares": [
+    {
+     "fecha": "2026-12-03",
+     "titulo": "Snowflake se dispara pese a fallar en beneficio por la previsión de ventas",
+     "fuente": "MarketWatch",
+     "url": "https://www.morningstar.com/news/marketwatch/20261203134/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss"
+    },
+    {
+     "fecha": "2026-12-02",
+     "titulo": "Snowflake sube tras acelerar ventas de producto un 45%",
+     "fuente": "The Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/02/snowflake-stock-surges-on-soaring-sales"
+    }
+   ]
   },
   "SoFi": {
-   "revisado": "2026-11-29"
+   "revisado": "2026-12-08"
   },
   "Spotify": {
-   "revisado": "2026-11-29"
+   "revisado": "2026-12-08"
   },
   "Stanley Black & Decker": {
-   "revisado": "2026-11-29",
+   "revisado": "2026-12-08",
    "resumen": "Se disparó un 15,5% el 4 de noviembre tras sus resultados y una nueva recompra de acciones de 1.000 M$.",
    "titulares": [
     {
@@ -2630,10 +2637,10 @@
    ]
   },
   "Starbucks": {
-   "revisado": "2026-11-29"
+   "revisado": "2026-12-08"
   },
   "Strategy (MicroStrategy)": {
-   "revisado": "2026-11-29",
+   "revisado": "2026-12-08",
    "resumen": "Compró 485 bitcoins entre el 9 y el 15 de noviembre y ya tiene 850.849; la acción cayó un 6,5% esa semana.",
    "titulares": [
     {
@@ -2645,68 +2652,74 @@
    ]
   },
   "Super Micro Computer": {
-   "revisado": "2026-11-29"
+   "revisado": "2026-12-08",
+   "resumen": "El 1 de diciembre subió un 8,1%, hasta 25,70 $, recuperando parte de una caída del 22% en el último mes.",
+   "titulares": [
+    {
+     "fecha": "2026-12-01",
+     "titulo": "Super Micro sube un 8,1% tras caer un 22% en un mes",
+     "fuente": "Unusual Whales",
+     "url": "https://unusualwhales.com/news/super-micro-computer-stock-rises-biggest-gain-2026-12-01"
+    }
+   ]
   },
   "Target": {
-   "revisado": "2026-11-29"
+   "revisado": "2026-12-08",
+   "resumen": "El 18 de noviembre presentó ventas un 7,1% mayores y subió su previsión de crecimiento anual al 6%; la acción acumula más de un 60% en el año.",
+   "titulares": [
+    {
+     "fecha": "2026-11-18",
+     "titulo": "Ventas un 7,1% mayores y previsión anual elevada al 6%",
+     "fuente": "Fast Company",
+     "url": "https://fastcompany.com/91644799/target-earnings-sales-rise-tariff-refunds-help-as-tgt-stock-soars"
+    }
+   ]
   },
   "Tesla": {
-   "revisado": "2026-11-29",
+   "revisado": "2026-12-08",
    "resumen": "Subió un 15,6% en la semana hasta el 13 de noviembre; ese día abrió las reservas del Cybercab a 29.990 $.",
    "titulares": [
     {
-     "fecha": "2026-11-16",
-     "titulo": "Tesla abre las reservas del Cybercab a 29.990 $",
-     "fuente": "Gotrade",
-     "url": "https://www.heygotrade.com/en/news/tesla-tsla-stock-news-november-16-2026/"
-    },
-    {
-     "fecha": "2026-11-13",
-     "titulo": "Tesla sube un 15,6% en una semana por los planes del Cybercab",
-     "fuente": "TIKR",
-     "url": "https://www.tikr.com/blog/tesla-soars-16-in-a-week-as-musk-clears-room-for-increased-cybercab-production"
+     "fecha": "2026-12-01",
+     "titulo": "Tesla se mantiene en 418,58 $ con la recuperación de ventas en Europa",
+     "fuente": "Journal Arta",
+     "url": "https://journalarta.com/en/2026/12/01/tesla-stock-holds-at-418-58-as-european-sales-rebound-meets-profit-pressure/"
     }
    ]
   },
   "Texas Instruments": {
-   "revisado": "2026-11-29"
+   "revisado": "2026-12-08"
   },
   "TJX": {
-   "revisado": "2026-11-29"
+   "revisado": "2026-12-08"
   },
   "Uber": {
-   "revisado": "2026-11-29"
+   "revisado": "2026-12-08"
   },
   "UNFI": {
-   "revisado": "2026-11-29",
+   "revisado": "2026-12-08",
    "resumen": "Subió cerca de un 7% el 17 de noviembre; presentará resultados trimestrales el 8 de diciembre."
   },
   "UnitedHealth": {
-   "revisado": "2026-11-29",
+   "revisado": "2026-12-08",
    "resumen": "Cayó un 5,4% el 17 de noviembre y un 10,2% el 18, junto a otras aseguradoras de salud; en un mes pierde un 16,5%.",
    "titulares": [
     {
-     "fecha": "2026-11-19",
-     "titulo": "UnitedHealth se hunde un 10,2% sin noticias de la empresa",
-     "fuente": "Trefis",
-     "url": "https://www.trefis.com/stock/unh/articles/626878/what-just-happened-to-unitedhealth-stock/2026-11-19"
-    },
-    {
-     "fecha": "2026-11-18",
-     "titulo": "UnitedHealth cae un 5,4% junto a otras aseguradoras de salud",
-     "fuente": "Trefis",
-     "url": "https://www.trefis.com/articles/626290/why-is-unitedhealth-stock-falling/2026-11-18"
+     "fecha": "2026-12-02",
+     "titulo": "UnitedHealth rebota a 356,63 $, aún bajo su media de 50 sesiones",
+     "fuente": "Journal Arta",
+     "url": "https://journalarta.com/en/2026/12/02/unitedhealth-rebounds-to-356-63-but-remains-below-50-day-average/"
     }
    ]
   },
   "Verizon": {
-   "revisado": "2026-11-29"
+   "revisado": "2026-12-08"
   },
   "Visa": {
-   "revisado": "2026-11-29"
+   "revisado": "2026-12-08"
   },
   "Walmart": {
-   "revisado": "2026-11-29",
+   "revisado": "2026-12-08",
    "resumen": "Vendió 188.800 M$ en el trimestre (+5,2%) y mejoró su previsión anual por tercera vez; la acción bajó un 2% ese día.",
    "titulares": [
     {
@@ -2718,34 +2731,37 @@
    ]
   },
   "Wells Fargo": {
-   "revisado": "2026-11-29"
+   "revisado": "2026-12-08"
   },
   "Western Digital": {
-   "revisado": "2026-11-29"
+   "revisado": "2026-12-08"
   },
   "Alibaba": {
-   "revisado": "2026-11-29",
-   "resumen": "Cayó un 13,7% en la semana hasta el 13 de noviembre; el 19 presentó ingresos por encima de lo previsto y su nube con IA creció un 53%.",
+   "revisado": "2026-12-08",
+   "resumen": "El 19 de noviembre publicó ingresos un 10% mayores; su negocio de nube e IA creció un 53%, aunque el beneficio no alcanzó lo esperado.",
    "titulares": [
     {
      "fecha": "2026-11-19",
-     "titulo": "Alibaba supera previsiones de ingresos y su nube con IA crece un 53%",
-     "fuente": "The Edge Malaysia",
-     "url": "https://theedgemalaysia.com/node/826516"
-    },
-    {
-     "fecha": "2026-11-13",
-     "titulo": "Alibaba cae un 13,7% en la semana por el temor a límites a los chips",
-     "fuente": "FourWeekMBA",
-     "url": "https://fourweekmba.com/ai-alibaba-tencent-lose-749b-in-a-week-cambricon-gains-22/"
+     "titulo": "La nube de IA de Alibaba crece un 53%; el beneficio decepciona",
+     "fuente": "Finviz",
+     "url": "https://finviz.com/news/425055/alibaba-ai-cloud-revenue-surges-53-as-quarterly-earnings-miss-analyst-forecasts"
     }
    ]
   },
   "BYD": {
-   "revisado": "2026-11-29"
+   "revisado": "2026-12-08",
+   "resumen": "En noviembre vendió 500.170 vehículos eléctricos e híbridos enchufables, un 4,2% más que hace un año y su primer mes de 2026 por encima del medio millón.",
+   "titulares": [
+    {
+     "fecha": "2026-12-02",
+     "titulo": "BYD supera por primera vez este año el medio millón de ventas en un mes",
+     "fuente": "electrive",
+     "url": "https://electrive.com/2026/12/02/byd-sells-half-a-million-nevs-in-a-single-month-for-the-first-time-this-year"
+    }
+   ]
   },
   "Tencent": {
-   "revisado": "2026-11-29",
+   "revisado": "2026-12-08",
    "resumen": "Ingresó 207.340 M de yuanes en el trimestre (+8%), menos de lo previsto; cayó un 7,9% en la semana hasta el 13 de noviembre.",
    "titulares": [
     {
@@ -2763,10 +2779,10 @@
    ]
   },
   "Xiaomi": {
-   "revisado": "2026-11-29"
+   "revisado": "2026-12-08"
   },
   "Samsung": {
-   "revisado": "2026-11-29",
+   "revisado": "2026-12-08",
    "titulares": [
     {
      "fecha": "2026-11-17",
@@ -2777,26 +2793,20 @@
    ]
   },
   "Sony": {
-   "revisado": "2026-11-29"
+   "revisado": "2026-12-08"
   },
   "Toyota": {
-   "revisado": "2026-11-29"
+   "revisado": "2026-12-08"
   },
   "TSMC": {
-   "revisado": "2026-11-29",
-   "resumen": "Llegó a subir un 7,3% el 9 de noviembre en Taipéi y cayó un 2,3% el 12; prevé ingresos de 52.300-54.300 M$ en el cuarto trimestre.",
+   "revisado": "2026-12-08",
+   "resumen": "Sus ingresos de octubre subieron un 59,7% interanual, hasta 367.470 millones de dólares taiwaneses, por la demanda de chips para IA.",
    "titulares": [
     {
-     "fecha": "2026-11-12",
-     "titulo": "TSMC cae un 2,3% y pierde 43.300 M$ de valor en bolsa",
-     "fuente": "FourWeekMBA",
-     "url": "https://fourweekmba.com/ai-tsmc-sheds-43b-at-the-close-as-quanta-and-wiwynn-fall-65/"
-    },
-    {
      "fecha": "2026-11-10",
-     "titulo": "TSMC llega a subir un 7,3% en Taipéi tras activarse el fondo de estabilización",
-     "fuente": "TIKR",
-     "url": "https://www.tikr.com/ja/blog/tsmc-rallies-7-in-taipei-as-nvidia-reportedly-asks-it-to-draft-3d-dram-plans"
+     "titulo": "TSMC dispara un 59,7% sus ingresos de octubre por la IA",
+     "fuente": "Finviz",
+     "url": "https://finviz.com/news/419780/tsmc-reports-597-rise-in-october-revenue-to-nt36747-billion-amid-ai-chip-demand"
     }
    ]
   },
@@ -2833,22 +2843,20 @@
  },
  "enNuestrasNoticias": {
   "IBEX 35": {
-   "fecha": "2026-12-07",
-   "titulo": "IBEX 35 (viernes)",
-   "cambio": "−0,63%",
-   "tendencia": "down"
+   "fecha": "2026-12-08",
+   "titulo": "El IBEX aguanta (+0,16%) con Puig y las eléctricas",
+   "cambio": "+0,16%",
+   "tendencia": "up"
   },
   "Euro Stoxx 50": {
-   "fecha": "2026-12-07",
-   "titulo": "Futuros",
-   "frase": "Euro Stoxx 50 −0,4%, DAX −0,5%, S&P 500 −0,2% y Nasdaq −0,5%.",
-   "cambio": "−0,4%",
+   "fecha": "2026-12-08",
+   "titulo": "Euro Stoxx 50: −0,21%",
+   "cambio": "−0,21%",
    "tendencia": "down"
   },
   "DAX": {
-   "fecha": "2026-12-07",
-   "titulo": "Asia y los futuros, en rojo a dos días de la Fed",
-   "frase": "Los futuros del Euro Stoxx 50 bajan un 0,4%, los del DAX un 0,5% y los del Nasdaq un 0,5%: pesa el castigo del viernes a la IA."
+   "fecha": "2026-12-08",
+   "titulo": "La eurozona crece un 0,4% y España, un 0,6%"
   },
   "CAC 40": {
    "fecha": "2026-12-05",
@@ -2866,17 +2874,19 @@
    "frase": "FTSE MIB +2,36%, DAX +2,08%, Londres +1,75% y París +1,61%."
   },
   "S&P 500": {
-   "fecha": "2026-12-07",
-   "titulo": "EE. UU. paga más de un 5% por su deuda a 10 años"
+   "fecha": "2026-12-08",
+   "titulo": "Wall Street pierde un 1% y los chips, casi un 4%",
+   "frase": "El S&P 500 cierra en 7.222,54 (−1,02%) y el Nasdaq en 23.826,04 (−1,49%), arrastrados por Tesla, Nvidia y los chips.",
+   "cambio": "−1,02%",
+   "tendencia": "down"
   },
   "Nasdaq": {
-   "fecha": "2026-12-07",
-   "titulo": "Asia y los futuros, en rojo a dos días de la Fed",
-   "frase": "Los futuros del Euro Stoxx 50 bajan un 0,4%, los del DAX un 0,5% y los del Nasdaq un 0,5%: pesa el castigo del viernes a la IA."
+   "fecha": "2026-12-08",
+   "titulo": "Tesla se hunde un 10,4%: adiós a la fusión con SpaceX"
   },
   "Dow Jones": {
-   "fecha": "2026-12-05",
-   "titulo": "Wall Street borra en un día lo ganado en la semana"
+   "fecha": "2026-12-08",
+   "titulo": "Wall Street pierde un 1% y los chips, casi un 4%"
   },
   "Russell 2000": {
    "fecha": "2026-12-05",
@@ -2884,49 +2894,51 @@
    "frase": "S&P 500 prácticamente plano; Nasdaq +0,2%; Russell 2000 +0,8%."
   },
   "Nikkei 225": {
-   "fecha": "2026-12-07",
-   "titulo": "Asia y los futuros, en rojo a dos días de la Fed"
+   "fecha": "2026-12-08",
+   "titulo": "Asia esta madrugada, dividida"
   },
   "Hang Seng": {
-   "fecha": "2026-12-01",
-   "titulo": "Corea sigue al alza tras ganar un 6,2% el lunes",
-   "frase": "El Nikkei cede un 0,2% y el Hang Seng un 1,1%."
+   "fecha": "2026-12-08",
+   "titulo": "Asia esta madrugada, dividida",
+   "frase": "Kospi +1,1%, Taiex +0,66% y Hang Seng +0,45%."
   },
   "Bitcoin": {
-   "fecha": "2026-12-07",
-   "titulo": "Bitcoin",
-   "cambio": "+4,2%",
-   "tendencia": "up"
+   "fecha": "2026-12-08",
+   "titulo": "Petróleo, oro y bitcoin",
+   "frase": "Bitcoin 47.614 $ (+2,6%) tras rozar los 40.000 $ el fin de semana."
   },
   "Ethereum": {
    "fecha": "2026-11-29",
    "titulo": "La cripto de Trump se hunde un 50% en un día"
   },
   "Brent": {
-   "fecha": "2026-12-07",
-   "titulo": "Brent",
-   "cambio": "+0,3%",
-   "tendencia": "up"
+   "fecha": "2026-12-08",
+   "titulo": "Minas en Ormuz, y aun así el petróleo baja",
+   "frase": "Irán dice que tres petroleros chocaron con minas en Ormuz, pero el Brent cae a 89,34 $, mínimo desde el 24 de noviembre y cuarta bajada seguida: pesa más el exceso de oferta.",
+   "cambio": "−0,61%",
+   "tendencia": "down"
   },
   "Oro": {
-   "fecha": "2026-12-07",
-   "titulo": "Oro",
-   "cambio": "0%",
-   "tendencia": "flat"
+   "fecha": "2026-12-08",
+   "titulo": "Petróleo, oro y bitcoin",
+   "frase": "Oro 3.803 $ (+0,52%)."
   },
   "EUR/USD": {
-   "fecha": "2026-12-07",
-   "titulo": "Idea: el euro cerca de su mínimo en 19 meses"
+   "fecha": "2026-12-08",
+   "titulo": "El euro se recupera",
+   "frase": "EUR/USD a 1,0872 (+0,54%).",
+   "cambio": "+0,54%",
+   "tendencia": "up"
   },
   "Acciona": {
-   "fecha": "2026-12-05",
-   "titulo": "Abajo: ACS y la banca",
-   "frase": "ACS −2,96%, Ferrovial −1,97%, BBVA −1,76% y Acciona −1,73%."
+   "fecha": "2026-12-08",
+   "titulo": "El IBEX aguanta (+0,16%) con Puig y las eléctricas",
+   "frase": "Suben Puig (+1,6%), Endesa (+1,57%), Cellnex (+1,47%) y Naturgy (+1,39%); caen Solaria (−3,83%), Acciona Energía (−2,52%) y ACS (−1,6%)."
   },
   "Acciona Energía": {
-   "fecha": "2026-11-28",
-   "titulo": "El IBEX gana un 2,72% y se acerca a los 19.400",
-   "frase": "Tiran ArcelorMittal (+4,69%), Santander (+4,43%) y Acciona Energía (+4,05%)."
+   "fecha": "2026-12-08",
+   "titulo": "El IBEX aguanta (+0,16%) con Puig y las eléctricas",
+   "frase": "Suben Puig (+1,6%), Endesa (+1,57%), Cellnex (+1,47%) y Naturgy (+1,39%); caen Solaria (−3,83%), Acciona Energía (−2,52%) y ACS (−1,6%)."
   },
   "Acerinox": {
    "fecha": "2026-11-25",
@@ -2934,8 +2946,9 @@
    "frase": "ArcelorMittal se hunde un 7,65%, con Acerinox y Solaria por encima del −4%."
   },
   "ACS": {
-   "fecha": "2026-12-05",
-   "titulo": "Abajo: ACS y la banca"
+   "fecha": "2026-12-08",
+   "titulo": "El IBEX aguanta (+0,16%) con Puig y las eléctricas",
+   "frase": "Suben Puig (+1,6%), Endesa (+1,57%), Cellnex (+1,47%) y Naturgy (+1,39%); caen Solaria (−3,83%), Acciona Energía (−2,52%) y ACS (−1,6%)."
   },
   "Aena": {
    "fecha": "2026-11-17",
@@ -2975,8 +2988,9 @@
    "frase": "Sabadell (−2,07%), Bankinter y CaixaBank bajaron tras el aviso de la NSA sobre la IA y el cifrado."
   },
   "Cellnex": {
-   "fecha": "2026-11-25",
-   "titulo": "Telefónica y Cellnex, refugio"
+   "fecha": "2026-12-08",
+   "titulo": "El IBEX aguanta (+0,16%) con Puig y las eléctricas",
+   "frase": "Suben Puig (+1,6%), Endesa (+1,57%), Cellnex (+1,47%) y Naturgy (+1,39%); caen Solaria (−3,83%), Acciona Energía (−2,52%) y ACS (−1,6%)."
   },
   "Colonial": {
    "fecha": "2026-11-26",
@@ -2989,8 +3003,9 @@
    "frase": "Indra +3,70%, Acciona +1,92% y Enagás +1,86%."
   },
   "Endesa": {
-   "fecha": "2026-11-19",
-   "titulo": "RBC sube el precio objetivo de Endesa"
+   "fecha": "2026-12-08",
+   "titulo": "Idea: las eléctricas en días de dudas",
+   "frase": "Endesa y Naturgy subieron ayer mientras caía la tecnología."
   },
   "Ferrovial": {
    "fecha": "2026-12-05",
@@ -3038,14 +3053,14 @@
    "frase": "ArcelorMittal +4,69%, Santander +4,43%, Acciona Energía +4,05%, Merlin +3,88% y Logista +3,61%."
   },
   "Naturgy": {
-   "fecha": "2026-11-24",
-   "titulo": "Los que más bajan",
-   "frase": "Repsol −2,25% con el petróleo, Telefónica −1,31% y Naturgy −0,80%."
+   "fecha": "2026-12-08",
+   "titulo": "El IBEX aguanta (+0,16%) con Puig y las eléctricas",
+   "frase": "Suben Puig (+1,6%), Endesa (+1,57%), Cellnex (+1,47%) y Naturgy (+1,39%); caen Solaria (−3,83%), Acciona Energía (−2,52%) y ACS (−1,6%)."
   },
   "Puig": {
-   "fecha": "2026-12-01",
-   "titulo": "Puig compra Parfums de Marly y sube un 5,6%",
-   "cambio": "+5,61%",
+   "fecha": "2026-12-08",
+   "titulo": "El IBEX aguanta (+0,16%) con Puig y las eléctricas",
+   "cambio": "+0,16%",
    "tendencia": "up"
   },
   "Redeia": {
@@ -3055,8 +3070,8 @@
    "tendencia": "down"
   },
   "Repsol": {
-   "fecha": "2026-12-05",
-   "titulo": "El Brent pierde más de un 5% en la semana"
+   "fecha": "2026-12-08",
+   "titulo": "Minas en Ormuz, y aun así el petróleo baja"
   },
   "Sabadell": {
    "fecha": "2026-12-04",
@@ -3070,8 +3085,9 @@
    "tendencia": "up"
   },
   "Solaria": {
-   "fecha": "2026-12-01",
-   "titulo": "El IBEX se desinfla tras el 29N: de +1,6% a plano"
+   "fecha": "2026-12-08",
+   "titulo": "Lo que más baja",
+   "frase": "Solaria −3,83%, Acciona Energía −2,52% y ACS −1,6%."
   },
   "Telefónica": {
    "fecha": "2026-12-05",
@@ -3135,9 +3151,9 @@
    "frase": "Fresenius Medical Care cae un 4,77% y Fresenius SE un 3,09%."
   },
   "Infineon": {
-   "fecha": "2026-12-01",
-   "titulo": "Vistry se hunde más de un 60% tras pedir 500 M£",
-   "frase": "Mientras, los chips europeos (ASML, Infineon, Aixtron, Soitec) subieron."
+   "fecha": "2026-12-08",
+   "titulo": "Vestas se hunde un 18,5% por un fallo en una pala",
+   "frase": "En el Euro Stoxx 50 también cayeron Infineon (−3,48%) y Siemens Energy (−2,65%)."
   },
   "Lanxess": {
    "fecha": "2026-11-19",
@@ -3161,9 +3177,14 @@
    "titulo": "SAP confirma un ciberataque"
   },
   "Siemens": {
-   "fecha": "2026-11-19",
-   "titulo": "Pocos valores en verde",
-   "frase": "Deutsche Bank (+0,35%), Siemens (+0,34%) e Infineon (+0,28%) fueron de los pocos que subieron en el DAX."
+   "fecha": "2026-12-08",
+   "titulo": "Vestas se hunde un 18,5% por un fallo en una pala",
+   "frase": "En el Euro Stoxx 50 también cayeron Infineon (−3,48%) y Siemens Energy (−2,65%)."
+  },
+  "Siemens Energy": {
+   "fecha": "2026-12-08",
+   "titulo": "Vestas se hunde un 18,5% por un fallo en una pala",
+   "frase": "En el Euro Stoxx 50 también cayeron Infineon (−3,48%) y Siemens Energy (−2,65%)."
   },
   "UniCredit": {
    "fecha": "2026-11-28",
@@ -3298,6 +3319,11 @@
    "cambio": "−9,52%",
    "tendencia": "down"
   },
+  "JPMorgan": {
+   "fecha": "2026-12-08",
+   "titulo": "RENK y Genmab, también abajo",
+   "frase": "RENK cae un 6,4% tras una rebaja de JPMorgan; Genmab, un 9,5% por un posible retraso regulatorio en EE."
+  },
   "Meta": {
    "fecha": "2026-10-27",
    "titulo": "Nvidia invertirá 3.000 millones en Meta"
@@ -3319,8 +3345,10 @@
    "tendencia": "down"
   },
   "Nvidia": {
-   "fecha": "2026-12-07",
-   "titulo": "Nvidia, ante su semana clave: cuentas antes del miércoles"
+   "fecha": "2026-12-08",
+   "titulo": "Nvidia cae otro 5,7%: mañana acaba su plazo",
+   "cambio": "−5,7%",
+   "tendencia": "down"
   },
   "OpenAI": {
    "fecha": "2026-12-05",
@@ -3354,6 +3382,12 @@
    "fecha": "2026-11-18",
    "titulo": "Lo que dicen los analistas",
    "frase": "Bernstein baja a PepsiCo a Infraponderar (−3%) y Mizuho a Stanley Black & Decker a Neutral (−3,6%)."
+  },
+  "Tesla": {
+   "fecha": "2026-12-08",
+   "titulo": "Tesla se hunde un 10,4%: adiós a la fusión con SpaceX",
+   "cambio": "−10,4%",
+   "tendencia": "down"
   },
   "UNFI": {
    "fecha": "2026-11-18",
