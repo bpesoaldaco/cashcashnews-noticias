@@ -1,0 +1,700 @@
+{
+  "fecha": "2026-12-08",
+  "fechaTexto": "Martes 8 dic 2026",
+  "actualizado": "04:59 (hora de Madrid)",
+  "aviso": "Contenido solo informativo y educativo. No es asesoramiento financiero ni una recomendación de compra o venta. Cierres del lunes; Asia y Brent, de esta madrugada. La bolsa española aún no ha abierto.",
+  "indicadores": [
+    {
+      "id": "ibex",
+      "nombre": "IBEX 35",
+      "valor": "19.498,4",
+      "cambio": "+0,16%",
+      "tendencia": "up"
+    },
+    {
+      "id": "eurostoxx",
+      "nombre": "Euro Stoxx 50",
+      "valor": "6.188,39",
+      "cambio": "−0,21%",
+      "tendencia": "down"
+    },
+    {
+      "id": "dax",
+      "nombre": "DAX",
+      "valor": "—",
+      "cambio": "−0,37%",
+      "tendencia": "down"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "valor": "7.222,54",
+      "cambio": "−1,02%",
+      "tendencia": "down"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq",
+      "valor": "23.826,04",
+      "cambio": "−1,49%",
+      "tendencia": "down"
+    },
+    {
+      "id": "brent",
+      "nombre": "Brent",
+      "valor": "89,34 $",
+      "cambio": "−0,61%",
+      "tendencia": "down"
+    },
+    {
+      "id": "oro",
+      "nombre": "Oro",
+      "valor": "3.803 $",
+      "cambio": "+0,52%",
+      "tendencia": "up"
+    },
+    {
+      "id": "eurusd",
+      "nombre": "EUR/USD",
+      "valor": "1,0872",
+      "cambio": "+0,54%",
+      "tendencia": "up"
+    },
+    {
+      "id": "bitcoin",
+      "nombre": "Bitcoin",
+      "valor": "47.614 $",
+      "cambio": "+2,6%",
+      "tendencia": "up"
+    }
+  ],
+  "stories": [
+    {
+      "id": "mercados",
+      "titulo": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "slides": [
+        {
+          "titulo": "Wall Street, en rojo antes de la Fed",
+          "texto": "S&P 500 −1,02% y Nasdaq −1,49%. Los chips caen casi un 4% por Nvidia y Tesla se hunde.",
+          "dato": "7.222,54",
+          "cambio": "−1,02%",
+          "tendencia": "down",
+          "valores": [
+            "S&P 500",
+            "Nasdaq"
+          ]
+        },
+        {
+          "titulo": "Asia esta madrugada, dividida",
+          "texto": "Kospi +1,1%, Taiex +0,66% y Hang Seng +0,45%. El Nikkei cede un 0,45% tras conocerse que el PIB de Japón cayó un 0,8% anualizado.",
+          "dato": "+1,1%",
+          "cambio": "+1,1%",
+          "tendencia": "up",
+          "valores": [
+            "Kospi",
+            "Nikkei 225"
+          ]
+        },
+        {
+          "titulo": "Australia no toca los tipos",
+          "texto": "Su banco central los deja en el 4,85% por unanimidad y avisa de que la inflación seguirá alta.",
+          "dato": "4,85%",
+          "tendencia": "flat"
+        },
+        {
+          "titulo": "Petróleo, oro y bitcoin",
+          "texto": "Brent 89,34 $ (−0,61%), cuarta bajada seguida. Oro 3.803 $ (+0,52%). Bitcoin 47.614 $ (+2,6%) tras rozar los 40.000 $ el fin de semana.",
+          "dato": "89,34 $",
+          "cambio": "−0,61%",
+          "tendencia": "down",
+          "valores": [
+            "Brent",
+            "Oro",
+            "Bitcoin"
+          ]
+        },
+        {
+          "titulo": "El euro se recupera",
+          "texto": "EUR/USD a 1,0872 (+0,54%). El bono de EE. UU. a 10 años sigue en torno al 5%.",
+          "dato": "1,0872",
+          "cambio": "+0,54%",
+          "tendencia": "up",
+          "valores": [
+            "EUR/USD"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espana",
+      "titulo": "España",
+      "emoji": "🇪🇸",
+      "color": "#E11D48",
+      "slides": [
+        {
+          "titulo": "El IBEX sube un 0,16%",
+          "texto": "Cierra en 19.498,4 puntos con Puig y las eléctricas al frente. Hoy, festivo, la bolsa abre.",
+          "dato": "19.498,4",
+          "cambio": "+0,16%",
+          "tendencia": "up",
+          "valores": [
+            "IBEX 35"
+          ]
+        },
+        {
+          "titulo": "Lo que más sube",
+          "texto": "Puig +1,6%, Endesa +1,57%, Cellnex +1,47% y Naturgy +1,39%.",
+          "tendencia": "up",
+          "valores": [
+            "Puig",
+            "Endesa",
+            "Cellnex",
+            "Naturgy"
+          ]
+        },
+        {
+          "titulo": "Lo que más baja",
+          "texto": "Solaria −3,83%, Acciona Energía −2,52% y ACS −1,6%.",
+          "tendencia": "down",
+          "valores": [
+            "Solaria",
+            "Acciona Energía",
+            "ACS"
+          ]
+        },
+        {
+          "titulo": "Bono español a 10 años",
+          "texto": "Baja al 3,754%, muy lejos del 5% que paga EE. UU.",
+          "dato": "3,754%",
+          "tendencia": "down"
+        }
+      ]
+    },
+    {
+      "id": "europa",
+      "titulo": "Europa",
+      "emoji": "🇪🇺",
+      "color": "#6366F1",
+      "slides": [
+        {
+          "titulo": "Euro Stoxx 50: −0,21%",
+          "texto": "Cierra en 6.188,39. El DAX cede un 0,37% y París queda plano.",
+          "dato": "6.188,39",
+          "cambio": "−0,21%",
+          "tendencia": "down",
+          "valores": [
+            "Euro Stoxx 50",
+            "DAX"
+          ]
+        },
+        {
+          "titulo": "Vestas se desploma un 18,5%",
+          "texto": "Por un incidente con una pala en un parque eólico marino. Su peor día desde 2017.",
+          "dato": "−18,5%",
+          "tendencia": "down",
+          "valores": [
+            "Vestas"
+          ]
+        },
+        {
+          "titulo": "RENK y Genmab, también abajo",
+          "texto": "RENK cae un 6,4% tras una rebaja de JPMorgan; Genmab, un 9,5% por un posible retraso regulatorio en EE. UU.",
+          "tendencia": "down"
+        }
+      ]
+    },
+    {
+      "id": "eeuu",
+      "titulo": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "slides": [
+        {
+          "titulo": "Tesla −10,4%",
+          "texto": "Rompe las conversaciones de fusión con SpaceX por no ponerse de acuerdo en el precio.",
+          "dato": "−10,4%",
+          "tendencia": "down",
+          "valores": [
+            "Tesla",
+            "SpaceX"
+          ]
+        },
+        {
+          "titulo": "Nvidia −5,7%",
+          "texto": "Mañana vence el plazo para su informe trimestral retrasado.",
+          "dato": "−5,7%",
+          "tendencia": "down",
+          "valores": [
+            "Nvidia"
+          ]
+        },
+        {
+          "titulo": "Hoy se liberan acciones de SpaceX",
+          "texto": "Unos 797,6 millones de acciones pueden venderse ya al acabar el bloqueo de 180 días tras su salida a bolsa.",
+          "valores": [
+            "SpaceX"
+          ]
+        },
+        {
+          "titulo": "La Fed empieza a reunirse",
+          "texto": "Decide mañana a las 20:00 (hora de Madrid). Se da por hecha una subida de 0,25 puntos, al 4,00%-4,25%.",
+          "valores": [
+            "S&P 500",
+            "EUR/USD"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economia",
+      "titulo": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "slides": [
+        {
+          "titulo": "La eurozona crece un 0,4%",
+          "texto": "España, un 0,6% en el trimestre y un 2,7% en un año.",
+          "dato": "+0,4%",
+          "tendencia": "up"
+        },
+        {
+          "titulo": "Ormuz no frena la caída del crudo",
+          "texto": "Minas contra tres petroleros, pero el Brent baja a 89,34 $ por el exceso de oferta.",
+          "dato": "89,34 $",
+          "tendencia": "down",
+          "valores": [
+            "Brent"
+          ]
+        },
+        {
+          "titulo": "De Cos, avalado 41 a 1",
+          "texto": "La comisión de la Eurocámara apoya que presida el BCE. Promete mano dura con la inflación.",
+          "valores": [
+            "Euríbor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "titulo": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "slides": [
+        {
+          "titulo": "Esto no son recomendaciones",
+          "texto": "Son ideas para investigar por tu cuenta, cada una con su riesgo. No es asesoramiento financiero.",
+          "aviso": true
+        },
+        {
+          "titulo": "Vestas tras caer un 18,5%",
+          "texto": "Un problema concreto que hay que medir. Riesgo: más fallos o costes de garantía.",
+          "aviso": true,
+          "valores": [
+            "Vestas"
+          ]
+        },
+        {
+          "titulo": "Eléctricas en días de dudas",
+          "texto": "Endesa y Naturgy subieron mientras caía la tecnología. Riesgo: los tipos altos encarecen su deuda.",
+          "aviso": true,
+          "valores": [
+            "Endesa",
+            "Naturgy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agenda",
+      "titulo": "Agenda",
+      "emoji": "📅",
+      "color": "#8B5CF6",
+      "slides": [
+        {
+          "titulo": "09:00 · Abre la bolsa",
+          "texto": "Festivo de la Inmaculada, pero la bolsa española abre.",
+          "valores": [
+            "IBEX 35"
+          ]
+        },
+        {
+          "titulo": "Fed, primer día",
+          "texto": "La reunión empieza hoy; la decisión, mañana a las 20:00.",
+          "valores": [
+            "S&P 500"
+          ]
+        },
+        {
+          "titulo": "Antes de Wall Street",
+          "texto": "Resultados de AutoZone y Sunbelt Rentals."
+        },
+        {
+          "titulo": "Tras el cierre de Wall Street",
+          "texto": "Lululemon, Synopsys, Casey's y AeroVironment presentan cuentas.",
+          "valores": [
+            "Lululemon"
+          ]
+        }
+      ]
+    }
+  ],
+  "reels": [
+    {
+      "categoria": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "titulo": "Tesla se hunde un 10,4%: adiós a la fusión con SpaceX",
+      "texto": "Tesla comunicó a la SEC que deja las conversaciones para fusionarse con SpaceX: los comités de las dos no se pusieron de acuerdo en el precio. SpaceX cayó un 2,9%.",
+      "dato": "−10,4%",
+      "cambio": "−10,4%",
+      "tendencia": "down",
+      "valores": [
+        "Tesla",
+        "SpaceX",
+        "Nasdaq",
+        "S&P 500"
+      ],
+      "paraTi": "Tesla pesa bastante en el S&P 500 y el Nasdaq, así que tu fondo indexado lo nota un poco. Si no tienes sus acciones, apenas te afecta.",
+      "fuente": "AP (BNN Bloomberg)",
+      "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/07/market-turmoil-hits-tech-again-as-nasdaq-slides-17-and-tesla-tumbles-10/"
+    },
+    {
+      "categoria": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "titulo": "Nvidia cae otro 5,7%: mañana acaba su plazo",
+      "texto": "Mañana miércoles vence el plazo para entregar su informe trimestral, retrasado por «debilidades materiales» en sus controles. Ya no se fía de la opinión de PwC sobre esos controles, aunque dice que sus cifras no cambian.",
+      "dato": "−5,7%",
+      "cambio": "−5,7%",
+      "tendencia": "down",
+      "valores": [
+        "Nvidia",
+        "Nasdaq",
+        "S&P 500"
+      ],
+      "paraTi": "Nvidia es de las empresas que más pesan en el S&P 500 y el MSCI World: si tienes un fondo indexado, su caída se nota en tu saldo.",
+      "fuente": "Reuters (HDFC Sky)",
+      "url": "https://hdfcsky.com/news/global-markets-today-december-8-2026-asia-rises-oil-slips-below-90"
+    },
+    {
+      "categoria": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "titulo": "Wall Street pierde un 1% y los chips, casi un 4%",
+      "texto": "El S&P 500 cierra en 7.222,54 (−1,02%) y el Nasdaq en 23.826,04 (−1,49%), arrastrados por Tesla, Nvidia y los chips. Es la segunda caída seguida antes de la Fed del miércoles.",
+      "dato": "7.222,54",
+      "cambio": "−1,02%",
+      "tendencia": "down",
+      "valores": [
+        "S&P 500",
+        "Nasdaq",
+        "Dow Jones"
+      ],
+      "grafica": {
+        "valores": [
+          7404.2,
+          7401.26,
+          7405.7,
+          7297.07,
+          7222.54
+        ],
+        "etiquetas": [
+          "1 dic",
+          "2 dic",
+          "3 dic",
+          "4 dic",
+          "7 dic"
+        ]
+      },
+      "paraTi": "Si tienes un fondo del S&P 500, ha bajado dos días seguidos. Desde el 1 de diciembre el índice cede algo más de un 2%: un bache, no un desplome.",
+      "fuente": "AP (La Nación)",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-1272026-nid07122026/"
+    },
+    {
+      "categoria": "España",
+      "emoji": "🇪🇸",
+      "color": "#E11D48",
+      "titulo": "El IBEX aguanta (+0,16%) con Puig y las eléctricas",
+      "texto": "Cierra en 19.498,4 puntos. Suben Puig (+1,6%), Endesa (+1,57%), Cellnex (+1,47%) y Naturgy (+1,39%); caen Solaria (−3,83%), Acciona Energía (−2,52%) y ACS (−1,6%).",
+      "dato": "19.498,4",
+      "cambio": "+0,16%",
+      "tendencia": "up",
+      "valores": [
+        "IBEX 35",
+        "Puig",
+        "Endesa",
+        "Solaria"
+      ],
+      "grafica": {
+        "valores": [
+          19469.3,
+          19647.1,
+          19590,
+          19466.3,
+          19498.4
+        ],
+        "etiquetas": [
+          "1 dic",
+          "2 dic",
+          "3 dic",
+          "4 dic",
+          "7 dic"
+        ]
+      },
+      "paraTi": "Si tienes un fondo del IBEX, ayer apenas se movió. Hoy es festivo, pero la bolsa abre: lo que haga Wall Street pesará más que la fiesta.",
+      "fuente": "Demócrata",
+      "url": "https://www.democrata.es/economia/el-ibex-35-suma-un-leve-0-16-apoyado-en-puig-endesa-cellnex-y-naturgy/"
+    },
+    {
+      "categoria": "Europa",
+      "emoji": "🇪🇺",
+      "color": "#6366F1",
+      "titulo": "Vestas se hunde un 18,5% por un fallo en una pala",
+      "texto": "Su peor día desde 2017, tras un incidente con una pala en el parque eólico marino Hollandse Kust West. En el Euro Stoxx 50 también cayeron Infineon (−3,48%) y Siemens Energy (−2,65%).",
+      "dato": "−18,5%",
+      "cambio": "−18,5%",
+      "tendencia": "down",
+      "valores": [
+        "Vestas",
+        "Euro Stoxx 50",
+        "Infineon",
+        "Siemens Energy"
+      ],
+      "paraTi": "Solo afecta de verdad a quien tiene acciones de Vestas. A tu factura de la luz no llega: un fallo en un parque no mueve el precio de la electricidad en España.",
+      "fuente": "MarketScreener",
+      "url": "https://es.marketscreener.com/noticias/las-bolsas-europeas-caen-presionadas-por-renk-y-vestas-y-con-la-fed-en-el-punto-de-mira-ce7851d3dc8ff122"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "titulo": "La eurozona crece un 0,4% y España, un 0,6%",
+      "texto": "Eurostat confirma el tercer trimestre: la eurozona frena desde el 0,7%, Alemania e Italia suben un 0,1% y Francia cae un 0,2%. España crece un 2,7% en un año y su empleo, un 2%.",
+      "tema": "macro",
+      "dato": "+0,4%",
+      "cambio": "+0,4%",
+      "tendencia": "up",
+      "valores": [
+        "Euro Stoxx 50",
+        "IBEX 35",
+        "DAX"
+      ],
+      "paraTi": "Que España crezca más que sus vecinos ayuda a que siga habiendo trabajo. Pero el frenazo europeo se nota poco a poco en exportaciones y empleo.",
+      "fuente": "El Folio (Eurostat)",
+      "url": "https://elfolio.es/crecimiento-de-la-eurozona-en-el-tercer-trimestre-de-2026/"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "titulo": "Minas en Ormuz, y aun así el petróleo baja",
+      "texto": "Irán dice que tres petroleros chocaron con minas en Ormuz, pero el Brent cae a 89,34 $, mínimo desde el 24 de noviembre y cuarta bajada seguida: pesa más el exceso de oferta. Aramco abarata su crudo para Asia.",
+      "tema": "global",
+      "dato": "89,34 $",
+      "cambio": "−0,61%",
+      "tendencia": "down",
+      "valores": [
+        "Brent",
+        "Repsol"
+      ],
+      "grafica": {
+        "valores": [
+          91.95,
+          89.89,
+          89.34
+        ],
+        "etiquetas": [
+          "lun 5:00",
+          "lun cierre",
+          "mar 2:15"
+        ]
+      },
+      "paraTi": "Si el barril sigue por debajo de 90 $, la gasolina tiende a bajar, aunque tarda semanas en notarse en el surtidor.",
+      "fuente": "Reuters (Investing.com)",
+      "url": "https://za.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-4615847"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "titulo": "Hernández de Cos pasa el examen de la Eurocámara",
+      "texto": "La comisión económica lo avala por 41 votos a 1 para presidir el BCE. Prometió actuar «decididamente» contra la inflación. Falta que lo confirmen los líderes de la UE la semana que viene; Lagarde se va el 7 de febrero.",
+      "tema": "politica",
+      "valores": [
+        "Euríbor",
+        "EUR/USD",
+        "Euro Stoxx 50"
+      ],
+      "paraTi": "Un BCE dispuesto a ser duro con la inflación suele significar euríbor alto más tiempo: si tienes hipoteca variable, la cuota tardaría más en bajar.",
+      "fuente": "EFE (Infobae)",
+      "url": "https://www.infobae.com/america/agencias/2026/12/07/de-cos-promete-actuar-de-manera-decidida-frente-a-la-inflacion-como-presidente-del-bce/"
+    },
+    {
+      "categoria": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "titulo": "Idea: Vestas tras su peor día desde 2017",
+      "texto": "Por qué interesa: una caída del 18,5% por un incidente concreto obliga a revisar cuánto cuesta y cuánto dura el problema. Riesgo: si aparecen más fallos o costes de garantía, puede seguir bajando.",
+      "aviso": true,
+      "valores": [
+        "Vestas"
+      ],
+      "fuente": "MarketScreener",
+      "url": "https://es.marketscreener.com/noticias/las-bolsas-europeas-caen-presionadas-por-renk-y-vestas-y-con-la-fed-en-el-punto-de-mira-ce7851d3dc8ff122"
+    },
+    {
+      "categoria": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "titulo": "Idea: las eléctricas en días de dudas",
+      "texto": "Endesa y Naturgy subieron ayer mientras caía la tecnología. Por qué interesa: suelen aguantar mejor cuando hay miedo. Riesgo: con tipos altos, la deuda les sale más cara y pueden quedarse atrás.",
+      "aviso": true,
+      "valores": [
+        "Endesa",
+        "Naturgy",
+        "IBEX 35"
+      ],
+      "fuente": "Demócrata",
+      "url": "https://www.democrata.es/economia/el-ibex-35-suma-un-leve-0-16-apoyado-en-puig-endesa-cellnex-y-naturgy/"
+    }
+  ],
+  "agenda": [
+    {
+      "hora": "04:30",
+      "titulo": "Banco central de Australia",
+      "texto": "Ya decidido: mantiene los tipos en el 4,85% por unanimidad y avisa de que la inflación seguirá alta.",
+      "tipo": "banco_central",
+      "importancia": "media",
+      "pais": "Australia",
+      "valores": []
+    },
+    {
+      "hora": "09:00",
+      "titulo": "Abre la bolsa española en festivo",
+      "texto": "Es la Inmaculada, fiesta nacional, pero la bolsa abre con normalidad.",
+      "tipo": "bolsa",
+      "importancia": "baja",
+      "pais": "España",
+      "valores": [
+        "IBEX 35"
+      ]
+    },
+    {
+      "hora": "",
+      "titulo": "Empieza la reunión de la Fed",
+      "texto": "Primer día de dos; hoy no hay decisión. Mañana a las 20:00 se espera una subida de 0,25 puntos, al 4,00%-4,25%.",
+      "tipo": "banco_central",
+      "importancia": "alta",
+      "pais": "EE. UU.",
+      "valores": [
+        "S&P 500",
+        "EUR/USD"
+      ]
+    },
+    {
+      "hora": "",
+      "titulo": "Se acaba el bloqueo de acciones de SpaceX",
+      "texto": "Unos 797,6 millones de acciones pueden venderse desde hoy. Más acciones disponibles puede presionar su precio.",
+      "tipo": "bolsa",
+      "importancia": "media",
+      "pais": "EE. UU.",
+      "valores": [
+        "SpaceX"
+      ]
+    },
+    {
+      "hora": "",
+      "titulo": "Resultados de AutoZone y Sunbelt Rentals",
+      "texto": "Antes de la apertura de Wall Street (15:30). Sunbelt explica sus cuentas a las 14:30.",
+      "tipo": "resultados",
+      "importancia": "baja",
+      "pais": "EE. UU.",
+      "valores": []
+    },
+    {
+      "hora": "",
+      "titulo": "Resultados de Lululemon y Synopsys",
+      "texto": "Tras el cierre de Wall Street (22:00), con Casey's y AeroVironment. Lululemon espera ingresar entre 2.290 y 2.320 millones $.",
+      "tipo": "resultados",
+      "importancia": "media",
+      "pais": "EE. UU.",
+      "valores": [
+        "Lululemon",
+        "Synopsys"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "nombre": "AP (La Nación): cierres de Wall Street del lunes 7 dic",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-1272026-nid07122026/"
+    },
+    {
+      "nombre": "AP (BNN Bloomberg): Nvidia y Tesla arrastran a Wall Street",
+      "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/07/market-turmoil-hits-tech-again-as-nasdaq-slides-17-and-tesla-tumbles-10/"
+    },
+    {
+      "nombre": "Reuters (HDFC Sky): mercados globales 8 dic",
+      "url": "https://hdfcsky.com/news/global-markets-today-december-8-2026-asia-rises-oil-slips-below-90"
+    },
+    {
+      "nombre": "Edge Consultancy: Asia, 8 dic",
+      "url": "https://edgeconsultancykw.com/asia-market-wrap-8-december-2026/"
+    },
+    {
+      "nombre": "Demócrata: cierre del IBEX 35",
+      "url": "https://www.democrata.es/economia/el-ibex-35-suma-un-leve-0-16-apoyado-en-puig-endesa-cellnex-y-naturgy/"
+    },
+    {
+      "nombre": "El Folio: bolsa hoy, 7 dic",
+      "url": "https://elfolio.es/bolsa-hoy-7-de-diciembre-de-2026/"
+    },
+    {
+      "nombre": "MarketScreener: bolsas europeas, Vestas y RENK",
+      "url": "https://es.marketscreener.com/noticias/las-bolsas-europeas-caen-presionadas-por-renk-y-vestas-y-con-la-fed-en-el-punto-de-mira-ce7851d3dc8ff122"
+    },
+    {
+      "nombre": "HerQles: cierres del 7 dic",
+      "url": "https://herqles.com/2026/12/07/analisis-mercados-7-de-diciembre-de-2026/"
+    },
+    {
+      "nombre": "El Folio: PIB de la eurozona (Eurostat)",
+      "url": "https://elfolio.es/crecimiento-de-la-eurozona-en-el-tercer-trimestre-de-2026/"
+    },
+    {
+      "nombre": "Reuters (Investing.com): el petróleo y Ormuz",
+      "url": "https://za.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-4615847"
+    },
+    {
+      "nombre": "EFE (Infobae): Hernández de Cos en la Eurocámara",
+      "url": "https://www.infobae.com/america/agencias/2026/12/07/de-cos-promete-actuar-de-manera-decidida-frente-a-la-inflacion-como-presidente-del-bce/"
+    },
+    {
+      "nombre": "Estrella Digital: la comisión avala a De Cos 41-1",
+      "url": "https://www.estrelladigital.es/economia/hernandez-de-cos-comision-eurocamara-avala-presidir-bce-41-votos/20261207195504454767.html"
+    },
+    {
+      "nombre": "IUX24: PIB de Japón revisado",
+      "url": "https://www.iux24.com/news/japan-revises-third-quarter-gdp-down-to-an-annualised-contraction-of-0-8-percent-on-weaker-exports-20261208/"
+    },
+    {
+      "nombre": "ABC News: el banco central de Australia mantiene tipos",
+      "url": "https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602"
+    },
+    {
+      "nombre": "Regards of Wall Street: agenda de la semana",
+      "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026"
+    },
+    {
+      "nombre": "ZeroHedge: Nvidia y Tesla-SpaceX",
+      "url": "https://ifttt.itbehere.com/2026/12/07/futures-slide-as-nvidia-crisis-deepens-tesla-tumbles-after-spacex-merger-collapses/"
+    },
+    {
+      "nombre": "El Boletín: la bolsa española abre en festivo",
+      "url": "https://www.elboletin.com/la-bolsa-espanola-abre-en-festivo-con-la-fed-y-el-comercio-mundial-como-protagonistas-de-la-agenda-financiera-del-martes/"
+    }
+  ]
+}

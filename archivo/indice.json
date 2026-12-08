@@ -1,6 +1,12 @@
 {
   "dias": [
     {
+      "fecha": "2026-12-08",
+      "fechaTexto": "Martes 8 dic 2026",
+      "titular": "Tesla se hunde un 10,4%: adiós a la fusión con SpaceX",
+      "noticias": 10
+    },
+    {
       "fecha": "2026-12-07",
       "fechaTexto": "Lunes 7 dic 2026",
       "titular": "Asia y los futuros, en rojo a dos días de la Fed",
