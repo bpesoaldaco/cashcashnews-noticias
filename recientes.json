@@ -1,18 +1,24 @@
 {
- "actualizado": "2026-12-08",
+ "actualizado": "2026-12-09",
  "aviso": "Solo informativo. No es asesoramiento financiero ni una recomendación de compra o venta.",
  "valores": {
   "IBEX 35": {
-   "revisado": "2026-11-30",
-   "resumen": "Cerró el viernes 27 en 19.386,6 puntos tras subir un 1,72%, y ganó un 2,72% en la semana antes de las elecciones del 29N.",
+   "revisado": "2026-12-09",
+   "resumen": "Cerró el viernes 4 en 19.466,3 puntos (−0,63%) y sumó un 0,41% en la semana, su segunda semana seguida al alza.",
    "variacion": {
-    "cambio": "+2,72%",
+    "cambio": "+0,41%",
     "tendencia": "up",
     "periodo": "7 días",
-    "hasta": "2026-11-27",
-    "fuente": "Bolsamanía"
+    "hasta": "2026-12-04",
+    "fuente": "Demócrata"
    },
    "titulares": [
+    {
+     "fecha": "2026-12-04",
+     "titulo": "El IBEX encadena dos semanas al alza y roza los 19.500 puntos",
+     "fuente": "Demócrata",
+     "url": "https://www.democrata.es/economia/economia-ibex-35-cierre-semanal-4-diciembre-2026-nvidia/"
+    },
     {
      "fecha": "2026-11-27",
      "titulo": "El IBEX sube un 1,72% y gana un 2,72% en la semana",
@@ -28,8 +34,8 @@
    ]
   },
   "Euro Stoxx 50": {
-   "revisado": "2026-11-30",
-   "resumen": "Cerró el viernes 20 en 5.952,45 puntos tras caer un 2,64%, su quinta bajada seguida.",
+   "revisado": "2026-12-09",
+   "resumen": "El viernes 4 cerró en 6.208 puntos (−0,21%), tras una semana al alza en Europa.",
    "titulares": [
     {
      "fecha": "2026-11-20",
@@ -40,8 +46,8 @@
    ]
   },
   "DAX": {
-   "revisado": "2026-11-30",
-   "resumen": "Seis sesiones a la baja: el viernes 20 cayó un 2,6%, hasta 24.802,78, y perdió más de un 7% en la semana.",
+   "revisado": "2026-12-09",
+   "resumen": "El viernes 4 cerró en 25.908 puntos (+0,37%), tras una semana al alza en Europa.",
    "titulares": [
     {
      "fecha": "2026-11-20",
@@ -52,21 +58,27 @@
    ]
   },
   "CAC 40": {
-   "revisado": "2026-11-30",
-   "resumen": "El viernes 20 cayó un 1,89%, en una jornada de pérdidas en todas las bolsas europeas."
+   "revisado": "2026-12-09",
+   "resumen": "El viernes 4 cerró en 8.347 puntos (−0,22%), tras una semana al alza en Europa."
   },
   "FTSE 100": {
-   "revisado": "2026-11-30",
-   "resumen": "El viernes 20 cayó un 1,02%, menos que el resto de grandes bolsas europeas."
+   "revisado": "2026-12-09",
+   "resumen": "El viernes 4 cerró en 10.981 puntos (+0,49%), tras una semana al alza en Europa."
   },
   "FTSE MIB": {
-   "revisado": "2026-11-30",
-   "resumen": "El viernes 20 cayó un 2,48%, en una jornada de pérdidas en todas las bolsas europeas."
+   "revisado": "2026-12-09",
+   "resumen": "El viernes 4 cerró en 49.909 puntos (−0,37%), tras una semana al alza en Europa."
   },
   "S&P 500": {
-   "revisado": "2026-11-30",
-   "resumen": "Tras el desplome del día 20, la semana pasada fue la mejor desde abril de 2025 por el rebote de la IA.",
+   "revisado": "2026-12-09",
+   "resumen": "El viernes 4 cayó un 1,5%, hasta 7.297,07 puntos, por las dudas sobre Nvidia y el gasto en IA; la semana acabó casi plana.",
    "titulares": [
+    {
+     "fecha": "2026-12-04",
+     "titulo": "El S&P 500 cae un 1,44% el viernes y cierra la semana a la baja",
+     "fuente": "Business Today",
+     "url": "https://www.businesstoday.com.my/2026/12/06/sp-500-ends-week-lower-after-fridays-1-44-drop/"
+    },
     {
      "fecha": "2026-11-30",
      "titulo": "El S&P 500 firma su mejor semana desde abril de 2025",
@@ -82,21 +94,40 @@
    ]
   },
   "Nasdaq": {
-   "revisado": "2026-11-30",
-   "resumen": "El viernes 20 cayó un 5,3%, hasta 22.617,73, y ya pierde en el año. En la semana se dejó un 10%.",
+   "revisado": "2026-12-09",
+   "resumen": "El viernes 4 cayó un 2,4%, hasta 24.186,78 puntos, arrastrado por Nvidia (−7,8%) tras el posible retraso de sus cuentas.",
    "titulares": [
+    {
+     "fecha": "2026-12-04",
+     "titulo": "El Nasdaq cae un 2,4% arrastrado por Nvidia",
+     "fuente": "AP/La Nación",
+     "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
+    },
     {
      "fecha": "2026-11-20",
      "titulo": "El Nasdaq cae un 5,3% y borra lo que ganaba en 2026",
      "fuente": "AP",
      "url": "https://vinnews.com/2026/11/20/sp-500-sinks-3-7-and-the-nasdaq-composite-goes-negative-for-the-year/"
     }
-   ]
+   ],
+   "variacion": {
+    "cambio": "+0,2%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-04",
+    "fuente": "AP/La Nación"
+   }
   },
   "Dow Jones": {
-   "revisado": "2026-11-30",
-   "resumen": "El viernes 20 cayó un 1,9%, hasta 48.147,33. Perdió un 8% en la semana, la peor desde marzo de 2020.",
+   "revisado": "2026-12-09",
+   "resumen": "El viernes 4 cerró en 50.760,79 puntos (−0,8%); en la semana quedó prácticamente plano.",
    "titulares": [
+    {
+     "fecha": "2026-12-04",
+     "titulo": "El Dow Jones cae un 0,8% y deja la semana casi plana",
+     "fuente": "AP/La Nación",
+     "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
+    },
     {
      "fecha": "2026-11-20",
      "titulo": "El Dow cae un 1,9% y cierra su peor semana desde marzo de 2020",
@@ -106,21 +137,40 @@
    ]
   },
   "Russell 2000": {
-   "revisado": "2026-11-30",
-   "resumen": "Perdió un 7,5% en la semana que acabó el 20 de noviembre, la peor desde abril de 2025.",
+   "revisado": "2026-12-09",
+   "resumen": "El viernes 4 cerró en 2.772,90 puntos (−0,2%); ganó un 0,8% en la semana y sube un 11,7% en el año.",
    "titulares": [
+    {
+     "fecha": "2026-12-04",
+     "titulo": "El Russell 2000 gana un 0,8% en la semana",
+     "fuente": "AP/La Nación",
+     "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
+    },
     {
      "fecha": "2026-11-20",
      "titulo": "Las pequeñas cotizadas del Russell 2000 pierden un 7,5% en la semana",
      "fuente": "Yahoo Finance",
      "url": "https://sg.finance.yahoo.com/news/live/stock-market-today-friday-november-19-dow-sp-500-nasdaq-anthropic-nvidia-141644188.html"
     }
-   ]
+   ],
+   "variacion": {
+    "cambio": "+0,8%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-04",
+    "fuente": "AP/La Nación"
+   }
   },
   "Nikkei 225": {
-   "revisado": "2026-11-30",
-   "resumen": "Noviembre muy volátil: el lunes 16 cayó un 2,42% por los chips y en la semana del 6 perdió más de un 9%.",
+   "revisado": "2026-12-09",
+   "resumen": "El viernes 4 cayó un 2,70%, hasta 59.944,73 puntos.",
    "titulares": [
+    {
+     "fecha": "2026-12-04",
+     "titulo": "El Nikkei cae un 2,7% y baja de los 60.000 puntos",
+     "fuente": "Nikkei Indexes",
+     "url": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=20261204"
+    },
     {
      "fecha": "2026-11-16",
      "titulo": "La bolsa de Tokio cae un 2,42% por la venta de tecnológicas",
@@ -132,40 +182,69 @@
      "titulo": "El Nikkei sube un 6,46% en su mejor semana desde junio",
      "fuente": "Trading Economics",
      "url": "https://tradingeconomics.com/japan/stock-market/news/601004"
-    },
-    {
-     "fecha": "2026-11-06",
-     "titulo": "El Nikkei sufre su mayor caída semanal desde marzo de 2020",
-     "fuente": "Trading Economics",
-     "url": "https://tradingeconomics.com/japan/stock-market/news/598963"
     }
    ]
   },
   "Hang Seng": {
-   "revisado": "2026-11-30"
+   "revisado": "2026-12-09",
+   "resumen": "Cerró el viernes 4 en 22.272,53 puntos y perdió un 1,86% en la semana por la venta de tecnológicas y las dudas sobre la IA.",
+   "variacion": {
+    "cambio": "−1,86%",
+    "tendencia": "down",
+    "periodo": "7 días",
+    "hasta": "2026-12-04",
+    "fuente": "Business Today"
+   },
+   "titulares": [
+    {
+     "fecha": "2026-12-04",
+     "titulo": "El Hang Seng pierde un 1,86% en la semana por las dudas sobre la IA",
+     "fuente": "Business Today",
+     "url": "https://www.businesstoday.com.my/2026/12/06/hang-seng-falls-1-86-for-the-week-ai-concerns-weigh-on-hong-kong-stocks/"
+    }
+   ]
   },
   "Bitcoin": {
-   "revisado": "2026-11-30",
-   "resumen": "Sigue por debajo de 60.000 $: el lunes 30 estaba en 59.838,71 $ (+0,7%).",
+   "revisado": "2026-12-09",
+   "resumen": "Se hundió en la semana: el viernes 4 bajó de 42.000 $ por primera vez en casi tres años, por el miedo a la computación cuántica.",
    "titulares": [
+    {
+     "fecha": "2026-12-06",
+     "titulo": "El bitcoin pierde un 26% en la semana, hasta 44.189 $",
+     "fuente": "CryptoTicker",
+     "url": "https://cryptoticker.io/sv/kryptomarknaden-vecka-49-2026/"
+    },
+    {
+     "fecha": "2026-12-04",
+     "titulo": "El bitcoin cae por debajo de 42.000 $, mínimo desde enero de 2024",
+     "fuente": "Bloomberg",
+     "url": "https://news.bloombergtax.com/financial-accounting/bitcoin-tumbles-below-42-000-on-ai-driven-encryption-fears"
+    },
     {
      "fecha": "2026-11-22",
      "titulo": "El bitcoin rebota un 5,7% y vuelve a 58.944 $",
      "fuente": "CoinCodex",
      "url": "https://coincodex.com/article/95777/daily-market-update-for-november-22-2026/"
-    },
-    {
-     "fecha": "2026-11-21",
-     "titulo": "El bitcoin cae casi un 10% en 24 horas, hasta 55.796 $",
-     "fuente": "CoinCodex",
-     "url": "https://coincodex.com/article/95769/daily-market-update-for-november-21-2026"
     }
-   ]
+   ],
+   "variacion": {
+    "cambio": "−26,2%",
+    "tendencia": "down",
+    "periodo": "7 días",
+    "hasta": "2026-12-06",
+    "fuente": "CryptoTicker (CoinGecko)"
+   }
   },
   "Ethereum": {
-   "revisado": "2026-11-30",
-   "resumen": "Cayó un 10,4% hasta 1.559 $ el 21 de noviembre y al día siguiente subió un 6,1%, hasta 1.654 $.",
+   "revisado": "2026-12-09",
+   "resumen": "Perdió un 16,6% en la semana, hasta 1.396 $, en la caída general de las criptomonedas.",
    "titulares": [
+    {
+     "fecha": "2026-12-06",
+     "titulo": "El ether cae un 16,6% en la semana, hasta 1.396 $",
+     "fuente": "CryptoTicker",
+     "url": "https://cryptoticker.io/sv/kryptomarknaden-vecka-49-2026/"
+    },
     {
      "fecha": "2026-11-22",
      "titulo": "El ether sube un 6,1% y vuelve a 1.654 $",
@@ -178,15 +257,44 @@
      "fuente": "CoinCodex",
      "url": "https://coincodex.com/article/95769/daily-market-update-for-november-21-2026"
     }
-   ]
+   ],
+   "variacion": {
+    "cambio": "−16,6%",
+    "tendencia": "down",
+    "periodo": "7 días",
+    "hasta": "2026-12-06",
+    "fuente": "CryptoTicker (CoinGecko)"
+   }
   },
   "Solana": {
-   "revisado": "2026-11-30"
+   "revisado": "2026-12-09",
+   "resumen": "Perdió un 16,1% en la semana, hasta 59,27 $, en la caída general de las criptomonedas.",
+   "variacion": {
+    "cambio": "−16,1%",
+    "tendencia": "down",
+    "periodo": "7 días",
+    "hasta": "2026-12-06",
+    "fuente": "CryptoTicker (CoinGecko)"
+   },
+   "titulares": [
+    {
+     "fecha": "2026-12-06",
+     "titulo": "Solana cae un 16,1% en la semana, hasta 59,27 $",
+     "fuente": "CryptoTicker",
+     "url": "https://cryptoticker.io/sv/kryptomarknaden-vecka-49-2026/"
+    }
+   ]
   },
   "XRP": {
-   "revisado": "2026-11-30",
-   "resumen": "Lleva semanas a la baja: el 15 de noviembre tocó 0,89 $, su nivel más bajo desde noviembre de 2024. Después volvió a rondar 1 $.",
+   "revisado": "2026-12-09",
+   "resumen": "Perdió un 20,9% en la semana y bajó a 0,744 $, en la caída general de las criptomonedas.",
    "titulares": [
+    {
+     "fecha": "2026-12-06",
+     "titulo": "XRP se desploma un 20,9% en la semana, hasta 0,744 $",
+     "fuente": "CryptoTicker",
+     "url": "https://cryptoticker.io/sv/kryptomarknaden-vecka-49-2026/"
+    },
     {
      "fecha": "2026-11-18",
      "titulo": "XRP vuelve a 1 $ tras subir un 4,6% en el día",
@@ -198,41 +306,62 @@
      "titulo": "XRP se desploma a 0,89 $, su mínimo desde noviembre de 2024",
      "fuente": "CryptoTicker",
      "url": "https://cryptoticker.io/es/caida-xrp-hoy-precio-089-dolares-minimo-desde-noviembre-2024-15-noviembre-2026/"
-    },
-    {
-     "fecha": "2026-11-14",
-     "titulo": "XRP vuelve a su mínimo del año tras caer un 11,4% en la semana",
-     "fuente": "GNcrypto",
-     "url": "https://www.gncrypto.news/news/xrp-retests-2026-low-after-11-43-weekly-decline/"
     }
-   ]
+   ],
+   "variacion": {
+    "cambio": "−20,9%",
+    "tendencia": "down",
+    "periodo": "7 días",
+    "hasta": "2026-12-06",
+    "fuente": "CryptoTicker (CoinGecko)"
+   }
   },
   "Brent": {
-   "revisado": "2026-11-30",
-   "resumen": "El lunes 30 estaba en 95,13 $ (−0,3%) después de que la OPEP+ mantuviera la producción y aplazara las cuotas de 2027.",
+   "revisado": "2026-12-09",
+   "resumen": "El viernes 4 cerró en 91,39 $ (−1,7%) por la previsión de excedente de oferta, pese a los ataques en Ormuz.",
    "titulares": [
+    {
+     "fecha": "2026-12-04",
+     "titulo": "El Brent cae a 91,39 $ por el temor a un excedente de crudo",
+     "fuente": "Morningstar (Dow Jones)",
+     "url": "https://www.morningstar.com/news/dow-jones/202612045861/the-week-in-oil-crude-between-surplus-prospects-middle-east-attacks"
+    },
+    {
+     "fecha": "2026-12-03",
+     "titulo": "El Brent cae un 2,5% con la producción de EE. UU. en récord",
+     "fuente": "The Nation",
+     "url": "https://www.nationthailand.com/news/world/40074244"
+    },
     {
      "fecha": "2026-11-29",
      "titulo": "La OPEP+ mantiene la producción y aplaza las cuotas de 2027",
      "fuente": "The National",
      "url": "https://www.thenationalnews.com/business/energy/2026/11/29/opec-set-to-hold-output-steady-as-capacity-audit-row-delays-2027-quotas/"
-    },
-    {
-     "fecha": "2026-11-20",
-     "titulo": "El Brent va camino de su tercera semana de caídas antes de la OPEP+",
-     "fuente": "FinanceFeeds",
-     "url": "https://financefeeds.com/brent-crude-oil-price-92-22-friday-third-weekly-drop-before-opec-plus-bull-96-bear-88/"
     }
    ]
   },
   "Petróleo WTI": {
-   "revisado": "2026-11-30",
-   "resumen": "El lunes 30 subía un 0,3%, hasta 83,33 $, tras la reunión de la OPEP+."
+   "revisado": "2026-12-09",
+   "resumen": "El viernes 4 cerró en 82,89 $ (−1,7%) por la previsión de excedente de oferta en 2027.",
+   "titulares": [
+    {
+     "fecha": "2026-12-04",
+     "titulo": "El WTI baja a 82,89 $ por el temor a un excedente de crudo",
+     "fuente": "Morningstar (Dow Jones)",
+     "url": "https://www.morningstar.com/news/dow-jones/202612045861/the-week-in-oil-crude-between-surplus-prospects-middle-east-attacks"
+    }
+   ]
   },
   "Oro": {
-   "revisado": "2026-11-30",
-   "resumen": "Rebota: el viernes 27 subió más de un 2% y el lunes 30 estaba en 3.675,56 $ (+0,6%).",
+   "revisado": "2026-12-09",
+   "resumen": "Subió con fuerza a mitad de semana: el viernes 4 cerró en 3.794,59 $ la onza (+1,64%).",
    "titulares": [
+    {
+     "fecha": "2026-12-04",
+     "titulo": "El oro sube un 1,6%, hasta 3.794,59 $ la onza",
+     "fuente": "MetalCharts",
+     "url": "https://metalcharts.org/market-report/2026-12-04"
+    },
     {
      "fecha": "2026-11-13",
      "titulo": "El oro sufre una fuerte caída semanal por la subida de los bonos",
@@ -242,9 +371,15 @@
    ]
   },
   "Plata": {
-   "revisado": "2026-11-30",
-   "resumen": "El 13 de noviembre cayó un 2,6%, hasta unos 48,6 $ la onza, y siguió bajando a mediados de mes.",
+   "revisado": "2026-12-09",
+   "resumen": "El viernes 4 cerró en 46,36 $ la onza (+0,94%), tras subir más de un 3% el miércoles y el jueves.",
    "titulares": [
+    {
+     "fecha": "2026-12-04",
+     "titulo": "La plata sube un 0,9%, hasta 46,36 $ la onza",
+     "fuente": "MetalCharts",
+     "url": "https://metalcharts.org/market-report/2026-12-04"
+    },
     {
      "fecha": "2026-11-16",
      "titulo": "El oro y la plata vuelven a desplomarse",
@@ -254,12 +389,27 @@
    ]
   },
   "Cobre": {
-   "revisado": "2026-11-30"
+   "revisado": "2026-12-09",
+   "resumen": "El futuro de COMEX cerró el viernes 4 en 5,68 $ la libra (−0,11%).",
+   "titulares": [
+    {
+     "fecha": "2026-12-04",
+     "titulo": "El cobre cierra casi plano en 5,68 $ la libra",
+     "fuente": "MetalCharts",
+     "url": "https://metalcharts.org/market-report/2026-12-04"
+    }
+   ]
   },
   "Gas natural": {
-   "revisado": "2026-11-30",
-   "resumen": "El futuro de Henry Hub cerró el 11 de noviembre en 3,22 $, casi un 13% más que a principios de mes.",
+   "revisado": "2026-12-09",
+   "resumen": "El futuro de Henry Hub cayó el 4 de diciembre a 3,584 $ (−2%) por la producción casi récord y un tiempo suave.",
    "titulares": [
+    {
+     "fecha": "2026-12-04",
+     "titulo": "El gas de EE. UU. cae un 2% por la producción casi récord",
+     "fuente": "Pipeline & Gas Journal",
+     "url": "https://www.pgjonline.com/news/2026/december/2-us-natural-gas-futures-slide-on-near-record-output-mild-weather-and-ample-storage"
+    },
     {
      "fecha": "2026-11-12",
      "titulo": "El gas de EE. UU. sube casi un 13% en lo que va de noviembre",
@@ -269,9 +419,15 @@
    ]
   },
   "EUR/USD": {
-   "revisado": "2026-11-30",
-   "resumen": "El euro sigue débil frente al dólar: el lunes 30 bajaba un 0,2%, hasta 1,0909 $, tras cerrar el viernes cerca de 1,094.",
+   "revisado": "2026-12-09",
+   "resumen": "El dólar iba camino de su sexta semana seguida al alza por las apuestas de subidas de la Fed, que decide el 9 de diciembre.",
    "titulares": [
+    {
+     "fecha": "2026-12-04",
+     "titulo": "El dólar va a por su sexta semana seguida de subidas",
+     "fuente": "MUFG Research",
+     "url": "https://www.mufgresearch.com/fx/fx-weekly-04-december-2026/"
+    },
     {
      "fecha": "2026-11-16",
      "titulo": "El dólar se dispara por las apuestas de subida de tipos de la Fed",
@@ -281,12 +437,18 @@
    ]
   },
   "EUR/GBP": {
-   "revisado": "2026-11-30"
+   "revisado": "2026-12-09"
   },
   "USD/JPY": {
-   "revisado": "2026-11-30",
-   "resumen": "Sigue cerca de 160 yenes por dólar: el lunes 30 estaba en 159,46. Japón recuerda que puede volver a intervenir.",
+   "revisado": "2026-12-09",
+   "resumen": "El dólar vuelve a superar los 160 yenes; el riesgo de que Japón intervenga sigue sobre la mesa.",
    "titulares": [
+    {
+     "fecha": "2026-12-04",
+     "titulo": "El dólar vuelve a superar los 160 yenes",
+     "fuente": "MUFG Research",
+     "url": "https://www.mufgresearch.com/fx/fx-weekly-04-december-2026/"
+    },
     {
      "fecha": "2026-11-16",
      "titulo": "El dólar se dispara frente al yen y roza los 160",
@@ -302,7 +464,7 @@
    ]
   },
   "Acciona": {
-   "revisado": "2026-11-30",
+   "revisado": "2026-12-09",
    "resumen": "El 13 de noviembre cayó un 7,98%, hasta 203 €, tras reiterar sus objetivos de 2026 y un revés en una venta en México.",
    "titulares": [
     {
@@ -314,7 +476,7 @@
    ]
   },
   "Acciona Energía": {
-   "revisado": "2026-11-30",
+   "revisado": "2026-12-09",
    "resumen": "El 13 de noviembre cayó un 6,89%, hasta 20,26 €, arrastrada por Acciona. En el año baja un 9,55%.",
    "titulares": [
     {
@@ -332,7 +494,7 @@
    ]
   },
   "Acerinox": {
-   "revisado": "2026-11-30",
+   "revisado": "2026-12-09",
    "resumen": "El viernes 20 cayó un 4,28%, de los peores del IBEX. Hasta septiembre ganó 162 millones, frente a 7 un año antes.",
    "titulares": [
     {
@@ -2811,9 +2973,15 @@
    ]
   },
   "Mercado Libre": {
-   "revisado": "2026-11-30",
-   "resumen": "Cayó más de un 13% el 5 de noviembre: sus ingresos del tercer trimestre subieron un 45%, pero el margen operativo bajó al 6,3%.",
+   "revisado": "2026-12-09",
+   "resumen": "El viernes 4 por la mañana bajaba a 1.476 $ y acumulaba un −3,7% en cinco sesiones.",
    "titulares": [
+    {
+     "fecha": "2026-12-04",
+     "titulo": "Mercado Libre cae a 1.476 $ y pierde un 3,7% en cinco sesiones",
+     "fuente": "Journal Arta",
+     "url": "https://journalarta.com/en/2026/12/04/mercadolibre-falls-to-1476-17-as-five-day-losses-outpace-the-sp-500/"
+    },
     {
      "fecha": "2026-11-05",
      "titulo": "Mercado Libre se hunde más de un 13% en Wall Street",
@@ -2826,12 +2994,25 @@
      "fuente": "StockStory",
      "url": "https://stockstory.org/us/stocks/nasdaq/meli/news/earnings/mercadolibres-nasdaqmeli-q3-2026-sales-top-estimates-but-stock-drops"
     }
-   ]
+   ],
+   "variacion": {
+    "cambio": "−3,7%",
+    "tendencia": "down",
+    "periodo": "5 días",
+    "hasta": "2026-12-04",
+    "fuente": "Journal Arta"
+   }
   },
   "Petrobras": {
-   "revisado": "2026-11-30",
-   "resumen": "Ganó 39.700 millones de reales en el tercer trimestre (+21,5%), pero el dividendo decepcionó y el 11 de noviembre cayó un 2,3%.",
+   "revisado": "2026-12-09",
+   "resumen": "Paga 1,21 reales por acción de dividendo extraordinario el 23 de diciembre; cotiza sin él desde el 8 de diciembre.",
    "titulares": [
+    {
+     "fecha": "2026-11-23",
+     "titulo": "Petrobras pagará 15.600 millones de reales en dividendos antes de Navidad",
+     "fuente": "Seu Dinheiro",
+     "url": "https://www.seudinheiro.com/2026/empresas/dividendos-extraordinarios-da-petrobras-petr4-r-156-bilhoes-serao-pagos-antes-do-natal-ccgg/"
+    },
     {
      "fecha": "2026-11-11",
      "titulo": "Petrobras cae un 2% tras un dividendo menor de lo esperado",
@@ -2843,20 +3024,20 @@
  },
  "enNuestrasNoticias": {
   "IBEX 35": {
-   "fecha": "2026-12-08",
-   "titulo": "El IBEX aguanta (+0,16%) con Puig y las eléctricas",
-   "cambio": "+0,16%",
-   "tendencia": "up"
+   "fecha": "2026-12-09",
+   "titulo": "IBEX 35: 19.399,8 (−0,51%)",
+   "cambio": "−0,51%",
+   "tendencia": "down"
   },
   "Euro Stoxx 50": {
-   "fecha": "2026-12-08",
-   "titulo": "Euro Stoxx 50: −0,21%",
-   "cambio": "−0,21%",
+   "fecha": "2026-12-09",
+   "titulo": "Euro Stoxx 50: 6.173,87 (−0,23%)",
+   "cambio": "−0,23%",
    "tendencia": "down"
   },
   "DAX": {
-   "fecha": "2026-12-08",
-   "titulo": "La eurozona crece un 0,4% y España, un 0,6%"
+   "fecha": "2026-12-09",
+   "titulo": "Euro Stoxx 50: 6.173,87 (−0,23%)"
   },
   "CAC 40": {
    "fecha": "2026-12-05",
@@ -2874,15 +3055,15 @@
    "frase": "FTSE MIB +2,36%, DAX +2,08%, Londres +1,75% y París +1,61%."
   },
   "S&P 500": {
-   "fecha": "2026-12-08",
-   "titulo": "Wall Street pierde un 1% y los chips, casi un 4%",
-   "frase": "El S&P 500 cierra en 7.222,54 (−1,02%) y el Nasdaq en 23.826,04 (−1,49%), arrastrados por Tesla, Nvidia y los chips.",
-   "cambio": "−1,02%",
-   "tendencia": "down"
+   "fecha": "2026-12-09",
+   "titulo": "La Fed decide hoy: se da por hecha una subida"
   },
   "Nasdaq": {
-   "fecha": "2026-12-08",
-   "titulo": "Tesla se hunde un 10,4%: adiós a la fusión con SpaceX"
+   "fecha": "2026-12-09",
+   "titulo": "Rebote tecnológico",
+   "frase": "Nasdaq +0,84% hasta 24.026,1.",
+   "cambio": "+0,84%",
+   "tendencia": "up"
   },
   "Dow Jones": {
    "fecha": "2026-12-08",
@@ -2894,41 +3075,41 @@
    "frase": "S&P 500 prácticamente plano; Nasdaq +0,2%; Russell 2000 +0,8%."
   },
   "Nikkei 225": {
-   "fecha": "2026-12-08",
-   "titulo": "Asia esta madrugada, dividida"
+   "fecha": "2026-12-09",
+   "titulo": "Asia castiga los chips: Tokyo Electron cae más de un 7%",
+   "cambio": "−1%",
+   "tendencia": "down"
   },
   "Hang Seng": {
-   "fecha": "2026-12-08",
-   "titulo": "Asia esta madrugada, dividida",
-   "frase": "Kospi +1,1%, Taiex +0,66% y Hang Seng +0,45%."
+   "fecha": "2026-12-09",
+   "titulo": "Asia, en rojo esta madrugada",
+   "frase": "Nikkei −1%, Kospi −0,8%, Hang Seng −0,7% y Shanghái −0,3%."
   },
   "Bitcoin": {
-   "fecha": "2026-12-08",
-   "titulo": "Petróleo, oro y bitcoin",
-   "frase": "Bitcoin 47.614 $ (+2,6%) tras rozar los 40.000 $ el fin de semana."
+   "fecha": "2026-12-09",
+   "titulo": "Bitcoin, quieto",
+   "cambio": "+0,05%",
+   "tendencia": "flat"
   },
   "Ethereum": {
    "fecha": "2026-11-29",
    "titulo": "La cripto de Trump se hunde un 50% en un día"
   },
   "Brent": {
-   "fecha": "2026-12-08",
-   "titulo": "Minas en Ormuz, y aun así el petróleo baja",
-   "frase": "Irán dice que tres petroleros chocaron con minas en Ormuz, pero el Brent cae a 89,34 $, mínimo desde el 24 de noviembre y cuarta bajada seguida: pesa más el exceso de oferta.",
-   "cambio": "−0,61%",
-   "tendencia": "down"
+   "fecha": "2026-12-09",
+   "titulo": "Petróleo, por encima de 90 $",
+   "frase": "El Brent sube un 1% hasta 90,79 $ y se mantiene esta madrugada en torno a 90,9 $.",
+   "cambio": "+1,00%",
+   "tendencia": "up"
   },
   "Oro": {
-   "fecha": "2026-12-08",
-   "titulo": "Petróleo, oro y bitcoin",
-   "frase": "Oro 3.803 $ (+0,52%)."
+   "fecha": "2026-12-09",
+   "titulo": "Euro débil, oro plano",
+   "frase": "Oro 3.782,60 $ (−0,06%)."
   },
   "EUR/USD": {
-   "fecha": "2026-12-08",
-   "titulo": "El euro se recupera",
-   "frase": "EUR/USD a 1,0872 (+0,54%).",
-   "cambio": "+0,54%",
-   "tendencia": "up"
+   "fecha": "2026-12-09",
+   "titulo": "Nueva Zelanda sube tipos y Canadá podría seguir hoy"
   },
   "Acciona": {
    "fecha": "2026-12-08",
@@ -2956,9 +3137,8 @@
    "frase": "Cellnex, Aena y ACS también caen."
   },
   "Amadeus": {
-   "fecha": "2026-11-25",
-   "titulo": "Los que más suben",
-   "frase": "Cellnex +3,02%, Telefónica +2,56%, Redeia +2,44%, Amadeus +1,77%."
+   "fecha": "2026-12-09",
+   "titulo": "Idea: Amadeus, la que más subió en un día de caídas"
   },
   "ArcelorMittal": {
    "fecha": "2026-12-02",
@@ -2993,9 +3173,9 @@
    "frase": "Suben Puig (+1,6%), Endesa (+1,57%), Cellnex (+1,47%) y Naturgy (+1,39%); caen Solaria (−3,83%), Acciona Energía (−2,52%) y ACS (−1,6%)."
   },
   "Colonial": {
-   "fecha": "2026-11-26",
-   "titulo": "Indra, la mejor",
-   "frase": "También suben Puig (+1,89%) y Colonial (+0,9%)."
+   "fecha": "2026-12-09",
+   "titulo": "Los que bajaron",
+   "frase": "Fluidra −2,35%, Colonial −1,91%, Iberdrola −1,75%, Merlin −1,73% y Endesa −1,72%."
   },
   "Enagás": {
    "fecha": "2026-12-04",
@@ -3003,9 +3183,9 @@
    "frase": "Indra +3,70%, Acciona +1,92% y Enagás +1,86%."
   },
   "Endesa": {
-   "fecha": "2026-12-08",
-   "titulo": "Idea: las eléctricas en días de dudas",
-   "frase": "Endesa y Naturgy subieron ayer mientras caía la tecnología."
+   "fecha": "2026-12-09",
+   "titulo": "Los que bajaron",
+   "frase": "Fluidra −2,35%, Colonial −1,91%, Iberdrola −1,75%, Merlin −1,73% y Endesa −1,72%."
   },
   "Ferrovial": {
    "fecha": "2026-12-05",
@@ -3013,9 +3193,9 @@
    "frase": "ACS −2,96%, Ferrovial −1,97%, BBVA −1,76% y Acciona −1,73%."
   },
   "Fluidra": {
-   "fecha": "2026-12-05",
-   "titulo": "Arriba: Indra y Rovi",
-   "frase": "Indra +2,45%, Rovi +2,35%, Fluidra +1,57% y Telefónica +1,28% el viernes."
+   "fecha": "2026-12-09",
+   "titulo": "Los que bajaron",
+   "frase": "Fluidra −2,35%, Colonial −1,91%, Iberdrola −1,75%, Merlin −1,73% y Endesa −1,72%."
   },
   "Grifols": {
    "fecha": "2026-12-04",
@@ -3026,8 +3206,9 @@
    "titulo": "IAG, con 85% de reservas"
   },
   "Iberdrola": {
-   "fecha": "2026-11-27",
-   "titulo": "Iberdrola, vía libre para comprar Caruna"
+   "fecha": "2026-12-09",
+   "titulo": "La banca se desinfla y el IBEX cede los 19.400",
+   "frase": "Subieron Amadeus (+2,64%) e Indra (+1,12%); cayeron Fluidra (−2,35%) e Iberdrola (−1,75%)."
   },
   "Inditex": {
    "fecha": "2026-12-04",
@@ -3035,8 +3216,9 @@
    "frase": "3) Inditex gana más de 2.000 M€ en un trimestre."
   },
   "Indra": {
-   "fecha": "2026-12-05",
-   "titulo": "Arriba: Indra y Rovi"
+   "fecha": "2026-12-09",
+   "titulo": "La banca se desinfla y el IBEX cede los 19.400",
+   "frase": "Subieron Amadeus (+2,64%) e Indra (+1,12%); cayeron Fluidra (−2,35%) e Iberdrola (−1,75%)."
   },
   "Logista": {
    "fecha": "2026-11-28",
@@ -3048,9 +3230,9 @@
    "titulo": "Mapfre y su dividendo"
   },
   "Merlin": {
-   "fecha": "2026-11-28",
-   "titulo": "La banca y el acero tiran",
-   "frase": "ArcelorMittal +4,69%, Santander +4,43%, Acciona Energía +4,05%, Merlin +3,88% y Logista +3,61%."
+   "fecha": "2026-12-09",
+   "titulo": "Los que bajaron",
+   "frase": "Fluidra −2,35%, Colonial −1,91%, Iberdrola −1,75%, Merlin −1,73% y Endesa −1,72%."
   },
   "Naturgy": {
    "fecha": "2026-12-08",
@@ -3090,9 +3272,9 @@
    "frase": "Solaria −3,83%, Acciona Energía −2,52% y ACS −1,6%."
   },
   "Telefónica": {
-   "fecha": "2026-12-05",
-   "titulo": "Arriba: Indra y Rovi",
-   "frase": "Indra +2,45%, Rovi +2,35%, Fluidra +1,57% y Telefónica +1,28% el viernes."
+   "fecha": "2026-12-09",
+   "titulo": "Los que subieron",
+   "frase": "Amadeus +2,64%, Indra +1,12% y Telefónica +0,61%."
   },
   "Unicaja": {
    "fecha": "2026-10-30",
@@ -3121,9 +3303,9 @@
    "tendencia": "down"
   },
   "BNP Paribas": {
-   "fecha": "2026-11-25",
-   "titulo": "Nvidia devuelve un 5,9% y los chips se hunden",
-   "frase": "Micron cae un 11% tras una rebaja de BNP Paribas."
+   "fecha": "2026-12-09",
+   "titulo": "Wall Street respira: Microsoft e IBM tiran de la tecnología",
+   "frase": "Tesla cedió un 1,9% por una rebaja de BNP Paribas."
   },
   "Deutsche Bank": {
    "fecha": "2026-11-19",
@@ -3267,10 +3449,9 @@
    "titulo": "La semana que viene: Fed, IPC de EE. UU. y Broadcom"
   },
   "Cisco": {
-   "fecha": "2026-11-13",
-   "titulo": "Cisco supera previsiones",
-   "cambio": "+24%",
-   "tendencia": "up"
+   "fecha": "2026-12-09",
+   "titulo": "Wall Street respira: Microsoft e IBM tiran de la tecnología",
+   "frase": "Tras cuatro días malos, la tecnología rebotó: IBM +7%, Cisco +6% y Microsoft +4%."
   },
   "Coinbase": {
    "fecha": "2026-12-04",
@@ -3293,6 +3474,10 @@
    "fecha": "2026-12-06",
    "titulo": "Disney y la animación"
   },
+  "Ford": {
+   "fecha": "2026-12-09",
+   "titulo": "Ford Almussafes plantea un ERTE para 2027"
+  },
   "Home Depot": {
    "fecha": "2026-11-18",
    "titulo": "Baten previsiones… y bajan",
@@ -3304,9 +3489,10 @@
    "frase": "Humana cae un 3,9%."
   },
   "IBM": {
-   "fecha": "2026-12-04",
-   "titulo": "La ciberseguridad vuela por el miedo a la IA cuántica",
-   "frase": "Palo Alto subió un 14,2%, CrowdStrike un 13,5%, Cloudflare un 13% e IBM un 8,7%."
+   "fecha": "2026-12-09",
+   "titulo": "Wall Street respira: Microsoft e IBM tiran de la tecnología",
+   "cambio": "+0,48%",
+   "tendencia": "up"
   },
   "Intel": {
    "fecha": "2026-10-30",
@@ -3334,9 +3520,10 @@
    "frase": "Micron +6,7%, SanDisk +5,2%, Broadcom +3,8%."
   },
   "Microsoft": {
-   "fecha": "2026-10-29",
-   "titulo": "Alphabet sufre su mayor caída en un día",
-   "frase": "Microsoft también cae pese a superar previsiones."
+   "fecha": "2026-12-09",
+   "titulo": "Wall Street respira: Microsoft e IBM tiran de la tecnología",
+   "cambio": "+0,48%",
+   "tendencia": "up"
   },
   "Nike": {
    "fecha": "2026-11-18",
@@ -3345,10 +3532,8 @@
    "tendencia": "down"
   },
   "Nvidia": {
-   "fecha": "2026-12-08",
-   "titulo": "Nvidia cae otro 5,7%: mañana acaba su plazo",
-   "cambio": "−5,7%",
-   "tendencia": "down"
+   "fecha": "2026-12-09",
+   "titulo": "Nvidia, sin prórroga: hoy debe entregar su 10-Q"
   },
   "OpenAI": {
    "fecha": "2026-12-05",
@@ -3384,9 +3569,9 @@
    "frase": "Bernstein baja a PepsiCo a Infraponderar (−3%) y Mizuho a Stanley Black & Decker a Neutral (−3,6%)."
   },
   "Tesla": {
-   "fecha": "2026-12-08",
-   "titulo": "Tesla se hunde un 10,4%: adiós a la fusión con SpaceX",
-   "cambio": "−10,4%",
+   "fecha": "2026-12-09",
+   "titulo": "Tesla, otra vez abajo",
+   "cambio": "−1,9%",
    "tendencia": "down"
   },
   "UNFI": {
@@ -3417,9 +3602,9 @@
    "frase": "Alibaba pierde un 4,02% y Tencent un 2,79%."
   },
   "Samsung": {
-   "fecha": "2026-12-01",
-   "titulo": "Corea sigue al alza tras ganar un 6,2% el lunes",
-   "frase": "El Kospi sube un 1,5% esta madrugada después de dispararse un 6,21% el lunes, con Samsung (~+7%) y SK Hynix (+11%)."
+   "fecha": "2026-12-09",
+   "titulo": "Asia castiga los chips: Tokyo Electron cae más de un 7%",
+   "frase": "Samsung y SK Hynix ceden un 2%."
   }
  }
 }
