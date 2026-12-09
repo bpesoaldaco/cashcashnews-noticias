@@ -1,6 +1,12 @@
 {
   "dias": [
     {
+      "fecha": "2026-12-09",
+      "fechaTexto": "Miércoles 9 dic 2026",
+      "titular": "La Fed decide hoy: se da por hecha una subida",
+      "noticias": 11
+    },
+    {
       "fecha": "2026-12-08",
       "fechaTexto": "Martes 8 dic 2026",
       "titular": "Tesla se hunde un 10,4%: adiós a la fusión con SpaceX",
