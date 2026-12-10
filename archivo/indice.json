@@ -1,6 +1,12 @@
 {
   "dias": [
     {
+      "fecha": "2026-12-10",
+      "fechaTexto": "Jueves 10 dic 2026",
+      "titular": "La Fed sube al 4-4,25% y avisa: dos subidas más en 2027",
+      "noticias": 12
+    },
+    {
       "fecha": "2026-12-09",
       "fechaTexto": "Miércoles 9 dic 2026",
       "titular": "La Fed decide hoy: se da por hecha una subida",
