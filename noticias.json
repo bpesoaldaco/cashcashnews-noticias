@@ -1,69 +1,64 @@
 {
-  "fecha": "2026-12-10",
-  "fechaTexto": "Jueves 10 dic 2026",
+  "fecha": "2026-12-11",
+  "fechaTexto": "Viernes 11 dic 2026",
   "actualizado": "04:58 (hora de Madrid)",
   "aviso": "Contenido solo informativo y educativo. No es asesoramiento financiero ni una recomendación de compra o venta. Haz tu propia investigación.",
   "indicadores": [
     {
       "id": "ibex",
       "nombre": "IBEX 35",
-      "valor": "19.467,2",
-      "cambio": "+0,35%",
-      "tendencia": "up"
-    },
-    {
-      "id": "eurostoxx",
-      "nombre": "Euro Stoxx 50",
-      "valor": "6.210,3",
-      "cambio": "+0,59%",
-      "tendencia": "up"
+      "valor": "19.242,7",
+      "cambio": "−1,15%",
+      "tendencia": "down"
     },
     {
       "id": "dax",
       "nombre": "DAX",
-      "valor": "25.975",
-      "cambio": "+0,84%",
-      "tendencia": "up"
+      "valor": "—",
+      "cambio": "−1,43%",
+      "tendencia": "down"
     },
     {
       "id": "sp500",
       "nombre": "S&P 500",
-      "valor": "7.258",
-      "cambio": "+0,01%",
-      "tendencia": "flat"
+      "valor": "7.047",
+      "cambio": "−2,91%",
+      "tendencia": "down"
     },
     {
       "id": "nasdaq",
       "nombre": "Nasdaq",
-      "valor": "24.063",
-      "cambio": "+0,16%",
-      "tendencia": "up"
+      "valor": "23.334",
+      "cambio": "−3,03%",
+      "tendencia": "down"
     },
     {
       "id": "brent",
       "nombre": "Brent",
-      "valor": "90,15 $",
-      "cambio": "−0,68%",
+      "valor": "89,58 $",
+      "cambio": "−0,13%",
       "tendencia": "down"
     },
     {
       "id": "oro",
       "nombre": "Oro",
-      "valor": "3.786 $"
+      "valor": "3.750 $",
+      "cambio": "−1%",
+      "tendencia": "down"
     },
     {
       "id": "eurusd",
       "nombre": "EUR/USD",
-      "valor": "1,0874",
-      "cambio": "+0,10%",
-      "tendencia": "up"
+      "valor": "1,0805",
+      "cambio": "−0,81%",
+      "tendencia": "down"
     },
     {
       "id": "bitcoin",
       "nombre": "Bitcoin",
-      "valor": "50.047 $",
-      "cambio": "+0,1%",
-      "tendencia": "flat"
+      "valor": "46.900 $",
+      "cambio": "−6%",
+      "tendencia": "down"
     }
   ],
   "stories": [
@@ -74,49 +69,63 @@
       "color": "#0EA5E9",
       "slides": [
         {
-          "titulo": "Wall Street, plano tras la Fed",
-          "texto": "El S&P 500 llegó a caer un 1,4% y cerró en +0,01%. Nasdaq +0,16%; Dow Jones, plano.",
-          "dato": "7.258",
-          "cambio": "+0,01%",
-          "tendencia": "flat",
+          "titulo": "Wall Street cae casi un 3%",
+          "texto": "S&P 500 −2,91% (7.047), Nasdaq −3,03% (23.334), Dow Jones −3,13% (49.149).",
+          "dato": "7.047",
+          "cambio": "−2,91%",
+          "tendencia": "down",
           "valores": [
             "S&P 500",
             "Nasdaq"
           ]
         },
         {
-          "titulo": "Asia sube esta madrugada",
-          "texto": "Kospi hasta +3,5%, Taiwán +2,4% y Nikkei +1,8%.",
-          "dato": "+3,5%",
-          "tendencia": "up",
+          "titulo": "Asia, en rojo",
+          "texto": "Kospi −4,59% y Nikkei −3,22% a media sesión; Hang Seng −1,71%.",
+          "dato": "−4,59%",
+          "tendencia": "down",
           "valores": [
             "Kospi",
             "Nikkei 225"
           ]
         },
         {
-          "titulo": "Petróleo y oro",
-          "texto": "Brent 90,15 $ (−0,68%) al cierre europeo; esta madrugada, 89,83 $. Oro, en torno a 3.786 $.",
-          "dato": "90,15 $",
-          "cambio": "−0,68%",
+          "titulo": "Futuros: algo más de caída",
+          "texto": "Nasdaq 100 −0,6% y S&P 500 −0,2% en Asia. Los futuros europeos, alrededor de −1%.",
           "tendencia": "down",
           "valores": [
-            "Brent",
-            "Oro"
+            "Nasdaq",
+            "S&P 500",
+            "Euro Stoxx 50"
           ]
         },
         {
-          "titulo": "Dólar fuerte, bitcoin en 50.000",
-          "texto": "EUR/USD 1,0874. El yen, en 161,15 por dólar. Bitcoin, 50.047 $ (+0,1%).",
-          "dato": "50.047 $",
+          "titulo": "Bitcoin, por debajo de 47.000 $",
+          "texto": "Cae alrededor de un 6%, cerca de 46.900 $.",
+          "dato": "46.900 $",
+          "cambio": "−6%",
+          "tendencia": "down",
           "valores": [
-            "EUR/USD",
             "Bitcoin"
           ]
         },
         {
-          "titulo": "Futuros",
-          "texto": "Sin un dato claro en las fuentes a esta hora. El foco del día: el IPC de EE. UU. a las 14:30."
+          "titulo": "Oro y Brent, a la baja",
+          "texto": "Oro, 3.750 $ (−1%) al cierre europeo. Brent, 89,58 $ (−0,13%).",
+          "valores": [
+            "Oro",
+            "Brent"
+          ]
+        },
+        {
+          "titulo": "El euro, en 1,08 dólares",
+          "texto": "EUR/USD 1,0805 (−0,81%); esta madrugada, 1,0769. Bono de EE. UU. a 10 años, 4,92%.",
+          "dato": "1,0805",
+          "cambio": "−0,81%",
+          "tendencia": "down",
+          "valores": [
+            "EUR/USD"
+          ]
         }
       ]
     },
@@ -127,43 +136,40 @@
       "color": "#E11D48",
       "slides": [
         {
-          "titulo": "El IBEX sube un 0,35%",
-          "texto": "Cierra en 19.467,2 puntos, con Indra (+2,61%) y Bankinter (+2,30%) en cabeza.",
-          "dato": "19.467,2",
-          "cambio": "+0,35%",
-          "tendencia": "up",
-          "valores": [
-            "IBEX 35",
-            "Indra",
-            "Bankinter"
-          ]
-        },
-        {
-          "titulo": "Repsol, lo peor del día",
-          "texto": "Cae un 3,11%, hasta 27,69 €. Cellnex −2,15% e Iberdrola −1,62%.",
-          "dato": "27,69 €",
-          "cambio": "−3,11%",
+          "titulo": "El IBEX cae un 1,15%",
+          "texto": "Cierra en 19.242,7 puntos, por debajo de 19.300.",
+          "dato": "19.242,7",
+          "cambio": "−1,15%",
           "tendencia": "down",
-          "valores": [
-            "Repsol",
-            "Cellnex",
-            "Iberdrola"
-          ]
-        },
-        {
-          "titulo": "Prima de riesgo: 54 puntos",
-          "texto": "El bono español a 10 años, en el 3,712%.",
-          "dato": "3,712%",
           "valores": [
             "IBEX 35"
           ]
         },
         {
-          "titulo": "Tierras raras en Jaén",
-          "texto": "Técnicas Reunidas y Osmond Resources terminan la primera fase de su proyecto en El Condado.",
+          "titulo": "Suben las renovables",
+          "texto": "Solaria +4,91%, Acciona Energía +1,46%, Acciona +1,26% y ACS +0,76%.",
           "valores": [
-            "Técnicas Reunidas"
+            "Solaria",
+            "Acciona Energía",
+            "Acciona",
+            "ACS"
           ]
+        },
+        {
+          "titulo": "Bajan banca y Amadeus",
+          "texto": "Amadeus −3,21%, ArcelorMittal −2,90%, Puig −2,28%, BBVA −2,03%, CaixaBank −1,99%.",
+          "valores": [
+            "Amadeus",
+            "BBVA",
+            "CaixaBank",
+            "Santander"
+          ]
+        },
+        {
+          "titulo": "Prima de riesgo, 55 puntos",
+          "texto": "El bono español a 10 años baja al 3,688% (3,712% el miércoles).",
+          "dato": "3,688%",
+          "tendencia": "down"
         }
       ]
     },
@@ -174,23 +180,21 @@
       "color": "#6366F1",
       "slides": [
         {
-          "titulo": "Europa cierra en verde",
-          "texto": "Euro Stoxx 50 +0,59% (6.210,3), DAX +0,84%, CAC +0,79%, Milán +1,38%. Londres, en récord.",
-          "dato": "6.210,3",
-          "cambio": "+0,59%",
-          "tendencia": "up",
+          "titulo": "Europa cierra en rojo",
+          "texto": "Fráncfort −1,43%, París −1,37%, Milán −1,32% y Londres −0,92%.",
+          "cambio": "−1,43%",
+          "tendencia": "down",
           "valores": [
-            "Euro Stoxx 50",
             "DAX"
           ]
         },
         {
-          "titulo": "Melrose +22% por una oferta",
-          "texto": "Advent y Bain Capital ofrecen 8.820 M£. Defensa sube un 2,7%; Nexans cae un 21%.",
-          "dato": "+22%",
-          "tendencia": "up",
+          "titulo": "Aker, golpeada por Nscale",
+          "texto": "La noruega llegó a caer un 6,41% por el parón de su participada.",
+          "dato": "−6,41%",
+          "tendencia": "down",
           "valores": [
-            "Melrose"
+            "Aker"
           ]
         }
       ]
@@ -202,38 +206,37 @@
       "color": "#10B981",
       "slides": [
         {
-          "titulo": "La Fed sube al 4-4,25%",
-          "texto": "Por unanimidad. Ve dos subidas más en 2027.",
-          "dato": "4-4,25%",
-          "tendencia": "up",
-          "valores": [
-            "S&P 500",
-            "EUR/USD"
-          ]
-        },
-        {
-          "titulo": "Nvidia presenta su 10-Q",
-          "texto": "Mismas cifras, pero controles internos fallidos. +3% fuera de hora.",
-          "valores": [
-            "Nvidia"
-          ]
-        },
-        {
-          "titulo": "Broadcom: ventas +97%",
-          "texto": "35.440 M$ y previsión por encima de lo esperado. +3-4% fuera de hora.",
-          "dato": "35.440 M$",
-          "valores": [
-            "Broadcom"
-          ]
-        },
-        {
-          "titulo": "Adobe cae fuera de hora",
-          "texto": "Alrededor de −5,3% por unas previsiones flojas. Micron subió un 11,1% en la sesión.",
-          "cambio": "−5,3%",
+          "titulo": "El peor día en semanas",
+          "texto": "S&P 500 −2,91%. Las eléctricas fueron el mejor sector y la energía, el peor.",
+          "dato": "7.047",
+          "cambio": "−2,91%",
           "tendencia": "down",
           "valores": [
-            "Adobe",
-            "Micron"
+            "S&P 500"
+          ]
+        },
+        {
+          "titulo": "Nscale asusta a la IA",
+          "texto": "Para su obra para Anthropic hasta tener financiación. Nebius −5,6%, CoreWeave −3%.",
+          "valores": [
+            "CoreWeave",
+            "Nebius"
+          ]
+        },
+        {
+          "titulo": "Birkenstock, −23%",
+          "texto": "Se hunde un 23,05% por unas previsiones flojas.",
+          "dato": "−23,05%",
+          "tendencia": "down",
+          "valores": [
+            "Birkenstock"
+          ]
+        },
+        {
+          "titulo": "Hoy vota el Senado",
+          "texto": "Prórroga para financiar al Gobierno hasta el 19 de marzo.",
+          "valores": [
+            "S&P 500"
           ]
         }
       ]
@@ -245,24 +248,22 @@
       "color": "#14B8A6",
       "slides": [
         {
-          "titulo": "Letras del Tesoro al 2,732%",
-          "texto": "A 3 meses, lo más alto desde noviembre de 2024.",
-          "dato": "2,732%",
-          "valores": []
+          "titulo": "IPC de EE. UU.: 3,7%",
+          "texto": "La gasolina bajó un 8,6% en el mes; la subyacente sube al 2,9% anual.",
+          "dato": "3,7%"
         },
         {
-          "titulo": "Tope al alquiler en Cataluña",
-          "texto": "Se prorroga en 118 municipios hasta marzo de 2028."
-        },
-        {
-          "titulo": "EE. UU., cerca del cierre",
-          "texto": "El Gobierno se queda sin dinero el 11 de diciembre si el Senado no aprueba la prórroga."
-        },
-        {
-          "titulo": "Canadá sube al 2,75%",
-          "texto": "Y el yen cae a 161,15 por dólar.",
+          "titulo": "EE. UU. evita el cierre… si vota el Senado",
+          "texto": "Prórroga hasta el 19 de marzo; el plazo acaba esta medianoche.",
           "valores": [
-            "EUR/USD"
+            "S&P 500"
+          ]
+        },
+        {
+          "titulo": "La IA necesita crédito",
+          "texto": "Nscale frena una obra ligada a 45.000 M$ hasta 2027.",
+          "valores": [
+            "Nvidia"
           ]
         }
       ]
@@ -279,27 +280,20 @@
           "aviso": true
         },
         {
-          "titulo": "Broadcom tras sus cuentas",
-          "texto": "Su IA crece un 245%. Riesgo: un frenazo en el gasto en IA.",
+          "titulo": "Solaria en un día rojo",
+          "texto": "+4,91% con el IBEX en −1,15%. Riesgo: valor muy volátil y sensible a los tipos.",
           "aviso": true,
           "valores": [
-            "Broadcom"
+            "Solaria"
           ]
         },
         {
-          "titulo": "Melrose con una oferta encima",
-          "texto": "Cotiza por debajo del precio ofrecido. Riesgo: que la oferta no se formalice.",
+          "titulo": "Los «neoclouds» y el crédito",
+          "texto": "Nscale muestra su dependencia de la financiación. Riesgo: más parones o ampliaciones.",
           "aviso": true,
           "valores": [
-            "Melrose"
-          ]
-        },
-        {
-          "titulo": "Nvidia tras entregar su 10-Q",
-          "texto": "Quita el riesgo del plazo. Riesgo: las investigaciones siguen abiertas.",
-          "aviso": true,
-          "valores": [
-            "Nvidia"
+            "CoreWeave",
+            "Nebius"
           ]
         }
       ]
@@ -311,284 +305,285 @@
       "color": "#8B5CF6",
       "slides": [
         {
-          "titulo": "Por la mañana en España",
-          "texto": "Subasta de bonos del Tesoro, la última del año (hora sin confirmar)."
-        },
-        {
-          "titulo": "14:30 IPC de EE. UU.",
-          "texto": "Se espera que la subyacente suba un 0,2% en noviembre, tras el 0,3%."
+          "titulo": "08:00 · PIB de Reino Unido",
+          "texto": "Dato de octubre."
         },
         {
           "titulo": "Durante el día",
-          "texto": "Jensen Huang declara ante el Comité de Inteligencia de la Cámara. El Senado busca evitar el cierre del Gobierno."
+          "texto": "Informe de la AIE sobre el petróleo y discursos de Waller, Cook, Goolsbee (Fed) y Cipollone (BCE)."
+        },
+        {
+          "titulo": "EE. UU., contra el reloj",
+          "texto": "El Senado vota la prórroga; el plazo acaba a las 6:00 del sábado (hora de Madrid)."
         }
       ]
     }
   ],
   "reels": [
     {
-      "categoria": "EE. UU.",
-      "emoji": "🇺🇸",
-      "color": "#10B981",
-      "titulo": "La Fed sube al 4-4,25% y avisa: dos subidas más en 2027",
-      "texto": "Subida de 0,25 puntos por unanimidad (12-0). La mediana de la Fed ya ve dos subidas más en 2027 y ocho de 18 miembros, tres. Warsh dijo que «hacía falta actuar».",
-      "dato": "4-4,25%",
-      "tendencia": "up",
-      "valores": [
-        "S&P 500",
-        "EUR/USD",
-        "Nasdaq"
-      ],
-      "paraTi": "Tu hipoteca va con el euríbor, no con la Fed, así que no cambia por esto. Lo que sí notas es un dólar fuerte: viajar a EE. UU. o comprar en dólares sale más caro.",
-      "fuente": "TheStreet",
-      "url": "https://pro.thestreet.com/market-commentary/a-hawkish-fed-a-balanced-warsh-and-a-late-rally-leave-the-sp-500-flat"
-    },
-    {
       "categoria": "Mercados",
       "emoji": "📊",
       "color": "#0EA5E9",
-      "titulo": "Wall Street cae un 1,4% tras la Fed y lo recupera todo",
-      "texto": "El S&P 500 llegó a perder un 1,4% después de la decisión y cerró plano (+0,01%, 7.258). El Nasdaq ganó un 0,16%. Micron subió un 11,1% y Microsoft cayó un 4%.",
-      "dato": "7.258",
-      "cambio": "+0,01%",
-      "tendencia": "flat",
+      "titulo": "Wall Street se hunde casi un 3% por la IA y el IPC",
+      "texto": "El S&P 500 cayó un 2,91% (7.047), el Nasdaq un 3,03% y el Dow Jones un 3,13%. Pesaron la inflación, que no baja del 3,7%, y las dudas sobre cómo se pagan los centros de datos de IA.",
+      "dato": "7.047",
+      "cambio": "−2,91%",
+      "tendencia": "down",
       "valores": [
         "S&P 500",
         "Nasdaq",
-        "Micron",
-        "Microsoft"
+        "Dow Jones"
       ],
       "grafica": {
         "valores": [
           7297.07,
           7222.54,
           7257.08,
-          7258
+          7258,
+          7047
         ],
         "etiquetas": [
           "4 dic",
           "7 dic",
           "8 dic",
-          "9 dic"
+          "9 dic",
+          "10 dic"
         ]
       },
-      "paraTi": "Si tienes un fondo indexado al S&P 500 o al MSCI World, el día acabó casi igual que empezó. Mucho susto a media tarde y poco cambio al final.",
-      "fuente": "TheStreet y Saxo",
-      "url": "https://pro.thestreet.com/market-commentary/a-hawkish-fed-a-balanced-warsh-and-a-late-rally-leave-the-sp-500-flat"
+      "paraTi": "Si tienes un fondo indexado al S&P 500 o al MSCI World, hoy lo verás más abajo. Es un día malo, no una pérdida cerrada: solo se materializa si vendes.",
+      "fuente": "GazeWire",
+      "url": "https://gazewire.com/economy/capital-markets/us-stocks-slide-as-november-cpi-holds-at-3-7-and-ai-capex-doubts-resurface"
     },
     {
       "categoria": "España",
       "emoji": "🇪🇸",
       "color": "#E11D48",
-      "titulo": "Indra y la banca suben el IBEX; Repsol cae un 3,11%",
-      "texto": "El IBEX ganó un 0,35%, hasta 19.467,2. Lideraron Indra (+2,61%) y Bankinter (+2,30%), con BBVA +1,74%. Repsol (−3,11%) y Cellnex (−2,15%), lo peor.",
-      "dato": "19.467,2",
-      "cambio": "+0,35%",
-      "tendencia": "up",
+      "titulo": "El IBEX pierde los 19.300; Solaria sube un 4,91%",
+      "texto": "El IBEX cayó un 1,15%, hasta 19.242,7 puntos, arrastrado por la banca: BBVA −2,03%, CaixaBank −1,99% y Santander −1,93%. Amadeus perdió un 3,21%. Solaria fue la mejor.",
+      "dato": "19.242,7",
+      "cambio": "−1,15%",
+      "tendencia": "down",
       "valores": [
         "IBEX 35",
-        "Indra",
-        "Bankinter",
-        "Repsol"
+        "Solaria",
+        "Amadeus",
+        "BBVA"
       ],
       "grafica": {
         "valores": [
-          19590,
-          19466.3,
           19498.4,
           19399.8,
-          19467.2
+          19467.2,
+          19242.7
         ],
         "etiquetas": [
-          "3 dic",
-          "4 dic",
           "7 dic",
           "8 dic",
-          "9 dic"
+          "9 dic",
+          "10 dic"
         ]
       },
-      "paraTi": "Si tienes un fondo del IBEX, subió un poco. La banca y Repsol pesan mucho en él, así que lo que hagan se nota en tu fondo.",
-      "fuente": "Bolsamanía",
-      "url": "https://www.bolsamania.com/capitalbolsa/noticias/bolsa/indra-y-bankinter-lideran-las-subidas-del-ibex-en-visperas-de-una-esperada-subida-de-tipos-en-eeuu--24424772.html"
+      "paraTi": "Si tu plan de pensiones o tu fondo invierte en bolsa española, la banca pesa mucho en él y ayer restó. A tu cuenta corriente o a tu depósito no les afecta.",
+      "fuente": "Demócrata (Europa Press)",
+      "url": "https://www.democrata.es/economia/el-ibex-35-cede-un-1-15-y-termina-en-19-242-7-puntos-tras-el-dato-de-inflacion-de-eeuu/"
     },
     {
-      "categoria": "EE. UU.",
-      "emoji": "🇺🇸",
-      "color": "#10B981",
-      "titulo": "Nvidia entrega su informe a tiempo: cuentas iguales, controles fallidos",
-      "texto": "Lo presentó el último día del plazo. Las cifras no cambian (115.800 M$ de ingresos), pero admite «debilidades materiales» en sus controles internos. Subía un 3% fuera de hora.",
-      "dato": "115.800 M$",
+      "categoria": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "titulo": "Corea frena las ventas automáticas: el Kospi cae un 4,6%",
+      "texto": "Esta madrugada el Kospi llegó a caer un 4,59% y Corea activó su «sidecar», una pausa de cinco minutos a las órdenes automáticas. El Nikkei cerró la mañana con −3,22%; SK Hynix, cerca de −7,5%.",
+      "dato": "−4,59%",
+      "cambio": "−4,59%",
+      "tendencia": "down",
       "valores": [
-        "Nvidia",
-        "Nasdaq",
-        "S&P 500"
+        "Kospi",
+        "Nikkei 225",
+        "SK Hynix",
+        "Samsung"
       ],
-      "paraTi": "Nvidia es de las que más pesan en el S&P 500 y en el MSCI World. Que el informe llegue a tiempo quita un susto a muchos fondos indexados.",
-      "fuente": "StockTitan y Saxo",
-      "url": "https://www.stocktitan.net/articles/nvidia-files-delayed-10-q-december-2026"
-    },
-    {
-      "categoria": "EE. UU.",
-      "emoji": "🇺🇸",
-      "color": "#10B981",
-      "titulo": "Broadcom casi duplica ventas y su negocio de IA se dispara",
-      "texto": "Ingresó 35.440 M$, un 97% más, y 22.300 M$ en chips de IA (+245%). Prevé 38.700 M$ para el próximo trimestre, más de lo esperado. Subía un 3-4% fuera de hora.",
-      "dato": "35.440 M$",
-      "cambio": "+97%",
-      "tendencia": "up",
-      "valores": [
-        "Broadcom",
-        "Nasdaq",
-        "S&P 500"
-      ],
-      "paraTi": "Broadcom pesa bastante en el S&P 500 y el Nasdaq, así que sus cuentas mueven los fondos indexados. A tu día a día no le afecta.",
-      "fuente": "Yahoo Finanzas",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/avgo-stock-gains-hours-broadcom-000552205.html"
+      "paraTi": "Te afecta poco salvo que tengas un fondo de Asia o de tecnología. El MSCI World lleva algo de Japón y Corea, pero pesan menos que EE. UU.",
+      "fuente": "MLQ e investingLive",
+      "url": "https://mlq.ai/news/kospi-sinks-nearly-4-and-nikkei-27-as-wall-streets-rout-hits-asia/"
     },
     {
       "categoria": "Europa",
       "emoji": "🇪🇺",
       "color": "#6366F1",
-      "titulo": "Melrose vuela un 22% por una oferta de 8.820 M£",
-      "texto": "Los fondos Advent y Bain Capital ofrecen 705,4 peniques por acción por la británica Melrose, del sector aeroespacial. Defensa fue lo mejor de Europa (+2,7%).",
-      "dato": "8.820 M£",
-      "cambio": "+22%",
-      "tendencia": "up",
+      "titulo": "Aker cae por el parón de su filial de IA, Nscale",
+      "texto": "La noruega Aker llegó a perder un 6,41% en Oslo. Nscale, en la que invierte, ha frenado la obra de su centro de datos para Anthropic mientras busca financiación.",
+      "dato": "−6,41%",
+      "cambio": "−6,41%",
+      "tendencia": "down",
       "valores": [
-        "Melrose",
-        "Euro Stoxx 50"
+        "Aker"
       ],
-      "paraTi": "Solo importa a quien tenga acciones de Melrose o fondos de defensa. Para tu bolsillo, nada cambia.",
-      "fuente": "BritBrief y Bolsa Digital",
-      "url": "https://britbrief.co.uk/business/markets/ftse-100-up-as-melrose-surges-on-882bn-takeover-offer.html"
+      "paraTi": "Solo importa a quien tiene acciones de Aker. Es un aviso de que la carrera de la IA también depende de conseguir crédito, y eso puede mover a las grandes tecnológicas.",
+      "fuente": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/aker-shares-slide-nscale-pauses-090553077.html"
+    },
+    {
+      "categoria": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "titulo": "CoreWeave y Nebius caen tras el aviso de Nscale",
+      "texto": "Los «neoclouds», que alquilan potencia de cálculo para IA, bajaron: Nebius −5,6%, Applied Digital −4% y CoreWeave más de un 3% en la mañana del jueves.",
+      "dato": "−5,6%",
+      "cambio": "−5,6%",
+      "tendencia": "down",
+      "valores": [
+        "CoreWeave",
+        "Nebius",
+        "Nasdaq"
+      ],
+      "paraTi": "Son empresas pequeñas dentro de los índices, así que en tu fondo indexado apenas pesan. Lo que importa es el contagio a Nvidia y compañía, que sí pesan mucho.",
+      "fuente": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nscale-pauses-anthropic-data-center-160000050.html"
     },
     {
       "categoria": "Economía",
       "emoji": "🏛",
       "color": "#14B8A6",
-      "titulo": "Las letras del Tesoro pagan lo máximo en más de dos años",
-      "texto": "La letra a 3 meses salió al 2,732% (antes 2,665%), lo más alto desde noviembre de 2024. La de 9 meses, al 2,987%, máximo desde septiembre de 2024.",
-      "tema": "bolsillo",
-      "dato": "2,732%",
-      "tendencia": "up",
-      "valores": [],
-      "paraTi": "Si ahorras en letras del Tesoro, las nuevas rinden algo más que hace un mes. Los depósitos de los bancos suelen ir en la misma dirección, pero más despacio.",
-      "fuente": "Press Digital",
-      "url": "https://www.pressdigital.es/articulo/economia/2026-12-09/6125147-tesoro-adjudica-2316-millones-letras-3-9-meses-ofrece-rentabilidad-alta-anos"
-    },
-    {
-      "categoria": "Economía",
-      "emoji": "🏛",
-      "color": "#14B8A6",
-      "titulo": "Cataluña mantiene el tope al alquiler en 118 municipios",
-      "texto": "El BOE prorroga hasta marzo de 2028 las zonas tensionadas: Barcelona, Girona, Tarragona, Badalona o Sabadell. Salen 22, entre ellas Lleida, Reus y Granollers.",
-      "tema": "empleo_vivienda",
-      "dato": "118",
-      "valores": [],
-      "paraTi": "Si firmas un alquiler nuevo en uno de esos municipios, hay límites al precio. Si ya tienes contrato, tu renta no baja sola por esto.",
-      "fuente": "El Cotidiano",
-      "url": "https://elcotidiano.es/cataluna-prorroga-zonas-tensionadas-118-municipios-alquiler-diciembre-2026/"
-    },
-    {
-      "categoria": "Economía",
-      "emoji": "🏛",
-      "color": "#14B8A6",
-      "titulo": "EE. UU., a un día del cierre de su Gobierno",
-      "texto": "El dinero se acaba el 11 de diciembre. La Cámara aprobó (344-74) prorrogarlo hasta el 19 de marzo, pero el Senado tumbó su propio paquete (45-50).",
-      "tema": "politica",
-      "dato": "11 dic",
+      "titulo": "IPC de EE. UU.: 3,7% y la gasolina, un 8,6% más barata",
+      "texto": "En noviembre los precios bajaron un 0,1% en el mes y la inflación anual se quedó en el 3,7%. La subyacente subió al 2,9% anual. Lo esperado por los analistas.",
+      "dato": "3,7%",
+      "tendencia": "flat",
+      "tema": "macro",
       "valores": [
         "S&P 500",
         "EUR/USD"
       ],
-      "paraTi": "Apenas te afecta. Un cierre puede retrasar datos oficiales de EE. UU. y meter nervios en bolsa, lo que movería un poco tu fondo indexado.",
-      "fuente": "Yahoo Finanzas",
-      "url": "https://finance.yahoo.com/economy/policy/articles/house-passes-bill-avert-shutdown-003833080.html"
+      "paraTi": "La inflación de EE. UU. no cambia tus precios, pero sí al dólar y a la Fed. Si la Fed sigue subiendo, el euro tiende a abaratarse y viajar a EE. UU. sale más caro.",
+      "fuente": "StockAnalysis (BLS)",
+      "url": "https://stockanalysis.com/news/cpi-inflation-november-2026/"
     },
     {
       "categoria": "Economía",
       "emoji": "🏛",
       "color": "#14B8A6",
-      "titulo": "Canadá también sube tipos y el yen cae a 161",
-      "texto": "El Banco de Canadá subió 0,25 puntos, al 2,75%, el mismo día que la Fed. El yen se debilitó hasta 161,15 por dólar, su peor nivel en cuatro meses.",
+      "titulo": "EE. UU. vota hoy en el Senado para evitar el cierre",
+      "texto": "La Cámara aprobó por 344-74 una prórroga que financia al Gobierno hasta el 19 de marzo. El Senado la vota hoy y los demócratas la apoyan. El plazo acaba esta medianoche.",
+      "tema": "politica",
+      "valores": [
+        "S&P 500"
+      ],
+      "paraTi": "Si se cierra el Gobierno, se retrasan datos oficiales y pagos en EE. UU. A ti apenas te afecta; si se aprueba hoy, el asunto queda aparcado hasta marzo.",
+      "fuente": "GV Wire",
+      "url": "https://gvwire.com/2026/12/10/shutdown-threat-dims-as-senate-plans-vote-on-stopgap-spending-bill/"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "titulo": "La IA también necesita crédito: Nscale frena una obra de 45.000 M$",
+      "texto": "La británica Nscale para el campus de West Virginia ligado a su contrato de 45.000 M$ con Anthropic hasta cerrar la financiación, prevista para el primer trimestre de 2027.",
       "tema": "global",
-      "dato": "2,75%",
-      "tendencia": "up",
       "valores": [
-        "EUR/USD",
-        "Nikkei 225"
+        "Nvidia",
+        "CoreWeave",
+        "Nasdaq"
       ],
-      "paraTi": "Si viajas a Japón, el yen débil hace que te cunda más el dinero. La subida de Canadá no cambia tu hipoteca.",
-      "fuente": "Saxo y Reuters",
-      "url": "https://home.saxo/en-sg/content/articles/macro/asia-market-quick-take-10-december-2026-10122026"
+      "paraTi": "Cuando el dinero escasea, hasta los proyectos de moda se frenan. Si tu fondo está cargado de tecnológicas, estas noticias explican buena parte de sus vaivenes.",
+      "fuente": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nscale-pauses-anthropic-data-center-160000050.html"
+    },
+    {
+      "categoria": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "titulo": "Lo que ha pasado esta semana: Fed, Tesla y la IA",
+      "texto": "1) La Fed subió los tipos al 4-4,25% y ve dos subidas más en 2027. 2) Tesla cayó un 10,4% al romperse la fusión con SpaceX. 3) Nvidia entregó su informe a tiempo. 4) El jueves, Wall Street se dejó casi un 3%.",
+      "formato": "semana_pasada",
+      "valores": [
+        "S&P 500",
+        "Tesla",
+        "Nvidia",
+        "EUR/USD"
+      ],
+      "paraTi": "Tipos más altos encarecen el crédito en EE. UU. y frenan a las tecnológicas. En España, el euríbor depende más del BCE, que se reúne la semana que viene.",
+      "fuente": "Archivo CashCashNews y GazeWire",
+      "url": "https://gazewire.com/economy/capital-markets/us-stocks-slide-as-november-cpi-holds-at-3-7-and-ai-capex-doubts-resurface"
     },
     {
       "categoria": "Ideas",
       "emoji": "💡",
       "color": "#F59E0B",
-      "titulo": "Idea: Broadcom tras sus cuentas de IA",
-      "texto": "Sus ventas de chips de IA crecieron un 245% y prevé más. Por qué interesa: ver si el negocio de IA compensa las dudas de las últimas semanas. Riesgo: que un frenazo en el gasto en IA pese en la acción.",
+      "titulo": "Idea: Solaria sube en un día de caídas",
+      "texto": "Ganó un 4,91% mientras el IBEX perdía un 1,15%. Por qué interesa: ver qué sostiene a las renovables cuando el resto cae. Riesgo: es un valor muy volátil y los tipos altos encarecen su deuda.",
       "aviso": true,
       "valores": [
-        "Broadcom"
+        "Solaria"
       ],
-      "fuente": "Yahoo Finanzas",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/avgo-stock-gains-hours-broadcom-000552205.html"
+      "fuente": "Demócrata (Europa Press)",
+      "url": "https://www.democrata.es/economia/el-ibex-35-cede-un-1-15-y-termina-en-19-242-7-puntos-tras-el-dato-de-inflacion-de-eeuu/"
     },
     {
       "categoria": "Ideas",
       "emoji": "💡",
       "color": "#F59E0B",
-      "titulo": "Idea: Melrose y la oferta de los fondos",
-      "texto": "La acción subió un 22% pero sigue por debajo de los 705,4 peniques ofrecidos. Por qué interesa: entender cómo cotiza una empresa con una oferta encima. Riesgo: que la oferta no llegue a formalizarse.",
+      "titulo": "Idea: los «neoclouds» y la financiación de la IA",
+      "texto": "CoreWeave o Nebius dependen de pedir dinero para construir. Por qué interesa: el caso Nscale muestra lo sensible que es el sector al crédito. Riesgo: más parones o ampliaciones de capital.",
       "aviso": true,
       "valores": [
-        "Melrose"
+        "CoreWeave",
+        "Nebius"
       ],
-      "fuente": "BritBrief",
-      "url": "https://britbrief.co.uk/business/markets/ftse-100-up-as-melrose-surges-on-882bn-takeover-offer.html"
+      "fuente": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nscale-pauses-anthropic-data-center-160000050.html"
     }
   ],
   "agenda": [
     {
-      "hora": "",
-      "titulo": "Subasta de bonos del Tesoro",
-      "texto": "Última subasta de bonos del año en España; hora sin confirmar. Ayer las letras salieron con el interés más alto en más de dos años.",
-      "tipo": "otro",
+      "hora": "08:00",
+      "titulo": "PIB de Reino Unido (octubre)",
+      "texto": "Dato mensual del PIB británico; hora habitual de publicación. Indica cómo aguanta la economía con tipos altos.",
+      "tipo": "macro",
       "importancia": "media",
-      "pais": "España",
+      "pais": "Reino Unido",
       "valores": [
-        "IBEX 35"
+        "EUR/USD"
       ]
     },
     {
-      "hora": "14:30",
-      "titulo": "IPC de EE. UU. (noviembre)",
-      "texto": "Se espera que la inflación subyacente suba un 0,2% mensual, tras el 0,3%. Un dato alto reforzaría las subidas de la Fed en 2027.",
-      "tipo": "macro",
-      "importancia": "alta",
+      "hora": "",
+      "titulo": "Informe mensual de la AIE sobre el petróleo",
+      "texto": "La Agencia Internacional de la Energía actualiza oferta y demanda; hora sin confirmar. Puede mover el Brent.",
+      "tipo": "otro",
+      "importancia": "media",
+      "pais": "Mundo",
+      "valores": [
+        "Brent",
+        "Repsol"
+      ]
+    },
+    {
+      "hora": "",
+      "titulo": "Hablan Waller, Cook y Goolsbee (Fed)",
+      "texto": "Primeras palabras de la Fed tras subir tipos y conocer el IPC; horas sin confirmar.",
+      "tipo": "discurso",
+      "importancia": "media",
       "pais": "EE. UU.",
       "valores": [
         "S&P 500",
-        "EUR/USD",
-        "Oro"
+        "EUR/USD"
       ]
     },
     {
       "hora": "",
-      "titulo": "Huang, ante el Comité de Inteligencia",
-      "texto": "El jefe de Nvidia declara en la Cámara de Representantes por los chips que llegaron a China; hora sin confirmar.",
-      "tipo": "politica",
-      "importancia": "media",
-      "pais": "EE. UU.",
+      "titulo": "Cipollone (BCE)",
+      "texto": "Habla el miembro del comité del BCE a una semana de su reunión; hora sin confirmar.",
+      "tipo": "discurso",
+      "importancia": "baja",
+      "pais": "Eurozona",
       "valores": [
-        "Nvidia"
+        "EUR/USD",
+        "Euríbor"
       ]
     },
     {
       "hora": "",
-      "titulo": "El Senado, contra el reloj del cierre",
-      "texto": "La financiación del Gobierno de EE. UU. acaba el 11 de diciembre. La Cámara ya aprobó una prórroga hasta el 19 de marzo; falta el Senado.",
+      "titulo": "El Senado vota la prórroga del Gobierno",
+      "texto": "Financiaría al Gobierno de EE. UU. hasta el 19 de marzo. El plazo acaba a medianoche de Washington (las 6:00 del sábado en Madrid).",
       "tipo": "politica",
       "importancia": "media",
       "pais": "EE. UU.",
@@ -599,64 +594,56 @@
   ],
   "fuentes": [
     {
-      "nombre": "TheStreet: la Fed y el cierre de Wall Street (9 dic)",
-      "url": "https://pro.thestreet.com/market-commentary/a-hawkish-fed-a-balanced-warsh-and-a-late-rally-leave-the-sp-500-flat"
+      "nombre": "Bolsamanía: cierre del IBEX (10 dic)",
+      "url": "https://www.bolsamania.com/noticias/cronica-ibex/ibex-ipc-eeuu-huang-subida-tipos-fed--24430276.html"
     },
     {
-      "nombre": "Reuters (Yahoo Finanzas): Asia tras la Fed (10 dic)",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-markets-stage-relief-rally-012629538.html"
+      "nombre": "Demócrata (Europa Press): IBEX, Europa, Brent y deuda (10 dic)",
+      "url": "https://www.democrata.es/economia/el-ibex-35-cede-un-1-15-y-termina-en-19-242-7-puntos-tras-el-dato-de-inflacion-de-eeuu/"
     },
     {
-      "nombre": "Saxo: Asia Market Quick Take (10 dic)",
-      "url": "https://home.saxo/en-sg/content/articles/macro/asia-market-quick-take-10-december-2026-10122026"
+      "nombre": "Infobae (Europa Press): cierre del IBEX (10 dic)",
+      "url": "https://www.infobae.com/america/agencias/2026/12/10/el-ibex-35-ahonda-su-caida-al-cierre-115-hasta-los-19240-puntos-tras-la-inflacion-de-eeuu/"
     },
     {
-      "nombre": "Bolsamanía: cierre del IBEX (9 dic)",
-      "url": "https://www.bolsamania.com/capitalbolsa/noticias/bolsa/indra-y-bankinter-lideran-las-subidas-del-ibex-en-visperas-de-una-esperada-subida-de-tipos-en-eeuu--24424772.html"
+      "nombre": "GazeWire: cierre de Wall Street (10 dic)",
+      "url": "https://gazewire.com/economy/capital-markets/us-stocks-slide-as-november-cpi-holds-at-3-7-and-ai-capex-doubts-resurface"
     },
     {
-      "nombre": "Infobae (Europa Press): IBEX, deuda y Brent (9 dic)",
-      "url": "https://www.infobae.com/america/agencias/2026/12/09/el-ibex-35-sube-un-035-hasta-rozar-los-19470-puntos-a-la-espera-de-la-fed/"
+      "nombre": "StockAnalysis: IPC de EE. UU. de noviembre (10 dic)",
+      "url": "https://stockanalysis.com/news/cpi-inflation-november-2026/"
     },
     {
-      "nombre": "Bolsa Digital: cierre europeo (9 dic)",
-      "url": "https://bolsadigital.org/2026/12/09/las-bolsas-europeas-cierran-al-alza-impulsadas-por-la-banca-y-la-defensa/"
+      "nombre": "Morningstar (Dow Jones): previsiones del IPC",
+      "url": "https://www.morningstar.com/news/dow-jones/202612046105/consumer-price-index-seen-down-01-over-month-data-week-ahead"
     },
     {
-      "nombre": "StockTitan: el 10-Q de Nvidia (9 dic)",
-      "url": "https://www.stocktitan.net/articles/nvidia-files-delayed-10-q-december-2026"
+      "nombre": "MLQ: Asia esta madrugada (11 dic)",
+      "url": "https://mlq.ai/news/kospi-sinks-nearly-4-and-nikkei-27-as-wall-streets-rout-hits-asia/"
     },
     {
-      "nombre": "Yahoo Finanzas: resultados de Broadcom (9 dic)",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/avgo-stock-gains-hours-broadcom-000552205.html"
+      "nombre": "investingLive: sidecar en Corea y futuros (11 dic)",
+      "url": "https://investinglive.com/stocks/korea-triggers-kospi-sidecar-as-stocks-dive-4-nikkei-sinks-3-at-asia-open/"
     },
     {
-      "nombre": "BritBrief: oferta por Melrose (9 dic)",
-      "url": "https://britbrief.co.uk/business/markets/ftse-100-up-as-melrose-surges-on-882bn-takeover-offer.html"
+      "nombre": "GazeWire: Asia, divisas y bonos (11 dic)",
+      "url": "https://gazewire.com/economy/capital-markets/ai-financing-fears-trigger-asia-tech-selloff-bonds-and-dollar-bid"
     },
     {
-      "nombre": "Press Digital: subasta de letras (9 dic)",
-      "url": "https://www.pressdigital.es/articulo/economia/2026-12-09/6125147-tesoro-adjudica-2316-millones-letras-3-9-meses-ofrece-rentabilidad-alta-anos"
+      "nombre": "Yahoo Finance: Nscale y los neoclouds (10 dic)",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nscale-pauses-anthropic-data-center-160000050.html"
     },
     {
-      "nombre": "El Cotidiano: zonas tensionadas en Cataluña (9 dic)",
-      "url": "https://elcotidiano.es/cataluna-prorroga-zonas-tensionadas-118-municipios-alquiler-diciembre-2026/"
+      "nombre": "Yahoo Finance: Aker (10 dic)",
+      "url": "https://finance.yahoo.com/technology/ai/articles/aker-shares-slide-nscale-pauses-090553077.html"
     },
     {
-      "nombre": "Yahoo Finanzas: riesgo de cierre del Gobierno de EE. UU. (10 dic)",
-      "url": "https://finance.yahoo.com/economy/policy/articles/house-passes-bill-avert-shutdown-003833080.html"
+      "nombre": "GV Wire: votación en el Senado (10 dic)",
+      "url": "https://gvwire.com/2026/12/10/shutdown-threat-dims-as-senate-plans-vote-on-stopgap-spending-bill/"
     },
     {
-      "nombre": "Yahoo Finanzas: Wall Street en directo (9 dic)",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
-    },
-    {
-      "nombre": "The Specialty News: hora del IPC de EE. UU.",
-      "url": "https://thespecialtynews.com/es/events/us-consumer-price-index-cpi-release-november-2026-data"
-    },
-    {
-      "nombre": "FXStreet: previsión del IPC y oro (10 dic)",
-      "url": "https://www.fxstreet.es/analysis/oro-prevision-del-precio-pueden-los-datos-de-inflacion-del-ipc-de-eeuu-reavivar-a-los-alcistas-del-xau-usd-202612100342"
+      "nombre": "Newsquawk: agenda de la semana",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"
     }
   ]
 }

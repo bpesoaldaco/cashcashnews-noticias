@@ -1,6 +1,12 @@
 {
   "dias": [
     {
+      "fecha": "2026-12-11",
+      "fechaTexto": "Viernes 11 dic 2026",
+      "titular": "Wall Street se hunde casi un 3% por la IA y el IPC",
+      "noticias": 11
+    },
+    {
       "fecha": "2026-12-10",
       "fechaTexto": "Jueves 10 dic 2026",
       "titular": "La Fed sube al 4-4,25% y avisa: dos subidas más en 2027",
