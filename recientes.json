@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "aviso": "Solo informativo. No es asesoramiento financiero ni una recomendación de compra o venta.",
  "valores": {
   "IBEX 35": {
@@ -1104,14 +1104,20 @@
    ]
   },
   "Neinor Homes": {
-   "revisado": "2026-12-02"
+   "revisado": "2026-12-11"
   },
   "Pharma Mar": {
-   "revisado": "2026-12-02"
+   "revisado": "2026-12-11"
   },
   "Puig": {
-   "revisado": "2026-12-02",
+   "revisado": "2026-12-11",
    "titulares": [
+    {
+     "fecha": "2026-12-04",
+     "titulo": "Puig recibe un préstamo de 100 millones a 60 meses de Sabadell",
+     "fuente": "Estrategias de Inversión",
+     "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-cierra-la-semana-sobre-los-19500-puntos-n-976607"
+    },
     {
      "fecha": "2026-11-05",
      "titulo": "Puig sube un 2,67%, hasta 20 €, tras las 'midterms'",
@@ -1127,7 +1133,7 @@
    ]
   },
   "Redeia": {
-   "revisado": "2026-12-02",
+   "revisado": "2026-12-11",
    "titulares": [
     {
      "fecha": "2026-11-13",
@@ -1138,7 +1144,7 @@
    ]
   },
   "Repsol": {
-   "revisado": "2026-12-02",
+   "revisado": "2026-12-11",
    "titulares": [
     {
      "fecha": "2026-11-13",
@@ -1149,16 +1155,24 @@
    ]
   },
   "Sabadell": {
-   "revisado": "2026-12-02"
+   "revisado": "2026-12-11",
+   "titulares": [
+    {
+     "fecha": "2026-12-04",
+     "titulo": "Sabadell aprueba un préstamo de 100 millones a Puig Brands",
+     "fuente": "Estrategias de Inversión",
+     "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-cierra-la-semana-sobre-los-19500-puntos-n-976607"
+    }
+   ]
   },
   "Sacyr": {
-   "revisado": "2026-12-02"
+   "revisado": "2026-12-11"
   },
   "San José": {
-   "revisado": "2026-12-02"
+   "revisado": "2026-12-11"
   },
   "Solaria": {
-   "revisado": "2026-12-02",
+   "revisado": "2026-12-11",
    "titulares": [
     {
      "fecha": "2026-11-13",
@@ -1175,22 +1189,30 @@
    ]
   },
   "Talgo": {
-   "revisado": "2026-12-02"
+   "revisado": "2026-12-11"
   },
   "Tubacex": {
-   "revisado": "2026-12-02"
+   "revisado": "2026-12-11"
   },
   "Telefónica": {
-   "revisado": "2026-12-02"
+   "revisado": "2026-12-11",
+   "titulares": [
+    {
+     "fecha": "2026-12-04",
+     "titulo": "El presidente de Telefónica dice que la victoria del PP no afecta a la empresa",
+     "fuente": "Estrategias de Inversión",
+     "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-cierra-la-semana-sobre-los-19500-puntos-n-976607"
+    }
+   ]
   },
   "Unicaja": {
-   "revisado": "2026-12-02"
+   "revisado": "2026-12-11"
   },
   "Vidrala": {
-   "revisado": "2026-12-02"
+   "revisado": "2026-12-11"
   },
   "Viscofan": {
-   "revisado": "2026-12-02",
+   "revisado": "2026-12-11",
    "titulares": [
     {
      "fecha": "2026-11-08",
@@ -1201,35 +1223,112 @@
    ]
   },
   "Adidas": {
-   "revisado": "2026-12-02"
+   "revisado": "2026-12-11",
+   "variacion": {
+    "cambio": "−1,29%",
+    "tendencia": "down",
+    "periodo": "1 semana",
+    "hasta": "2026-12-04",
+    "fuente": "Aktiencheck"
+   },
+   "titulares": [
+    {
+     "fecha": "2026-12-05",
+     "titulo": "Adidas cae un 1,3% en la semana sin noticias propias",
+     "fuente": "Aktiencheck",
+     "url": "https://aktiencheck.de/artikel/adidas-aktie-dax-verlierer-der-woche-rekordgewinn-aber-der-kurs-tritt-auf-der"
+    },
+    {
+     "fecha": "2026-12-02",
+     "titulo": "Adidas cotiza un 9% bajo su máximo anual pese a su récord trimestral",
+     "fuente": "Aktiencheck",
+     "url": "https://aktiencheck.de/artikel/adidas-aktie-rekordgewinn-noch-ein-kauf-2026-12-02"
+    }
+   ]
   },
   "Airbus": {
-   "revisado": "2026-12-02",
+   "revisado": "2026-12-11",
    "titulares": [
+    {
+     "fecha": "2026-12-08",
+     "titulo": "Airbus lleva entregado el 81,5% de los 870 aviones previstos para 2026",
+     "fuente": "Idéal Investisseur",
+     "url": "https://www.ideal-investisseur.fr/en/stock-news/airbus-shares-slip-0-6-boeing-falls-much-more-across-the-atlantic/31287.html"
+    },
+    {
+     "fecha": "2026-12-07",
+     "titulo": "Airbus baja un 0,8% y vuelve por debajo de 200 €",
+     "fuente": "Idéal Investisseur",
+     "url": "https://www.ideal-investisseur.fr/en/stock-news/airbus-shares-fall-back-below-eur200-this-monday-down-0-8/31162.html"
+    },
     {
      "fecha": "2026-11-18",
      "titulo": "Airbus cae un 1,1% y apura las entregas de fin de año",
      "fuente": "Stock-World",
      "url": "https://www.stock-world.de/airbus-aktie-dezember-endspurt-bei-auslieferungen/"
-    },
-    {
-     "fecha": "2026-11-06",
-     "titulo": "Airbus entrega 74 aviones en octubre y suma 621 en el año",
-     "fuente": "Demócrata",
-     "url": "https://www.democrata.es/en/economy/airbus-surpasses-600-deliveries-in-2026-with-a-6-increase-after-the-74-aircraft-of-october/"
     }
    ],
-   "resumen": "Entregó 74 aviones en octubre (621 en el año) y mantiene su objetivo de 870 entregas en 2026."
+   "resumen": "Entregó 74 aviones en octubre (621 en el año) y mantiene su objetivo de 870 entregas en 2026.",
+   "variacion": {
+    "cambio": "+1,89%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-08",
+    "fuente": "Idéal Investisseur"
+   }
   },
   "Aixtron": {
-   "revisado": "2026-12-02"
+   "revisado": "2026-12-11",
+   "variacion": {
+    "cambio": "+6,66%",
+    "tendencia": "up",
+    "periodo": "1 semana",
+    "hasta": "2026-12-04",
+    "fuente": "Aktiencheck"
+   },
+   "resumen": "Compra la surcoreana ISAC Research y recompra hasta 2,5 millones de acciones; subió un 6,7% en la primera semana de diciembre.",
+   "titulares": [
+    {
+     "fecha": "2026-12-05",
+     "titulo": "Aixtron sube un 6,7% en la semana con la vuelta a los chips",
+     "fuente": "Aktiencheck",
+     "url": "https://aktiencheck.de/artikel/aixtron-aktie-tecdax-gewinner-der-woche-kw49-2026"
+    },
+    {
+     "fecha": "2026-12-02",
+     "titulo": "Aixtron compra ISAC Research y recompra hasta 2,5 millones de acciones",
+     "fuente": "Börse Express",
+     "url": "https://www.boerse-express.com/news/articles/aixtron-aktie-zukauf-in-daejeon-968855"
+    }
+   ]
   },
   "Allianz": {
-   "revisado": "2026-12-02"
+   "revisado": "2026-12-11",
+   "variacion": {
+    "cambio": "−1,22%",
+    "tendencia": "down",
+    "periodo": "1 semana",
+    "hasta": "2026-12-10",
+    "fuente": "Börse Express"
+   },
+   "titulares": [
+    {
+     "fecha": "2026-11-27",
+     "titulo": "Allianz llegó a ceder un 6% desde su récord del 16 de noviembre",
+     "fuente": "Börse Express",
+     "url": "https://www.boerse-express.com/news/articles/allianz-aktie-rekordhoch-trifft-vorsicht-967333"
+    }
+   ]
   },
   "ASM International": {
-   "revisado": "2026-12-02",
+   "revisado": "2026-12-11",
    "titulares": [
+    {
+     "fecha": "2026-12-08",
+     "titulo": "ASM International abre con una subida del 1,2% tras caer el lunes",
+     "fuente": "FourWeekMBA",
+     "url": "https://fourweekmba.com/ai-europe-chip-stocks-at-the-open-8-dec-after-nvidia-drop/"
+    },
     {
      "fecha": "2026-11-06",
      "titulo": "ASM International cae casi un 11% en la semana del 30 oct al 6 nov",
@@ -1239,24 +1338,81 @@
    ]
   },
   "ASML": {
-   "revisado": "2026-12-02",
+   "revisado": "2026-12-11",
    "titulares": [
+    {
+     "fecha": "2026-12-08",
+     "titulo": "ASML sube un 1,9% en la apertura tras la caída de Nvidia",
+     "fuente": "FourWeekMBA",
+     "url": "https://fourweekmba.com/ai-europe-chip-stocks-at-the-open-8-dec-after-nvidia-drop/"
+    },
+    {
+     "fecha": "2026-12-06",
+     "titulo": "ASML cae un 3,3% por las dudas sobre la IA y la ley MATCH",
+     "fuente": "Börse Express",
+     "url": "https://www.boerse-express.com/news/articles/asml-aktie-am-freitag-im-ki-sog-abgerutscht-969669"
+    },
     {
      "fecha": "2026-11-06",
      "titulo": "ASML rebota un 2,4% tras caer un 6,5% el día anterior",
      "fuente": "FourWeekMBA",
      "url": "https://fourweekmba.com/ai-asml-ends-up-2-4-as-dax-falls-2-4-of-5-europe-chips-gain/"
     }
-   ]
+   ],
+   "variacion": {
+    "cambio": "−7,91%",
+    "tendencia": "down",
+    "periodo": "1 semana",
+    "hasta": "2026-12-10",
+    "fuente": "Börse Express"
+   },
+   "resumen": "Cae en la semana por las dudas sobre el gasto en IA y la propuesta de ley MATCH de EE. UU., que podría limitar más sus ventas a China."
   },
   "AXA": {
-   "revisado": "2026-12-02"
+   "revisado": "2026-12-11",
+   "variacion": {
+    "cambio": "+4,37%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-08",
+    "fuente": "Idéal Investisseur"
+   },
+   "resumen": "Marcó un récord intradía de 47,89 € el 8 de diciembre y sube un 6,85% en un mes.",
+   "titulares": [
+    {
+     "fecha": "2026-12-08",
+     "titulo": "AXA marca un récord intradía en 47,89 €",
+     "fuente": "Idéal Investisseur",
+     "url": "https://www.ideal-investisseur.fr/en/stock-news/axa-shares-hit-a-record-intraday-high-of-eur47-89/31255.html"
+    }
+   ]
   },
   "BASF": {
-   "revisado": "2026-12-02"
+   "revisado": "2026-12-11",
+   "variacion": {
+    "cambio": "−0,17%",
+    "tendencia": "down",
+    "periodo": "1 semana",
+    "hasta": "2026-12-08",
+    "fuente": "Börse Express"
+   },
+   "titulares": [
+    {
+     "fecha": "2026-12-08",
+     "titulo": "BASF lleva recompradas unos 11,2 millones de acciones desde agosto",
+     "fuente": "Börse Express",
+     "url": "https://www.boerse-express.com/news/articles/basf-aktie-gruenes-ammoniak-hat-den-stempel-969924"
+    },
+    {
+     "fecha": "2026-12-05",
+     "titulo": "BASF crea una empresa conjunta en India con Aether Industries",
+     "fuente": "Börse Express",
+     "url": "https://www.boerse-express.com/news/articles/basf-aktie-partner-fuer-suedchina-ist-gefunden-969381"
+    }
+   ]
   },
   "Bayer": {
-   "revisado": "2026-12-02",
+   "revisado": "2026-12-11",
    "titulares": [
     {
      "fecha": "2026-11-16",
@@ -1267,18 +1423,54 @@
    ]
   },
   "BMW": {
-   "revisado": "2026-12-02"
+   "revisado": "2026-12-11",
+   "variacion": {
+    "cambio": "−2,15%",
+    "tendencia": "down",
+    "periodo": "1 semana",
+    "hasta": "2026-12-04",
+    "fuente": "Aktiencheck"
+   },
+   "titulares": [
+    {
+     "fecha": "2026-12-05",
+     "titulo": "BMW cae un 2,2% en la semana tras subir casi un 10% la anterior",
+     "fuente": "Aktiencheck",
+     "url": "https://aktiencheck.de/artikel/bmw-aktie-dax-verlierer-der-woche-nach-dem-rebound-der-rueckschlag-haelt-der"
+    }
+   ]
   },
   "BNP Paribas": {
-   "revisado": "2026-12-02"
+   "revisado": "2026-12-11",
+   "variacion": {
+    "cambio": "+5,2%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-08",
+    "fuente": "Idéal Investisseur"
+   },
+   "titulares": [
+    {
+     "fecha": "2026-12-08",
+     "titulo": "BNP Paribas sube un 2% y supera su máximo de 30 sesiones",
+     "fuente": "Idéal Investisseur",
+     "url": "https://www.ideal-investisseur.fr/en/stock-news/bnp-paribas-shares-climb-past-eur95-77-a-30-session-high/31236.html"
+    }
+   ]
   },
   "Danone": {
-   "revisado": "2026-12-02"
+   "revisado": "2026-12-11"
   },
   "Deutsche Bank": {
-   "revisado": "2026-12-02",
+   "revisado": "2026-12-11",
    "resumen": "El 17 de noviembre cayó cerca de un 6% tras una filtración de documentos internos; el banco dijo que no espera impacto financiero relevante.",
    "titulares": [
+    {
+     "fecha": "2026-12-05",
+     "titulo": "Deutsche Bank baja un 0,8% en la semana por la caída del bitcoin",
+     "fuente": "Aktiencheck",
+     "url": "https://aktiencheck.de/artikel/deutsche-bank-aktie-dax-verlierer-der-woche-bitcoin-crash-und-cyber-sorgen"
+    },
     {
      "fecha": "2026-11-17",
      "titulo": "Deutsche Bank cae hasta un 6,2% tras una filtración de datos internos",
@@ -1290,20 +1482,52 @@
      "titulo": "Deutsche Bank, el peor del DAX con una caída de alrededor del 6%",
      "fuente": "Börsen-Zeitung",
      "url": "https://www.boersen-zeitung.de/kapitalmaerkte/deutsche-bank-groesster-verlierer-im-dax"
-    },
+    }
+   ],
+   "variacion": {
+    "cambio": "−0,84%",
+    "tendencia": "down",
+    "periodo": "1 semana",
+    "hasta": "2026-12-04",
+    "fuente": "Aktiencheck"
+   }
+  },
+  "Deutsche Telekom": {
+   "revisado": "2026-12-11",
+   "variacion": {
+    "cambio": "+0,37%",
+    "tendencia": "up",
+    "periodo": "1 semana",
+    "hasta": "2026-12-04",
+    "fuente": "Aktiencheck"
+   },
+   "titulares": [
     {
-     "fecha": "2026-11-04",
-     "titulo": "Deutsche Bank marca máximos de cinco semanas tras las elecciones de EE. UU.",
-     "fuente": "Deutsche Börse",
-     "url": "https://live.deutsche-boerse.com/nachrichten/AKTIEN-IM-FOKUS-Banken-und-Erneuerbare-Energien-Profiteure-der-Midterm-Wahlen-c21bfc59-e539-4de1-9455-5a24d5c16660"
+     "fecha": "2026-12-05",
+     "titulo": "Telekom sube un 1,2% el viernes como refugio ante las dudas sobre la IA",
+     "fuente": "Aktiencheck",
+     "url": "https://aktiencheck.de/artikel/deutsche-telekom-aktie-tecdax-verlierer-der-woche-kw49-2026"
     }
    ]
   },
-  "Deutsche Telekom": {
-   "revisado": "2026-12-02"
-  },
   "DHL Group": {
-   "revisado": "2026-12-02"
+   "revisado": "2026-12-11",
+   "variacion": {
+    "cambio": "+4,00%",
+    "tendencia": "up",
+    "periodo": "1 semana",
+    "hasta": "2026-12-04",
+    "fuente": "Aktiencheck"
+   },
+   "resumen": "Sube con récords de paquetes en Navidad, un nuevo tramo de recompra y tarifas de carga aérea altas.",
+   "titulares": [
+    {
+     "fecha": "2026-12-05",
+     "titulo": "DHL sube un 4% en la semana por récords de paquetes y recompras",
+     "fuente": "Aktiencheck",
+     "url": "https://aktiencheck.de/artikel/dhl-aktie-dax-gewinner-der-woche-paketrekorde-hoehere-kursziele-frischer"
+    }
+   ]
   },
   "Enel": {
    "revisado": "2026-12-04",
@@ -3078,22 +3302,20 @@
  },
  "enNuestrasNoticias": {
   "IBEX 35": {
-   "fecha": "2026-12-10",
-   "titulo": "Indra y la banca suben el IBEX; Repsol cae un 3,11%",
-   "cambio": "+0,35%",
-   "tendencia": "up"
+   "fecha": "2026-12-11",
+   "titulo": "El IBEX pierde los 19.300; Solaria sube un 4,91%",
+   "cambio": "−1,15%",
+   "tendencia": "down"
   },
   "Euro Stoxx 50": {
-   "fecha": "2026-12-10",
-   "titulo": "Europa cierra en verde",
-   "frase": "Euro Stoxx 50 +0,59% (6.210,3), DAX +0,84%, CAC +0,79%, Milán +1,38%.",
-   "cambio": "+0,59%",
-   "tendencia": "up"
+   "fecha": "2026-12-11",
+   "titulo": "Futuros: algo más de caída"
   },
   "DAX": {
-   "fecha": "2026-12-10",
-   "titulo": "Europa cierra en verde",
-   "frase": "Euro Stoxx 50 +0,59% (6.210,3), DAX +0,84%, CAC +0,79%, Milán +1,38%."
+   "fecha": "2026-12-11",
+   "titulo": "Europa cierra en rojo",
+   "cambio": "−1,43%",
+   "tendencia": "down"
   },
   "CAC 40": {
    "fecha": "2026-12-05",
@@ -3111,17 +3333,21 @@
    "frase": "FTSE MIB +2,36%, DAX +2,08%, Londres +1,75% y París +1,61%."
   },
   "S&P 500": {
-   "fecha": "2026-12-10",
-   "titulo": "La Fed sube al 4-4,25% y avisa: dos subidas más en 2027"
+   "fecha": "2026-12-11",
+   "titulo": "Wall Street se hunde casi un 3% por la IA y el IPC",
+   "frase": "El S&P 500 cayó un 2,91% (7.047), el Nasdaq un 3,03% y el Dow Jones un 3,13%.",
+   "cambio": "−2,91%",
+   "tendencia": "down"
   },
   "Nasdaq": {
-   "fecha": "2026-12-10",
-   "titulo": "La Fed sube al 4-4,25% y avisa: dos subidas más en 2027"
+   "fecha": "2026-12-11",
+   "titulo": "Futuros: algo más de caída",
+   "frase": "Nasdaq 100 −0,6% y S&P 500 −0,2% en Asia."
   },
   "Dow Jones": {
-   "fecha": "2026-12-10",
-   "titulo": "Wall Street, plano tras la Fed",
-   "frase": "Nasdaq +0,16%; Dow Jones, plano."
+   "fecha": "2026-12-11",
+   "titulo": "Wall Street se hunde casi un 3% por la IA y el IPC",
+   "frase": "El S&P 500 cayó un 2,91% (7.047), el Nasdaq un 3,03% y el Dow Jones un 3,13%."
   },
   "Russell 2000": {
    "fecha": "2026-12-05",
@@ -3129,48 +3355,48 @@
    "frase": "S&P 500 prácticamente plano; Nasdaq +0,2%; Russell 2000 +0,8%."
   },
   "Nikkei 225": {
-   "fecha": "2026-12-10",
-   "titulo": "Canadá también sube tipos y el yen cae a 161"
+   "fecha": "2026-12-11",
+   "titulo": "Corea frena las ventas automáticas: el Kospi cae un 4,6%"
   },
   "Hang Seng": {
-   "fecha": "2026-12-09",
-   "titulo": "Asia, en rojo esta madrugada",
-   "frase": "Nikkei −1%, Kospi −0,8%, Hang Seng −0,7% y Shanghái −0,3%."
+   "fecha": "2026-12-11",
+   "titulo": "Asia, en rojo",
+   "frase": "Kospi −4,59% y Nikkei −3,22% a media sesión; Hang Seng −1,71%."
   },
   "Bitcoin": {
-   "fecha": "2026-12-10",
-   "titulo": "Dólar fuerte, bitcoin en 50.000",
-   "frase": "Bitcoin, 50.047 $ (+0,1%)."
+   "fecha": "2026-12-11",
+   "titulo": "Bitcoin, por debajo de 47.000 $",
+   "cambio": "−6%",
+   "tendencia": "down"
   },
   "Ethereum": {
    "fecha": "2026-11-29",
    "titulo": "La cripto de Trump se hunde un 50% en un día"
   },
   "Brent": {
-   "fecha": "2026-12-10",
-   "titulo": "Petróleo y oro",
-   "frase": "Brent 90,15 $ (−0,68%) al cierre europeo; esta madrugada, 89,83 $.",
-   "cambio": "−0,68%",
-   "tendencia": "down"
+   "fecha": "2026-12-11",
+   "titulo": "Oro y Brent, a la baja"
   },
   "Oro": {
-   "fecha": "2026-12-10",
-   "titulo": "Petróleo y oro",
-   "frase": "Oro, en torno a 3.786 $."
+   "fecha": "2026-12-11",
+   "titulo": "Oro y Brent, a la baja"
   },
   "EUR/USD": {
-   "fecha": "2026-12-10",
-   "titulo": "Canadá también sube tipos y el yen cae a 161"
+   "fecha": "2026-12-11",
+   "titulo": "El euro, en 1,08 dólares",
+   "frase": "EUR/USD 1,0805 (−0,81%); esta madrugada, 1,0769.",
+   "cambio": "−0,81%",
+   "tendencia": "down"
   },
   "Acciona": {
-   "fecha": "2026-12-08",
-   "titulo": "El IBEX aguanta (+0,16%) con Puig y las eléctricas",
-   "frase": "Suben Puig (+1,6%), Endesa (+1,57%), Cellnex (+1,47%) y Naturgy (+1,39%); caen Solaria (−3,83%), Acciona Energía (−2,52%) y ACS (−1,6%)."
+   "fecha": "2026-12-11",
+   "titulo": "Suben las renovables",
+   "frase": "Solaria +4,91%, Acciona Energía +1,46%, Acciona +1,26% y ACS +0,76%."
   },
   "Acciona Energía": {
-   "fecha": "2026-12-08",
-   "titulo": "El IBEX aguanta (+0,16%) con Puig y las eléctricas",
-   "frase": "Suben Puig (+1,6%), Endesa (+1,57%), Cellnex (+1,47%) y Naturgy (+1,39%); caen Solaria (−3,83%), Acciona Energía (−2,52%) y ACS (−1,6%)."
+   "fecha": "2026-12-11",
+   "titulo": "Suben las renovables",
+   "frase": "Solaria +4,91%, Acciona Energía +1,46%, Acciona +1,26% y ACS +0,76%."
   },
   "Acerinox": {
    "fecha": "2026-11-25",
@@ -3178,9 +3404,9 @@
    "frase": "ArcelorMittal se hunde un 7,65%, con Acerinox y Solaria por encima del −4%."
   },
   "ACS": {
-   "fecha": "2026-12-08",
-   "titulo": "El IBEX aguanta (+0,16%) con Puig y las eléctricas",
-   "frase": "Suben Puig (+1,6%), Endesa (+1,57%), Cellnex (+1,47%) y Naturgy (+1,39%); caen Solaria (−3,83%), Acciona Energía (−2,52%) y ACS (−1,6%)."
+   "fecha": "2026-12-11",
+   "titulo": "Suben las renovables",
+   "frase": "Solaria +4,91%, Acciona Energía +1,46%, Acciona +1,26% y ACS +0,76%."
   },
   "Aena": {
    "fecha": "2026-11-17",
@@ -3188,21 +3414,22 @@
    "frase": "Cellnex, Aena y ACS también caen."
   },
   "Amadeus": {
-   "fecha": "2026-12-09",
-   "titulo": "Idea: Amadeus, la que más subió en un día de caídas"
+   "fecha": "2026-12-11",
+   "titulo": "Bajan banca y Amadeus"
   },
   "ArcelorMittal": {
-   "fecha": "2026-12-02",
-   "titulo": "El IBEX sube un 0,4% con la inflación europea a la baja",
-   "frase": "ArcelorMittal, al alza; Grifols cayó con fuerza sin causa clara."
+   "fecha": "2026-12-11",
+   "titulo": "Bajan banca y Amadeus",
+   "frase": "Amadeus −3,21%, ArcelorMittal −2,90%, Puig −2,28%, BBVA −2,03%, CaixaBank −1,99%."
   },
   "Atresmedia": {
    "fecha": "2026-11-20",
    "titulo": "Atresmedia reparte 0,83 € por acción"
   },
   "Santander": {
-   "fecha": "2026-12-05",
-   "titulo": "El IBEX salva la semana pese al viernes de la IA"
+   "fecha": "2026-12-11",
+   "titulo": "El IBEX pierde los 19.300; Solaria sube un 4,91%",
+   "frase": "El IBEX cayó un 1,15%, hasta 19.242,7 puntos, arrastrado por la banca: BBVA −2,03%, CaixaBank −1,99% y Santander −1,93%."
   },
   "Bankinter": {
    "fecha": "2026-12-10",
@@ -3210,14 +3437,14 @@
    "frase": "Lideraron Indra (+2,61%) y Bankinter (+2,30%), con BBVA +1,74%."
   },
   "BBVA": {
-   "fecha": "2026-12-10",
-   "titulo": "Indra y la banca suben el IBEX; Repsol cae un 3,11%",
-   "frase": "Lideraron Indra (+2,61%) y Bankinter (+2,30%), con BBVA +1,74%."
+   "fecha": "2026-12-11",
+   "titulo": "El IBEX pierde los 19.300; Solaria sube un 4,91%",
+   "frase": "El IBEX cayó un 1,15%, hasta 19.242,7 puntos, arrastrado por la banca: BBVA −2,03%, CaixaBank −1,99% y Santander −1,93%."
   },
   "CaixaBank": {
-   "fecha": "2026-12-04",
-   "titulo": "El IBEX corta su racha: la banca pesa por el aviso del cifrado",
-   "frase": "Sabadell (−2,07%), Bankinter y CaixaBank bajaron tras el aviso de la NSA sobre la IA y el cifrado."
+   "fecha": "2026-12-11",
+   "titulo": "El IBEX pierde los 19.300; Solaria sube un 4,91%",
+   "frase": "El IBEX cayó un 1,15%, hasta 19.242,7 puntos, arrastrado por la banca: BBVA −2,03%, CaixaBank −1,99% y Santander −1,93%."
   },
   "Cellnex": {
    "fecha": "2026-12-10",
@@ -3293,10 +3520,9 @@
    "frase": "Suben Puig (+1,6%), Endesa (+1,57%), Cellnex (+1,47%) y Naturgy (+1,39%); caen Solaria (−3,83%), Acciona Energía (−2,52%) y ACS (−1,6%)."
   },
   "Puig": {
-   "fecha": "2026-12-08",
-   "titulo": "El IBEX aguanta (+0,16%) con Puig y las eléctricas",
-   "cambio": "+0,16%",
-   "tendencia": "up"
+   "fecha": "2026-12-11",
+   "titulo": "Bajan banca y Amadeus",
+   "frase": "Amadeus −3,21%, ArcelorMittal −2,90%, Puig −2,28%, BBVA −2,03%, CaixaBank −1,99%."
   },
   "Redeia": {
    "fecha": "2026-12-01",
@@ -3322,9 +3548,10 @@
    "tendencia": "up"
   },
   "Solaria": {
-   "fecha": "2026-12-08",
-   "titulo": "Lo que más baja",
-   "frase": "Solaria −3,83%, Acciona Energía −2,52% y ACS −1,6%."
+   "fecha": "2026-12-11",
+   "titulo": "El IBEX pierde los 19.300; Solaria sube un 4,91%",
+   "cambio": "−1,15%",
+   "tendencia": "down"
   },
   "Telefónica": {
    "fecha": "2026-12-09",
@@ -3483,8 +3710,9 @@
    "frase": "Amer Sports anuncia una recompra de 1.000 M$."
   },
   "Anthropic": {
-   "fecha": "2026-12-05",
-   "titulo": "Anthropic, a contracorriente"
+   "fecha": "2026-12-11",
+   "titulo": "Aker cae por el parón de su filial de IA, Nscale",
+   "frase": "Nscale, en la que invierte, ha frenado la obra de su centro de datos para Anthropic mientras busca financiación."
   },
   "Apple": {
    "fecha": "2026-11-03",
@@ -3589,8 +3817,8 @@
    "tendencia": "down"
   },
   "Nvidia": {
-   "fecha": "2026-12-10",
-   "titulo": "Nvidia entrega su informe a tiempo: cuentas iguales, controles fallidos"
+   "fecha": "2026-12-11",
+   "titulo": "La IA también necesita crédito: Nscale frena una obra de 45.000 M$"
   },
   "OpenAI": {
    "fecha": "2026-12-05",
@@ -3626,10 +3854,8 @@
    "frase": "Bernstein baja a PepsiCo a Infraponderar (−3%) y Mizuho a Stanley Black & Decker a Neutral (−3,6%)."
   },
   "Tesla": {
-   "fecha": "2026-12-09",
-   "titulo": "Tesla, otra vez abajo",
-   "cambio": "−1,9%",
-   "tendencia": "down"
+   "fecha": "2026-12-11",
+   "titulo": "Lo que ha pasado esta semana: Fed, Tesla y la IA"
   },
   "UNFI": {
    "fecha": "2026-11-18",
@@ -3659,9 +3885,8 @@
    "frase": "Alibaba pierde un 4,02% y Tencent un 2,79%."
   },
   "Samsung": {
-   "fecha": "2026-12-09",
-   "titulo": "Asia castiga los chips: Tokyo Electron cae más de un 7%",
-   "frase": "Samsung y SK Hynix ceden un 2%."
+   "fecha": "2026-12-11",
+   "titulo": "Corea frena las ventas automáticas: el Kospi cae un 4,6%"
   }
  }
 }
