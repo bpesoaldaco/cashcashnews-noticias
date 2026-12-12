@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-12",
  "aviso": "Solo informativo. No es asesoramiento financiero ni una recomendación de compra o venta.",
  "valores": {
   "IBEX 35": {
@@ -533,14 +533,7 @@
      "fuente": "Bolsamanía",
      "url": "https://www.bolsamania.com/noticias_amp/empresas/acs-convence-musculo-turner-esta-buena-posicion-batir-expectativas--24140956.html"
     }
-   ],
-   "variacion": {
-    "cambio": "+0,06%",
-    "tendencia": "flat",
-    "periodo": "7 días",
-    "hasta": "2026-11-27",
-    "fuente": "Bolsamanía"
-   }
+   ]
   },
   "Aena": {
    "revisado": "2026-12-10",
@@ -588,14 +581,7 @@
      "fuente": "Bolsamanía",
      "url": "https://www.bolsamania.com/noticias/empresas/indra-pasa-infierno-cielo-lidera-rebote-semanal-ibex-repsol-cae--24312946.html"
     }
-   ],
-   "variacion": {
-    "cambio": "+5,38%",
-    "tendencia": "up",
-    "periodo": "7 días",
-    "hasta": "2026-11-27",
-    "fuente": "Bolsamanía"
-   }
+   ]
   },
   "Atresmedia": {
    "revisado": "2026-12-10",
@@ -637,14 +623,7 @@
      "fuente": "Bolsamanía",
      "url": "https://www.bolsamania.com/noticias/empresas/indra-pasa-infierno-cielo-lidera-rebote-semanal-ibex-repsol-cae--24312946.html"
     }
-   ],
-   "variacion": {
-    "cambio": "+5,64%",
-    "tendencia": "up",
-    "periodo": "7 días",
-    "hasta": "2026-11-27",
-    "fuente": "Bolsamanía"
-   }
+   ]
   },
   "Bankinter": {
    "revisado": "2026-12-10",
@@ -704,14 +683,7 @@
      "fuente": "Bolsamanía",
      "url": "https://www.bolsamania.com/noticias/cronica-ibex/ibex-cede-cierre-semana-resultados-caida-banca-tecnologia--23960296.html"
     }
-   ],
-   "variacion": {
-    "cambio": "+0,61%",
-    "tendencia": "up",
-    "periodo": "7 días",
-    "hasta": "2026-11-27",
-    "fuente": "Bolsamanía"
-   }
+   ]
   },
   "Cellnex": {
    "revisado": "2026-12-10",
@@ -876,14 +848,7 @@
      "fuente": "Ara",
      "url": "https://es.ara.cat/economia/farmaceuticas/grifols-gana-390-millones-septiembre-28_1_5897915.html"
     }
-   ],
-   "variacion": {
-    "cambio": "+5,96%",
-    "tendencia": "up",
-    "periodo": "7 días",
-    "hasta": "2026-11-27",
-    "fuente": "Bolsamanía"
-   }
+   ]
   },
   "IAG": {
    "revisado": "2026-12-10",
@@ -966,14 +931,7 @@
      "fuente": "Bolsamanía",
      "url": "https://www.bolsamania.com/noticias/empresas/indra-pasa-infierno-cielo-lidera-rebote-semanal-ibex-repsol-cae--24312946.html"
     }
-   ],
-   "variacion": {
-    "cambio": "+15,52%",
-    "tendencia": "up",
-    "periodo": "7 días",
-    "hasta": "2026-11-27",
-    "fuente": "Bolsamanía"
-   }
+   ]
   },
   "Laboratorios Rovi": {
    "revisado": "2026-12-10",
@@ -997,14 +955,7 @@
      "fuente": "El Debate (Europa Press)",
      "url": "https://www.eldebate.com/economia/20261120/ibex-35-desploma-57-semana-pierde-19000-puntos_483468.html"
     }
-   ],
-   "variacion": {
-    "cambio": "+0,79%",
-    "tendencia": "up",
-    "periodo": "7 días",
-    "hasta": "2026-11-27",
-    "fuente": "Bolsamanía"
-   }
+   ]
   },
   "Logista": {
    "revisado": "2026-12-10",
@@ -1022,14 +973,7 @@
      "url": "https://www.eldebate.com/economia/20261120/ibex-35-desploma-57-semana-pierde-19000-puntos_483468.html"
     }
    ],
-   "resumen": "Subió un 7,07% en la semana hasta el 27 de noviembre y cerró en máximos históricos, con el interés de Altria por Imperial Brands de fondo.",
-   "variacion": {
-    "cambio": "+7,07%",
-    "tendencia": "up",
-    "periodo": "7 días",
-    "hasta": "2026-11-27",
-    "fuente": "Bolsamanía"
-   }
+   "resumen": "Subió un 7,07% en la semana hasta el 27 de noviembre y cerró en máximos históricos, con el interés de Altria por Imperial Brands de fondo."
   },
   "Mapfre": {
    "revisado": "2026-12-10",
@@ -1077,14 +1021,7 @@
      "url": "https://www.eldebate.com/economia/20261120/ibex-35-desploma-57-semana-pierde-19000-puntos_483468.html"
     }
    ],
-   "resumen": "Ganó un 7,87% en la semana hasta el 27 de noviembre y el lunes 30 volvió a estar entre los que más subían del Ibex tras el 29N.",
-   "variacion": {
-    "cambio": "+7,87%",
-    "tendencia": "up",
-    "periodo": "7 días",
-    "hasta": "2026-11-27",
-    "fuente": "Bolsamanía"
-   }
+   "resumen": "Ganó un 7,87% en la semana hasta el 27 de noviembre y el lunes 30 volvió a estar entre los que más subían del Ibex tras el 29N."
   },
   "Naturgy": {
    "revisado": "2026-12-10",
@@ -1530,7 +1467,7 @@
    ]
   },
   "Enel": {
-   "revisado": "2026-12-04",
+   "revisado": "2026-12-12",
    "titulares": [
     {
      "fecha": "2026-11-13",
@@ -1541,15 +1478,37 @@
    ]
   },
   "Eni": {
-   "revisado": "2026-12-04"
+   "revisado": "2026-12-12"
   },
   "EssilorLuxottica": {
-   "revisado": "2026-12-04"
+   "revisado": "2026-12-12",
+   "resumen": "Rebotó el 9 de diciembre (+1,3%, 172,65 €) pero cae casi un 11% en un mes. Un tribunal de Ámsterdam decidirá antes del 24 sobre sus gafas con Meta.",
+   "variacion": {
+    "cambio": "+3,3%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-09",
+    "fuente": "Idéal Investisseur"
+   },
+   "titulares": [
+    {
+     "fecha": "2026-12-09",
+     "titulo": "EssilorLuxottica, entre las que más suben del CAC 40",
+     "fuente": "Idéal Investisseur",
+     "url": "https://www.ideal-investisseur.fr/actions-b/laction-essilorluxottica-parmi-les-plus-fortes-hausses-du-cac-40-a-17265/31376.html"
+    }
+   ]
   },
   "Evonik": {
-   "revisado": "2026-12-04",
-   "resumen": "BASF abandonó la compra tras dos ofertas rechazadas; la acción cayó un 16% el 19 de noviembre.",
+   "revisado": "2026-12-12",
+   "resumen": "Cerró el 9 de diciembre en 19,10 €. Sigue sin consejero delegado fijo desde agosto y la química sufre la competencia china.",
    "titulares": [
+    {
+     "fecha": "2026-12-09",
+     "titulo": "Evonik apenas se mueve mientras el MDAX sube un 1,6%",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/evonik-aktie-mdax-verlierer-des-tages-2026-12-09"
+    },
     {
      "fecha": "2026-11-23",
      "titulo": "BASF renuncia a comprar Evonik tras dos ofertas rechazadas",
@@ -1559,7 +1518,7 @@
    ]
   },
   "Ferrari": {
-   "revisado": "2026-12-04",
+   "revisado": "2026-12-12",
    "resumen": "Subió un 4,47% el 3 de noviembre con sus resultados trimestrales y un 2,97% el 18, en un día de caídas en Milán.",
    "titulares": [
     {
@@ -1577,10 +1536,18 @@
    ]
   },
   "Fresenius Medical Care": {
-   "revisado": "2026-12-04"
+   "revisado": "2026-12-12",
+   "titulares": [
+    {
+     "fecha": "2026-12-09",
+     "titulo": "FMC amortiza 2,8 millones de acciones recompradas",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/dax-analyse-am-mittag-mtu-bayer-vw-rwe-fmc-2026-12-09"
+    }
+   ]
   },
   "Fresenius SE": {
-   "revisado": "2026-12-04",
+   "revisado": "2026-12-12",
    "titulares": [
     {
      "fecha": "2026-11-02",
@@ -1591,11 +1558,25 @@
    ]
   },
   "Hermès": {
-   "revisado": "2026-12-04"
+   "revisado": "2026-12-12",
+   "resumen": "Cae un 7% en el último mes, en línea con el resto del lujo.",
+   "variacion": {
+    "cambio": "−7,1%",
+    "tendencia": "down",
+    "periodo": "1 mes",
+    "hasta": "2026-12-09",
+    "fuente": "Idéal Investisseur"
+   }
   },
   "Infineon": {
-   "revisado": "2026-12-04",
+   "revisado": "2026-12-12",
    "titulares": [
+    {
+     "fecha": "2026-12-07",
+     "titulo": "Infineon cae un 4% por las dudas sobre los chips de EE. UU.",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-gewinner-verlierer-2026-12-07"
+    },
     {
      "fecha": "2026-11-30",
      "titulo": "Infineon sube un 2,5% en el DAX",
@@ -1609,13 +1590,21 @@
      "url": "https://stock3.com/news/midday-flash-infineon-springt-nach-chinas-boersenhilfen-um-43-prozent-17417706"
     }
    ],
-   "resumen": "Subió con fuerza a finales de noviembre por las medidas de apoyo a la bolsa en China."
+   "resumen": "Bajó un 4% el 7 de diciembre arrastrada por Nvidia y los chips de EE. UU.; el día 9 seguía floja, en torno a 45,4 €."
   },
   "ING": {
-   "revisado": "2026-12-04"
+   "revisado": "2026-12-12",
+   "titulares": [
+    {
+     "fecha": "2026-12-09",
+     "titulo": "ING sube un 1,2% con el apoyo de la banca europea",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/aex-analyse-des-tages-gewinner-verlierer-2026-12-09"
+    }
+   ]
   },
   "Intesa Sanpaolo": {
-   "revisado": "2026-12-03",
+   "revisado": "2026-12-12",
    "titulares": [
     {
      "fecha": "2026-12-03",
@@ -1632,25 +1621,74 @@
    ]
   },
   "Kering": {
-   "revisado": "2026-12-04"
+   "revisado": "2026-12-12",
+   "resumen": "Cae un 8,4% en el último mes, en línea con el resto del lujo.",
+   "variacion": {
+    "cambio": "−8,4%",
+    "tendencia": "down",
+    "periodo": "1 mes",
+    "hasta": "2026-12-09",
+    "fuente": "Idéal Investisseur"
+   }
   },
   "L'Oréal": {
-   "revisado": "2026-12-04"
+   "revisado": "2026-12-12"
   },
   "Lanxess": {
-   "revisado": "2026-12-04"
+   "revisado": "2026-12-12",
+   "resumen": "Muy volátil cerca de mínimos de diez años: subió un 5% el 7 de diciembre, por encima de 12 €, y cayó un 5,1% el día 10, hasta 11,25 €.",
+   "titulares": [
+    {
+     "fecha": "2026-12-07",
+     "titulo": "Lanxess sube un 5% y lidera el MDAX",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/lanxess-news-aktuell"
+    }
+   ]
   },
   "LVMH": {
-   "revisado": "2026-12-04"
+   "revisado": "2026-12-12",
+   "resumen": "Pierde un 36% en un año. El 9 de diciembre volvía a rozar los 400 € tras ceder el día 8.",
+   "titulares": [
+    {
+     "fecha": "2026-12-09",
+     "titulo": "LVMH vuelve a rozar los 400 € y borra la caída del día anterior",
+     "fuente": "Idéal Investisseur",
+     "url": "https://www.ideal-investisseur.fr/actions-b/laction-lvmh-revient-au-contact-des-400-et-efface-son-repli-de-la-veille/31345.html"
+    }
+   ]
   },
   "Mercedes-Benz": {
-   "revisado": "2026-12-04"
+   "revisado": "2026-12-12",
+   "resumen": "Tocó mínimos del año (unos 36 €) el 9 y 10 de diciembre; pierde en torno a un 38% en 2026. Su director financiero se irá en marzo de 2027.",
+   "titulares": [
+    {
+     "fecha": "2026-12-10",
+     "titulo": "El director financiero de Mercedes dejará el grupo en marzo de 2027",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/mercedes-benz-news-aktuell"
+    },
+    {
+     "fecha": "2026-12-05",
+     "titulo": "Mercedes pacta con IG Metall más horas a cambio de invertir 7.000 M€",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/mercedes-benz-news-aktuell"
+    }
+   ]
   },
   "Munich Re": {
-   "revisado": "2026-12-04"
+   "revisado": "2026-12-12",
+   "titulares": [
+    {
+     "fecha": "2026-12-07",
+     "titulo": "Munich Re sube un 2% como refugio frente a cíclicas e IA",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-gewinner-verlierer-2026-12-07"
+    }
+   ]
   },
   "Nokia": {
-   "revisado": "2026-12-04",
+   "revisado": "2026-12-12",
    "resumen": "Cayó un 5% en Nueva York el 16 de noviembre al saberse que Nvidia vendió más de la mitad de su participación.",
    "titulares": [
     {
@@ -1662,9 +1700,15 @@
    ]
   },
   "Novo Nordisk": {
-   "revisado": "2026-12-03",
-   "resumen": "En el tercer trimestre el beneficio operativo ajustado subió un 27% y mejoró sus previsiones de 2026; bajará precios de Wegovy y Ozempic en EE. UU. en 2027.",
+   "revisado": "2026-12-12",
+   "resumen": "Subió casi un 4% el 3 de diciembre en EE. UU. tras aprobar la FDA la pastilla de Ozempic de 25 mg; en 2026 aún pierde más de un 16%.",
    "titulares": [
+    {
+     "fecha": "2026-12-03",
+     "titulo": "La FDA aprueba la pastilla de Ozempic de 25 mg y Novo sube",
+     "fuente": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/nvo-stock-test-200dma-resistance-for-first-time-in-3-months-wegovy-ozempic-updates/cN55n6FR9qD"
+    },
     {
      "fecha": "2026-12-03",
      "titulo": "La FDA aprueba el Ozempic oral de 25 mg; llegará a EE. UU. en enero de 2027",
@@ -1680,23 +1724,44 @@
    ]
   },
   "Porsche": {
-   "revisado": "2026-12-04",
+   "revisado": "2026-12-12",
    "titulares": [
+    {
+     "fecha": "2026-12-08",
+     "titulo": "Porsche revisa más de 51.000 coches por el airbag del volante",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/porsche-ag-news-aktuell"
+    },
     {
      "fecha": "2026-11-16",
      "titulo": "Porsche baja un 1,9% y está entre los peores del DAX a mediodía",
      "fuente": "stock3",
      "url": "https://stock3.com/news/midday-flash-wehretat-fuer-2027-beschlossen-ruestungswerte-springen-17396937"
     }
-   ]
+   ],
+   "resumen": "Ronda los 45-46 € en diciembre. Llama a revisión más de 51.000 911 y Panamera por un fallo en el airbag del volante."
   },
   "Prosus": {
-   "revisado": "2026-12-04"
+   "revisado": "2026-12-12",
+   "titulares": [
+    {
+     "fecha": "2026-12-09",
+     "titulo": "Prosus sube un 2,1% en el AEX, hasta 32 €",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/aex-analyse-des-tages-gewinner-verlierer-2026-12-09"
+    }
+   ]
   },
   "Rheinmetall": {
-   "revisado": "2026-12-04",
-   "resumen": "Rebajó sus objetivos a 2030 (ventas de 33.000-37.000 M€, antes unos 45.000 M€) y mantuvo los de 2026; la acción osciló entre subidas y caídas.",
+   "revisado": "2026-12-12",
+   "resumen": "Cayó un 2,8% el 7 de diciembre por recogida de beneficios en defensa; lleva semanas buscando suelo cerca de 778 €.",
    "titulares": [
+    {
+     "fecha": "2026-12-07",
+     "titulo": "Rheinmetall cae un 2,8% con la recogida de beneficios en defensa",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-gewinner-verlierer-2026-12-07"
+    },
     {
      "fecha": "2026-11-30",
      "titulo": "Rheinmetall rebaja sus objetivos a medio plazo en su día del inversor",
@@ -1708,17 +1773,11 @@
      "titulo": "Rheinmetall, el valor que más cae del DAX (−2,8% a mediodía)",
      "fuente": "RTTNews",
      "url": "https://www.finanzen.at/nachrichten/aktien/dax-extends-gains-on-monday-1036808582"
-    },
-    {
-     "fecha": "2026-11-27",
-     "titulo": "Rheinmetall sube un 3,9% pese a recortar sus metas para 2030",
-     "fuente": "stock3",
-     "url": "https://stock3.com/news/midday-flash-infineon-springt-nach-chinas-boersenhilfen-um-43-prozent-17417706"
     }
    ]
   },
   "Safran": {
-   "revisado": "2026-12-03",
+   "revisado": "2026-12-12",
    "resumen": "Ha acordado comprar la griega Theon International a 47 € por acción, una operación que disparó a Theon más de un 40%.",
    "titulares": [
     {
@@ -1736,12 +1795,18 @@
    ]
   },
   "Sanofi": {
-   "revisado": "2026-12-04"
+   "revisado": "2026-12-12"
   },
   "SAP": {
-   "revisado": "2026-12-04",
-   "resumen": "Según la prensa, estudia recortar al menos 10.000 empleos.",
+   "revisado": "2026-12-12",
+   "resumen": "El 9 de diciembre subía un 1,8% hasta unos 194 €, siguiendo la recuperación del software tras la caída de noviembre. Su peso en el DAX bajará al 15% el 23 de diciembre.",
    "titulares": [
+    {
+     "fecha": "2026-12-09",
+     "titulo": "SAP sube un 1,8% y sigue la recuperación del software",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/dax-analyse-am-mittag-mtu-bayer-vw-rwe-fmc-2026-12-09"
+    },
     {
      "fecha": "2026-11-27",
      "titulo": "SAP estudiaría recortar al menos 10.000 empleos",
@@ -1751,11 +1816,17 @@
    ]
   },
   "Schneider Electric": {
-   "revisado": "2026-12-04"
+   "revisado": "2026-12-12"
   },
   "Siemens": {
-   "revisado": "2026-12-04",
+   "revisado": "2026-12-12",
    "titulares": [
+    {
+     "fecha": "2026-12-07",
+     "titulo": "Siemens baja un 1,5% por los débiles pedidos industriales alemanes",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-gewinner-verlierer-2026-12-07"
+    },
     {
      "fecha": "2026-11-16",
      "titulo": "Siemens baja un 2,5% en una sesión de dudas en el DAX",
@@ -1771,8 +1842,14 @@
    ]
   },
   "Siemens Energy": {
-   "revisado": "2026-12-04",
+   "revisado": "2026-12-12",
    "titulares": [
+    {
+     "fecha": "2026-12-07",
+     "titulo": "Siemens Energy cae un 3,3% por las dudas sobre la inversión en IA",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-gewinner-verlierer-2026-12-07"
+    },
     {
      "fecha": "2026-11-30",
      "titulo": "Siemens Energy firma un contrato marco de 1.400 M€ para la red de Arabia Saudí",
@@ -1784,19 +1861,19 @@
      "titulo": "Siemens Energy lidera las subidas del DAX (+2,5%)",
      "fuente": "RTTNews",
      "url": "https://www.finanzen.at/nachrichten/aktien/dax-extends-gains-on-monday-1036808582"
-    },
-    {
-     "fecha": "2026-11-27",
-     "titulo": "Siemens Energy sube un 3,4% a mediodía",
-     "fuente": "stock3",
-     "url": "https://stock3.com/news/midday-flash-infineon-springt-nach-chinas-boersenhilfen-um-43-prozent-17417706"
     }
    ],
-   "resumen": "Encadena subidas: dividendo de 2,30 € por acción, recompras hasta 2030 y un contrato de 1.400 M€ en Arabia Saudí."
+   "resumen": "Año récord en 2026: pedidos de 68.100 M€, dividendo de 2,30 € y recompras de hasta 9.000 M€ hasta 2030. En diciembre cede por dudas sobre la inversión en IA."
   },
   "Stellantis": {
-   "revisado": "2026-12-04",
+   "revisado": "2026-12-12",
    "titulares": [
+    {
+     "fecha": "2026-12-07",
+     "titulo": "Los grandes accionistas de Stellantis apoyan a Filosa",
+     "fuente": "The Drive",
+     "url": "https://www.thedrive.com/news/stellantis-largest-backers-pledge-support-for-ceo-filosa-despite-record-low-shares-tds"
+    },
     {
      "fecha": "2026-11-18",
      "titulo": "Stellantis cae un 1,3% por los problemas de concesionarios en Francia",
@@ -1809,10 +1886,11 @@
      "fuente": "Soldionline",
      "url": "https://www.soldionline.it/notizie/azioni-italia/milano-quasi-ferma-ma-ferrari-vola-del-447-cosa-si-muove-a-piazza-affari"
     }
-   ]
+   ],
+   "resumen": "Sus mayores accionistas, con Exor al frente, respaldaron al consejero delegado Filosa pese a que la acción está en mínimos."
   },
   "TotalEnergies": {
-   "revisado": "2026-12-04"
+   "revisado": "2026-12-12"
   },
   "UniCredit": {
    "revisado": "2026-12-04",
@@ -1997,12 +2075,6 @@
      "titulo": "Novartis cae un 3,2% al prever un crecimiento de ventas del 5% anual hasta 2031",
      "fuente": "RTTNews",
      "url": "https://www.finanzen.at/nachrichten/aktien/swiss-market-ends-lower-again-1036785107"
-    },
-    {
-     "fecha": "2026-10-27",
-     "titulo": "Novartis eleva previsiones pero anota 1.900 M$ por un ensayo fallido",
-     "fuente": "stock3",
-     "url": "https://stock3.com/news/novartis-glaenzt-im-tagesgeschaeft-und-patzt-im-labor-17353566"
     }
    ]
   },
@@ -2498,14 +2570,7 @@
      "url": "https://finviz.com/news/425249/robotaxis-exchange-switches-and-exits-the-auto-sectors-busy-week"
     }
    ],
-   "resumen": "Subió un 10% la semana del 23 al 27 de noviembre, pero el 2 de diciembre cayó un 6,9% por una llamada a revisión de 704.000 SUV.",
-   "variacion": {
-    "cambio": "+10,4%",
-    "tendencia": "up",
-    "periodo": "7 días",
-    "hasta": "2026-11-27",
-    "fuente": "Ford Authority"
-   }
+   "resumen": "Subió un 10% la semana del 23 al 27 de noviembre, pero el 2 de diciembre cayó un 6,9% por una llamada a revisión de 704.000 SUV."
   },
   "GameStop": {
    "revisado": "2026-12-06"
@@ -2529,14 +2594,7 @@
      "url": "https://finviz.com/news/425249/robotaxis-exchange-switches-and-exits-the-auto-sectors-busy-week"
     }
    ],
-   "resumen": "Subió un 8,25% la semana del 23 al 27 de noviembre, hasta 85,20 $.",
-   "variacion": {
-    "cambio": "+8,25%",
-    "tendencia": "up",
-    "periodo": "7 días",
-    "hasta": "2026-11-27",
-    "fuente": "GM Authority"
-   }
+   "resumen": "Subió un 8,25% la semana del 23 al 27 de noviembre, hasta 85,20 $."
   },
   "Goldman Sachs": {
    "revisado": "2026-12-06"
@@ -2691,13 +2749,6 @@
   "Meta": {
    "revisado": "2026-12-07",
    "resumen": "Negocia alquilar capacidad de chips TPU de Google por decenas de miles de millones, según la prensa; nada firmado aún.",
-   "variacion": {
-    "cambio": "+12,1%",
-    "tendencia": "up",
-    "periodo": "7 días",
-    "hasta": "2026-11-27",
-    "fuente": "FourWeekMBA"
-   },
    "titulares": [
     {
      "fecha": "2026-12-03",
@@ -2723,25 +2774,11 @@
      "url": "https://www.tikr.com/blog/sandisk-sinks-14-micron-down-10-as-a-top-phone-chipmaker-blames-weak-sales-on-industry-wide-memory-dynamics"
     }
    ],
-   "resumen": "Subió cerca de un 7% el 3 de diciembre tras mejorar Goldman Sachs su recomendación, por la demanda de memoria para centros de datos de IA.",
-   "variacion": {
-    "cambio": "+8,8%",
-    "tendencia": "up",
-    "periodo": "7 días",
-    "hasta": "2026-11-27",
-    "fuente": "FourWeekMBA"
-   }
+   "resumen": "Subió cerca de un 7% el 3 de diciembre tras mejorar Goldman Sachs su recomendación, por la demanda de memoria para centros de datos de IA."
   },
   "Microsoft": {
    "revisado": "2026-12-07",
    "resumen": "Bajó un 3,7% el 4 de diciembre en la caída tecnológica tras el dato de ingresos de OpenAI.",
-   "variacion": {
-    "cambio": "+1,7%",
-    "tendencia": "up",
-    "periodo": "7 días",
-    "hasta": "2026-11-27",
-    "fuente": "FourWeekMBA"
-   },
    "titulares": [
     {
      "fecha": "2026-12-04",
@@ -2817,13 +2854,6 @@
   "Oracle": {
    "revisado": "2026-12-07",
    "resumen": "Se dejó un 9,4% el 4 de diciembre tras conocerse que OpenAI ingresa casi un 20% menos de lo previsto; además sigue adelante una demanda de bonistas.",
-   "variacion": {
-    "cambio": "+5,3%",
-    "tendencia": "up",
-    "periodo": "7 días",
-    "hasta": "2026-11-27",
-    "fuente": "FourWeekMBA"
-   },
    "titulares": [
     {
      "fecha": "2026-12-04",
@@ -2998,14 +3028,7 @@
      "fuente": "Stocktwits",
      "url": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-dram-inch-higher-overnight-after-mixed-week-japan-s-kioxia-plunges-after-cautious-memory-outlook/cNG9K4wR92O"
     }
-   ],
-   "variacion": {
-    "cambio": "+7,7%",
-    "tendencia": "up",
-    "periodo": "7 días",
-    "hasta": "2026-11-27",
-    "fuente": "FourWeekMBA"
-   }
+   ]
   },
   "Satellogic": {
    "revisado": "2026-12-08",
@@ -3302,19 +3325,21 @@
  },
  "enNuestrasNoticias": {
   "IBEX 35": {
-   "fecha": "2026-12-11",
-   "titulo": "El IBEX pierde los 19.300; Solaria sube un 4,91%",
-   "cambio": "−1,15%",
+   "fecha": "2026-12-12",
+   "titulo": "El IBEX cae un 2,18% en la semana, pero salva los 19.000",
+   "cambio": "−2,18% semana",
    "tendencia": "down"
   },
   "Euro Stoxx 50": {
-   "fecha": "2026-12-11",
-   "titulo": "Futuros: algo más de caída"
+   "fecha": "2026-12-12",
+   "titulo": "Euro Stoxx 50: 6.075,43",
+   "cambio": "−0,74%",
+   "tendencia": "down"
   },
   "DAX": {
-   "fecha": "2026-12-11",
-   "titulo": "Europa cierra en rojo",
-   "cambio": "−1,43%",
+   "fecha": "2026-12-12",
+   "titulo": "DAX: 25.315,60",
+   "cambio": "−1,13%",
    "tendencia": "down"
   },
   "CAC 40": {
@@ -3333,21 +3358,20 @@
    "frase": "FTSE MIB +2,36%, DAX +2,08%, Londres +1,75% y París +1,61%."
   },
   "S&P 500": {
-   "fecha": "2026-12-11",
-   "titulo": "Wall Street se hunde casi un 3% por la IA y el IPC",
-   "frase": "El S&P 500 cayó un 2,91% (7.047), el Nasdaq un 3,03% y el Dow Jones un 3,13%.",
-   "cambio": "−2,91%",
+   "fecha": "2026-12-12",
+   "titulo": "S&P 500: −3,2% en la semana",
+   "cambio": "−3,2% semana",
    "tendencia": "down"
   },
   "Nasdaq": {
-   "fecha": "2026-12-11",
-   "titulo": "Futuros: algo más de caída",
-   "frase": "Nasdaq 100 −0,6% y S&P 500 −0,2% en Asia."
+   "fecha": "2026-12-12",
+   "titulo": "Nasdaq: rebote del viernes",
+   "cambio": "+1,1%",
+   "tendencia": "up"
   },
   "Dow Jones": {
-   "fecha": "2026-12-11",
-   "titulo": "Wall Street se hunde casi un 3% por la IA y el IPC",
-   "frase": "El S&P 500 cayó un 2,91% (7.047), el Nasdaq un 3,03% y el Dow Jones un 3,13%."
+   "fecha": "2026-12-12",
+   "titulo": "Wall Street pierde más de un 3% en su semana de la Fed"
   },
   "Russell 2000": {
    "fecha": "2026-12-05",
@@ -3374,19 +3398,20 @@
    "titulo": "La cripto de Trump se hunde un 50% en un día"
   },
   "Brent": {
-   "fecha": "2026-12-11",
-   "titulo": "Oro y Brent, a la baja"
+   "fecha": "2026-12-12",
+   "titulo": "Brent: mínimo desde agosto",
+   "cambio": "−5,43%",
+   "tendencia": "down"
   },
   "Oro": {
-   "fecha": "2026-12-11",
-   "titulo": "Oro y Brent, a la baja"
+   "fecha": "2026-12-12",
+   "titulo": "Oro y euro",
+   "cambio": "+1,21%",
+   "tendencia": "up"
   },
   "EUR/USD": {
-   "fecha": "2026-12-11",
-   "titulo": "El euro, en 1,08 dólares",
-   "frase": "EUR/USD 1,0805 (−0,81%); esta madrugada, 1,0769.",
-   "cambio": "−0,81%",
-   "tendencia": "down"
+   "fecha": "2026-12-12",
+   "titulo": "Próxima semana: BCE y Banco de Inglaterra el jueves"
   },
   "Acciona": {
    "fecha": "2026-12-11",
@@ -3447,9 +3472,10 @@
    "frase": "El IBEX cayó un 1,15%, hasta 19.242,7 puntos, arrastrado por la banca: BBVA −2,03%, CaixaBank −1,99% y Santander −1,93%."
   },
   "Cellnex": {
-   "fecha": "2026-12-10",
-   "titulo": "Indra y la banca suben el IBEX; Repsol cae un 3,11%",
-   "frase": "Repsol (−3,11%) y Cellnex (−2,15%), lo peor."
+   "fecha": "2026-12-12",
+   "titulo": "IAG y Cellnex, arriba",
+   "cambio": "+3,04%",
+   "tendencia": "up"
   },
   "Colonial": {
    "fecha": "2026-12-09",
@@ -3481,8 +3507,10 @@
    "titulo": "Telefónica y Grifols"
   },
   "IAG": {
-   "fecha": "2026-12-01",
-   "titulo": "IAG, con 85% de reservas"
+   "fecha": "2026-12-12",
+   "titulo": "IAG y Cellnex, arriba",
+   "cambio": "+3,04%",
+   "tendencia": "up"
   },
   "Iberdrola": {
    "fecha": "2026-12-10",
@@ -3531,10 +3559,10 @@
    "tendencia": "down"
   },
   "Repsol": {
-   "fecha": "2026-12-10",
-   "titulo": "Indra y la banca suben el IBEX; Repsol cae un 3,11%",
-   "cambio": "+0,35%",
-   "tendencia": "up"
+   "fecha": "2026-12-12",
+   "titulo": "Repsol y Solaria, a la cola",
+   "cambio": "−4,21%",
+   "tendencia": "down"
   },
   "Sabadell": {
    "fecha": "2026-12-10",
@@ -3548,9 +3576,9 @@
    "tendencia": "up"
   },
   "Solaria": {
-   "fecha": "2026-12-11",
-   "titulo": "El IBEX pierde los 19.300; Solaria sube un 4,91%",
-   "cambio": "−1,15%",
+   "fecha": "2026-12-12",
+   "titulo": "Repsol y Solaria, a la cola",
+   "cambio": "−4,21%",
    "tendencia": "down"
   },
   "Telefónica": {
@@ -3801,9 +3829,9 @@
    "titulo": "Nvidia invertirá 3.000 millones en Meta"
   },
   "Micron": {
-   "fecha": "2026-12-10",
-   "titulo": "Wall Street cae un 1,4% tras la Fed y lo recupera todo",
-   "frase": "Micron subió un 11,1% y Microsoft cayó un 4%."
+   "fecha": "2026-12-12",
+   "titulo": "Próxima semana: BCE y Banco de Inglaterra el jueves",
+   "frase": "Ese día, tras el cierre de Wall Street, presenta cuentas Micron."
   },
   "Microsoft": {
    "fecha": "2026-12-10",
@@ -3817,8 +3845,9 @@
    "tendencia": "down"
   },
   "Nvidia": {
-   "fecha": "2026-12-11",
-   "titulo": "La IA también necesita crédito: Nscale frena una obra de 45.000 M$"
+   "fecha": "2026-12-12",
+   "titulo": "Alphabet y Samsung, las grandes más castigadas de la semana",
+   "frase": "Nvidia pierde un 2%."
   },
   "OpenAI": {
    "fecha": "2026-12-05",
@@ -3885,8 +3914,10 @@
    "frase": "Alibaba pierde un 4,02% y Tencent un 2,79%."
   },
   "Samsung": {
-   "fecha": "2026-12-11",
-   "titulo": "Corea frena las ventas automáticas: el Kospi cae un 4,6%"
+   "fecha": "2026-12-12",
+   "titulo": "Alphabet y Samsung, las grandes más castigadas de la semana",
+   "cambio": "−7,5% semana",
+   "tendencia": "down"
   }
  }
 }
