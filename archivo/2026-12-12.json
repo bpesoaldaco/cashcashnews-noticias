@@ -1,0 +1,529 @@
+{
+  "fecha": "2026-12-12",
+  "fechaTexto": "Sábado 12 dic 2026",
+  "actualizado": "04:59 (hora de Madrid)",
+  "aviso": "Contenido solo informativo y educativo. No es asesoramiento financiero ni una recomendación de compra o venta. Fin de semana: los datos son del cierre del viernes 11 de diciembre.",
+  "indicadores": [
+    {
+      "id": "ibex",
+      "nombre": "IBEX 35",
+      "valor": "19.042,4",
+      "cambio": "−1,04%",
+      "tendencia": "down"
+    },
+    {
+      "id": "eurostoxx",
+      "nombre": "Euro Stoxx 50",
+      "valor": "6.075,43",
+      "cambio": "−0,74%",
+      "tendencia": "down"
+    },
+    {
+      "id": "dax",
+      "nombre": "DAX",
+      "valor": "25.315,6",
+      "cambio": "−1,13%",
+      "tendencia": "down"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "valor": "7.066,17",
+      "cambio": "+0,3%",
+      "tendencia": "up"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq",
+      "valor": "23.587,96",
+      "cambio": "+1,1%",
+      "tendencia": "up"
+    },
+    {
+      "id": "brent",
+      "nombre": "Brent",
+      "valor": "85,28 $",
+      "cambio": "−5,43%",
+      "tendencia": "down"
+    },
+    {
+      "id": "oro",
+      "nombre": "Oro",
+      "valor": "3.726,7 $",
+      "cambio": "+1,21%",
+      "tendencia": "up"
+    },
+    {
+      "id": "eurusd",
+      "nombre": "EUR/USD",
+      "valor": "1,079",
+      "cambio": "+0,24%",
+      "tendencia": "up"
+    }
+  ],
+  "stories": [
+    {
+      "id": "mercados",
+      "titulo": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "slides": [
+        {
+          "titulo": "Semana de caídas en las bolsas",
+          "texto": "Fed más dura, IPC de EE. UU. al 3,7% y dudas sobre la financiación de la IA. Todas las grandes bolsas acaban la semana en rojo."
+        },
+        {
+          "titulo": "S&P 500: −3,2% en la semana",
+          "texto": "Cierra el viernes en 7.066,17 (+0,3%). El Dow pierde un 3,5% semanal.",
+          "dato": "7.066,17",
+          "cambio": "−3,2% semana",
+          "tendencia": "down"
+        },
+        {
+          "titulo": "Nasdaq: rebote del viernes",
+          "texto": "Sube un 1,1% el viernes, hasta 23.587,96, pero pierde un 2,5% en la semana.",
+          "dato": "23.587,96",
+          "cambio": "+1,1%",
+          "tendencia": "up"
+        },
+        {
+          "titulo": "Brent: mínimo desde agosto",
+          "texto": "Cae un 5,43%, hasta 85,28 $, por las expectativas de un final de la guerra con Irán.",
+          "dato": "85,28 $",
+          "cambio": "−5,43%",
+          "tendencia": "down"
+        },
+        {
+          "titulo": "Oro y euro",
+          "texto": "El oro sube un 1,2%, hasta unos 3.727 $. El euro gana un 0,24%, hasta 1,079 dólares.",
+          "dato": "3.727 $",
+          "cambio": "+1,21%",
+          "tendencia": "up"
+        }
+      ]
+    },
+    {
+      "id": "espana",
+      "titulo": "España",
+      "emoji": "🇪🇸",
+      "color": "#E11D48",
+      "slides": [
+        {
+          "titulo": "IBEX: −2,18% en la semana",
+          "texto": "Cierra en 19.042,4 (−1,04% el viernes) y salva los 19.000.",
+          "dato": "19.042,4",
+          "cambio": "−2,18% semana",
+          "tendencia": "down"
+        },
+        {
+          "titulo": "Repsol y Solaria, a la cola",
+          "texto": "Repsol cae un 4,21% con el petróleo y Solaria, un 4,16%. La banca del IBEX cede un 2,13%.",
+          "cambio": "−4,21%",
+          "tendencia": "down"
+        },
+        {
+          "titulo": "IAG y Cellnex, arriba",
+          "texto": "IAG sube un 3,04% por el crudo más barato y Cellnex, un 2,76%.",
+          "cambio": "+3,04%",
+          "tendencia": "up"
+        },
+        {
+          "titulo": "OHLA vuela un 17,62%",
+          "texto": "Vende su negocio checo a Vinci por 295 millones para reducir deuda.",
+          "cambio": "+17,62%",
+          "tendencia": "up"
+        },
+        {
+          "titulo": "Prima de riesgo: 54,5",
+          "texto": "El bono español a 10 años baja al 3,67%.",
+          "dato": "3,67%"
+        }
+      ]
+    },
+    {
+      "id": "europa",
+      "titulo": "Europa",
+      "emoji": "🇪🇺",
+      "color": "#6366F1",
+      "slides": [
+        {
+          "titulo": "Euro Stoxx 50: 6.075,43",
+          "texto": "Cae un 0,74% el viernes. Londres cede un 0,79%.",
+          "dato": "6.075,43",
+          "cambio": "−0,74%",
+          "tendencia": "down"
+        },
+        {
+          "titulo": "DAX: 25.315,60",
+          "texto": "Fráncfort pierde un 1,13% el viernes. París cede un 0,37% y Milán, un 1,11%.",
+          "dato": "25.315,60",
+          "cambio": "−1,13%",
+          "tendencia": "down"
+        },
+        {
+          "titulo": "Presupuesto de la UE, a enero",
+          "texto": "Los Veintisiete aplazan el marco 2028-2034 a una cumbre extraordinaria a petición de España."
+        }
+      ]
+    },
+    {
+      "id": "eeuu",
+      "titulo": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "slides": [
+        {
+          "titulo": "La Fed sube y avisa",
+          "texto": "Tipos al 4%-4,25%. 17 de sus 18 miembros ven al menos dos subidas más en 2027."
+        },
+        {
+          "titulo": "Alphabet y Samsung, castigadas",
+          "texto": "Alphabet cae más de un 7,5% en la semana y Samsung, casi un 9%.",
+          "cambio": "−7,5% semana",
+          "tendencia": "down"
+        },
+        {
+          "titulo": "Todos los sectores en rojo",
+          "texto": "Los 11 sectores del S&P 500 terminan la semana en negativo."
+        }
+      ]
+    },
+    {
+      "id": "economia",
+      "titulo": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "slides": [
+        {
+          "titulo": "El petróleo, a mínimos desde agosto",
+          "texto": "El Brent cae a unos 85 $ por las esperanzas de paz con Irán.",
+          "dato": "85,28 $",
+          "cambio": "−5,43%",
+          "tendencia": "down"
+        },
+        {
+          "titulo": "La UE aplaza su presupuesto",
+          "texto": "Cumbre extraordinaria en enero; el préstamo de 45.000 millones a Ucrania, en espera."
+        },
+        {
+          "titulo": "Plus Ultra, ERE sin acuerdo",
+          "texto": "Sin vuelos ni liquidez para nóminas; 659 personas en plantilla.",
+          "dato": "659"
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "titulo": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "slides": [
+        {
+          "titulo": "Esto no son recomendaciones",
+          "texto": "Son ideas para investigar por tu cuenta, cada una con su riesgo. No es asesoramiento financiero.",
+          "aviso": true
+        },
+        {
+          "titulo": "OHLA tras reducir deuda",
+          "texto": "Recorta a la mitad o más su deuda bruta con la venta a Vinci. Riesgo: acción de poco precio y muy volátil.",
+          "aviso": true
+        },
+        {
+          "titulo": "Aerolíneas y crudo barato",
+          "texto": "IAG sube con el Brent a la baja. Riesgo: que el petróleo rebote si fracasan las conversaciones con Irán.",
+          "aviso": true
+        }
+      ]
+    },
+    {
+      "id": "agenda",
+      "titulo": "Agenda",
+      "emoji": "📅",
+      "color": "#8B5CF6",
+      "slides": [
+        {
+          "titulo": "Jueves 17, 13:00",
+          "texto": "Banco de Inglaterra decide los tipos."
+        },
+        {
+          "titulo": "Jueves 17, 14:15",
+          "texto": "BCE: se espera una subida del tipo de depósito del 2,50% al 2,75%."
+        },
+        {
+          "titulo": "Jueves 17, tras el cierre",
+          "texto": "Micron presenta sus cuentas del trimestre: termómetro de la demanda de memoria para la IA."
+        },
+        {
+          "titulo": "Viernes 18",
+          "texto": "Banco de Japón y cuádruple hora bruja (vencimiento de futuros y opciones)."
+        }
+      ]
+    }
+  ],
+  "reels": [
+    {
+      "categoria": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "titulo": "Wall Street pierde más de un 3% en su semana de la Fed",
+      "texto": "El S&P 500 cae un 3,2% en la semana y el Dow, un 3,5%. Pesan la subida de tipos de la Fed, que anticipa más en 2027, y las dudas sobre cómo se financia la IA. El viernes, el Nasdaq rebotó un 1,1%.",
+      "dato": "7.066,17",
+      "cambio": "−3,2% semana",
+      "tendencia": "down",
+      "grafica": {
+        "valores": [
+          7297.07,
+          7222.54,
+          7257.08,
+          7258,
+          7047,
+          7066.17
+        ],
+        "etiquetas": [
+          "4 dic",
+          "7 dic",
+          "8 dic",
+          "9 dic",
+          "10 dic",
+          "11 dic"
+        ]
+      },
+      "valores": [
+        "S&P 500",
+        "Nasdaq",
+        "Dow Jones"
+      ],
+      "paraTi": "Si tienes un fondo indexado al S&P 500 o al MSCI World, esta semana ha restado. Aun así, el S&P 500 sigue un 3,2% por encima de donde empezó el año.",
+      "fuente": "AP (La Nación)",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+    },
+    {
+      "categoria": "España",
+      "emoji": "🇪🇸",
+      "color": "#E11D48",
+      "titulo": "El IBEX cae un 2,18% en la semana, pero salva los 19.000",
+      "texto": "Cierra el viernes en 19.042,4 puntos (−1,04%). Es su primera semana en rojo tras dos de subidas. Repsol (−4,21%) y Solaria (−4,16%) lideran las caídas; IAG (+3,04%) y Cellnex (+2,76%), las subidas.",
+      "dato": "19.042,4",
+      "cambio": "−2,18% semana",
+      "tendencia": "down",
+      "grafica": {
+        "valores": [
+          19466.3,
+          19498.4,
+          19399.8,
+          19467.2,
+          19242.7,
+          19042.4
+        ],
+        "etiquetas": [
+          "4 dic",
+          "7 dic",
+          "8 dic",
+          "9 dic",
+          "10 dic",
+          "11 dic"
+        ]
+      },
+      "valores": [
+        "IBEX 35",
+        "Repsol",
+        "IAG",
+        "Solaria"
+      ],
+      "paraTi": "Si tienes un fondo de bolsa española, devuelve parte de lo ganado en las dos semanas anteriores. Es un retroceso de semana, no un cambio de tendencia por sí solo.",
+      "fuente": "Benzinga España",
+      "url": "https://es.benzinga.com/news/spain/indices/ibex-35-cierre-semana-rojo-salva-19000-puntos-111226"
+    },
+    {
+      "categoria": "España",
+      "emoji": "🇪🇸",
+      "color": "#E11D48",
+      "titulo": "OHLA se dispara un 17,62% al vender su negocio checo",
+      "texto": "Vende su filial de la República Checa a la francesa Vinci por 295 millones, cerca del 60% de lo que vale OHLA en bolsa. Usará el dinero para cancelar entre el 50% y el 60% de su deuda bruta.",
+      "dato": "+17,62%",
+      "cambio": "+17,62%",
+      "tendencia": "up",
+      "valores": [
+        "OHLA",
+        "Vinci"
+      ],
+      "paraTi": "Solo afecta de verdad a quien tiene acciones de OHLA: no está en el IBEX 35, así que apenas pesa en los fondos indexados más comunes.",
+      "fuente": "El Demócrata",
+      "url": "https://www.democrata.es/economia/ohla-gana-un-17-62-en-bolsa-tras-acordar-la-venta-de-su-negocio-checo-por-295-millones/"
+    },
+    {
+      "categoria": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "titulo": "Alphabet y Samsung, las grandes más castigadas de la semana",
+      "texto": "Alphabet cae más de un 7,5% en la semana y Samsung, casi un 9%. Nvidia pierde un 2%. Los 11 sectores del S&P 500 terminan en negativo, algo poco habitual.",
+      "cambio": "−7,5% semana",
+      "tendencia": "down",
+      "valores": [
+        "Alphabet",
+        "Samsung",
+        "Nvidia",
+        "S&P 500"
+      ],
+      "paraTi": "Alphabet y Nvidia pesan mucho en los fondos del S&P 500 y del MSCI World, así que su caída se nota en esos fondos aunque no tengas sus acciones.",
+      "fuente": "GoodReturns",
+      "url": "https://goodreturns.in/news/us-stock-market-weekly-crash-dow-jones-down-1816-pts-nasdaq-sp-500-ai-stocks-fed-hawkish-wall-street-1553271.html"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "bolsillo",
+      "titulo": "El petróleo cae a su nivel más bajo desde agosto",
+      "texto": "El Brent se hunde un 5,4% el viernes, hasta unos 85 $, por las expectativas de un final de la guerra con Irán. Repsol cae un 4,21% y las aerolíneas como IAG suben.",
+      "dato": "85,28 $",
+      "cambio": "−5,43%",
+      "tendencia": "down",
+      "grafica": {
+        "valores": [
+          90.58,
+          89.34,
+          90.79,
+          90.15,
+          90.18,
+          85.28
+        ],
+        "etiquetas": [
+          "4 dic",
+          "7 dic",
+          "8 dic",
+          "9 dic",
+          "10 dic",
+          "11 dic"
+        ]
+      },
+      "valores": [
+        "Brent",
+        "Repsol",
+        "IAG"
+      ],
+      "paraTi": "Un crudo más barato suele llegar a la gasolinera, pero tarda semanas y no en la misma proporción. Si viajas en avión, también ayuda a contener billetes.",
+      "fuente": "Benzinga España",
+      "url": "https://es.benzinga.com/news/spain/indices/ibex-35-cierre-semana-rojo-salva-19000-puntos-111226"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "politica",
+      "titulo": "La UE aplaza su presupuesto 2028-2034 a petición de Sánchez",
+      "texto": "Costa pasa la negociación a una cumbre extraordinaria en la segunda quincena de enero. España alega los límites legales de un Gobierno en funciones. El préstamo de 45.000 millones a Ucrania queda en espera.",
+      "valores": [
+        "Euro Stoxx 50"
+      ],
+      "paraTi": "No cambia nada en tu bolsillo de inmediato. El presupuesto europeo reparte fondos para agricultura, regiones y ayudas durante siete años, así que importa a medio plazo.",
+      "fuente": "El Demócrata",
+      "url": "https://www.democrata.es/economia/los-socios-de-la-ue-se-sorprenden-por-el-aplazamiento-del-presupuesto-a-peticion-de-sanchez/"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "empleo_vivienda",
+      "titulo": "Plus Ultra llevará su ERE sin acuerdo con los sindicatos",
+      "texto": "La aerolínea, sin vuelos desde finales de noviembre, dice no tener liquidez para pagar las nóminas pendientes. El ERE puede afectar a parte o a toda su plantilla de 659 personas, con indemnizaciones de no más de 20 días por año.",
+      "dato": "659",
+      "paraTi": "Si tenías un billete de Plus Ultra, en un concurso los clientes suelen cobrar después de otros acreedores. Para la mayoría, no tiene efecto directo.",
+      "fuente": "El Demócrata",
+      "url": "https://www.democrata.es/economia/plus-ultra-sigue-sin-fecha-para-el-concurso-y-llevara-el-ere-sin-pacto-con-los-sindicatos/"
+    },
+    {
+      "categoria": "Agenda",
+      "emoji": "📅",
+      "color": "#8B5CF6",
+      "titulo": "Próxima semana: BCE y Banco de Inglaterra el jueves",
+      "texto": "Jueves 17: Banco de Inglaterra (13:00) y BCE (14:15), del que se espera una subida al 2,75%. Ese día, tras el cierre de Wall Street, presenta cuentas Micron. Viernes 18: Banco de Japón y cuádruple hora bruja.",
+      "valores": [
+        "Euríbor",
+        "EUR/USD",
+        "Micron",
+        "Euro Stoxx 50"
+      ],
+      "paraTi": "El BCE es el que mueve el euríbor. Si sube los tipos, las hipotecas variables lo notarán en su próxima revisión; los depósitos y letras tienden a pagar algo más.",
+      "fuente": "RoboForex",
+      "url": "https://roboforex.com/es/blog/analysis/ecb-rate-hike-december/"
+    },
+    {
+      "categoria": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "aviso": true,
+      "titulo": "Idea: OHLA tras reducir su deuda",
+      "texto": "La venta a Vinci recorta a la mitad o más su deuda bruta y le ahorraría unos 80 millones en intereses. Interesa ver cómo queda su refinanciación en 2027. Riesgo: acción de muy poco precio y muy volátil.",
+      "valores": [
+        "OHLA"
+      ],
+      "fuente": "El Demócrata",
+      "url": "https://www.democrata.es/economia/ohla-gana-un-17-62-en-bolsa-tras-acordar-la-venta-de-su-negocio-checo-por-295-millones/"
+    },
+    {
+      "categoria": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "aviso": true,
+      "titulo": "Idea: las aerolíneas con el crudo a la baja",
+      "texto": "IAG sube un 3,04% el día que el Brent cae un 5,4%: el combustible es uno de sus mayores costes. Riesgo: si las conversaciones con Irán fracasan, el petróleo puede rebotar rápido.",
+      "valores": [
+        "IAG",
+        "Brent"
+      ],
+      "fuente": "Benzinga España",
+      "url": "https://es.benzinga.com/news/spain/indices/ibex-35-cierre-semana-rojo-salva-19000-puntos-111226"
+    }
+  ],
+  "fuentes": [
+    {
+      "nombre": "Benzinga España: cierre semanal del IBEX y Europa, 11 dic",
+      "url": "https://es.benzinga.com/news/spain/indices/ibex-35-cierre-semana-rojo-salva-19000-puntos-111226"
+    },
+    {
+      "nombre": "El Demócrata: IBEX, Brent, euro y deuda, 11 dic",
+      "url": "https://www.democrata.es/economia/el-ibex-35-retrocede-un-2-18-en-la-semana-y-mantiene-el-nivel-de-los-19-000-puntos/"
+    },
+    {
+      "nombre": "AP (La Nación): Wall Street, 11 dic",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+    },
+    {
+      "nombre": "GoodReturns: balance semanal de Wall Street",
+      "url": "https://goodreturns.in/news/us-stock-market-weekly-crash-dow-jones-down-1816-pts-nasdaq-sp-500-ai-stocks-fed-hawkish-wall-street-1553271.html"
+    },
+    {
+      "nombre": "Eurasia Business News: oro, petróleo y bitcoin, 11 dic",
+      "url": "https://eurasiabusinessnews.com/2026/12/11/stock-market-today-december-11-wall-street-rebounds-after-the-years-broadest-selloff-gold-at-3726"
+    },
+    {
+      "nombre": "Trading Economics: Brent en mínimos de cuatro meses",
+      "url": "https://tradingeconomics.com/commodity/brent-crude-oil/news/599094"
+    },
+    {
+      "nombre": "El Demócrata: OHLA vende su negocio checo",
+      "url": "https://www.democrata.es/economia/ohla-gana-un-17-62-en-bolsa-tras-acordar-la-venta-de-su-negocio-checo-por-295-millones/"
+    },
+    {
+      "nombre": "El Demócrata: la UE aplaza el presupuesto",
+      "url": "https://www.democrata.es/economia/los-socios-de-la-ue-se-sorprenden-por-el-aplazamiento-del-presupuesto-a-peticion-de-sanchez/"
+    },
+    {
+      "nombre": "El Demócrata: Plus Ultra y su ERE",
+      "url": "https://www.democrata.es/economia/plus-ultra-sigue-sin-fecha-para-el-concurso-y-llevara-el-ere-sin-pacto-con-los-sindicatos/"
+    },
+    {
+      "nombre": "RoboForex: el BCE de diciembre",
+      "url": "https://roboforex.com/es/blog/analysis/ecb-rate-hike-december/"
+    },
+    {
+      "nombre": "Thrive in Markets: calendario 14-18 dic",
+      "url": "https://thriveinmarkets.com/es/calendar/2026-12-14/"
+    },
+    {
+      "nombre": "Micron: fecha de resultados",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+    }
+  ]
+}

@@ -1,6 +1,12 @@
 {
   "dias": [
     {
+      "fecha": "2026-12-12",
+      "fechaTexto": "Sábado 12 dic 2026",
+      "titular": "Wall Street pierde más de un 3% en su semana de la Fed",
+      "noticias": 10
+    },
+    {
       "fecha": "2026-12-11",
       "fechaTexto": "Viernes 11 dic 2026",
       "titular": "Wall Street se hunde casi un 3% por la IA y el IPC",
