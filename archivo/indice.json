@@ -1,6 +1,12 @@
 {
   "dias": [
     {
+      "fecha": "2026-12-13",
+      "fechaTexto": "Domingo 13 dic 2026",
+      "titular": "Las cifras con las que arranca la semana",
+      "noticias": 8
+    },
+    {
       "fecha": "2026-12-12",
       "fechaTexto": "Sábado 12 dic 2026",
       "titular": "Wall Street pierde más de un 3% en su semana de la Fed",

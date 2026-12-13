@@ -1,0 +1,337 @@
+{
+  "fecha": "2026-12-13",
+  "fechaTexto": "Domingo 13 dic 2026",
+  "actualizado": "04:58 (hora de Madrid)",
+  "aviso": "Contenido solo informativo y educativo. No es asesoramiento financiero ni una recomendación de compra o venta. Domingo: los índices son del cierre del viernes 11 de diciembre.",
+  "indicadores": [
+    {
+      "id": "ibex",
+      "nombre": "IBEX 35",
+      "valor": "19.042,4",
+      "cambio": "−1,04%",
+      "tendencia": "down"
+    },
+    {
+      "id": "eurostoxx",
+      "nombre": "Euro Stoxx 50",
+      "valor": "6.075,43",
+      "cambio": "−0,74%",
+      "tendencia": "down"
+    },
+    {
+      "id": "dax",
+      "nombre": "DAX",
+      "valor": "25.315,6",
+      "cambio": "−1,13%",
+      "tendencia": "down"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "valor": "7.066,17",
+      "cambio": "+0,3%",
+      "tendencia": "up"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq",
+      "valor": "23.587,96",
+      "cambio": "+1,1%",
+      "tendencia": "up"
+    },
+    {
+      "id": "brent",
+      "nombre": "Brent",
+      "valor": "85,28 $",
+      "cambio": "−5,43%",
+      "tendencia": "down"
+    },
+    {
+      "id": "oro",
+      "nombre": "Oro",
+      "valor": "3.726,7 $",
+      "cambio": "+1,21%",
+      "tendencia": "up"
+    },
+    {
+      "id": "eurusd",
+      "nombre": "EUR/USD",
+      "valor": "1,079",
+      "cambio": "+0,24%",
+      "tendencia": "up"
+    }
+  ],
+  "stories": [
+    {
+      "id": "mercados",
+      "titulo": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "slides": [
+        {
+          "titulo": "Domingo: economía del mundo",
+          "texto": "Sin bolsa: la luz por horas, Trump y Xi en el G20, el plan de China y una semana de bancos centrales."
+        },
+        {
+          "titulo": "IBEX 35: 19.042,4",
+          "texto": "Cierre del viernes 11. Wall Street: S&P 500 en 7.066,17 y Nasdaq en 23.587,96.",
+          "dato": "19.042,4",
+          "cambio": "−1,04%",
+          "tendencia": "down"
+        },
+        {
+          "titulo": "Brent y euro",
+          "texto": "El Brent cerró la semana en 85,28 $ y el euro, a 1,079 dólares.",
+          "dato": "85,28 $",
+          "cambio": "−5,43%",
+          "tendencia": "down"
+        }
+      ]
+    },
+    {
+      "id": "eeuu",
+      "titulo": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "slides": [
+        {
+          "titulo": "G20 en Miami el lunes",
+          "texto": "Trump recibe al G20 en Doral. Xi Jinping irá y se espera un encuentro entre ambos, el cuarto este año."
+        },
+        {
+          "titulo": "La tregua con China vence el 10 de enero",
+          "texto": "Trump dice que la prorrogará, pero prevé llevar al 20% sus aranceles nuevos a China, sobre el 25% anterior."
+        }
+      ]
+    },
+    {
+      "id": "economia",
+      "titulo": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "slides": [
+        {
+          "titulo": "La luz, según la hora",
+          "texto": "PVPC del sábado: 0,2081 €/kWh de media. De 12 a 13 h, 0,1562 €; de 20 a 21 h, 0,2686 €.",
+          "dato": "0,2081 €"
+        },
+        {
+          "titulo": "Trump y Xi, en el G20",
+          "texto": "La tregua comercial vence el 10 de enero y Trump dice que la prorrogará."
+        },
+        {
+          "titulo": "China apuesta por el consumo",
+          "texto": "Su gran reunión económica pone la demanda interna como prioridad para 2027."
+        },
+        {
+          "titulo": "Concepto: demanda interna",
+          "texto": "Lo que gastan dentro de un país sus familias, empresas y Gobierno."
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "titulo": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "slides": [
+        {
+          "titulo": "Esto no son recomendaciones",
+          "texto": "Son ideas para investigar por tu cuenta, cada una con su riesgo. No es asesoramiento financiero.",
+          "aviso": true
+        },
+        {
+          "titulo": "Europeas que venden en China",
+          "texto": "Podrían notar un consumo chino más fuerte. Riesgo: no hay cifras y los aranceles con EE. UU. pesan.",
+          "aviso": true
+        },
+        {
+          "titulo": "Banca japonesa y tipos",
+          "texto": "Se espera que el Banco de Japón suba al 1,50%. Riesgo: que frene las subidas en 2027.",
+          "aviso": true
+        }
+      ]
+    },
+    {
+      "id": "agenda",
+      "titulo": "Agenda",
+      "emoji": "📅",
+      "color": "#8B5CF6",
+      "slides": [
+        {
+          "titulo": "Lunes 14",
+          "texto": "Cumbre del G20 en Doral (Florida), con Xi Jinping y Trump."
+        },
+        {
+          "titulo": "Jueves 17, 13:00 y 14:15",
+          "texto": "Banco de Inglaterra y BCE. Del BCE se espera una subida del 2,50% al 2,75%."
+        },
+        {
+          "titulo": "Jueves 17, tras el cierre",
+          "texto": "Micron presenta sus cuentas: termómetro de la demanda de memoria para la IA."
+        },
+        {
+          "titulo": "Viernes 18",
+          "texto": "Banco de Japón: 61 de 71 economistas esperan una subida al 1,50%."
+        }
+      ]
+    }
+  ],
+  "reels": [
+    {
+      "categoria": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "titulo": "Las cifras con las que arranca la semana",
+      "texto": "Cierres del viernes 11: IBEX 35 en 19.042,4 (−1,04%), S&P 500 en 7.066,17 (+0,3%) y Nasdaq en 23.587,96 (+1,1%). El Brent, en 85,28 $, y el euro, a 1,079 dólares.",
+      "dato": "19.042,4",
+      "cambio": "−1,04%",
+      "tendencia": "down",
+      "valores": [
+        "IBEX 35",
+        "S&P 500",
+        "Nasdaq",
+        "Brent"
+      ],
+      "paraTi": "Es la foto de partida del lunes para tu fondo indexado o tu plan de pensiones. Hoy no hay bolsa, así que no se mueve hasta mañana.",
+      "fuente": "El Demócrata y AP",
+      "url": "https://www.democrata.es/economia/el-ibex-35-retrocede-un-2-18-en-la-semana-y-mantiene-el-nivel-de-los-19-000-puntos/"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "bolsillo",
+      "titulo": "La luz cambia mucho según la hora: de 0,16 a 0,27 €",
+      "texto": "El sábado, la tarifa regulada (PVPC) salió a 0,2081 €/kWh de media, menos que los 0,2474 del jueves. La hora más barata, de 12 a 13 h (0,1562 €); la más cara, de 20 a 21 h (0,2686 €).",
+      "dato": "0,2081 €/kWh",
+      "valores": [
+        "Luz"
+      ],
+      "paraTi": "Si tienes la tarifa regulada, poner la lavadora a mediodía en vez de por la noche sale casi un 42% más barato por cada kWh. Con tarifa fija de mercado libre, no te cambia.",
+      "fuente": "Tarifaluzhora",
+      "url": "https://tarifaluzhora.es/precio-luz-diario/2026-12-12"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "politica",
+      "titulo": "Trump y Xi, cara a cara en el G20 de Miami",
+      "texto": "El G20 se reúne el lunes 14 en Doral (Florida). Trump dice que prorrogará la tregua comercial con China, que vence el 10 de enero; aun así, prevé subir sus aranceles nuevos a China al 20%, además del 25% de su primer mandato.",
+      "dato": "10 de enero",
+      "valores": [
+        "S&P 500",
+        "EUR/USD"
+      ],
+      "paraTi": "Apenas te afecta directamente. Pero una guerra comercial más dura encarece lo que se fabrica en China y suele asustar a las bolsas, y con ellas a tu fondo indexado.",
+      "fuente": "La República (Bloomberg)",
+      "url": "https://www.larepublica.co/globoeconomia/trump-afirma-que-estados-unidos-prorrogara-la-tregua-comercial-con-china-4544042"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "global",
+      "titulo": "China quiere que sus familias gasten más en 2027",
+      "texto": "Los líderes chinos cerraron el jueves su gran reunión económica anual con una prioridad: impulsar la demanda interna. La inversión en activos fijos cayó un 8,1% hasta octubre y su superávit comercial superaría el billón de dólares por segundo año.",
+      "dato": "−8,1%",
+      "tendencia": "down",
+      "paraTi": "Si China consume más, compra más productos europeos (coches, lujo, comida). Si no, sigue exportando barato. Lo notarás poco y a largo plazo, en precios y empleo industrial.",
+      "fuente": "SCMP y Asharq Al-Awsat",
+      "url": "https://scmp.com/economy/china-economy/article/3377607/chinas-leaders-put-focus-boosting-demand-key-economic-meeting"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "macro",
+      "titulo": "Un concepto: qué es la demanda interna",
+      "texto": "Es todo lo que gastan dentro de un país sus familias (consumo), sus empresas (inversión) y su Gobierno. Es lo contrario de vivir de exportar: China quiere depender menos de vender fuera y más de lo que compran los chinos.",
+      "paraTi": "En España, la demanda interna eres tú haciendo la compra o reformando la cocina. Cuando las familias gastan con confianza, las empresas venden y contratan más.",
+      "fuente": "South China Morning Post",
+      "url": "https://scmp.com/economy/china-economy/article/3377607/chinas-leaders-put-focus-boosting-demand-key-economic-meeting"
+    },
+    {
+      "categoria": "Agenda",
+      "emoji": "📅",
+      "color": "#8B5CF6",
+      "titulo": "Semana de G20, BCE y Banco de Japón",
+      "texto": "Lunes 14: cumbre del G20. Jueves 17: Banco de Inglaterra (13:00) y BCE (14:15), del que se espera una subida al 2,75%; Micron, tras el cierre. Viernes 18: el Banco de Japón, que podría subir al 1,50%.",
+      "valores": [
+        "Euríbor",
+        "EUR/USD",
+        "Micron",
+        "Nikkei 225"
+      ],
+      "paraTi": "Lo que más te toca es el BCE: si sube los tipos, el euríbor tiende a subir, y con él la cuota de las hipotecas variables en su próxima revisión. Los depósitos suelen pagar algo más.",
+      "fuente": "RoboForex",
+      "url": "https://roboforex.com/es/blog/analysis/ecb-rate-hike-december/"
+    },
+    {
+      "categoria": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "aviso": true,
+      "titulo": "Idea: empresas europeas que venden en China",
+      "texto": "Si Pekín consigue que sus familias gasten más, lujo, coches y consumo europeos podrían notarlo. Interesa seguir qué medidas concretas anuncia. Riesgo: la reunión no dio cifras y los aranceles con EE. UU. pueden complicarlo.",
+      "fuente": "South China Morning Post",
+      "url": "https://scmp.com/economy/china-economy/article/3377607/chinas-leaders-put-focus-boosting-demand-key-economic-meeting"
+    },
+    {
+      "categoria": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "aviso": true,
+      "titulo": "Idea: la banca japonesa con tipos al alza",
+      "texto": "61 de 71 economistas esperan que el Banco de Japón suba al 1,50% en diciembre: sería su primer año con tres subidas en 37 años. Tipos más altos suelen ayudar al margen de los bancos. Riesgo: que frene en 2027.",
+      "valores": [
+        "Nikkei 225"
+      ],
+      "fuente": "investingLive (Reuters)",
+      "url": "https://investinglive.com/es/bancos-centrales/se-preve-que-el-boj-suba-al-150-en-diciembre-su-primer-ano-con-tres-subidas-en-37-anos/"
+    }
+  ],
+  "fuentes": [
+    {
+      "nombre": "El Demócrata: cierre semanal del IBEX, 11 dic",
+      "url": "https://www.democrata.es/economia/el-ibex-35-retrocede-un-2-18-en-la-semana-y-mantiene-el-nivel-de-los-19-000-puntos/"
+    },
+    {
+      "nombre": "AP (La Nación): Wall Street, 11 dic",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+    },
+    {
+      "nombre": "Tarifaluzhora: precio de la luz del 12 dic",
+      "url": "https://tarifaluzhora.es/precio-luz-diario/2026-12-12"
+    },
+    {
+      "nombre": "La República: Trump prorrogará la tregua con China",
+      "url": "https://www.larepublica.co/globoeconomia/trump-afirma-que-estados-unidos-prorrogara-la-tregua-comercial-con-china-4544042"
+    },
+    {
+      "nombre": "Chicago Council: qué esperar del G20 de Miami",
+      "url": "https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit"
+    },
+    {
+      "nombre": "SCMP: China pone la demanda interna como prioridad",
+      "url": "https://scmp.com/economy/china-economy/article/3377607/chinas-leaders-put-focus-boosting-demand-key-economic-meeting"
+    },
+    {
+      "nombre": "Asharq Al-Awsat: China y su superávit comercial",
+      "url": "https://english.aawsat.com/business/5349926-china-pledges-speed-economic-transformation-exports-carry-economy"
+    },
+    {
+      "nombre": "investingLive: encuesta sobre el Banco de Japón",
+      "url": "https://investinglive.com/es/bancos-centrales/se-preve-que-el-boj-suba-al-150-en-diciembre-su-primer-ano-con-tres-subidas-en-37-anos/"
+    },
+    {
+      "nombre": "RoboForex: el BCE de diciembre",
+      "url": "https://roboforex.com/es/blog/analysis/ecb-rate-hike-december/"
+    },
+    {
+      "nombre": "Micron: fecha de resultados",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+    }
+  ]
+}
