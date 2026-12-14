@@ -1,6 +1,12 @@
 {
   "dias": [
     {
+      "fecha": "2026-12-14",
+      "fechaTexto": "Lunes 14 dic 2026",
+      "titular": "Asia rebota tras su peor semana: Nikkei +2%",
+      "noticias": 12
+    },
+    {
       "fecha": "2026-12-13",
       "fechaTexto": "Domingo 13 dic 2026",
       "titular": "Las cifras con las que arranca la semana",

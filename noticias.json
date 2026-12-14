@@ -1,8 +1,8 @@
 {
-  "fecha": "2026-12-13",
-  "fechaTexto": "Domingo 13 dic 2026",
+  "fecha": "2026-12-14",
+  "fechaTexto": "Lunes 14 dic 2026",
   "actualizado": "04:58 (hora de Madrid)",
-  "aviso": "Contenido solo informativo y educativo. No es asesoramiento financiero ni una recomendación de compra o venta. Domingo: los índices son del cierre del viernes 11 de diciembre.",
+  "aviso": "Contenido solo informativo y educativo. No es asesoramiento financiero ni una recomendación de compra o venta. IBEX, Euro Stoxx 50, DAX, S&P 500 y Nasdaq, del cierre del viernes; Asia, futuros, Brent, oro, euro y bitcoin, de esta madrugada. La bolsa española aún no ha abierto.",
   "indicadores": [
     {
       "id": "ibex",
@@ -42,23 +42,28 @@
     {
       "id": "brent",
       "nombre": "Brent",
-      "valor": "85,28 $",
-      "cambio": "−5,43%",
-      "tendencia": "down"
+      "valor": "85,01 $",
+      "cambio": "+0,3%",
+      "tendencia": "up"
     },
     {
       "id": "oro",
       "nombre": "Oro",
-      "valor": "3.726,7 $",
-      "cambio": "+1,21%",
+      "valor": "3.744 $",
+      "cambio": "+0,4%",
       "tendencia": "up"
     },
     {
       "id": "eurusd",
       "nombre": "EUR/USD",
-      "valor": "1,079",
-      "cambio": "+0,24%",
-      "tendencia": "up"
+      "valor": "1,0783",
+      "tendencia": "flat"
+    },
+    {
+      "id": "bitcoin",
+      "nombre": "Bitcoin",
+      "valor": "47.700 $",
+      "tendencia": "flat"
     }
   ],
   "stories": [
@@ -69,22 +74,125 @@
       "color": "#0EA5E9",
       "slides": [
         {
-          "titulo": "Domingo: economía del mundo",
-          "texto": "Sin bolsa: la luz por horas, Trump y Xi en el G20, el plan de China y una semana de bancos centrales."
+          "titulo": "Lunes 14 de diciembre",
+          "texto": "Asia rebota tras una semana dura y los futuros suben. Arranca una semana de bancos centrales: BCE, Inglaterra y Japón."
         },
         {
-          "titulo": "IBEX 35: 19.042,4",
-          "texto": "Cierre del viernes 11. Wall Street: S&P 500 en 7.066,17 y Nasdaq en 23.587,96.",
+          "titulo": "Asia, esta madrugada",
+          "texto": "Nikkei +2% (tras perder casi un 4% la semana pasada) y Kospi +1,9%.",
+          "cambio": "+2%",
+          "tendencia": "up",
+          "valores": [
+            "Nikkei 225",
+            "Kospi"
+          ]
+        },
+        {
+          "titulo": "Futuros",
+          "texto": "S&P 500 +0,5%, Nasdaq +0,3%, Euro Stoxx 50 y DAX +0,1%.",
+          "cambio": "+0,5%",
+          "tendencia": "up",
+          "valores": [
+            "S&P 500",
+            "Nasdaq",
+            "Euro Stoxx 50",
+            "DAX"
+          ]
+        },
+        {
+          "titulo": "Brent",
+          "texto": "Sube un 0,3% tras caer un 7,5% la semana pasada.",
+          "dato": "85,01 $",
+          "cambio": "+0,3%",
+          "tendencia": "up",
+          "valores": [
+            "Brent"
+          ]
+        },
+        {
+          "titulo": "Oro",
+          "texto": "Sube un 0,4% tras perder un 1,6% la semana pasada.",
+          "dato": "3.744 $",
+          "cambio": "+0,4%",
+          "tendencia": "up",
+          "valores": [
+            "Oro"
+          ]
+        },
+        {
+          "titulo": "Euro y yen",
+          "texto": "El euro, a 1,0783 dólares, cerca de su mínimo en 20 meses (1,0754). El dólar, a 161,45 yenes.",
+          "dato": "1,0783",
+          "tendencia": "flat",
+          "valores": [
+            "EUR/USD"
+          ]
+        },
+        {
+          "titulo": "Bitcoin",
+          "texto": "Ronda los 47.700 $ esta madrugada.",
+          "dato": "47.700 $",
+          "tendencia": "flat",
+          "valores": [
+            "Bitcoin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espana",
+      "titulo": "España",
+      "emoji": "🇪🇸",
+      "color": "#E11D48",
+      "slides": [
+        {
+          "titulo": "IBEX 35 (viernes)",
+          "texto": "Cerró en 19.042,4 puntos (−1,04%) y salvó los 19.000. Hoy los futuros europeos apuntan a una apertura casi plana.",
           "dato": "19.042,4",
           "cambio": "−1,04%",
-          "tendencia": "down"
+          "tendencia": "down",
+          "valores": [
+            "IBEX 35"
+          ]
         },
         {
-          "titulo": "Brent y euro",
-          "texto": "El Brent cerró la semana en 85,28 $ y el euro, a 1,079 dólares.",
-          "dato": "85,28 $",
-          "cambio": "−5,43%",
-          "tendencia": "down"
+          "titulo": "Atresmedia, contra corriente",
+          "texto": "Sube un 29% este año mientras las televisiones europeas caen un 14% de media.",
+          "dato": "+29%",
+          "cambio": "+29%",
+          "tendencia": "up",
+          "valores": [
+            "Atresmedia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "europa",
+      "titulo": "Europa",
+      "emoji": "🇪🇺",
+      "color": "#6366F1",
+      "slides": [
+        {
+          "titulo": "Cierre del viernes",
+          "texto": "Euro Stoxx 50, 6.075,43 (−0,74%); DAX, 25.315,6 (−1,13%).",
+          "dato": "6.075,43",
+          "cambio": "−0,74%",
+          "tendencia": "down",
+          "valores": [
+            "Euro Stoxx 50",
+            "DAX"
+          ]
+        },
+        {
+          "titulo": "El BCE decide el jueves",
+          "texto": "Se espera una subida de 0,25 puntos, del 2,50% al 2,75% en la facilidad de depósito.",
+          "dato": "2,75%",
+          "tendencia": "up",
+          "valores": [
+            "Euríbor",
+            "EUR/USD"
+          ]
         }
       ]
     },
@@ -95,12 +203,30 @@
       "color": "#10B981",
       "slides": [
         {
-          "titulo": "G20 en Miami el lunes",
-          "texto": "Trump recibe al G20 en Doral. Xi Jinping irá y se espera un encuentro entre ambos, el cuarto este año."
+          "titulo": "Cierre del viernes",
+          "texto": "S&P 500, 7.066,17 (+0,3%); Nasdaq, 23.587,96 (+1,1%). Bono a 10 años, 4,90%.",
+          "dato": "7.066,17",
+          "cambio": "+0,3%",
+          "tendencia": "up",
+          "valores": [
+            "S&P 500",
+            "Nasdaq"
+          ]
         },
         {
-          "titulo": "La tregua con China vence el 10 de enero",
-          "texto": "Trump dice que la prorrogará, pero prevé llevar al 20% sus aranceles nuevos a China, sobre el 25% anterior."
+          "titulo": "Nvidia, a la mitad",
+          "texto": "Casi la mitad de valor que en su máximo de octubre: 2,8 billones de dólares menos.",
+          "tendencia": "down",
+          "valores": [
+            "Nvidia"
+          ]
+        },
+        {
+          "titulo": "G20 en Miami",
+          "texto": "Trump recibe hoy y mañana al G20 en Doral (Florida); se espera su cuarta reunión del año con Xi Jinping.",
+          "valores": [
+            "S&P 500"
+          ]
         }
       ]
     },
@@ -111,21 +237,23 @@
       "color": "#14B8A6",
       "slides": [
         {
-          "titulo": "La luz, según la hora",
-          "texto": "PVPC del sábado: 0,2081 €/kWh de media. De 12 a 13 h, 0,1562 €; de 20 a 21 h, 0,2686 €.",
-          "dato": "0,2081 €"
+          "titulo": "La casa, a 2027",
+          "texto": "Jóvenes e inversores esperan rebajas fiscales; la demanda cae un 13% en un año."
         },
         {
-          "titulo": "Trump y Xi, en el G20",
-          "texto": "La tregua comercial vence el 10 de enero y Trump dice que la prorrogará."
+          "titulo": "Pesca: −32% de días",
+          "texto": "Bruselas propone recortar de 143 a 97 los días de arrastre en el Mediterráneo. Se decide hoy y mañana."
         },
         {
-          "titulo": "China apuesta por el consumo",
-          "texto": "Su gran reunión económica pone la demanda interna como prioridad para 2027."
+          "titulo": "Ventas que se frenan",
+          "texto": "La facturación de las empresas crece un 13,4% en noviembre, frente al 17,5% de octubre."
         },
         {
-          "titulo": "Concepto: demanda interna",
-          "texto": "Lo que gastan dentro de un país sus familias, empresas y Gobierno."
+          "titulo": "Japón, optimista",
+          "texto": "El Tankan de grandes fabricantes, +27: máximo desde 1991.",
+          "valores": [
+            "Nikkei 225"
+          ]
         }
       ]
     },
@@ -141,14 +269,25 @@
           "aviso": true
         },
         {
-          "titulo": "Europeas que venden en China",
-          "texto": "Podrían notar un consumo chino más fuerte. Riesgo: no hay cifras y los aranceles con EE. UU. pesan.",
+          "titulo": "Atresmedia frente a la tele europea",
+          "texto": "+29% con el sector en −14%. Riesgo: la publicidad en televisión sigue cayendo.",
+          "aviso": true,
+          "valores": [
+            "Atresmedia"
+          ]
+        },
+        {
+          "titulo": "El bono español frente al alquiler",
+          "texto": "El bono a 10 años da un 4,1% y el alquiler, un 6,2% bruto. Riesgo: si suben los tipos, el bono baja de precio.",
           "aviso": true
         },
         {
-          "titulo": "Banca japonesa y tipos",
-          "texto": "Se espera que el Banco de Japón suba al 1,50%. Riesgo: que frene las subidas en 2027.",
-          "aviso": true
+          "titulo": "Nvidia a la mitad de su máximo",
+          "texto": "2,8 billones menos desde octubre. Riesgo: controles a la exportación y dudas sobre la IA.",
+          "aviso": true,
+          "valores": [
+            "Nvidia"
+          ]
         }
       ]
     },
@@ -159,20 +298,20 @@
       "color": "#8B5CF6",
       "slides": [
         {
-          "titulo": "Lunes 14",
-          "texto": "Cumbre del G20 en Doral (Florida), con Xi Jinping y Trump."
+          "titulo": "09:00 · Abre la bolsa europea",
+          "texto": "Primera sesión de una semana de bancos centrales."
         },
         {
-          "titulo": "Jueves 17, 13:00 y 14:15",
-          "texto": "Banco de Inglaterra y BCE. Del BCE se espera una subida del 2,50% al 2,75%."
+          "titulo": "Hoy y mañana · G20 en Miami",
+          "texto": "Comercio e IA en la agenda; posible reunión Trump-Xi."
         },
         {
-          "titulo": "Jueves 17, tras el cierre",
-          "texto": "Micron presenta sus cuentas: termómetro de la demanda de memoria para la IA."
+          "titulo": "Hoy y mañana · Ministros de Pesca de la UE",
+          "texto": "Deciden los días de pesca de 2027."
         },
         {
-          "titulo": "Viernes 18",
-          "texto": "Banco de Japón: 61 de 71 economistas esperan una subida al 1,50%."
+          "titulo": "Jueves 17 · BCE (14:15)",
+          "texto": "Se espera subida al 2,75%."
         }
       ]
     }
@@ -182,156 +321,277 @@
       "categoria": "Mercados",
       "emoji": "📊",
       "color": "#0EA5E9",
-      "titulo": "Las cifras con las que arranca la semana",
-      "texto": "Cierres del viernes 11: IBEX 35 en 19.042,4 (−1,04%), S&P 500 en 7.066,17 (+0,3%) y Nasdaq en 23.587,96 (+1,1%). El Brent, en 85,28 $, y el euro, a 1,079 dólares.",
-      "dato": "19.042,4",
-      "cambio": "−1,04%",
-      "tendencia": "down",
+      "titulo": "Asia rebota tras su peor semana: Nikkei +2%",
+      "texto": "El Nikkei sube un 2% tras perder casi un 4% la semana pasada y el Kospi, un 1,9%, con los chips al alza: SK Hynix gana más de un 3%. Los futuros del S&P 500 suben un 0,5%.",
+      "dato": "+2%",
+      "cambio": "+2%",
+      "tendencia": "up",
       "valores": [
-        "IBEX 35",
-        "S&P 500",
+        "Nikkei 225",
+        "Kospi",
+        "S&P 500"
+      ],
+      "paraTi": "Si tienes un fondo indexado mundial o de Asia, este rebote compensa una parte de lo perdido la semana pasada, pero no todo. Un día solo no cambia mucho el saldo.",
+      "fuente": "Reuters (Business Standard)",
+      "url": "https://business-standard.com/amp/markets/news/asian-markets-bounce-after-wall-street-rebound-eases-ai-led-sell-off-fears-126121400058_1.html"
+    },
+    {
+      "categoria": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "titulo": "Nvidia vale casi la mitad que en octubre",
+      "texto": "Ha perdido 2,8 billones de dólares de valor en bolsa desde su máximo de octubre. El jueves 17, el secretario de Comercio, Howard Lutnick, declara ante el Senado por los controles a la exportación de chips y el negocio de Nvidia en China.",
+      "valores": [
+        "Nvidia",
         "Nasdaq",
+        "S&P 500"
+      ],
+      "paraTi": "Nvidia es de las empresas que más pesan en el S&P 500 y el MSCI World. Si tienes un fondo indexado de esos, su caída explica parte de lo que ha bajado tu fondo.",
+      "fuente": "Reuters (Business Standard)",
+      "url": "https://business-standard.com/amp/markets/news/asian-markets-bounce-after-wall-street-rebound-eases-ai-led-sell-off-fears-126121400058_1.html"
+    },
+    {
+      "categoria": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "titulo": "Irán habla de minas en Ormuz; EE. UU. lo niega",
+      "texto": "La Guardia Revolucionaria dice que cinco petroleros han chocado con minas en el estrecho desde el domingo; el mando militar de EE. UU. lo niega. El Brent apenas sube un 0,3%, a 85,01 $, tras caer un 7,5% la semana pasada.",
+      "dato": "85,01 $",
+      "cambio": "+0,3%",
+      "tendencia": "up",
+      "valores": [
         "Brent"
       ],
-      "paraTi": "Es la foto de partida del lunes para tu fondo indexado o tu plan de pensiones. Hoy no hay bolsa, así que no se mueve hasta mañana.",
-      "fuente": "El Demócrata y AP",
-      "url": "https://www.democrata.es/economia/el-ibex-35-retrocede-un-2-18-en-la-semana-y-mantiene-el-nivel-de-los-19-000-puntos/"
+      "paraTi": "El petróleo sigue mucho más barato que hace unas semanas. Si se mantiene así, la gasolina y el gasóleo tienden a bajar, aunque eso tarda días o semanas en llegar a la gasolinera.",
+      "fuente": "investingLive",
+      "url": "https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims"
+    },
+    {
+      "categoria": "España",
+      "emoji": "🇪🇸",
+      "color": "#E11D48",
+      "titulo": "Atresmedia sube un 29% en un año malo para la tele",
+      "texto": "Las grandes televisiones europeas caen un 14% de media en bolsa este año (ProSiebenSat.1, casi un 43%), pero Atresmedia sube un 29%. Ingresó 724,3 M€ hasta septiembre, un 4% más, y cerca del 20% ya no viene de la publicidad tradicional.",
+      "dato": "+29%",
+      "cambio": "+29%",
+      "tendencia": "up",
+      "valores": [
+        "Atresmedia"
+      ],
+      "paraTi": "Apenas te afecta en el día a día: solo importa a quien tiene sus acciones. Muestra cómo la publicidad se va de la tele a YouTube, Netflix y redes, lo que también ves al usar esas apps.",
+      "fuente": "El Español",
+      "url": "https://www.elespanol.com/invertia/medios/20261213/atresmedia-escapa-crisis-gigantes-europeos-medios-subida-bolsa-frente-desplome/1003744490816_0.html"
     },
     {
       "categoria": "Economía",
       "emoji": "🏛",
       "color": "#14B8A6",
-      "tema": "bolsillo",
-      "titulo": "La luz cambia mucho según la hora: de 0,16 a 0,27 €",
-      "texto": "El sábado, la tarifa regulada (PVPC) salió a 0,2081 €/kWh de media, menos que los 0,2474 del jueves. La hora más barata, de 12 a 13 h (0,1562 €); la más cara, de 20 a 21 h (0,2686 €).",
-      "dato": "0,2081 €/kWh",
-      "valores": [
-        "Luz"
-      ],
-      "paraTi": "Si tienes la tarifa regulada, poner la lavadora a mediodía en vez de por la noche sale casi un 42% más barato por cada kWh. Con tarifa fija de mercado libre, no te cambia.",
-      "fuente": "Tarifaluzhora",
-      "url": "https://tarifaluzhora.es/precio-luz-diario/2026-12-12"
+      "tema": "empleo_vivienda",
+      "titulo": "Jóvenes e inversores aplazan la casa a 2027",
+      "texto": "Esperan las rebajas fiscales prometidas: el PP propone bajar el IVA de la primera vivienda nueva del 10% al 4% para menores de 40 años. La demanda cae un 13% en un año (Fotocasa) y en Madrid las compraventas bajan un 21% (Idealista).",
+      "paraTi": "Si buscas piso, hay menos competencia que hace un año, pero las rebajas de impuestos aún son promesas: no hay fecha ni ley aprobada. Las hipotecas fijas se han encarecido un 12,4%.",
+      "fuente": "El Español",
+      "url": "https://www.elespanol.com/invertia/observatorios/vivienda/20261213/inversores-jovenes-aplazan-compra-vivienda-espera-cambios-fiscales-legales-pp-vox/1003744491096_0.html"
     },
     {
       "categoria": "Economía",
       "emoji": "🏛",
       "color": "#14B8A6",
       "tema": "politica",
-      "titulo": "Trump y Xi, cara a cara en el G20 de Miami",
-      "texto": "El G20 se reúne el lunes 14 en Doral (Florida). Trump dice que prorrogará la tregua comercial con China, que vence el 10 de enero; aun así, prevé subir sus aranceles nuevos a China al 20%, además del 25% de su primer mandato.",
-      "dato": "10 de enero",
-      "valores": [
-        "S&P 500",
-        "EUR/USD"
-      ],
-      "paraTi": "Apenas te afecta directamente. Pero una guerra comercial más dura encarece lo que se fabrica en China y suele asustar a las bolsas, y con ellas a tu fondo indexado.",
-      "fuente": "La República (Bloomberg)",
-      "url": "https://www.larepublica.co/globoeconomia/trump-afirma-que-estados-unidos-prorrogara-la-tregua-comercial-con-china-4544042"
-    },
-    {
-      "categoria": "Economía",
-      "emoji": "🏛",
-      "color": "#14B8A6",
-      "tema": "global",
-      "titulo": "China quiere que sus familias gasten más en 2027",
-      "texto": "Los líderes chinos cerraron el jueves su gran reunión económica anual con una prioridad: impulsar la demanda interna. La inversión en activos fijos cayó un 8,1% hasta octubre y su superávit comercial superaría el billón de dólares por segundo año.",
-      "dato": "−8,1%",
-      "tendencia": "down",
-      "paraTi": "Si China consume más, compra más productos europeos (coches, lujo, comida). Si no, sigue exportando barato. Lo notarás poco y a largo plazo, en precios y empleo industrial.",
-      "fuente": "SCMP y Asharq Al-Awsat",
-      "url": "https://scmp.com/economy/china-economy/article/3377607/chinas-leaders-put-focus-boosting-demand-key-economic-meeting"
+      "titulo": "Bruselas quiere un 32% menos de días de pesca",
+      "texto": "Propone que la flota de arrastre del Mediterráneo pase de 143 a 97 días en el mar en 2027. Afecta a 550 barcos y 3.000 empleos a bordo. Los ministros de Pesca de la UE lo deciden hoy y mañana.",
+      "dato": "−32%",
+      "paraTi": "Si sale adelante, habrá menos pescado del Mediterráneo en la lonja. Eso puede notarse en el precio de algunas especies, aunque depende de lo que acuerden los ministros esta semana.",
+      "fuente": "El Español",
+      "url": "https://www.elespanol.com/invertia/economia/20261213/flota-mediterraneo-juega-supervivencia-recorte-dias-pesca-propone-bruselas/1003744490635_0.html"
     },
     {
       "categoria": "Economía",
       "emoji": "🏛",
       "color": "#14B8A6",
       "tema": "macro",
-      "titulo": "Un concepto: qué es la demanda interna",
-      "texto": "Es todo lo que gastan dentro de un país sus familias (consumo), sus empresas (inversión) y su Gobierno. Es lo contrario de vivir de exportar: China quiere depender menos de vender fuera y más de lo que compran los chinos.",
-      "paraTi": "En España, la demanda interna eres tú haciendo la compra o reformando la cocina. Cuando las familias gastan con confianza, las empresas venden y contratan más.",
-      "fuente": "South China Morning Post",
-      "url": "https://scmp.com/economy/china-economy/article/3377607/chinas-leaders-put-focus-boosting-demand-key-economic-meeting"
+      "titulo": "Las ventas de las empresas se frenan en noviembre",
+      "texto": "Según Hacienda, la facturación creció un 13,4% interanual en noviembre, frente al 17,5% de octubre; en hostelería, del 10,3% al 5,6%. El consumo subió un 2%, su menor alza desde mayo (CaixaBank Research).",
+      "dato": "13,4%",
+      "tendencia": "down",
+      "valores": [
+        "IBEX 35"
+      ],
+      "paraTi": "Si trabajas en comercio u hostelería, se ha notado algo menos de alegría en las ventas este otoño. Las fuentes lo achacan a las elecciones del 29-N, y apuntan a que después se ha recuperado.",
+      "fuente": "El Español",
+      "url": "https://www.elespanol.com/invertia/economia/macroeconomia/20261213/ventas-empresas-consumo-espanoles-frenan-plena-temporada-electoral-pese-black-friday/1003744491649_0.html"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "global",
+      "titulo": "La industria japonesa, la más optimista desde 1991",
+      "texto": "El índice Tankan de grandes fabricantes sube a +27, su nivel más alto desde 1991, y las empresas esperan una inflación del 2,5%. Refuerza la subida de tipos del Banco de Japón al 1,5% que se espera el viernes.",
+      "dato": "+27",
+      "tendencia": "up",
+      "valores": [
+        "Nikkei 225"
+      ],
+      "paraTi": "Te afecta poco directamente. Si Japón sube tipos, el yen podría fortalecerse; con el yen a 161 por dólar, viajar a Japón sigue siendo más barato que hace unos años.",
+      "fuente": "investingLive",
+      "url": "https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims"
     },
     {
       "categoria": "Agenda",
       "emoji": "📅",
       "color": "#8B5CF6",
-      "titulo": "Semana de G20, BCE y Banco de Japón",
-      "texto": "Lunes 14: cumbre del G20. Jueves 17: Banco de Inglaterra (13:00) y BCE (14:15), del que se espera una subida al 2,75%; Micron, tras el cierre. Viernes 18: el Banco de Japón, que podría subir al 1,50%.",
+      "formato": "semana_que_viene",
+      "titulo": "La semana que viene: BCE, Banco de Japón y Micron",
+      "texto": "Martes 15: precios industriales de EE. UU. Miércoles 16: ventas minoristas de EE. UU. Jueves 17: Banco de Inglaterra (13:00) y BCE (14:15), que podría subir al 2,75%; Micron, tras el cierre. Viernes 18: Banco de Japón y triple vencimiento.",
       "valores": [
         "Euríbor",
         "EUR/USD",
         "Micron",
         "Nikkei 225"
       ],
-      "paraTi": "Lo que más te toca es el BCE: si sube los tipos, el euríbor tiende a subir, y con él la cuota de las hipotecas variables en su próxima revisión. Los depósitos suelen pagar algo más.",
-      "fuente": "RoboForex",
-      "url": "https://roboforex.com/es/blog/analysis/ecb-rate-hike-december/"
+      "paraTi": "Si el BCE sube los tipos el jueves, el euríbor tiende a subir y con él las cuotas de las hipotecas variables en su próxima revisión. Los depósitos, en cambio, suelen pagar algo más.",
+      "fuente": "Reuters (Devdiscourse)",
+      "url": "https://www.devdiscourse.com/article/international/4019912-graphic-take-five-2026s-last-act"
     },
     {
       "categoria": "Ideas",
       "emoji": "💡",
       "color": "#F59E0B",
       "aviso": true,
-      "titulo": "Idea: empresas europeas que venden en China",
-      "texto": "Si Pekín consigue que sus familias gasten más, lujo, coches y consumo europeos podrían notarlo. Interesa seguir qué medidas concretas anuncia. Riesgo: la reunión no dio cifras y los aranceles con EE. UU. pueden complicarlo.",
-      "fuente": "South China Morning Post",
-      "url": "https://scmp.com/economy/china-economy/article/3377607/chinas-leaders-put-focus-boosting-demand-key-economic-meeting"
+      "titulo": "Idea: Atresmedia frente a la tele europea",
+      "texto": "Sube un 29% mientras el sector cae un 14%. Por qué interesa: diversifica fuera de la publicidad clásica. Riesgo: la publicidad en televisión cayó un 4,3% hasta septiembre y sigue yéndose a internet.",
+      "valores": [
+        "Atresmedia"
+      ],
+      "fuente": "El Español",
+      "url": "https://www.elespanol.com/invertia/medios/20261213/atresmedia-escapa-crisis-gigantes-europeos-medios-subida-bolsa-frente-desplome/1003744490816_0.html"
     },
     {
       "categoria": "Ideas",
       "emoji": "💡",
       "color": "#F59E0B",
       "aviso": true,
-      "titulo": "Idea: la banca japonesa con tipos al alza",
-      "texto": "61 de 71 economistas esperan que el Banco de Japón suba al 1,50% en diciembre: sería su primer año con tres subidas en 37 años. Tipos más altos suelen ayudar al margen de los bancos. Riesgo: que frene en 2027.",
+      "titulo": "Idea: el bono español frente al alquiler",
+      "texto": "El bono a 10 años ha pasado del 3,3% al 4,1% en un año y el alquiler bruto rinde un 6,2% (Idealista). Por qué interesa: la diferencia se ha estrechado. Riesgo: si los tipos siguen subiendo, el precio del bono baja.",
+      "fuente": "El Español",
+      "url": "https://www.elespanol.com/invertia/observatorios/vivienda/20261213/inversores-jovenes-aplazan-compra-vivienda-espera-cambios-fiscales-legales-pp-vox/1003744491096_0.html"
+    },
+    {
+      "categoria": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "aviso": true,
+      "titulo": "Idea: Nvidia a la mitad de su máximo",
+      "texto": "Ha perdido 2,8 billones de dólares desde octubre. Por qué interesa: sigue siendo clave en los chips de IA. Riesgo: los controles a la exportación, que el Senado revisa el jueves, y las dudas sobre la financiación de la IA.",
+      "valores": [
+        "Nvidia"
+      ],
+      "fuente": "Reuters (Business Standard)",
+      "url": "https://business-standard.com/amp/markets/news/asian-markets-bounce-after-wall-street-rebound-eases-ai-led-sell-off-fears-126121400058_1.html"
+    }
+  ],
+  "agenda": [
+    {
+      "hora": "",
+      "titulo": "Tankan de Japón (publicado de madrugada)",
+      "texto": "La confianza de los grandes fabricantes sube a +27, máximo desde 1991. Refuerza la subida del Banco de Japón esperada el viernes.",
+      "tipo": "macro",
+      "importancia": "media",
+      "pais": "Japón",
       "valores": [
         "Nikkei 225"
-      ],
-      "fuente": "investingLive (Reuters)",
-      "url": "https://investinglive.com/es/bancos-centrales/se-preve-que-el-boj-suba-al-150-en-diciembre-su-primer-ano-con-tres-subidas-en-37-anos/"
+      ]
+    },
+    {
+      "hora": "09:00",
+      "titulo": "Apertura de las bolsas europeas",
+      "texto": "Los futuros del Euro Stoxx 50 y del DAX suben un 0,1% antes de la apertura.",
+      "tipo": "bolsa",
+      "importancia": "media",
+      "pais": "Europa",
+      "valores": [
+        "IBEX 35",
+        "Euro Stoxx 50",
+        "DAX"
+      ]
+    },
+    {
+      "hora": "",
+      "titulo": "Consejo de ministros de Pesca de la UE",
+      "texto": "Hoy y mañana en Bruselas (hora sin confirmar). Deciden si recortan un 32% los días de arrastre en el Mediterráneo en 2027.",
+      "tipo": "politica",
+      "importancia": "baja",
+      "pais": "UE"
+    },
+    {
+      "hora": "",
+      "titulo": "Cumbre del G20 en Doral (Florida)",
+      "texto": "Lunes y martes (hora sin confirmar). Comercio e IA en la agenda; se espera la cuarta reunión del año entre Trump y Xi.",
+      "tipo": "politica",
+      "importancia": "alta",
+      "pais": "EE. UU.",
+      "valores": [
+        "S&P 500",
+        "EUR/USD"
+      ]
+    },
+    {
+      "hora": "",
+      "titulo": "Comité sobre Lisa Cook, de la Fed",
+      "texto": "Se reúne el comité de la Casa Blanca que investiga a la gobernadora de la Fed (hora sin confirmar).",
+      "tipo": "banco_central",
+      "importancia": "baja",
+      "pais": "EE. UU.",
+      "valores": [
+        "S&P 500"
+      ]
     }
   ],
   "fuentes": [
     {
-      "nombre": "El Demócrata: cierre semanal del IBEX, 11 dic",
+      "nombre": "Reuters (Business Standard): Asian markets bounce after Wall Street rebound",
+      "url": "https://business-standard.com/amp/markets/news/asian-markets-bounce-after-wall-street-rebound-eases-ai-led-sell-off-fears-126121400058_1.html"
+    },
+    {
+      "nombre": "investingLive: Nikkei jumps 2% on Tankan and chip rebound",
+      "url": "https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims"
+    },
+    {
+      "nombre": "Demócrata: el IBEX 35 retrocede un 2,18% en la semana",
       "url": "https://www.democrata.es/economia/el-ibex-35-retrocede-un-2-18-en-la-semana-y-mantiene-el-nivel-de-los-19-000-puntos/"
     },
     {
-      "nombre": "AP (La Nación): Wall Street, 11 dic",
-      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+      "nombre": "Reuters (Devdiscourse): Take Five, 2026's last act",
+      "url": "https://www.devdiscourse.com/article/international/4019912-graphic-take-five-2026s-last-act"
     },
     {
-      "nombre": "Tarifaluzhora: precio de la luz del 12 dic",
-      "url": "https://tarifaluzhora.es/precio-luz-diario/2026-12-12"
+      "nombre": "Finviz: The week ahead, final triple witching of 2026",
+      "url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
     },
     {
-      "nombre": "La República: Trump prorrogará la tregua con China",
-      "url": "https://www.larepublica.co/globoeconomia/trump-afirma-que-estados-unidos-prorrogara-la-tregua-comercial-con-china-4544042"
+      "nombre": "Raisin: previsión de tipos del BCE en diciembre de 2026",
+      "url": "https://www.raisin.com/es-es/noticias/prevision-tipos-interes-diciembre-2026/"
     },
     {
-      "nombre": "Chicago Council: qué esperar del G20 de Miami",
-      "url": "https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit"
+      "nombre": "El Español: inversores y jóvenes aplazan la compra de vivienda",
+      "url": "https://www.elespanol.com/invertia/observatorios/vivienda/20261213/inversores-jovenes-aplazan-compra-vivienda-espera-cambios-fiscales-legales-pp-vox/1003744491096_0.html"
     },
     {
-      "nombre": "SCMP: China pone la demanda interna como prioridad",
-      "url": "https://scmp.com/economy/china-economy/article/3377607/chinas-leaders-put-focus-boosting-demand-key-economic-meeting"
+      "nombre": "El Español: recorte de días de pesca en el Mediterráneo",
+      "url": "https://www.elespanol.com/invertia/economia/20261213/flota-mediterraneo-juega-supervivencia-recorte-dias-pesca-propone-bruselas/1003744490635_0.html"
     },
     {
-      "nombre": "Asharq Al-Awsat: China y su superávit comercial",
-      "url": "https://english.aawsat.com/business/5349926-china-pledges-speed-economic-transformation-exports-carry-economy"
+      "nombre": "El Español: las ventas de las empresas se frenan",
+      "url": "https://www.elespanol.com/invertia/economia/macroeconomia/20261213/ventas-empresas-consumo-espanoles-frenan-plena-temporada-electoral-pese-black-friday/1003744491649_0.html"
     },
     {
-      "nombre": "investingLive: encuesta sobre el Banco de Japón",
-      "url": "https://investinglive.com/es/bancos-centrales/se-preve-que-el-boj-suba-al-150-en-diciembre-su-primer-ano-con-tres-subidas-en-37-anos/"
+      "nombre": "El Español: Atresmedia frente a los gigantes europeos de medios",
+      "url": "https://www.elespanol.com/invertia/medios/20261213/atresmedia-escapa-crisis-gigantes-europeos-medios-subida-bolsa-frente-desplome/1003744490816_0.html"
     },
     {
-      "nombre": "RoboForex: el BCE de diciembre",
-      "url": "https://roboforex.com/es/blog/analysis/ecb-rate-hike-december/"
-    },
-    {
-      "nombre": "Micron: fecha de resultados",
-      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+      "nombre": "Wikipedia: 2026 G20 Miami summit",
+      "url": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit"
     }
   ]
 }
