@@ -1,6 +1,12 @@
 {
   "dias": [
     {
+      "fecha": "2026-12-15",
+      "fechaTexto": "Martes 15 dic 2026",
+      "titular": "Asia cae y el Kospi pierde un 2,4%: Oracle no calma la IA",
+      "noticias": 13
+    },
+    {
       "fecha": "2026-12-14",
       "fechaTexto": "Lunes 14 dic 2026",
       "titular": "Asia rebota tras su peor semana: Nikkei +2%",

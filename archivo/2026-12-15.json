@@ -1,0 +1,696 @@
+{
+  "fecha": "2026-12-15",
+  "fechaTexto": "Martes 15 dic 2026",
+  "actualizado": "04:57 (hora de Madrid)",
+  "aviso": "Contenido solo informativo y educativo. No es asesoramiento financiero ni una recomendación de compra o venta. IBEX, Euro Stoxx 50, DAX, S&P 500, Nasdaq y Brent, del cierre del lunes; Asia, futuros, oro, euro y bitcoin, de esta madrugada. La bolsa española aún no ha abierto.",
+  "indicadores": [
+    {
+      "id": "ibex",
+      "nombre": "IBEX 35",
+      "valor": "19.018,4",
+      "cambio": "−0,13%",
+      "tendencia": "down"
+    },
+    {
+      "id": "eurostoxx",
+      "nombre": "Euro Stoxx 50",
+      "valor": "—",
+      "cambio": "0,00%",
+      "tendencia": "flat"
+    },
+    {
+      "id": "dax",
+      "nombre": "DAX",
+      "valor": "—",
+      "cambio": "+0,17%",
+      "tendencia": "up"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "valor": "6.984,58",
+      "cambio": "−1,2%",
+      "tendencia": "down"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq",
+      "valor": "23.308,75",
+      "cambio": "−1,2%",
+      "tendencia": "down"
+    },
+    {
+      "id": "brent",
+      "nombre": "Brent",
+      "valor": "85,05 $",
+      "cambio": "+0,33%",
+      "tendencia": "up"
+    },
+    {
+      "id": "oro",
+      "nombre": "Oro",
+      "valor": "3.682 $",
+      "tendencia": "flat"
+    },
+    {
+      "id": "eurusd",
+      "nombre": "EUR/USD",
+      "valor": "1,0738",
+      "tendencia": "down"
+    },
+    {
+      "id": "bitcoin",
+      "nombre": "Bitcoin",
+      "valor": "45.635 $",
+      "tendencia": "down"
+    }
+  ],
+  "stories": [
+    {
+      "id": "mercados",
+      "titulo": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "slides": [
+        {
+          "titulo": "Martes 15 de diciembre",
+          "texto": "Asia cae por las dudas sobre la IA, pero los futuros de EE. UU. suben tras un lunes rojo en Wall Street. El jueves deciden el BCE y el Banco de Inglaterra."
+        },
+        {
+          "titulo": "Asia, esta madrugada",
+          "texto": "Kospi −2,4%, Taiwán −1,3% y Nikkei −0,8%. SK Hynix pierde casi un 3%.",
+          "cambio": "−2,4%",
+          "tendencia": "down",
+          "valores": [
+            "Kospi",
+            "Nikkei 225"
+          ]
+        },
+        {
+          "titulo": "Futuros de EE. UU.",
+          "texto": "S&P 500 +0,3% y Nasdaq +0,5% esta madrugada.",
+          "cambio": "+0,3%",
+          "tendencia": "up",
+          "valores": [
+            "S&P 500",
+            "Nasdaq"
+          ]
+        },
+        {
+          "titulo": "Brent",
+          "texto": "85,05 $ (+0,33%) al cierre europeo del lunes, cerca de mínimos de cuatro meses.",
+          "dato": "85,05 $",
+          "cambio": "+0,33%",
+          "tendencia": "up",
+          "valores": [
+            "Brent"
+          ]
+        },
+        {
+          "titulo": "Oro y bitcoin",
+          "texto": "El oro, plano en 3.682 $. El bitcoin baja a 45.635 $.",
+          "dato": "3.682 $",
+          "tendencia": "flat",
+          "valores": [
+            "Oro",
+            "Bitcoin"
+          ]
+        },
+        {
+          "titulo": "Euro y yen",
+          "texto": "El euro, en 1,0738 dólares, cerca del mínimo del año. El dólar, cerca de 162 yenes.",
+          "dato": "1,0738",
+          "tendencia": "down",
+          "valores": [
+            "EUR/USD"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espana",
+      "titulo": "España",
+      "emoji": "🇪🇸",
+      "color": "#E11D48",
+      "slides": [
+        {
+          "titulo": "IBEX 35 (lunes)",
+          "texto": "Cerró en 19.018,4 puntos (−0,13%), tercer día de caídas, pero sin perder los 19.000.",
+          "dato": "19.018,4",
+          "cambio": "−0,13%",
+          "tendencia": "down",
+          "valores": [
+            "IBEX 35"
+          ]
+        },
+        {
+          "titulo": "Lo mejor y lo peor",
+          "texto": "Telefónica +2,28%, Solaria +1,97% e Iberdrola +1,17%. ArcelorMittal −2,14% y Amadeus −1,26%.",
+          "valores": [
+            "Telefónica",
+            "ArcelorMittal",
+            "Amadeus"
+          ]
+        },
+        {
+          "titulo": "Telefónica y el veto británico",
+          "texto": "Reino Unido rechaza la compra de Netomnia; Telefónica y sus socios estudian recurrir.",
+          "dato": "+2,28%",
+          "cambio": "+2,28%",
+          "tendencia": "up",
+          "valores": [
+            "Telefónica"
+          ]
+        },
+        {
+          "titulo": "Logista compra a Sesé",
+          "texto": "Se queda con su negocio aéreo y marítimo de mercancías, primero el 75%.",
+          "valores": [
+            "Logista"
+          ]
+        },
+        {
+          "titulo": "Prima de riesgo",
+          "texto": "53,81 puntos básicos; el bono español a 10 años baja al 3,648%.",
+          "dato": "53,81",
+          "tendencia": "flat"
+        }
+      ]
+    },
+    {
+      "id": "europa",
+      "titulo": "Europa",
+      "emoji": "🇪🇺",
+      "color": "#6366F1",
+      "slides": [
+        {
+          "titulo": "Cierre del lunes",
+          "texto": "Euro Stoxx 50 sin cambios; DAX +0,17%; CAC 40 −0,17%; FTSE 100 −0,31%.",
+          "cambio": "+0,17%",
+          "tendencia": "flat",
+          "valores": [
+            "Euro Stoxx 50",
+            "DAX"
+          ]
+        },
+        {
+          "titulo": "Puma se hunde",
+          "texto": "Hasta −12,5% en Fráncfort: más pérdida en 2026 por su socio en EE. UU.",
+          "dato": "−12,5%",
+          "cambio": "−12,5%",
+          "tendencia": "down",
+          "valores": [
+            "Puma"
+          ]
+        },
+        {
+          "titulo": "Engie y BP venden",
+          "texto": "Engie, el 30% de Storengy France (4.900 M€); BP, su negocio del mar del Norte (hasta 3.338 M€).",
+          "valores": [
+            "Engie",
+            "BP"
+          ]
+        },
+        {
+          "titulo": "El BCE, el jueves",
+          "texto": "Se espera una subida de 0,25 puntos, hasta el 2,75%.",
+          "dato": "2,75%",
+          "tendencia": "up",
+          "valores": [
+            "Euríbor",
+            "EUR/USD"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eeuu",
+      "titulo": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "slides": [
+        {
+          "titulo": "Cierre del lunes",
+          "texto": "S&P 500, 6.984,58 (−1,2%); Nasdaq, 23.308,75 (−1,2%); Dow Jones, 48.499,55 (−1%).",
+          "dato": "6.984,58",
+          "cambio": "−1,2%",
+          "tendencia": "down",
+          "valores": [
+            "S&P 500",
+            "Nasdaq",
+            "Dow Jones"
+          ]
+        },
+        {
+          "titulo": "La banca, el lastre",
+          "texto": "Miedo a que los tipos altos frenen la economía. JPMorgan, casi un 19% bajo su máximo.",
+          "tendencia": "down",
+          "valores": [
+            "JPMorgan"
+          ]
+        },
+        {
+          "titulo": "Oracle no convence",
+          "texto": "Ingresó más de lo esperado, pero su cartera de contratos bajó y no calmó las dudas sobre la IA.",
+          "valores": [
+            "Oracle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economia",
+      "titulo": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "slides": [
+        {
+          "titulo": "IPC final, hoy",
+          "texto": "El adelantado de noviembre dio un 4,1% (desde el 4,9%), por los carburantes."
+        },
+        {
+          "titulo": "Euríbor, en 3,3%",
+          "texto": "3,298% el 11 de diciembre, a la espera de la subida del BCE del jueves."
+        },
+        {
+          "titulo": "Más empleo en 2027",
+          "texto": "BBVA Research prevé 428.000 empleos más y el paro en el 9,8%."
+        },
+        {
+          "titulo": "Colombia y su mínimo",
+          "texto": "Hoy vence el plazo: 6,77% de los empresarios frente al 16% de los sindicatos."
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "titulo": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "slides": [
+        {
+          "titulo": "Esto no son recomendaciones",
+          "texto": "Son ideas para investigar por tu cuenta, cada una con su riesgo. No es asesoramiento financiero.",
+          "aviso": true
+        },
+        {
+          "titulo": "Telefónica tras el veto en Reino Unido",
+          "texto": "la bolsa ha subido la acción pese al rechazo a la compra de Netomnia. Riesgo: un recurso puede alargarse meses y no hay garantía de ganarlo.",
+          "aviso": true,
+          "valores": [
+            "Telefónica"
+          ]
+        },
+        {
+          "titulo": "la banca de EE. UU. con tipos altos",
+          "texto": "fue el sector más castigado el lunes y JPMorgan está casi un 19% bajo su máximo. Riesgo: si los tipos altos frenan la economía, crecen los impagos.",
+          "aviso": true,
+          "valores": [
+            "JPMorgan"
+          ]
+        },
+        {
+          "titulo": "Logista más allá del tabaco",
+          "texto": "la compra del negocio de Sesé amplía su transporte de mercancías. Riesgo: integrar compras cuesta y el cierre no llega hasta febrero de 2027.",
+          "aviso": true,
+          "valores": [
+            "Logista"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agenda",
+      "titulo": "Agenda",
+      "emoji": "📅",
+      "color": "#8B5CF6",
+      "slides": [
+        {
+          "titulo": "09:00 · IPC final de España",
+          "texto": "Noviembre: el adelantado dio un 4,1%."
+        },
+        {
+          "titulo": "11:00 · ZEW alemán",
+          "texto": "Confianza de los inversores antes del BCE."
+        },
+        {
+          "titulo": "14:30 · Precios industriales de EE. UU.",
+          "texto": "Pista para la Fed de enero."
+        },
+        {
+          "titulo": "Jueves · BCE y Banco de Inglaterra",
+          "texto": "Se esperan subidas de 0,25 puntos."
+        }
+      ]
+    }
+  ],
+  "reels": [
+    {
+      "categoria": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "titulo": "Asia cae y el Kospi pierde un 2,4%: Oracle no calma la IA",
+      "texto": "Las dudas sobre la IA vuelven a Asia: Kospi −2,4%, SK Hynix casi −3%, Taiwán −1,3% y Nikkei −0,8%. Las cuentas de Oracle no despejan los miedos. Los futuros de EE. UU. suben: S&P 500 +0,3%, Nasdaq +0,5%.",
+      "dato": "−2,4%",
+      "cambio": "−2,4%",
+      "tendencia": "down",
+      "valores": [
+        "Kospi",
+        "Nikkei 225",
+        "SK Hynix",
+        "Oracle"
+      ],
+      "paraTi": "Si tienes un fondo indexado mundial o de mercados emergentes, Asia pesa en él y estas caídas restan algo. Un día solo apenas mueve el saldo.",
+      "fuente": "Reuters (KFGO)",
+      "url": "https://kfgo.com/2026/12/14/asia-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries/"
+    },
+    {
+      "categoria": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "titulo": "Wall Street gira a la baja: la banca, el gran lastre",
+      "texto": "El S&P 500 llegó a subir casi un 1% y acabó cayendo un 1,2%, hasta 6.984,58. La banca pesó más, por miedo a que los tipos altos frenen la economía: JPMorgan está casi un 19% por debajo de su máximo de agosto.",
+      "dato": "6.984,58",
+      "cambio": "−1,2%",
+      "tendencia": "down",
+      "valores": [
+        "S&P 500",
+        "JPMorgan",
+        "Dow Jones"
+      ],
+      "paraTi": "El S&P 500 es la base de muchos fondos indexados y planes de pensiones. Si tienes uno, hoy vale algo menos; en el año aún gana un 2%.",
+      "fuente": "AP (KRMG)",
+      "url": "https://krmg.com/2026/12/14/how-major-us-stock-indexes-fared-monday-12-14-2026/"
+    },
+    {
+      "categoria": "España",
+      "emoji": "🇪🇸",
+      "color": "#E11D48",
+      "titulo": "Telefónica sube un 2,28% pese al veto británico",
+      "texto": "El regulador británico rechaza la compra de Netomnia por Telefónica y sus socios Liberty Global e InfraVia. Estudian todas las opciones, incluido recurrir ante el Tribunal de Apelación de Competencia. La acción lideró el IBEX.",
+      "dato": "+2,28%",
+      "cambio": "+2,28%",
+      "tendencia": "up",
+      "valores": [
+        "Telefónica",
+        "IBEX 35"
+      ],
+      "paraTi": "Si eres cliente de Movistar en España, no te cambia nada. Telefónica pesa en el IBEX y en fondos de bolsa española, así que su subida ayuda un poco a esos fondos.",
+      "fuente": "Capital",
+      "url": "https://capital.es/economia/mercados-e-inversion/el-ibex-cierra-con-una-caida-del-0-13-pero-mantiene-los-19-000-puntos/242398"
+    },
+    {
+      "categoria": "España",
+      "emoji": "🇪🇸",
+      "color": "#E11D48",
+      "titulo": "Logista compra el negocio aéreo y marítimo de Sesé",
+      "texto": "La distribuidora se queda primero con el 75% del negocio de transporte aéreo y marítimo de mercancías y carga aeroportuaria del grupo aragonés, y después con el 25% restante. El cierre se espera en febrero de 2027.",
+      "valores": [
+        "Logista"
+      ],
+      "paraTi": "Como consumidor apenas te afecta. Solo importa a quien tiene acciones de Logista, que pesa poco en los fondos indexados.",
+      "fuente": "Estrategias de Inversión",
+      "url": "https://www.estrategiasdeinversion.com/actualidad/la-bolsa-hoy-en-directo/14-12-2026"
+    },
+    {
+      "categoria": "Europa",
+      "emoji": "🇪🇺",
+      "color": "#6366F1",
+      "titulo": "Puma se hunde hasta un 12,5% por su socio en EE. UU.",
+      "texto": "Puma espera más pérdida operativa en 2026: el deterioro de lo que le debe su socio licenciatario en EE. UU. y Canadá le resta 30 M€. Su previsión anterior era perder entre 80 y 130 M€.",
+      "dato": "−12,5%",
+      "cambio": "−12,5%",
+      "tendencia": "down",
+      "valores": [
+        "Puma",
+        "DAX"
+      ],
+      "paraTi": "Solo afecta de verdad a quien tiene acciones de Puma. Como cliente no notas nada: el problema está en las cuentas, no en las tiendas.",
+      "fuente": "Reuters (Euronext) y Estrategias de Inversión",
+      "url": "https://live.euronext.com/en/financial-news/puma-warns-bigger-operating-loss-us-licensing-partner-impairment"
+    },
+    {
+      "categoria": "Europa",
+      "emoji": "🇪🇺",
+      "color": "#6366F1",
+      "titulo": "Engie y BP venden negocio de gas y petróleo",
+      "texto": "Engie vende el 30% de Storengy France (almacenes de gas) a la Caisse des Dépôts, con un valor de 4.900 M€. BP vende su negocio del mar del Norte a Serica Energy por hasta 3.338 M€.",
+      "valores": [
+        "Engie",
+        "BP"
+      ],
+      "paraTi": "Apenas te afecta en la factura: son cambios de dueño, no de precios. Importa a quien tiene acciones de estas empresas o fondos europeos de energía.",
+      "fuente": "Estrategias de Inversión",
+      "url": "https://www.estrategiasdeinversion.com/actualidad/la-bolsa-hoy-en-directo/14-12-2026"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "macro",
+      "titulo": "Hoy, IPC final: el adelantado bajó al 4,1%",
+      "texto": "El INE publica hoy el dato definitivo de noviembre. El adelantado dio un 4,1% anual, 0,8 puntos menos que en octubre, por los carburantes. La subyacente bajó al 2,6%.",
+      "dato": "4,1%",
+      "tendencia": "down",
+      "valores": [
+        "IBEX 35"
+      ],
+      "paraTi": "Los precios siguen subiendo, pero más despacio: llenar el depósito pesa menos que hace un año. Tu sueldo pierde poder de compra si sube menos de un 4%.",
+      "fuente": "INE",
+      "url": "https://ine.es/dyngs/Prensa/adIPC1126.pdf"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "bolsillo",
+      "titulo": "El euríbor, cerca del 3,3% antes del BCE",
+      "texto": "El euríbor a 12 meses marcó un 3,298% el 11 de diciembre y la media del mes va en 3,317%. El mercado espera que el BCE suba el jueves los tipos 0,25 puntos, hasta el 2,75%.",
+      "dato": "3,298%",
+      "tendencia": "up",
+      "valores": [
+        "Euríbor",
+        "EUR/USD"
+      ],
+      "paraTi": "Si tienes hipoteca variable y te revisan pronto, la cuota tenderá a subir. Si es fija, no cambia. Los depósitos pueden pagar algo más.",
+      "fuente": "Euribor.com.es",
+      "url": "https://www.euribor.com.es/2026/12/14/analisis-de-mercados-14-de-diciembre-de-2026-14-diciembre-2026/"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "empleo_vivienda",
+      "titulo": "BBVA Research: 428.000 empleos más en 2027",
+      "texto": "Su informe de diciembre prevé que el PIB crezca un 2,6% en 2026 y un 2,2% en 2027, con el paro bajando al 9,8%. Pero la energía mantiene la inflación media en el 3,8% este año.",
+      "dato": "428.000",
+      "tendencia": "up",
+      "paraTi": "Si buscas trabajo, la previsión es buena: se seguiría creando empleo. A cambio, los precios siguen altos y se comen parte de las subidas de sueldo.",
+      "fuente": "BBVA Research",
+      "url": "https://www.bbvaresearch.com/wp-content/uploads/2026/12/Editorial_Situacion_Espana_dic26.pdf"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "global",
+      "titulo": "Colombia decide hoy su salario mínimo",
+      "texto": "Hoy vence el plazo: los empresarios ofrecen subirlo un 6,77% y los sindicatos piden un 16%. La inflación de noviembre allí fue del 6,62%. Sin acuerdo, el Gobierno lo fija por decreto antes del 30.",
+      "dato": "6,77% vs 16%",
+      "paraTi": "Apenas te afecta en España, salvo que envíes dinero a Colombia o trabajes con empresas de allí: un sueldo mínimo más alto sube costes y precios.",
+      "fuente": "Rankia Colombia",
+      "url": "https://www.rankia.co/noticias/general/7585933-salario-minimo-2027-empresarios-ofrecen-6-77-plazo-vence-15-diciembre"
+    },
+    {
+      "categoria": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "titulo": "Idea: Telefónica tras el veto en Reino Unido",
+      "texto": "Por qué es interesante: la bolsa ha subido la acción pese al rechazo a la compra de Netomnia. Riesgo: un recurso puede alargarse meses y no hay garantía de ganarlo.",
+      "aviso": true,
+      "valores": [
+        "Telefónica"
+      ],
+      "fuente": "Capital",
+      "url": "https://capital.es/economia/mercados-e-inversion/el-ibex-cierra-con-una-caida-del-0-13-pero-mantiene-los-19-000-puntos/242398"
+    },
+    {
+      "categoria": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "titulo": "Idea: la banca de EE. UU. con tipos altos",
+      "texto": "Por qué es interesante: fue el sector más castigado el lunes y JPMorgan está casi un 19% bajo su máximo. Riesgo: si los tipos altos frenan la economía, crecen los impagos.",
+      "aviso": true,
+      "valores": [
+        "JPMorgan"
+      ],
+      "fuente": "AP (KRMG)",
+      "url": "https://krmg.com/2026/12/14/how-major-us-stock-indexes-fared-monday-12-14-2026/"
+    },
+    {
+      "categoria": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "titulo": "Idea: Logista más allá del tabaco",
+      "texto": "Por qué es interesante: la compra del negocio de Sesé amplía su transporte de mercancías. Riesgo: integrar compras cuesta y el cierre no llega hasta febrero de 2027.",
+      "aviso": true,
+      "valores": [
+        "Logista"
+      ],
+      "fuente": "Estrategias de Inversión",
+      "url": "https://www.estrategiasdeinversion.com/actualidad/la-bolsa-hoy-en-directo/14-12-2026"
+    }
+  ],
+  "agenda": [
+    {
+      "hora": "08:00",
+      "titulo": "Paro del Reino Unido",
+      "texto": "Dato de empleo británico dos días antes de que el Banco de Inglaterra decida si sube tipos.",
+      "tipo": "macro",
+      "importancia": "media",
+      "pais": "Reino Unido",
+      "valores": [
+        "FTSE 100"
+      ]
+    },
+    {
+      "hora": "08:00",
+      "titulo": "Precios al por mayor en Alemania",
+      "texto": "Pista de cómo llegan a las tiendas alemanas los costes de la energía.",
+      "tipo": "macro",
+      "importancia": "baja",
+      "pais": "Alemania",
+      "valores": [
+        "DAX"
+      ]
+    },
+    {
+      "hora": "09:00",
+      "titulo": "IPC final de España (noviembre)",
+      "texto": "El adelantado dio un 4,1% anual y una subyacente del 2,6%. Se confirma o se corrige hoy.",
+      "tipo": "macro",
+      "importancia": "alta",
+      "pais": "España",
+      "valores": [
+        "IBEX 35",
+        "Euríbor"
+      ]
+    },
+    {
+      "hora": "09:00",
+      "titulo": "Abre la bolsa europea",
+      "texto": "Tercera sesión de una semana de bancos centrales, tras un lunes plano en Europa.",
+      "tipo": "bolsa",
+      "importancia": "media",
+      "pais": "Europa",
+      "valores": [
+        "IBEX 35",
+        "Euro Stoxx 50"
+      ]
+    },
+    {
+      "hora": "11:00",
+      "titulo": "ZEW: confianza inversora en Alemania",
+      "texto": "Encuesta a analistas sobre Alemania y la eurozona, dos días antes del BCE.",
+      "tipo": "macro",
+      "importancia": "media",
+      "pais": "Alemania",
+      "valores": [
+        "DAX",
+        "EUR/USD"
+      ]
+    },
+    {
+      "hora": "",
+      "titulo": "Informe mensual del Bundesbank",
+      "texto": "Hora sin confirmar. Su presidente, Nagel, cree que la inflación podría no tocar techo hasta 2027.",
+      "tipo": "banco_central",
+      "importancia": "baja",
+      "pais": "Alemania",
+      "valores": [
+        "EUR/USD"
+      ]
+    },
+    {
+      "hora": "14:30",
+      "titulo": "Precios industriales (PPI) de EE. UU.",
+      "texto": "Los precios que cobran los productores. Si salen altos, refuerzan las apuestas por otra subida de la Fed en enero.",
+      "tipo": "macro",
+      "importancia": "media",
+      "pais": "EE. UU.",
+      "valores": [
+        "S&P 500",
+        "EUR/USD"
+      ]
+    },
+    {
+      "hora": "14:30",
+      "titulo": "Encuesta Empire State (diciembre)",
+      "texto": "Cómo va la industria de Nueva York; primer dato de diciembre.",
+      "tipo": "macro",
+      "importancia": "baja",
+      "pais": "EE. UU.",
+      "valores": [
+        "S&P 500"
+      ]
+    },
+    {
+      "hora": "",
+      "titulo": "Salario mínimo de Colombia",
+      "texto": "Hora sin confirmar. Hoy vence el plazo para el acuerdo: 6,77% de los empresarios frente al 16% de los sindicatos.",
+      "tipo": "politica",
+      "importancia": "baja",
+      "pais": "Colombia"
+    },
+    {
+      "hora": "20:00",
+      "titulo": "Inflación de Argentina (noviembre)",
+      "texto": "El INDEC la publica a las 16:00 de allí. Se espera entre un 1,6% y un 2,1% mensual, por debajo del 2,2% de octubre.",
+      "tipo": "macro",
+      "importancia": "baja",
+      "pais": "Argentina"
+    }
+  ],
+  "fuentes": [
+    {
+      "nombre": "Capital: el IBEX cierra con una caída del 0,13%",
+      "url": "https://capital.es/economia/mercados-e-inversion/el-ibex-cierra-con-una-caida-del-0-13-pero-mantiene-los-19-000-puntos/242398"
+    },
+    {
+      "nombre": "Estrategias de Inversión: la bolsa en directo, 14 dic",
+      "url": "https://www.estrategiasdeinversion.com/actualidad/la-bolsa-hoy-en-directo/14-12-2026"
+    },
+    {
+      "nombre": "AP (KRMG): cómo cerraron los índices de EE. UU. el lunes",
+      "url": "https://krmg.com/2026/12/14/how-major-us-stock-indexes-fared-monday-12-14-2026/"
+    },
+    {
+      "nombre": "Reuters (KFGO): Asia, cerca de mínimos de tres semanas",
+      "url": "https://kfgo.com/2026/12/14/asia-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries/"
+    },
+    {
+      "nombre": "Reuters (Euronext): Puma avisa de más pérdida",
+      "url": "https://live.euronext.com/en/financial-news/puma-warns-bigger-operating-loss-us-licensing-partner-impairment"
+    },
+    {
+      "nombre": "INE: IPC adelantado de noviembre 2026",
+      "url": "https://ine.es/dyngs/Prensa/adIPC1126.pdf"
+    },
+    {
+      "nombre": "Euribor.com.es: análisis de mercados, 14 dic",
+      "url": "https://www.euribor.com.es/2026/12/14/analisis-de-mercados-14-de-diciembre-de-2026-14-diciembre-2026/"
+    },
+    {
+      "nombre": "BBVA Research: Situación España, diciembre 2026",
+      "url": "https://www.bbvaresearch.com/wp-content/uploads/2026/12/Editorial_Situacion_Espana_dic26.pdf"
+    },
+    {
+      "nombre": "Rankia Colombia: salario mínimo 2027",
+      "url": "https://www.rankia.co/noticias/general/7585933-salario-minimo-2027-empresarios-ofrecen-6-77-plazo-vence-15-diciembre"
+    },
+    {
+      "nombre": "iProUP: inflación de noviembre en Argentina",
+      "url": "https://www.iproup.com/finanzas/73862-el-indec-confirma-la-inflacion-de-noviembre-2026-a-cuanto-llego-el-ipc"
+    }
+  ]
+}
