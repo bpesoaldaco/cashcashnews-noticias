@@ -1,6 +1,12 @@
 {
   "dias": [
     {
+      "fecha": "2026-12-16",
+      "fechaTexto": "Miércoles 16 dic 2026",
+      "titular": "Asia cae un 2% por los tipos y la IA",
+      "noticias": 12
+    },
+    {
       "fecha": "2026-12-15",
       "fechaTexto": "Martes 15 dic 2026",
       "titular": "Asia cae y el Kospi pierde un 2,4%: Oracle no calma la IA",
