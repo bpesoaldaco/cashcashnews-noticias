@@ -1,0 +1,633 @@
+{
+  "fecha": "2026-12-17",
+  "fechaTexto": "Jueves 17 dic 2026",
+  "actualizado": "04:57 (hora de Madrid)",
+  "aviso": "Contenido solo informativo y educativo. No es asesoramiento financiero ni una recomendación de compra o venta. Haz tu propia investigación.",
+  "indicadores": [
+    {
+      "id": "ibex",
+      "nombre": "IBEX 35",
+      "valor": "18.785",
+      "cambio": "−0,49%",
+      "tendencia": "down"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "valor": "6.974,08",
+      "cambio": "+1,17%",
+      "tendencia": "up"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq",
+      "valor": "—",
+      "cambio": "+1,48%",
+      "tendencia": "up"
+    },
+    {
+      "id": "brent",
+      "nombre": "Brent",
+      "valor": "87,79 $",
+      "cambio": "+1,87%",
+      "tendencia": "up"
+    },
+    {
+      "id": "oro",
+      "nombre": "Oro",
+      "valor": "3.673 $",
+      "cambio": "+0,45%",
+      "tendencia": "up"
+    },
+    {
+      "id": "eurusd",
+      "nombre": "EUR/USD",
+      "valor": "1,0666",
+      "cambio": "−0,89%",
+      "tendencia": "down"
+    }
+  ],
+  "stories": [
+    {
+      "id": "mercados",
+      "titulo": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "slides": [
+        {
+          "titulo": "Jueves 17 de diciembre",
+          "texto": "Wall Street y Asia rebotan gracias a los chips. El IBEX parte de 18.785 tras otro día rojo de la banca. Hoy deciden el BCE y el Banco de Inglaterra."
+        },
+        {
+          "titulo": "Los chips sacan a Wall Street de dos días rojos",
+          "texto": "El S&P 500 sube un 1,17% y el Nasdaq un 1,48%. AMD gana un 9,3%, Micron un 7,9% y Nvidia un 3,4%. Las ventas minoristas de noviembre se quedan planas, como se esperaba.",
+          "dato": "6.974",
+          "cambio": "+1,17%",
+          "tendencia": "up",
+          "valores": [
+            "S&P 500",
+            "Nasdaq",
+            "AMD",
+            "Micron"
+          ],
+          "paraTi": "El S&P 500 es la base de muchos fondos indexados y planes de pensiones. Tras dos días de caídas, ayer recuperó parte de lo perdido."
+        },
+        {
+          "titulo": "Asia rebota con la IA: el Nikkei sube un 1,6%",
+          "texto": "Los chips tiran de Asia tras saberse que Anthropic busca unos 17.000 M$ para comprar chips de Nvidia y que EE. UU. y China cooperarán en semiconductores. El Kospi sube casi un 2%.",
+          "dato": "+1,6%",
+          "cambio": "+1,6%",
+          "tendencia": "up",
+          "valores": [
+            "Nikkei 225",
+            "Kospi",
+            "Nvidia",
+            "SoftBank"
+          ],
+          "paraTi": "Si tienes un fondo indexado mundial, Asia y las tecnológicas pesan en él. Hoy suman, pero un día solo apenas mueve tu saldo."
+        },
+        {
+          "titulo": "Brent arriba, euro abajo",
+          "texto": "El Brent sube un 1,87%, hasta 87,79 $. El euro cae a 1,0666 dólares. El oro, en unos 3.673 $, cerca de mínimos de dos semanas.",
+          "dato": "87,79 $",
+          "cambio": "+1,87%",
+          "tendencia": "up",
+          "valores": [
+            "Brent",
+            "EUR/USD",
+            "Oro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espana",
+      "titulo": "España",
+      "emoji": "🇪🇸",
+      "color": "#E11D48",
+      "slides": [
+        {
+          "titulo": "Tercer día rojo de la banca: IBEX en 18.785",
+          "texto": "El IBEX cae un 0,49%, hasta 18.785 puntos. Pesan CaixaBank (−1,71%), BBVA (−1,60%) y Santander (−1,48%) en la víspera del BCE. Repsol sube un 0,62%.",
+          "dato": "18.785",
+          "cambio": "−0,49%",
+          "tendencia": "down",
+          "valores": [
+            "IBEX 35",
+            "CaixaBank",
+            "BBVA",
+            "Santander"
+          ],
+          "paraTi": "Si tienes un fondo del IBEX, la banca pesa mucho en él y por eso estos días resta. Si solo eres cliente del banco, no te cambia nada."
+        }
+      ]
+    },
+    {
+      "id": "europa",
+      "titulo": "Europa",
+      "emoji": "🇪🇺",
+      "color": "#6366F1",
+      "slides": [
+        {
+          "titulo": "Hoy decide el BCE: el mercado da por hecha la subida",
+          "texto": "El mercado da un 100% de probabilidad a que el tipo de depósito pase del 2,50% al 2,75%. Sería la tercera subida del año; casi la mitad de los expertos cree que será la última.",
+          "dato": "2,75%",
+          "tendencia": "up",
+          "valores": [
+            "Euríbor",
+            "EUR/USD",
+            "Euro Stoxx 50"
+          ],
+          "paraTi": "Si tienes hipoteca variable, más tipos empujan el euríbor y tu próxima revisión. A cambio, los depósitos y cuentas de ahorro tienden a pagar más."
+        },
+        {
+          "titulo": "Banco de Inglaterra: hoy, otra subida a la vista",
+          "texto": "Los mercados dan un 86% de probabilidad a una subida del 4,00% al 4,25%. La inflación británica de noviembre se queda en el 3,6%, una décima menos de lo previsto.",
+          "dato": "4,25%",
+          "tendencia": "up",
+          "valores": [
+            "EUR/USD"
+          ],
+          "paraTi": "Apenas te afecta si no vives ni tienes deudas en Reino Unido. Si viajas allí, la libra puede encarecerse frente al euro."
+        }
+      ]
+    },
+    {
+      "id": "eeuu",
+      "titulo": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "slides": [
+        {
+          "titulo": "Micron presenta hoy: el examen de la memoria",
+          "texto": "Publica sus cuentas tras el cierre de Wall Street. Prevé un margen bruto ajustado de cerca del 86,25% y ya tiene comprometido más del 75% de su producción de 2027.",
+          "dato": "86,25%",
+          "tendencia": "flat",
+          "valores": [
+            "Micron",
+            "Nasdaq",
+            "Nvidia"
+          ],
+          "paraTi": "Micron pesa poco en tu fondo, pero sus cuentas mueven a todas las empresas de chips, y esas sí pesan mucho en el S&P 500 y el Nasdaq."
+        },
+        {
+          "titulo": "Ventas minoristas planas en noviembre",
+          "texto": "Las ventas no cambian (0%), como se esperaba, tras tres meses de subidas. Las gasolineras venden un 5,3% menos porque el combustible está más barato.",
+          "dato": "0%",
+          "tendencia": "flat",
+          "valores": [
+            "S&P 500"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economia",
+      "titulo": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "slides": [
+        {
+          "titulo": "Las empresas de la eurozona crecen menos en diciembre",
+          "texto": "El PMI compuesto baja a 51,3 puntos desde 51,9, peor que los 52,0 esperados. Alemania se frena y Francia sufre su mayor contracción en siete meses. Por encima de 50 aún es crecimiento.",
+          "dato": "51,3",
+          "cambio": "−0,6",
+          "tendencia": "down",
+          "valores": [
+            "Euro Stoxx 50",
+            "EUR/USD"
+          ],
+          "paraTi": "Es una encuesta a empresas que avisa antes que el PIB. Un frenazo en Europa puede enfriar las contrataciones, aunque no se nota de un mes a otro."
+        },
+        {
+          "titulo": "El euro cae a su nivel más bajo desde febrero de 2025",
+          "texto": "El euro baja un 0,89%, hasta 1,0666 dólares, tras los malos PMI. Los inversores rebajan sus apuestas a más subidas del BCE en 2027.",
+          "dato": "1,0666",
+          "cambio": "−0,89%",
+          "tendencia": "down",
+          "valores": [
+            "EUR/USD"
+          ],
+          "paraTi": "Con el euro más débil, viajar a EE. UU. o comprar en webs que cobran en dólares sale algo más caro. El petróleo también se paga en dólares."
+        },
+        {
+          "titulo": "Ataques a petroleros en el Golfo: el Brent roza los 88 $",
+          "texto": "El Brent sube un 1,87%, hasta 87,79 $, por los ataques a petroleros en el golfo Pérsico. La OPEP rechaza que vaya a sobrar petróleo en 2027 y caen las reservas de EE. UU.",
+          "dato": "87,79 $",
+          "cambio": "+1,87%",
+          "tendencia": "up",
+          "valores": [
+            "Brent",
+            "Repsol"
+          ],
+          "paraTi": "Si el crudo sigue subiendo, la gasolina y el gasóleo lo notan, pero tarda semanas en llegar a la gasolinera. Un día solo apenas cambia el precio."
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "titulo": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "slides": [
+        {
+          "titulo": "Esto no son recomendaciones",
+          "texto": "Son ideas para investigar por tu cuenta, cada una con su riesgo. No es asesoramiento financiero.",
+          "aviso": true
+        },
+        {
+          "titulo": "Idea: las empresas de chips antes de Micron",
+          "texto": "Por qué es interesante: los chips rebotan y hoy llegan las cuentas de Micron. Riesgo: si el margen decepciona, el sector puede caer igual de rápido.",
+          "aviso": true
+        },
+        {
+          "titulo": "Idea: el euro débil y las exportadoras europeas",
+          "texto": "Por qué es interesante: un euro barato ayuda a vender fuera. Riesgo: el PMI muestra una economía que se frena.",
+          "aviso": true
+        }
+      ]
+    },
+    {
+      "id": "agenda",
+      "titulo": "Agenda",
+      "emoji": "📅",
+      "color": "#8B5CF6",
+      "slides": [
+        {
+          "titulo": "09:00 · Apertura de las bolsas europeas",
+          "texto": "El IBEX parte de 18.785 puntos, con Wall Street y Asia en verde gracias a los chips."
+        },
+        {
+          "titulo": "13:00 · Banco de Inglaterra decide tipos",
+          "texto": "Se espera una subida del 4,00% al 4,25% (86% de probabilidad según los derivados)."
+        },
+        {
+          "titulo": "14:15 · El BCE decide tipos",
+          "texto": "El mercado da por hecha una subida del tipo de depósito del 2,50% al 2,75%. A las 14:45, rueda de prensa de Lagarde."
+        },
+        {
+          "titulo": "15:30 · Apertura de Wall Street",
+          "texto": "Los futuros suben ligeramente tras el rebote de los chips."
+        },
+        {
+          "titulo": "Sin hora · Resultados de Nike, General Mills y CarMax",
+          "texto": "También presentan cuentas Cintas y otras. Hora sin confirmar."
+        },
+        {
+          "titulo": "22:00 · Resultados de Micron",
+          "texto": "Tras el cierre de Wall Street. Se mira si el margen bruto ajustado llega al 86,25% que prevé la empresa."
+        }
+      ]
+    }
+  ],
+  "reels": [
+    {
+      "categoria": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "titulo": "Asia rebota con la IA: el Nikkei sube un 1,6%",
+      "texto": "Los chips tiran de Asia tras saberse que Anthropic busca unos 17.000 M$ para comprar chips de Nvidia y que EE. UU. y China cooperarán en semiconductores. El Kospi sube casi un 2%.",
+      "dato": "+1,6%",
+      "cambio": "+1,6%",
+      "tendencia": "up",
+      "valores": [
+        "Nikkei 225",
+        "Kospi",
+        "Nvidia",
+        "SoftBank"
+      ],
+      "grafica": {
+        "valores": [
+          58033,
+          58960
+        ],
+        "etiquetas": [
+          "16 dic",
+          "17 dic"
+        ]
+      },
+      "paraTi": "Si tienes un fondo indexado mundial, Asia y las tecnológicas pesan en él. Hoy suman, pero un día solo apenas mueve tu saldo.",
+      "fuente": "Trading Economics",
+      "url": "https://tradingeconomics.com/japan/stock-market"
+    },
+    {
+      "categoria": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "titulo": "Los chips sacan a Wall Street de dos días rojos",
+      "texto": "El S&P 500 sube un 1,17% y el Nasdaq un 1,48%. AMD gana un 9,3%, Micron un 7,9% y Nvidia un 3,4%. Las ventas minoristas de noviembre se quedan planas, como se esperaba.",
+      "dato": "6.974",
+      "cambio": "+1,17%",
+      "tendencia": "up",
+      "valores": [
+        "S&P 500",
+        "Nasdaq",
+        "AMD",
+        "Micron"
+      ],
+      "grafica": {
+        "valores": [
+          7022.01,
+          6893.46,
+          6974.08
+        ],
+        "etiquetas": [
+          "14 dic",
+          "15 dic",
+          "16 dic"
+        ]
+      },
+      "paraTi": "El S&P 500 es la base de muchos fondos indexados y planes de pensiones. Tras dos días de caídas, ayer recuperó parte de lo perdido.",
+      "fuente": "Trading Economics",
+      "url": "https://tradingeconomics.com/united-states/stock-market"
+    },
+    {
+      "categoria": "España",
+      "emoji": "🇪🇸",
+      "color": "#E11D48",
+      "titulo": "Tercer día rojo de la banca: IBEX en 18.785",
+      "texto": "El IBEX cae un 0,49%, hasta 18.785 puntos. Pesan CaixaBank (−1,71%), BBVA (−1,60%) y Santander (−1,48%) en la víspera del BCE. Repsol sube un 0,62%.",
+      "dato": "18.785",
+      "cambio": "−0,49%",
+      "tendencia": "down",
+      "valores": [
+        "IBEX 35",
+        "CaixaBank",
+        "BBVA",
+        "Santander"
+      ],
+      "grafica": {
+        "valores": [
+          19019,
+          18878.3,
+          18785
+        ],
+        "etiquetas": [
+          "14 dic",
+          "15 dic",
+          "16 dic"
+        ]
+      },
+      "paraTi": "Si tienes un fondo del IBEX, la banca pesa mucho en él y por eso estos días resta. Si solo eres cliente del banco, no te cambia nada.",
+      "fuente": "Trading Economics",
+      "url": "https://tradingeconomics.com/spain/stock-market"
+    },
+    {
+      "categoria": "Europa",
+      "emoji": "🇪🇺",
+      "color": "#6366F1",
+      "titulo": "Hoy decide el BCE: el mercado da por hecha la subida",
+      "texto": "El mercado da un 100% de probabilidad a que el tipo de depósito pase del 2,50% al 2,75%. Sería la tercera subida del año; casi la mitad de los expertos cree que será la última.",
+      "dato": "2,75%",
+      "tendencia": "up",
+      "valores": [
+        "Euríbor",
+        "EUR/USD",
+        "Euro Stoxx 50"
+      ],
+      "paraTi": "Si tienes hipoteca variable, más tipos empujan el euríbor y tu próxima revisión. A cambio, los depósitos y cuentas de ahorro tienden a pagar más.",
+      "fuente": "Raisin",
+      "url": "https://www.raisin.com/es-es/noticias/reunion-bce-diciembre-2026/"
+    },
+    {
+      "categoria": "Europa",
+      "emoji": "🇪🇺",
+      "color": "#6366F1",
+      "titulo": "Banco de Inglaterra: hoy, otra subida a la vista",
+      "texto": "Los mercados dan un 86% de probabilidad a una subida del 4,00% al 4,25%. La inflación británica de noviembre se queda en el 3,6%, una décima menos de lo previsto.",
+      "dato": "4,25%",
+      "tendencia": "up",
+      "valores": [
+        "EUR/USD"
+      ],
+      "paraTi": "Apenas te afecta si no vives ni tienes deudas en Reino Unido. Si viajas allí, la libra puede encarecerse frente al euro.",
+      "fuente": "Morningstar",
+      "url": "https://global.morningstar.com/en-gb/economy/will-bank-england-raise-interest-rates-425-this-week"
+    },
+    {
+      "categoria": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "titulo": "Micron presenta hoy: el examen de la memoria",
+      "texto": "Publica sus cuentas tras el cierre de Wall Street. Prevé un margen bruto ajustado de cerca del 86,25% y ya tiene comprometido más del 75% de su producción de 2027.",
+      "dato": "86,25%",
+      "tendencia": "flat",
+      "valores": [
+        "Micron",
+        "Nasdaq",
+        "Nvidia"
+      ],
+      "paraTi": "Micron pesa poco en tu fondo, pero sus cuentas mueven a todas las empresas de chips, y esas sí pesan mucho en el S&P 500 y el Nasdaq.",
+      "fuente": "The Motley Fool",
+      "url": "https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "macro",
+      "titulo": "Las empresas de la eurozona crecen menos en diciembre",
+      "texto": "El PMI compuesto baja a 51,3 puntos desde 51,9, peor que los 52,0 esperados. Alemania se frena y Francia sufre su mayor contracción en siete meses. Por encima de 50 aún es crecimiento.",
+      "dato": "51,3",
+      "cambio": "−0,6",
+      "tendencia": "down",
+      "valores": [
+        "Euro Stoxx 50",
+        "EUR/USD"
+      ],
+      "paraTi": "Es una encuesta a empresas que avisa antes que el PIB. Un frenazo en Europa puede enfriar las contrataciones, aunque no se nota de un mes a otro.",
+      "fuente": "Trading Economics",
+      "url": "https://tradingeconomics.com/euro-area/composite-pmi"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "bolsillo",
+      "titulo": "El euro cae a su nivel más bajo desde febrero de 2025",
+      "texto": "El euro baja un 0,89%, hasta 1,0666 dólares, tras los malos PMI. Los inversores rebajan sus apuestas a más subidas del BCE en 2027.",
+      "dato": "1,0666",
+      "cambio": "−0,89%",
+      "tendencia": "down",
+      "valores": [
+        "EUR/USD"
+      ],
+      "paraTi": "Con el euro más débil, viajar a EE. UU. o comprar en webs que cobran en dólares sale algo más caro. El petróleo también se paga en dólares.",
+      "fuente": "Trading Economics",
+      "url": "https://tradingeconomics.com/euro-area/currency"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "global",
+      "titulo": "Ataques a petroleros en el Golfo: el Brent roza los 88 $",
+      "texto": "El Brent sube un 1,87%, hasta 87,79 $, por los ataques a petroleros en el golfo Pérsico. La OPEP rechaza que vaya a sobrar petróleo en 2027 y caen las reservas de EE. UU.",
+      "dato": "87,79 $",
+      "cambio": "+1,87%",
+      "tendencia": "up",
+      "valores": [
+        "Brent",
+        "Repsol"
+      ],
+      "paraTi": "Si el crudo sigue subiendo, la gasolina y el gasóleo lo notan, pero tarda semanas en llegar a la gasolinera. Un día solo apenas cambia el precio.",
+      "fuente": "Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    },
+    {
+      "categoria": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "aviso": true,
+      "titulo": "Idea: las empresas de chips antes de Micron",
+      "texto": "Por qué es interesante: AMD, Micron y Nvidia rebotan con fuerza y hoy llegan las cuentas de Micron, que miden la demanda de memoria para la IA. Riesgo: si el margen decepciona, el sector puede caer igual de rápido.",
+      "valores": [
+        "Micron",
+        "AMD",
+        "Nvidia"
+      ],
+      "fuente": "Trading Economics",
+      "url": "https://tradingeconomics.com/united-states/stock-market"
+    },
+    {
+      "categoria": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "aviso": true,
+      "titulo": "Idea: el euro débil y las exportadoras europeas",
+      "texto": "Por qué es interesante: un euro más barato hace más competitivas las ventas de las empresas europeas fuera de la zona euro. Riesgo: el PMI muestra una economía que se frena y eso pesa más que la divisa.",
+      "valores": [
+        "EUR/USD",
+        "Euro Stoxx 50"
+      ],
+      "fuente": "Trading Economics",
+      "url": "https://tradingeconomics.com/euro-area/currency"
+    }
+  ],
+  "agenda": [
+    {
+      "hora": "09:00",
+      "titulo": "Apertura de las bolsas europeas",
+      "texto": "El IBEX parte de 18.785 puntos, con Wall Street y Asia en verde gracias a los chips.",
+      "tipo": "bolsa",
+      "importancia": "media",
+      "pais": "España",
+      "valores": [
+        "IBEX 35"
+      ]
+    },
+    {
+      "hora": "13:00",
+      "titulo": "Banco de Inglaterra decide tipos",
+      "texto": "Se espera una subida del 4,00% al 4,25% (86% de probabilidad según los derivados).",
+      "tipo": "banco_central",
+      "importancia": "alta",
+      "pais": "Reino Unido",
+      "valores": [
+        "EUR/USD"
+      ]
+    },
+    {
+      "hora": "14:15",
+      "titulo": "El BCE decide tipos",
+      "texto": "El mercado da por hecha una subida del tipo de depósito del 2,50% al 2,75%. A las 14:45, rueda de prensa de Lagarde.",
+      "tipo": "banco_central",
+      "importancia": "alta",
+      "pais": "Eurozona",
+      "valores": [
+        "Euríbor",
+        "EUR/USD",
+        "Euro Stoxx 50"
+      ]
+    },
+    {
+      "hora": "15:30",
+      "titulo": "Apertura de Wall Street",
+      "texto": "Los futuros suben ligeramente tras el rebote de los chips.",
+      "tipo": "bolsa",
+      "importancia": "media",
+      "pais": "EE. UU.",
+      "valores": [
+        "S&P 500",
+        "Nasdaq"
+      ]
+    },
+    {
+      "hora": "",
+      "titulo": "Resultados de Nike, General Mills y CarMax",
+      "texto": "También presentan cuentas Cintas y otras. Hora sin confirmar.",
+      "tipo": "resultados",
+      "importancia": "media",
+      "pais": "EE. UU.",
+      "valores": [
+        "Nike"
+      ]
+    },
+    {
+      "hora": "22:00",
+      "titulo": "Resultados de Micron",
+      "texto": "Tras el cierre de Wall Street. Se mira si el margen bruto ajustado llega al 86,25% que prevé la empresa.",
+      "tipo": "resultados",
+      "importancia": "alta",
+      "pais": "EE. UU.",
+      "valores": [
+        "Micron",
+        "Nasdaq"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "nombre": "Trading Economics · Japón",
+      "url": "https://tradingeconomics.com/japan/stock-market"
+    },
+    {
+      "nombre": "Trading Economics · EE. UU.",
+      "url": "https://tradingeconomics.com/united-states/stock-market"
+    },
+    {
+      "nombre": "Trading Economics · España",
+      "url": "https://tradingeconomics.com/spain/stock-market"
+    },
+    {
+      "nombre": "Trading Economics · EUR/USD",
+      "url": "https://tradingeconomics.com/euro-area/currency"
+    },
+    {
+      "nombre": "Trading Economics · Brent",
+      "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    },
+    {
+      "nombre": "Trading Economics · Oro",
+      "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "nombre": "Trading Economics · PMI eurozona",
+      "url": "https://tradingeconomics.com/euro-area/composite-pmi"
+    },
+    {
+      "nombre": "Trading Economics · IPC Reino Unido",
+      "url": "https://tradingeconomics.com/united-kingdom/inflation-cpi"
+    },
+    {
+      "nombre": "Trading Economics · Ventas minoristas EE. UU.",
+      "url": "https://tradingeconomics.com/united-states/retail-sales"
+    },
+    {
+      "nombre": "Raisin · Reunión del BCE",
+      "url": "https://www.raisin.com/es-es/noticias/reunion-bce-diciembre-2026/"
+    },
+    {
+      "nombre": "Morningstar · Banco de Inglaterra",
+      "url": "https://global.morningstar.com/en-gb/economy/will-bank-england-raise-interest-rates-425-this-week"
+    },
+    {
+      "nombre": "The Motley Fool · Micron",
+      "url": "https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch"
+    },
+    {
+      "nombre": "Portal Innova · Wall Street 14 dic",
+      "url": "https://portalinnova.cl/wall-street-temores-ia-chips-anthropic-nasdaq-100/"
+    }
+  ]
+}
