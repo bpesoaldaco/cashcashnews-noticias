@@ -1,6 +1,12 @@
 {
   "dias": [
     {
+      "fecha": "2026-12-18",
+      "fechaTexto": "Viernes 18 dic 2026",
+      "titular": "Asia aguanta el tropiezo de Micron: Nikkei +1,4%",
+      "noticias": 11
+    },
+    {
       "fecha": "2026-12-17",
       "fechaTexto": "Jueves 17 dic 2026",
       "titular": "Asia rebota con la IA: el Nikkei sube un 1,6%",
