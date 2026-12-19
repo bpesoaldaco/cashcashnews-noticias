@@ -1,6 +1,12 @@
 {
   "dias": [
     {
+      "fecha": "2026-12-19",
+      "fechaTexto": "Sábado 19 dic 2026",
+      "titular": "El Nasdaq sube un 5,5% y Wall Street corta dos semanas rojas",
+      "noticias": 12
+    },
+    {
       "fecha": "2026-12-18",
       "fechaTexto": "Viernes 18 dic 2026",
       "titular": "Asia aguanta el tropiezo de Micron: Nikkei +1,4%",

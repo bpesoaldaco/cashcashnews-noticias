@@ -1,0 +1,543 @@
+{
+  "fecha": "2026-12-19",
+  "fechaTexto": "Sábado 19 dic 2026",
+  "actualizado": "04:58 (hora de Madrid)",
+  "aviso": "Contenido solo informativo y educativo. No es asesoramiento financiero ni una recomendación de compra o venta. Fin de semana: los datos son del cierre del viernes 18 de diciembre.",
+  "indicadores": [
+    {
+      "id": "ibex",
+      "nombre": "IBEX 35",
+      "valor": "19.003,5",
+      "cambio": "+0,88%",
+      "tendencia": "up"
+    },
+    {
+      "id": "eurostoxx",
+      "nombre": "Euro Stoxx 50",
+      "valor": "6.120,59",
+      "cambio": "+1,15%",
+      "tendencia": "up"
+    },
+    {
+      "id": "dax",
+      "nombre": "DAX",
+      "valor": "25.464,88",
+      "cambio": "+1,15%",
+      "tendencia": "up"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "valor": "7.301,33",
+      "cambio": "+1,46%",
+      "tendencia": "up"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq",
+      "valor": "24.888,18",
+      "cambio": "+1,92%",
+      "tendencia": "up"
+    },
+    {
+      "id": "brent",
+      "nombre": "Brent",
+      "valor": "90,28 $",
+      "cambio": "+0,69%",
+      "tendencia": "up"
+    },
+    {
+      "id": "oro",
+      "nombre": "Oro",
+      "valor": "3.656 $",
+      "cambio": "−1,3%",
+      "tendencia": "down"
+    },
+    {
+      "id": "eurusd",
+      "nombre": "EUR/USD",
+      "valor": "1,0692",
+      "cambio": "−0,3%",
+      "tendencia": "down"
+    },
+    {
+      "id": "bitcoin",
+      "nombre": "Bitcoin",
+      "valor": "44.447 $",
+      "cambio": "−0,73%",
+      "tendencia": "down"
+    }
+  ],
+  "stories": [
+    {
+      "id": "mercados",
+      "titulo": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "slides": [
+        {
+          "titulo": "Semana de rebote en Wall Street",
+          "texto": "Los chips tiran de las bolsas tras dos semanas de caídas. Europa sube algo y el IBEX casi empata."
+        },
+        {
+          "titulo": "S&P 500: +3,3% en la semana",
+          "texto": "Cierra el viernes en 7.301,33 (+1,46%). El Dow gana un 1,2% semanal.",
+          "dato": "7.301,33",
+          "cambio": "+3,3% semana",
+          "tendencia": "up"
+        },
+        {
+          "titulo": "Nasdaq: +5,5% en la semana",
+          "texto": "Sube un 1,92% el viernes, hasta 24.888,18.",
+          "dato": "24.888,18",
+          "cambio": "+5,5% semana",
+          "tendencia": "up"
+        },
+        {
+          "titulo": "Brent: 90,28 $",
+          "texto": "Sube un 5,9% en la semana por la tensión en Oriente Próximo.",
+          "dato": "90,28 $",
+          "cambio": "+5,9% semana",
+          "tendencia": "up"
+        },
+        {
+          "titulo": "Oro y bitcoin, a la baja",
+          "texto": "El oro cae cerca de un 2% en la semana, hasta unos 3.656 $. El bitcoin pierde un 6,6% en cinco sesiones, hasta 44.447 $.",
+          "dato": "44.447 $",
+          "cambio": "−6,6% semana",
+          "tendencia": "down"
+        }
+      ]
+    },
+    {
+      "id": "espana",
+      "titulo": "España",
+      "emoji": "🇪🇸",
+      "color": "#E11D48",
+      "slides": [
+        {
+          "titulo": "IBEX: −0,2% en la semana",
+          "texto": "Cierra en 19.003,5 (+0,88% el viernes) y recupera los 19.000.",
+          "dato": "19.003,5",
+          "cambio": "−0,2% semana",
+          "tendencia": "flat"
+        },
+        {
+          "titulo": "Grifols y Acerinox, arriba",
+          "texto": "Grifols sube un 2,33% el viernes y Acerinox, un 2,14%. Acciona gana un 2,09%.",
+          "cambio": "+2,33%",
+          "tendencia": "up"
+        },
+        {
+          "titulo": "ACS, a la cola",
+          "texto": "ACS cae un 0,99% el viernes. La banca pierde terreno por el ciberataque a Redsys.",
+          "cambio": "−0,99%",
+          "tendencia": "down"
+        },
+        {
+          "titulo": "Prima de riesgo: 54 puntos",
+          "texto": "El bono español a 10 años baja al 3,719%, desde el 3,729% del jueves.",
+          "dato": "3,719%"
+        }
+      ]
+    },
+    {
+      "id": "europa",
+      "titulo": "Europa",
+      "emoji": "🇪🇺",
+      "color": "#6366F1",
+      "slides": [
+        {
+          "titulo": "Euro Stoxx 50: 6.120,59",
+          "texto": "Sube un 1,15% el viernes y un 0,74% en la semana.",
+          "dato": "6.120,59",
+          "cambio": "+1,15%",
+          "tendencia": "up"
+        },
+        {
+          "titulo": "DAX: 25.464,88",
+          "texto": "Fráncfort gana un 1,15% el viernes. París sube un 0,99% y Londres, un 0,84%.",
+          "dato": "25.464,88",
+          "cambio": "+1,15%",
+          "tendencia": "up"
+        },
+        {
+          "titulo": "El euro, a 1,0692 dólares",
+          "texto": "Cae un 0,3% el viernes, pese a la subida de tipos del BCE al 2,75%.",
+          "dato": "1,0692",
+          "cambio": "−0,3%",
+          "tendencia": "down"
+        }
+      ]
+    },
+    {
+      "id": "eeuu",
+      "titulo": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "slides": [
+        {
+          "titulo": "Micron cae un 6,2% el viernes",
+          "texto": "Su consejero delegado avisa de que los controles a la exportación y la demanda débil pesan en parte de su negocio.",
+          "cambio": "−6,2%",
+          "tendencia": "down"
+        },
+        {
+          "titulo": "Nike, −6,5%",
+          "texto": "Sus ventas en China se hunden un 29% en el trimestre.",
+          "cambio": "−6,5%",
+          "tendencia": "down"
+        },
+        {
+          "titulo": "Carnival, +6,5%",
+          "texto": "Ventas récord en 2026 y dividendo un 33% mayor.",
+          "cambio": "+6,5%",
+          "tendencia": "up"
+        }
+      ]
+    },
+    {
+      "id": "economia",
+      "titulo": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "slides": [
+        {
+          "titulo": "Redsys: tarjetas expuestas",
+          "texto": "Hasta 500.000 tarjetas usadas en compras online tecleadas a mano, a finales de noviembre.",
+          "dato": "500.000"
+        },
+        {
+          "titulo": "Pensiones: +3,5% en 2027",
+          "texto": "Las mínimas y no contributivas suben entre un 8,8% y un 14,2%.",
+          "dato": "+3,5%",
+          "tendencia": "up"
+        },
+        {
+          "titulo": "Compraventa de pisos: −22,4%",
+          "texto": "52.172 viviendas vendidas en octubre, la mayor caída anual en tres años.",
+          "dato": "52.172",
+          "cambio": "−22,4%",
+          "tendencia": "down"
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "titulo": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "slides": [
+        {
+          "titulo": "Esto no son recomendaciones",
+          "texto": "Son ideas para investigar por tu cuenta, cada una con su riesgo. No es asesoramiento financiero.",
+          "aviso": true
+        },
+        {
+          "titulo": "Cruceros tras el récord de Carnival",
+          "texto": "Ventas y reservas récord. Riesgo: depende del gasto de las familias y del combustible.",
+          "aviso": true
+        },
+        {
+          "titulo": "Nike y China",
+          "texto": "Pierde un 29% de ventas en China. Riesgo: que China siga sin recuperarse.",
+          "aviso": true
+        },
+        {
+          "titulo": "El oro tras dos semanas a la baja",
+          "texto": "Cae cerca de un 2% en la semana. Riesgo: más subidas de la Fed en enero.",
+          "aviso": true
+        }
+      ]
+    },
+    {
+      "id": "agenda",
+      "titulo": "Agenda",
+      "emoji": "📅",
+      "color": "#8B5CF6",
+      "slides": [
+        {
+          "titulo": "Miércoles 23",
+          "texto": "EE. UU.: ingresos y gasto personal de noviembre, con el PCE, y tercera estimación del PIB del tercer trimestre."
+        },
+        {
+          "titulo": "Jueves 24",
+          "texto": "Nochebuena: Wall Street cierra antes, a las 19:00 de Madrid."
+        },
+        {
+          "titulo": "Viernes 25",
+          "texto": "Navidad: Wall Street cerrada."
+        }
+      ]
+    }
+  ],
+  "reels": [
+    {
+      "categoria": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "titulo": "El Nasdaq sube un 5,5% y Wall Street corta dos semanas rojas",
+      "texto": "El S&P 500 gana un 3,3% en la semana, hasta 7.301,33, y el Dow un 1,2%. Es su primera semana al alza en tres, gracias al rebote de los chips. El viernes, el S&P 500 sube un 1,46%.",
+      "dato": "7.301,33",
+      "cambio": "+3,3% semana",
+      "tendencia": "up",
+      "grafica": {
+        "valores": [
+          7066.17,
+          6893.46,
+          6974.08,
+          7196.6,
+          7301.33
+        ],
+        "etiquetas": [
+          "11 dic",
+          "15 dic",
+          "16 dic",
+          "17 dic",
+          "18 dic"
+        ]
+      },
+      "valores": [
+        "S&P 500",
+        "Nasdaq",
+        "Dow Jones"
+      ],
+      "paraTi": "Si tienes un fondo indexado al S&P 500 o al MSCI World, esta semana recupera buena parte de lo que perdió la anterior.",
+      "fuente": "El Tiempo Latino",
+      "url": "https://eltiempolatino.com/2026/12/18/mercados/dow-jones-gana-600-puntos-y-s-p-500-1-5-y-nasdaq-1-9-cierran-una-semana-de-rebote-pese-al-tropiezo-de-micron/"
+    },
+    {
+      "categoria": "España",
+      "emoji": "🇪🇸",
+      "color": "#E11D48",
+      "titulo": "El IBEX remonta el viernes y casi empata la semana",
+      "texto": "Sube un 0,88% el viernes, hasta 19.003,5 puntos, y recupera los 19.000. En la semana cede solo un 0,2%, tras cinco sesiones seguidas de caídas. Grifols (+2,33%) y Acerinox (+2,14%) lideran el viernes.",
+      "dato": "19.003,5",
+      "cambio": "−0,2% semana",
+      "tendencia": "flat",
+      "grafica": {
+        "valores": [
+          19042.4,
+          19018.4,
+          18878.3,
+          18785,
+          18838,
+          19003.5
+        ],
+        "etiquetas": [
+          "11 dic",
+          "14 dic",
+          "15 dic",
+          "16 dic",
+          "17 dic",
+          "18 dic"
+        ]
+      },
+      "valores": [
+        "IBEX 35",
+        "Grifols",
+        "Acerinox"
+      ],
+      "paraTi": "Si tienes un fondo de bolsa española, la semana acaba casi como empezó: lo que se perdió hasta el miércoles se recuperó el jueves y el viernes.",
+      "fuente": "Valencia Plaza",
+      "url": "https://valenciaplaza.com/valenciaplaza/bolsas/el-ibex-35-no-presento-por-los-pelos-02-un-balance-semanal-positivo-pero-salvo-el-19000"
+    },
+    {
+      "categoria": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "titulo": "El petróleo cierra la semana por encima de 90 $",
+      "texto": "El Brent sube un 0,69% el viernes, hasta 90,28 $, y un 5,9% desde los 85,28 $ del viernes anterior. Pesan la tensión en Oriente Próximo y las menores esperanzas de un acuerdo de paz entre EE. UU. e Irán.",
+      "dato": "90,28 $",
+      "cambio": "+5,9% semana",
+      "tendencia": "up",
+      "grafica": {
+        "valores": [
+          85.28,
+          88.97,
+          90.28
+        ],
+        "etiquetas": [
+          "11 dic",
+          "17 dic",
+          "18 dic"
+        ]
+      },
+      "valores": [
+        "Brent",
+        "Repsol"
+      ],
+      "paraTi": "Si el crudo se mantiene más caro, la gasolina y el gasóleo pueden subir algo en las próximas semanas, aunque tarda en notarse en la gasolinera.",
+      "fuente": "Valencia Plaza",
+      "url": "https://valenciaplaza.com/valenciaplaza/bolsas/el-ibex-35-no-presento-por-los-pelos-02-un-balance-semanal-positivo-pero-salvo-el-19000"
+    },
+    {
+      "categoria": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "titulo": "Nike cae un 6,5%: sus ventas en China se hunden un 29%",
+      "texto": "Vende 11.023 millones de dólares en el trimestre, un 11% menos que hace un año, y en China un 29% menos. La acción cierra el viernes en 31,80 $.",
+      "dato": "−6,5%",
+      "cambio": "−6,5%",
+      "tendencia": "down",
+      "valores": [
+        "Nike"
+      ],
+      "paraTi": "Nike pesa poco en los fondos indexados grandes, así que su caída apenas se nota en ellos. Solo afecta de verdad a quien tiene sus acciones.",
+      "fuente": "Comercio TV",
+      "url": "https://www.comercio.tv/p/wall-street-cierre-18-diciembre-sp500-carnival-micron"
+    },
+    {
+      "categoria": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "titulo": "Carnival sube un 6,5% con ventas récord y más dividendo",
+      "texto": "La mayor naviera de cruceros vende un récord de 27.726 millones de dólares en 2026, tiene reservas récord para 2027 y sube su dividendo trimestral un 33%.",
+      "dato": "+6,5%",
+      "cambio": "+6,5%",
+      "tendencia": "up",
+      "valores": [
+        "Carnival"
+      ],
+      "paraTi": "Reservas récord indican que la gente sigue gastando en viajes. Si piensas en un crucero, no es señal de precios más bajos.",
+      "fuente": "Comercio TV",
+      "url": "https://www.comercio.tv/p/wall-street-cierre-18-diciembre-sp500-carnival-micron"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "bolsillo",
+      "titulo": "Redsys: hasta 500.000 tarjetas expuestas en un ciberataque",
+      "texto": "La empresa que procesa los pagos con tarjeta de la banca española admite un ataque de finales de noviembre a compras online con la tarjeta tecleada a mano. Se expusieron número, caducidad y CVV.",
+      "dato": "500.000",
+      "paraTi": "No afecta a pagos en tienda, Bizum ni tarjetas guardadas. Si compraste online a finales de noviembre, revisar los movimientos y activar alertas ayuda a detectar cargos raros.",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/seguridad/redsys-confirma-ciberataque-unas-500-000-tarjetas-bancarias-potencialmente-afectadas-espana"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "politica",
+      "titulo": "Las pensiones subirán un 3,5% en 2027",
+      "texto": "El Gobierno aprueba la subida para unos 13 millones de pensiones y prestaciones desde el 1 de enero. Las mínimas y no contributivas suben entre un 8,8% y un 14,2%. La pensión máxima queda en 3.481 € al mes.",
+      "dato": "+3,5%",
+      "cambio": "+3,5%",
+      "tendencia": "up",
+      "paraTi": "Si cobras una pensión contributiva, a partir de enero cobrarás un 3,5% más al mes; las mínimas suben más. Si trabajas, no cambia tu nómina.",
+      "fuente": "La Moncloa",
+      "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/171226-revalorizacion-pensiones.aspx"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "tema": "empleo_vivienda",
+      "titulo": "La compraventa de pisos cae un 22,4% en octubre",
+      "texto": "Se venden 52.172 viviendas, la mayor caída anual en tres años según el INE. Bajan en todas las comunidades, con el País Vasco y Baleares (−30,3%) entre las que más. Pesan los tipos más altos y los precios en máximos.",
+      "dato": "52.172",
+      "cambio": "−22,4%",
+      "tendencia": "down",
+      "paraTi": "Si buscas casa, hay menos compradores, pero los precios siguen altos y los bancos piden más solvencia. Con el euríbor cerca del 3,3%, las hipotecas no se abaratan.",
+      "fuente": "Euribor.com.es (datos del INE)",
+      "url": "https://www.euribor.com.es/2026/12/17/las-compraventas-de-vivienda-se-desploman-un-224-en-octubre/"
+    },
+    {
+      "categoria": "Agenda",
+      "emoji": "📅",
+      "color": "#8B5CF6",
+      "titulo": "Semana de Navidad: inflación y PIB de EE. UU. el miércoles",
+      "texto": "Miércoles 23: ingresos y gasto personal de noviembre, con el PCE (la inflación que más mira la Fed), y tercera estimación del PIB del tercer trimestre. Jueves 24: Wall Street cierra a las 19:00 de Madrid. Viernes 25: cerrada.",
+      "valores": [
+        "S&P 500",
+        "EUR/USD"
+      ],
+      "paraTi": "Una inflación alta en EE. UU. refuerza las subidas de la Fed y suele fortalecer el dólar, lo que encarece comprar en dólares.",
+      "fuente": "El Tiempo Latino",
+      "url": "https://eltiempolatino.com/2026/12/18/mercados/dow-jones-gana-600-puntos-y-s-p-500-1-5-y-nasdaq-1-9-cierran-una-semana-de-rebote-pese-al-tropiezo-de-micron/"
+    },
+    {
+      "categoria": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "aviso": true,
+      "titulo": "Idea: los cruceros tras el récord de Carnival",
+      "texto": "Por qué es interesante: ventas y reservas récord y un dividendo un 33% mayor. Riesgo: depende del gasto de las familias y del precio del combustible, que esta semana ha subido.",
+      "valores": [
+        "Carnival",
+        "Brent"
+      ],
+      "fuente": "Comercio TV",
+      "url": "https://www.comercio.tv/p/wall-street-cierre-18-diciembre-sp500-carnival-micron"
+    },
+    {
+      "categoria": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "aviso": true,
+      "titulo": "Idea: Nike y su dependencia de China",
+      "texto": "Por qué es interesante: la acción cae a 31,80 $ tras perder un 29% de ventas en China. Riesgo: si China no se recupera, las ventas pueden seguir bajando.",
+      "valores": [
+        "Nike"
+      ],
+      "fuente": "Comercio TV",
+      "url": "https://www.comercio.tv/p/wall-street-cierre-18-diciembre-sp500-carnival-micron"
+    },
+    {
+      "categoria": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "aviso": true,
+      "titulo": "Idea: el oro tras dos semanas a la baja",
+      "texto": "Por qué es interesante: cae cerca de un 2% en la semana, hasta unos 3.656 $, por las subidas de tipos y el dólar fuerte. Riesgo: si la Fed sube más en enero, puede seguir presionado.",
+      "valores": [
+        "Oro"
+      ],
+      "fuente": "FinanceFeeds",
+      "url": "https://financefeeds.com/gold-price-today-3656-friday-second-weekly-loss-fed-hike-bets-bull-3854-bear-3611/"
+    }
+  ],
+  "fuentes": [
+    {
+      "nombre": "Valencia Plaza: cierre semanal del IBEX, 18 dic",
+      "url": "https://valenciaplaza.com/valenciaplaza/bolsas/el-ibex-35-no-presento-por-los-pelos-02-un-balance-semanal-positivo-pero-salvo-el-19000"
+    },
+    {
+      "nombre": "El Tiempo Latino: Wall Street y agenda, 18 dic",
+      "url": "https://eltiempolatino.com/2026/12/18/mercados/dow-jones-gana-600-puntos-y-s-p-500-1-5-y-nasdaq-1-9-cierran-una-semana-de-rebote-pese-al-tropiezo-de-micron/"
+    },
+    {
+      "nombre": "Comercio TV: Micron, Nike y Carnival, 18 dic",
+      "url": "https://www.comercio.tv/p/wall-street-cierre-18-diciembre-sp500-carnival-micron"
+    },
+    {
+      "nombre": "Ad-hoc News: Euro Stoxx 50, 18 dic",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-closes-1-15-prozent-higher-on-tech-recovery/70687668"
+    },
+    {
+      "nombre": "Ad-hoc News: DAX, 18 dic",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-closes-1-15-prozent-higher-at-25-464-88-on-strong-us-markets/70687238"
+    },
+    {
+      "nombre": "FinanceFeeds: oro, 18 dic",
+      "url": "https://financefeeds.com/gold-price-today-3656-friday-second-weekly-loss-fed-hike-bets-bull-3854-bear-3611/"
+    },
+    {
+      "nombre": "Rio Times: bitcoin, 18 dic",
+      "url": "https://www.riotimesonline.com/crypto-markets-bitcoin-majors-friday-december-18-2026/"
+    },
+    {
+      "nombre": "Xataka: ciberataque a Redsys",
+      "url": "https://www.xataka.com/seguridad/redsys-confirma-ciberataque-unas-500-000-tarjetas-bancarias-potencialmente-afectadas-espana"
+    },
+    {
+      "nombre": "La Moncloa: pensiones 2027",
+      "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/171226-revalorizacion-pensiones.aspx"
+    },
+    {
+      "nombre": "Euribor.com.es: compraventa de viviendas (INE)",
+      "url": "https://www.euribor.com.es/2026/12/17/las-compraventas-de-vivienda-se-desploman-un-224-en-octubre/"
+    }
+  ]
+}
