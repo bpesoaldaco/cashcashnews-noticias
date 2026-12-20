@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19",
+ "actualizado": "2026-12-20",
  "aviso": "Solo informativo. No es asesoramiento financiero ni una recomendación de compra o venta.",
  "valores": {
   "IBEX 35": {
@@ -1689,9 +1689,15 @@
    "revisado": "2026-12-19"
   },
   "Deutsche Bank": {
-   "revisado": "2026-12-11",
-   "resumen": "El 17 de noviembre cayó cerca de un 6% tras una filtración de documentos internos; el banco dijo que no espera impacto financiero relevante.",
+   "revisado": "2026-12-20",
+   "resumen": "Semana plana (+0,1%) pese a subir un 3,6% el 17 de diciembre; en 2026 aún pierde un 12,1%.",
    "titulares": [
+    {
+     "fecha": "2026-12-17",
+     "titulo": "Deutsche Bank sube un 3,6% en una jornada de rebote del DAX",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/beste-dax-aktien-2026-17-12-2026"
+    },
     {
      "fecha": "2026-12-05",
      "titulo": "Deutsche Bank baja un 0,8% en la semana por la caída del bitcoin",
@@ -1703,28 +1709,43 @@
      "titulo": "Deutsche Bank cae hasta un 6,2% tras una filtración de datos internos",
      "fuente": "ZDFheute",
      "url": "https://www.zdfheute.de/wirtschaft/unternehmen/deutsche-bank-leak-aktienkurs-100.html"
-    },
-    {
-     "fecha": "2026-11-17",
-     "titulo": "Deutsche Bank, el peor del DAX con una caída de alrededor del 6%",
-     "fuente": "Börsen-Zeitung",
-     "url": "https://www.boersen-zeitung.de/kapitalmaerkte/deutsche-bank-groesster-verlierer-im-dax"
     }
-   ]
+   ],
+   "variacion": {
+    "cambio": "+0,1%",
+    "tendencia": "flat",
+    "periodo": "7 días",
+    "hasta": "2026-12-19",
+    "fuente": "Börse Express"
+   }
   },
   "Deutsche Telekom": {
-   "revisado": "2026-12-11",
+   "revisado": "2026-12-20",
    "titulares": [
+    {
+     "fecha": "2026-12-18",
+     "titulo": "Deutsche Telekom sube un 2,2% hasta 27,95 € sin noticias de la empresa",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/dax-aktuell"
+    },
     {
      "fecha": "2026-12-05",
      "titulo": "Telekom sube un 1,2% el viernes como refugio ante las dudas sobre la IA",
      "fuente": "Aktiencheck",
      "url": "https://aktiencheck.de/artikel/deutsche-telekom-aktie-tecdax-verlierer-der-woche-kw49-2026"
     }
-   ]
+   ],
+   "resumen": "Gana un 4,4% en la semana; el 18 de diciembre subió un 2,16% hasta 27,95 € sin noticias propias.",
+   "variacion": {
+    "cambio": "+4,4%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-19",
+    "fuente": "Börse Express"
+   }
   },
   "DHL Group": {
-   "revisado": "2026-12-11",
+   "revisado": "2026-12-20",
    "resumen": "Sube con récords de paquetes en Navidad, un nuevo tramo de recompra y tarifas de carga aérea altas.",
    "titulares": [
     {
@@ -1736,7 +1757,7 @@
    ]
   },
   "Enel": {
-   "revisado": "2026-12-12",
+   "revisado": "2026-12-20",
    "titulares": [
     {
      "fecha": "2026-11-13",
@@ -1747,11 +1768,27 @@
    ]
   },
   "Eni": {
-   "revisado": "2026-12-12"
+   "revisado": "2026-12-20",
+   "resumen": "Sube un 1,8% en la semana y es de los mejores del Euro Stoxx 50 en 2026, con un +45,4% hasta el 11 de diciembre.",
+   "variacion": {
+    "cambio": "+1,8%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-18",
+    "fuente": "Börse Express"
+   },
+   "titulares": [
+    {
+     "fecha": "2026-12-13",
+     "titulo": "Eni, de los grandes ganadores del Euro Stoxx 50 en 2026 con un +45%",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/euro-stoxx-50-jahresbilanz-2026-gewinner-verlierer-argenx-eni-rheinmetall-lvmh"
+    }
+   ]
   },
   "EssilorLuxottica": {
-   "revisado": "2026-12-12",
-   "resumen": "Rebotó el 9 de diciembre (+1,3%, 172,65 €) pero cae casi un 11% en un mes. Un tribunal de Ámsterdam decidirá antes del 24 sobre sus gafas con Meta.",
+   "revisado": "2026-12-20",
+   "resumen": "Hasta el 11 de diciembre perdía un 37% en 2026, junto al resto de valores ligados al lujo.",
    "variacion": {
     "cambio": "+3,3%",
     "tendencia": "up",
@@ -1761,6 +1798,12 @@
    },
    "titulares": [
     {
+     "fecha": "2026-12-13",
+     "titulo": "EssilorLuxottica cae un 37% en el año, entre los peores del Euro Stoxx 50",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/euro-stoxx-50-jahresbilanz-2026-gewinner-verlierer-argenx-eni-rheinmetall-lvmh"
+    },
+    {
      "fecha": "2026-12-09",
      "titulo": "EssilorLuxottica, entre las que más suben del CAC 40",
      "fuente": "Idéal Investisseur",
@@ -1769,7 +1812,7 @@
    ]
   },
   "Evonik": {
-   "revisado": "2026-12-12",
+   "revisado": "2026-12-20",
    "resumen": "Cerró el 9 de diciembre en 19,10 €. Sigue sin consejero delegado fijo desde agosto y la química sufre la competencia china.",
    "titulares": [
     {
@@ -1787,9 +1830,15 @@
    ]
   },
   "Ferrari": {
-   "revisado": "2026-12-12",
-   "resumen": "Subió un 4,47% el 3 de noviembre con sus resultados trimestrales y un 2,97% el 18, en un día de caídas en Milán.",
+   "revisado": "2026-12-20",
+   "resumen": "Hasta el 11 de diciembre ganaba un 19,3% en 2026, cerca de su máximo anual de 382,55 € del 4 de noviembre.",
    "titulares": [
+    {
+     "fecha": "2026-12-13",
+     "titulo": "Ferrari gana un 19% en el año y se desmarca del resto del lujo",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/luxus-aktien-dezember-2026-kering-jahrestief-hermes-lvmh-ferrari-loreal-2026-12"
+    },
     {
      "fecha": "2026-11-18",
      "titulo": "Ferrari sube casi un 3% mientras la Bolsa de Milán cae un 1,3%",
@@ -1799,56 +1848,80 @@
    ]
   },
   "Fresenius Medical Care": {
-   "revisado": "2026-12-12",
+   "revisado": "2026-12-20",
    "titulares": [
+    {
+     "fecha": "2026-12-18",
+     "titulo": "Fresenius Medical Care sube un 2,9% y se recupera del ataque de Viceroy",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/dax-aktuell"
+    },
     {
      "fecha": "2026-12-09",
      "titulo": "FMC amortiza 2,8 millones de acciones recompradas",
      "fuente": "aktiencheck",
      "url": "https://aktiencheck.de/artikel/dax-analyse-am-mittag-mtu-bayer-vw-rwe-fmc-2026-12-09"
     }
-   ]
+   ],
+   "resumen": "El 18 de diciembre subió un 2,9% hasta 39,29 €, recuperándose del informe bajista de Viceroy Research del 9 de diciembre."
   },
   "Fresenius SE": {
-   "revisado": "2026-12-12"
+   "revisado": "2026-12-20",
+   "resumen": "El 18 de diciembre bajó un 1,3% hasta 50,10 € después de que JPMorgan recortara sus estimaciones de beneficio por Wuxi Biologics.",
+   "titulares": [
+    {
+     "fecha": "2026-12-18",
+     "titulo": "Fresenius cae un 1,3% tras recortar JPMorgan sus estimaciones",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/dax-aktuell"
+    }
+   ]
   },
   "Hermès": {
-   "revisado": "2026-12-12",
-   "resumen": "Cae un 7% en el último mes, en línea con el resto del lujo.",
+   "revisado": "2026-12-20",
+   "resumen": "Cayó un 5,5% en la semana hasta el 11 de diciembre y pierde un 42% en 2026, muy cerca de su mínimo de finales de noviembre.",
    "variacion": {
-    "cambio": "−7,1%",
+    "cambio": "−5,5%",
     "tendencia": "down",
-    "periodo": "1 mes",
-    "hasta": "2026-12-09",
-    "fuente": "Idéal Investisseur"
-   }
+    "periodo": "7 días",
+    "hasta": "2026-12-11",
+    "fuente": "aktiencheck"
+   },
+   "titulares": [
+    {
+     "fecha": "2026-12-13",
+     "titulo": "Hermès baja un 5,5% en la semana y pierde un 42% en el año",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/luxus-aktien-dezember-2026-kering-jahrestief-hermes-lvmh-ferrari-loreal-2026-12"
+    }
+   ]
   },
   "Infineon": {
-   "revisado": "2026-12-12",
+   "revisado": "2026-12-20",
    "titulares": [
+    {
+     "fecha": "2026-12-18",
+     "titulo": "Infineon sube un 4,3% hasta 50 € tras los resultados de Micron",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/dax-aktuell"
+    },
+    {
+     "fecha": "2026-12-17",
+     "titulo": "Infineon se dispara un 6,1% y gana ya un 27% en el año",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/beste-dax-aktien-2026-17-12-2026"
+    },
     {
      "fecha": "2026-12-07",
      "titulo": "Infineon cae un 4% por las dudas sobre los chips de EE. UU.",
      "fuente": "aktiencheck",
      "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-gewinner-verlierer-2026-12-07"
-    },
-    {
-     "fecha": "2026-11-30",
-     "titulo": "Infineon sube un 2,5% en el DAX",
-     "fuente": "RTTNews",
-     "url": "https://www.finanzen.at/nachrichten/aktien/dax-extends-gains-on-monday-1036808582"
-    },
-    {
-     "fecha": "2026-11-27",
-     "titulo": "Infineon salta un 4,3% tras las ayudas de China a su bolsa",
-     "fuente": "stock3",
-     "url": "https://stock3.com/news/midday-flash-infineon-springt-nach-chinas-boersenhilfen-um-43-prozent-17417706"
     }
    ],
-   "resumen": "Bajó un 4% el 7 de diciembre arrastrada por Nvidia y los chips de EE. UU.; el día 9 seguía floja, en torno a 45,4 €."
+   "resumen": "Fuerte subida esta semana: +6,1% el 17 de diciembre y +4,25% el 18, hasta 50 €; en 2026 gana más de un 27%."
   },
   "ING": {
-   "revisado": "2026-12-12",
+   "revisado": "2026-12-20",
    "titulares": [
     {
      "fecha": "2026-12-09",
@@ -1856,10 +1929,18 @@
      "fuente": "aktiencheck",
      "url": "https://aktiencheck.de/artikel/aex-analyse-des-tages-gewinner-verlierer-2026-12-09"
     }
-   ]
+   ],
+   "resumen": "Baja un 0,7% en la semana; la gran fusión en España se habría aparcado y Rusia aprobó la venta de su negocio allí.",
+   "variacion": {
+    "cambio": "−0,7%",
+    "tendencia": "down",
+    "periodo": "7 días",
+    "hasta": "2026-12-18",
+    "fuente": "Börse Express"
+   }
   },
   "Intesa Sanpaolo": {
-   "revisado": "2026-12-12",
+   "revisado": "2026-12-20",
    "titulares": [
     {
      "fecha": "2026-12-03",
@@ -1873,24 +1954,49 @@
      "fuente": "Milano Finanza",
      "url": "https://www.milanofinanza.it/news/borsa-commento-di-chiusura-202611181828019684"
     }
-   ]
+   ],
+   "resumen": "Sube un 1,0% en la semana mientras avanza su oferta sobre Monte dei Paschi (MPS).",
+   "variacion": {
+    "cambio": "+1,0%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-18",
+    "fuente": "Börse Express"
+   }
   },
   "Kering": {
-   "revisado": "2026-12-12",
-   "resumen": "Cae un 8,4% en el último mes, en línea con el resto del lujo.",
+   "revisado": "2026-12-20",
+   "resumen": "Marcó mínimo del año el 11 de diciembre en 167,52 € y pierde un 44,3% en 2026; planea cerrar al menos 125 tiendas.",
    "variacion": {
     "cambio": "−8,4%",
     "tendencia": "down",
     "periodo": "1 mes",
     "hasta": "2026-12-09",
     "fuente": "Idéal Investisseur"
-   }
+   },
+   "titulares": [
+    {
+     "fecha": "2026-12-13",
+     "titulo": "Kering toca mínimos del año y pierde un 44% en 2026",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/luxus-aktien-dezember-2026-kering-jahrestief-hermes-lvmh-ferrari-loreal-2026-12"
+    }
+   ]
   },
   "L'Oréal": {
-   "revisado": "2026-12-12"
+   "revisado": "2026-12-20",
+   "resumen": "Hasta el 11 de diciembre ganaba un 25,8% en 2026 y un 21,6% en el cuarto trimestre, con máximo anual el 8 de diciembre.",
+   "titulares": [
+    {
+     "fecha": "2026-12-13",
+     "titulo": "L'Oréal gana un 26% en el año y marca máximos el 8 de diciembre",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/luxus-aktien-dezember-2026-kering-jahrestief-hermes-lvmh-ferrari-loreal-2026-12"
+    }
+   ]
   },
   "Lanxess": {
-   "revisado": "2026-12-12",
+   "revisado": "2026-12-20",
    "resumen": "Muy volátil cerca de mínimos de diez años: subió un 5% el 7 de diciembre, por encima de 12 €, y cayó un 5,1% el día 10, hasta 11,25 €.",
    "titulares": [
     {
@@ -1902,21 +2008,40 @@
    ]
   },
   "LVMH": {
-   "revisado": "2026-12-12",
-   "resumen": "Pierde un 36% en un año. El 9 de diciembre volvía a rozar los 400 € tras ceder el día 8.",
+   "revisado": "2026-12-20",
+   "resumen": "Perdió un 2,7% en la semana hasta el 11 de diciembre y cae un 39,8% en 2026, cerca de su mínimo de octubre.",
    "titulares": [
+    {
+     "fecha": "2026-12-13",
+     "titulo": "LVMH pierde casi un 40% en 2026, cerca de su mínimo de octubre",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/luxus-aktien-dezember-2026-kering-jahrestief-hermes-lvmh-ferrari-loreal-2026-12"
+    },
     {
      "fecha": "2026-12-09",
      "titulo": "LVMH vuelve a rozar los 400 € y borra la caída del día anterior",
      "fuente": "Idéal Investisseur",
      "url": "https://www.ideal-investisseur.fr/actions-b/laction-lvmh-revient-au-contact-des-400-et-efface-son-repli-de-la-veille/31345.html"
     }
-   ]
+   ],
+   "variacion": {
+    "cambio": "−2,7%",
+    "tendencia": "down",
+    "periodo": "7 días",
+    "hasta": "2026-12-11",
+    "fuente": "Börse Express"
+   }
   },
   "Mercedes-Benz": {
-   "revisado": "2026-12-12",
-   "resumen": "Tocó mínimos del año (unos 36 €) el 9 y 10 de diciembre; pierde en torno a un 38% en 2026. Su director financiero se irá en marzo de 2027.",
+   "revisado": "2026-12-20",
+   "resumen": "Pierde un 38,9% en 2026 hasta el 11 de diciembre; el 16 de diciembre bajó un 1,8% con el resto de fabricantes.",
    "titulares": [
+    {
+     "fecha": "2026-12-16",
+     "titulo": "Mercedes-Benz cae un 1,8% en un mal día para el automóvil alemán",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-16"
+    },
     {
      "fecha": "2026-12-10",
      "titulo": "El director financiero de Mercedes dejará el grupo en marzo de 2027",
@@ -1932,19 +2057,26 @@
    ]
   },
   "Munich Re": {
-   "revisado": "2026-12-12",
+   "revisado": "2026-12-20",
    "titulares": [
+    {
+     "fecha": "2026-12-18",
+     "titulo": "Munich Re sube un 1,7% con las aseguradoras en cabeza",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/dax-aktuell"
+    },
     {
      "fecha": "2026-12-07",
      "titulo": "Munich Re sube un 2% como refugio frente a cíclicas e IA",
      "fuente": "aktiencheck",
      "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-gewinner-verlierer-2026-12-07"
     }
-   ]
+   ],
+   "resumen": "El 18 de diciembre subió un 1,7% hasta 578,20 €, en un día de demanda para las aseguradoras."
   },
   "Nokia": {
-   "revisado": "2026-12-12",
-   "resumen": "Cayó un 5% en Nueva York el 16 de noviembre al saberse que Nvidia vendió más de la mitad de su participación.",
+   "revisado": "2026-12-20",
+   "resumen": "Sube un 9,6% en la semana con la recuperación tecnológica; BT amplió su contrato con Nokia hasta 2034.",
    "titulares": [
     {
      "fecha": "2026-11-16",
@@ -1952,12 +2084,25 @@
      "fuente": "Stocktwits",
      "url": "https://stocktwits.com/news-articles/markets/equity/nok-nvidia-dumps-more-than-half-nokia-stake-ai-push-asus-deal/cNbahJWR9gN"
     }
-   ]
+   ],
+   "variacion": {
+    "cambio": "+9,6%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-18",
+    "fuente": "Börse Express"
+   }
   },
   "Novo Nordisk": {
-   "revisado": "2026-12-12",
-   "resumen": "Subió casi un 4% el 3 de diciembre en EE. UU. tras aprobar la FDA la pastilla de Ozempic de 25 mg; en 2026 aún pierde más de un 16%.",
+   "revisado": "2026-12-20",
+   "resumen": "Cae un 4,7% en la semana. El 8 de diciembre pidió en Brasil la aprobación de CagriSema contra la obesidad.",
    "titulares": [
+    {
+     "fecha": "2026-12-17",
+     "titulo": "Novo Nordisk sigue recomprando acciones y pide aprobar CagriSema en Brasil",
+     "fuente": "Börse Express",
+     "url": "https://www.boerse-express.com/news/articles/novo-nordisk-aktie-der-rueckkauf-rollt-weiter-972496"
+    },
     {
      "fecha": "2026-12-03",
      "titulo": "La FDA aprueba la pastilla de Ozempic de 25 mg y Novo sube",
@@ -1969,17 +2114,18 @@
      "titulo": "La FDA aprueba el Ozempic oral de 25 mg; llegará a EE. UU. en enero de 2027",
      "fuente": "Newsquawk",
      "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---3rd-december-2026"
-    },
-    {
-     "fecha": "2026-11-13",
-     "titulo": "Novo Nordisk mejora previsiones de 2026, pero bajará precios en EE. UU.",
-     "fuente": "Aktienwelt360",
-     "url": "https://www.aktienwelt360.de/2026/11/13/novo-nordisk-aktie-das-muss-fuer-einen-turnaround-2027-passieren/"
     }
-   ]
+   ],
+   "variacion": {
+    "cambio": "−4,7%",
+    "tendencia": "down",
+    "periodo": "7 días",
+    "hasta": "2026-12-18",
+    "fuente": "Börse Express"
+   }
   },
   "Porsche": {
-   "revisado": "2026-12-12",
+   "revisado": "2026-12-20",
    "titulares": [
     {
      "fecha": "2026-12-08",
@@ -1997,7 +2143,7 @@
    "resumen": "Ronda los 45-46 € en diciembre. Llama a revisión más de 51.000 911 y Panamera por un fallo en el airbag del volante."
   },
   "Prosus": {
-   "revisado": "2026-12-12",
+   "revisado": "2026-12-20",
    "titulares": [
     {
      "fecha": "2026-12-09",
@@ -2005,36 +2151,50 @@
      "fuente": "aktiencheck",
      "url": "https://aktiencheck.de/artikel/aex-analyse-des-tages-gewinner-verlierer-2026-12-09"
     }
-   ]
+   ],
+   "resumen": "Sube un 0,4% en la semana; hasta el 11 de diciembre perdía un 39% en 2026.",
+   "variacion": {
+    "cambio": "+0,4%",
+    "tendencia": "flat",
+    "periodo": "7 días",
+    "hasta": "2026-12-18",
+    "fuente": "Börse Express"
+   }
   },
   "Rheinmetall": {
-   "revisado": "2026-12-12",
-   "resumen": "Cayó un 2,8% el 7 de diciembre por recogida de beneficios en defensa; lleva semanas buscando suelo cerca de 778 €.",
+   "revisado": "2026-12-20",
+   "resumen": "Cayó un 5,2% el 16 de diciembre por las dudas de Citigroup sobre el sector de defensa; es el peor del DAX en 2026 (−49,6%).",
    "titulares": [
+    {
+     "fecha": "2026-12-18",
+     "titulo": "Rheinmetall baja un 1,4% pese a un nuevo pedido de munición SMArt155",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/dax-aktuell"
+    },
+    {
+     "fecha": "2026-12-16",
+     "titulo": "Rheinmetall se hunde un 5,2% por las dudas sobre la defensa en 2027",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-16"
+    },
     {
      "fecha": "2026-12-07",
      "titulo": "Rheinmetall cae un 2,8% con la recogida de beneficios en defensa",
      "fuente": "aktiencheck",
      "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-gewinner-verlierer-2026-12-07"
-    },
-    {
-     "fecha": "2026-11-30",
-     "titulo": "Rheinmetall rebaja sus objetivos a medio plazo en su día del inversor",
-     "fuente": "stock3",
-     "url": "https://stock3.com/news/evening-flash-rheinmetall-senkt-mittelfristziele-dax-leicht-im-minus-17421078"
-    },
-    {
-     "fecha": "2026-11-30",
-     "titulo": "Rheinmetall, el valor que más cae del DAX (−2,8% a mediodía)",
-     "fuente": "RTTNews",
-     "url": "https://www.finanzen.at/nachrichten/aktien/dax-extends-gains-on-monday-1036808582"
     }
    ]
   },
   "Safran": {
-   "revisado": "2026-12-12",
-   "resumen": "Ha acordado comprar la griega Theon International a 47 € por acción, una operación que disparó a Theon más de un 40%.",
+   "revisado": "2026-12-20",
+   "resumen": "Baja un 0,8% en la semana. Firmó un contrato de servicios para equipos del A350 con China Aviation Supplies.",
    "titulares": [
+    {
+     "fecha": "2026-12-10",
+     "titulo": "Safran sube tras un contrato de mantenimiento del A350 con China",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/safran-aktie-eurostoxx50-gewinner-am-morgen-2026-12-10"
+    },
     {
      "fecha": "2026-12-03",
      "titulo": "Safran comprará Theon International a 47 € por acción",
@@ -2047,48 +2207,100 @@
      "fuente": "El Folio",
      "url": "https://elfolio.es/bolsa-hoy-2-diciembre-2026/"
     }
-   ]
+   ],
+   "variacion": {
+    "cambio": "−0,8%",
+    "tendencia": "down",
+    "periodo": "7 días",
+    "hasta": "2026-12-18",
+    "fuente": "Börse Express"
+   }
   },
   "Sanofi": {
-   "revisado": "2026-12-12"
+   "revisado": "2026-12-20",
+   "resumen": "Baja un 1,8% en la semana. A finales de noviembre anunció la compra de Insmed por unos 37.000 millones de euros.",
+   "variacion": {
+    "cambio": "−1,8%",
+    "tendencia": "down",
+    "periodo": "7 días",
+    "hasta": "2026-12-19",
+    "fuente": "Börse Express"
+   },
+   "titulares": [
+    {
+     "fecha": "2026-12-04",
+     "titulo": "Berenberg rebaja a Sanofi tras la compra de Insmed",
+     "fuente": "Börse Express",
+     "url": "https://www.boerse-express.com/news/articles/sanofi-aktie-berenberg-zieht-die-reissleine-969238"
+    }
+   ]
   },
   "SAP": {
-   "revisado": "2026-12-12",
-   "resumen": "El 9 de diciembre subía un 1,8% hasta unos 194 €, siguiendo la recuperación del software tras la caída de noviembre. Su peso en el DAX bajará al 15% el 23 de diciembre.",
+   "revisado": "2026-12-20",
+   "resumen": "Semana de vaivenes: −2,45% el 16 de diciembre hasta 179 € y +2,1% el 18 hasta 187,20 €.",
    "titulares": [
+    {
+     "fecha": "2026-12-18",
+     "titulo": "SAP sube un 2,1% hasta 187,20 € tras recuperarse de las pérdidas",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/dax-aktuell"
+    },
+    {
+     "fecha": "2026-12-16",
+     "titulo": "SAP cae un 2,5% sin noticias de la empresa",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-16"
+    },
     {
      "fecha": "2026-12-09",
      "titulo": "SAP sube un 1,8% y sigue la recuperación del software",
      "fuente": "aktiencheck",
      "url": "https://aktiencheck.de/artikel/dax-analyse-am-mittag-mtu-bayer-vw-rwe-fmc-2026-12-09"
-    },
-    {
-     "fecha": "2026-11-27",
-     "titulo": "SAP estudiaría recortar al menos 10.000 empleos",
-     "fuente": "stock3",
-     "url": "https://stock3.com/news/midday-flash-infineon-springt-nach-chinas-boersenhilfen-um-43-prozent-17417706"
     }
    ]
   },
   "Schneider Electric": {
-   "revisado": "2026-12-12"
+   "revisado": "2026-12-20",
+   "resumen": "El 17 de diciembre subió un 3% hasta 227,80 €, pero pierde un 5,7% en el último mes y un 18,5% en tres meses.",
+   "variacion": {
+    "cambio": "−5,7%",
+    "tendencia": "down",
+    "periodo": "1 mes",
+    "hasta": "2026-12-17",
+    "fuente": "Idéal Investisseur"
+   },
+   "titulares": [
+    {
+     "fecha": "2026-12-17",
+     "titulo": "Schneider Electric sube un 3% y vuelve por encima de 225 €",
+     "fuente": "Idéal Investisseur",
+     "url": "https://www.ideal-investisseur.fr/en/stock-news/schneider-electric-shares-back-above-eur225-erasing-the-december-11-decline/31944.html"
+    }
+   ]
   },
   "Siemens": {
-   "revisado": "2026-12-12",
+   "revisado": "2026-12-20",
    "titulares": [
+    {
+     "fecha": "2026-12-17",
+     "titulo": "Siemens rebota un 3,7% en una buena sesión del DAX",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/beste-dax-aktien-2026-17-12-2026"
+    },
+    {
+     "fecha": "2026-12-16",
+     "titulo": "Siemens cae un 2,6% por la subida de la rentabilidad de los bonos",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-16"
+    },
     {
      "fecha": "2026-12-07",
      "titulo": "Siemens baja un 1,5% por los débiles pedidos industriales alemanes",
      "fuente": "aktiencheck",
      "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-gewinner-verlierer-2026-12-07"
-    },
-    {
-     "fecha": "2026-11-16",
-     "titulo": "Siemens baja un 2,5% en una sesión de dudas en el DAX",
-     "fuente": "stock3",
-     "url": "https://stock3.com/news/midday-flash-wehretat-fuer-2027-beschlossen-ruestungswerte-springen-17396937"
     }
-   ]
+   ],
+   "resumen": "Bajó un 2,6% el 16 de diciembre por la subida de los tipos de los bonos y rebotó un 3,7% el 17."
   },
   "Siemens Energy": {
    "revisado": "2026-12-12",
@@ -2565,15 +2777,7 @@
   },
   "American Express": {
    "revisado": "2026-12-13",
-   "resumen": "A 4 de noviembre la acción bajaba un 12% en 2026, aunque subía un 7,5% en el último mes; elevó su previsión de beneficio anual.",
-   "titulares": [
-    {
-     "fecha": "2026-11-04",
-     "titulo": "American Express cae un 12% en 2026 pese a ingresos récord",
-     "fuente": "TIKR",
-     "url": "https://www.tikr.com/blog/american-express-is-down-12-in-2026-what-its-latest-quarter-says-about-the-rebound"
-    }
-   ]
+   "resumen": "A 4 de noviembre la acción bajaba un 12% en 2026, aunque subía un 7,5% en el último mes; elevó su previsión de beneficio anual."
   },
   "Anthropic": {
    "revisado": "2026-12-13",
@@ -2656,12 +2860,6 @@
      "titulo": "Arm cae un 4,7% arrastrada por las ventas en valores de IA",
      "fuente": "The Motley Fool",
      "url": "https://www.fool.com/investing/2026/12/07/why-arm-stock-was-falling-today/"
-    },
-    {
-     "fecha": "2026-11-04",
-     "titulo": "Arm cae un 5% tras resultados pese a superar previsiones",
-     "fuente": "investingLive",
-     "url": "https://investinglive.com/stocks/arm-shares-fall-5-after-hours-despite-q2-beat-as-outlook-only-edges-past-forecasts/"
     }
    ]
   },
@@ -3650,15 +3848,7 @@
   },
   "Stanley Black & Decker": {
    "revisado": "2026-12-16",
-   "resumen": "Se disparó un 15,5% el 4 de noviembre tras sus resultados y una nueva recompra de acciones de 1.000 M$.",
-   "titulares": [
-    {
-     "fecha": "2026-11-04",
-     "titulo": "Stanley Black & Decker se dispara un 15,5% tras resultados y recompra",
-     "fuente": "StockStory",
-     "url": "https://stockstory.org/us/stocks/nyse/swk/news/why-up-down/why-is-stanley-black-and-decker-swk-stock-soaring-today"
-    }
-   ]
+   "resumen": "Se disparó un 15,5% el 4 de noviembre tras sus resultados y una nueva recompra de acciones de 1.000 M$."
   },
   "Starbucks": {
    "revisado": "2026-12-16"
@@ -3988,16 +4178,15 @@
  },
  "enNuestrasNoticias": {
   "IBEX 35": {
-   "fecha": "2026-12-19",
-   "titulo": "El IBEX remonta el viernes y casi empata la semana",
-   "cambio": "−0,2% semana",
-   "tendencia": "flat"
+   "fecha": "2026-12-20",
+   "titulo": "IBEX 35: 19.003,5",
+   "cambio": "+0,88%",
+   "tendencia": "up"
   },
   "Euro Stoxx 50": {
-   "fecha": "2026-12-19",
-   "titulo": "Euro Stoxx 50: 6.120,59",
-   "cambio": "+1,15%",
-   "tendencia": "up"
+   "fecha": "2026-12-20",
+   "titulo": "Punto de partida para la semana de Navidad",
+   "frase": "Cierres del viernes 18: IBEX 35 en 19.003,5 (+0,88%), Euro Stoxx 50 en 6.120,59, S&P 500 en 7.301,33 y Nasdaq en 24.888,18."
   },
   "DAX": {
    "fecha": "2026-12-19",
@@ -4021,16 +4210,13 @@
    "frase": "El Euro Stoxx 50 gana un 1,72%, el DAX un 1,42% y el FTSE MIB italiano un 2,04%."
   },
   "S&P 500": {
-   "fecha": "2026-12-19",
-   "titulo": "S&P 500: +3,3% en la semana",
-   "cambio": "+3,3% semana",
-   "tendencia": "up"
+   "fecha": "2026-12-20",
+   "titulo": "Un concepto: el PCE, la inflación que mira la Fed"
   },
   "Nasdaq": {
-   "fecha": "2026-12-19",
-   "titulo": "El Nasdaq sube un 5,5% y Wall Street corta dos semanas rojas",
-   "cambio": "+3,3% semana",
-   "tendencia": "up"
+   "fecha": "2026-12-20",
+   "titulo": "Punto de partida para la semana de Navidad",
+   "frase": "Cierres del viernes 18: IBEX 35 en 19.003,5 (+0,88%), Euro Stoxx 50 en 6.120,59, S&P 500 en 7.301,33 y Nasdaq en 24.888,18."
   },
   "Dow Jones": {
    "fecha": "2026-12-19",
@@ -4061,9 +4247,9 @@
    "titulo": "La cripto de Trump se hunde un 50% en un día"
   },
   "Brent": {
-   "fecha": "2026-12-19",
-   "titulo": "Brent: 90,28 $",
-   "cambio": "+5,9% semana",
+   "fecha": "2026-12-20",
+   "titulo": "Brent, euro y bitcoin",
+   "cambio": "+0,69%",
    "tendencia": "up"
   },
   "Oro": {
@@ -4073,8 +4259,8 @@
    "tendencia": "down"
   },
   "EUR/USD": {
-   "fecha": "2026-12-19",
-   "titulo": "Semana de Navidad: inflación y PIB de EE. UU. el miércoles"
+   "fecha": "2026-12-20",
+   "titulo": "Un concepto: el PCE, la inflación que mira la Fed"
   },
   "Acciona": {
    "fecha": "2026-12-19",
@@ -4120,9 +4306,10 @@
    "tendencia": "up"
   },
   "Santander": {
-   "fecha": "2026-12-17",
-   "titulo": "Tercer día rojo de la banca: IBEX en 18.785",
-   "frase": "Pesan CaixaBank (−1,71%), BBVA (−1,60%) y Santander (−1,48%) en la víspera del BCE."
+   "fecha": "2026-12-20",
+   "titulo": "Brasil recorta a la mitad lo que espera crecer en 2027",
+   "cambio": "−0,7 pp",
+   "tendencia": "down"
   },
   "Bankinter": {
    "fecha": "2026-12-10",
