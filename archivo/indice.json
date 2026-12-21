@@ -1,6 +1,12 @@
 {
   "dias": [
     {
+      "fecha": "2026-12-21",
+      "fechaTexto": "Lunes 21 dic 2026",
+      "titular": "Asia abre la semana en verde: el Nikkei sube un 1,3%",
+      "noticias": 12
+    },
+    {
       "fecha": "2026-12-20",
       "fechaTexto": "Domingo 20 dic 2026",
       "titular": "Punto de partida para la semana de Navidad",

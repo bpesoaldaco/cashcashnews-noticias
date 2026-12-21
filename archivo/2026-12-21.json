@@ -1,0 +1,622 @@
+{
+ "fecha": "2026-12-21",
+ "fechaTexto": "Lunes 21 dic 2026",
+ "actualizado": "04:57 (hora de Madrid)",
+ "aviso": "Contenido solo informativo y educativo. No es asesoramiento financiero ni una recomendación de compra o venta. Haz tu propia investigación.",
+ "indicadores": [
+  {
+   "id": "ibex",
+   "nombre": "IBEX 35",
+   "valor": "19.003,5",
+   "cambio": "+0,88%",
+   "tendencia": "up"
+  },
+  {
+   "id": "eurostoxx",
+   "nombre": "Euro Stoxx 50",
+   "valor": "6.120,59",
+   "cambio": "+1,15%",
+   "tendencia": "up"
+  },
+  {
+   "id": "dax",
+   "nombre": "DAX",
+   "valor": "25.464,88",
+   "cambio": "+1,15%",
+   "tendencia": "up"
+  },
+  {
+   "id": "sp500",
+   "nombre": "S&P 500",
+   "valor": "7.301,33",
+   "cambio": "+1,46%",
+   "tendencia": "up"
+  },
+  {
+   "id": "nasdaq",
+   "nombre": "Nasdaq",
+   "valor": "24.888,18",
+   "cambio": "+1,92%",
+   "tendencia": "up"
+  },
+  {
+   "id": "brent",
+   "nombre": "Brent",
+   "valor": "90,71 $",
+   "cambio": "+0,8%",
+   "tendencia": "up"
+  },
+  {
+   "id": "oro",
+   "nombre": "Oro",
+   "valor": "3.666,80 $",
+   "cambio": "−0,3%",
+   "tendencia": "down"
+  },
+  {
+   "id": "eurusd",
+   "nombre": "EUR/USD",
+   "valor": "1,0684",
+   "cambio": "−0,02%",
+   "tendencia": "flat"
+  }
+ ],
+ "stories": [
+  {
+   "id": "mercados",
+   "titulo": "Mercados",
+   "emoji": "📊",
+   "color": "#0EA5E9",
+   "slides": [
+    {
+     "titulo": "Lunes 21 de diciembre",
+     "texto": "Empieza la semana de Navidad con Asia al alza y el Brent por encima de 90 $. Europa aún no ha abierto: parte de los cierres del viernes."
+    },
+    {
+     "titulo": "Asia abre la semana en verde: el Nikkei sube un 1,3%",
+     "texto": "Tras el buen viernes de Wall Street, el Nikkei gana un 1,3% (61.236), el Kospi un 1% y Hong Kong un 0,7%. Los anuncios de gasto en IA de grandes tecnológicas calman las dudas.",
+     "dato": "61.236",
+     "cambio": "+1,3%",
+     "tendencia": "up",
+     "valores": [
+      "Nikkei 225",
+      "Kospi"
+     ],
+     "paraTi": "Si tienes un fondo indexado mundial, Japón y Corea pesan poco en él. Un día así apenas mueve tu saldo."
+    },
+    {
+     "titulo": "El Brent pasa de 90 $ tras los ataques sauditas en Yemen",
+     "texto": "El Brent sube un 0,8%, hasta 90,71 $, y el WTI otro 0,8%, hasta 81,36 $. Pesa la tensión en Oriente Medio tras los bombardeos de la coalición saudí contra los hutíes.",
+     "dato": "90,71 $",
+     "cambio": "+0,8%",
+     "tendencia": "up",
+     "valores": [
+      "Brent",
+      "Repsol"
+     ],
+     "paraTi": "El petróleo caro tarda unas semanas en llegar a la gasolinera. Si viajas en coche estas fiestas, el depósito puede salir algo más caro."
+    }
+   ]
+  },
+  {
+   "id": "espana",
+   "titulo": "España",
+   "emoji": "🇪🇸",
+   "color": "#E11D48",
+   "slides": [
+    {
+     "titulo": "El IBEX parte de 19.003,5 puntos",
+     "texto": "El viernes subió un 0,88% y salvó los 19.000 puntos. La semana tendrá media sesión el jueves 24 y no habrá bolsa el viernes 25.",
+     "dato": "19.003,5",
+     "cambio": "+0,88%",
+     "tendencia": "up",
+     "valores": [
+      "IBEX 35"
+     ]
+    },
+    {
+     "titulo": "Cellnex, ACS y Santander, los rezagados del IBEX en 2026",
+     "texto": "Son los tres valores del IBEX que peor lo han hecho este año, según Bolsamanía. ACS cae cerca de un 40% desde su máximo histórico de principios de mayo.",
+     "valores": [
+      "Cellnex",
+      "ACS",
+      "Santander",
+      "IBEX 35"
+     ],
+     "paraTi": "Santander pesa mucho en el IBEX, así que su mal año se nota en los fondos que siguen al índice. Como cliente del banco no te afecta."
+    },
+    {
+     "titulo": "Viscofan paga hoy 1,434 € por acción de dividendo",
+     "texto": "Es el pago en efectivo de su dividendo. Esta semana también pagan Elecnor, Metrovacesa y Prim, y Sabadell cotiza el jueves sin su dividendo de 0,07 €.",
+     "dato": "1,434 €",
+     "valores": [
+      "Viscofan",
+      "Elecnor",
+      "Banco Sabadell"
+     ],
+     "paraTi": "Solo afecta a quien tiene estas acciones. El dividendo tributa en el IRPF como rendimiento del capital: Hacienda retiene una parte al cobrarlo."
+    },
+    {
+     "titulo": "Casi la mitad de las compras de cripto en España son de menos de 50 €",
+     "texto": "Según datos de la plataforma Venga, el 49% de las compras de 2026 fueron de 50 € o menos (42% en 2025). Bitcoin baja del 42% al 29,8% de lo comprado.",
+     "dato": "49%",
+     "valores": [
+      "Bitcoin"
+     ],
+     "paraTi": "Comprar poco a poco reparte el precio de entrada, pero las criptos pueden caer mucho y no tienen la garantía de los depósitos bancarios."
+    }
+   ]
+  },
+  {
+   "id": "europa",
+   "titulo": "Europa",
+   "emoji": "🇪🇺",
+   "color": "#6366F1",
+   "slides": [
+    {
+     "titulo": "Europa cerró el viernes al alza",
+     "texto": "El Euro Stoxx 50 subió un 1,15% (6.120,59) y el DAX otro 1,15% (25.464,88). El euro arranca el lunes a 1,0684 dólares.",
+     "cambio": "+1,15%",
+     "tendencia": "up",
+     "valores": [
+      "Euro Stoxx 50",
+      "DAX",
+      "EUR/USD"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eeuu",
+   "titulo": "EE. UU.",
+   "emoji": "🇺🇸",
+   "color": "#10B981",
+   "slides": [
+    {
+     "titulo": "Wall Street cerró el viernes con el Nasdaq a +1,9%",
+     "texto": "El viernes el S&P 500 subió un 1,46% (7.301,33), el Nasdaq un 1,92% y el Dow Jones un 1,2% (49.574,63). Los futuros llegan a una semana corta por Navidad.",
+     "dato": "7.301",
+     "cambio": "+1,46%",
+     "tendencia": "up",
+     "valores": [
+      "S&P 500",
+      "Nasdaq",
+      "Dow Jones"
+     ],
+     "paraTi": "El S&P 500 es la base de muchos fondos indexados y planes de pensiones. Esta semana habrá poco volumen por las fiestas."
+    },
+    {
+     "titulo": "El Senado de EE. UU. aprueba tres leyes sobre chips",
+     "texto": "Son leyes sobre la exportación de chips que aún necesita aprobar la Cámara de Representantes, que se espera que vote hoy. Es clave para empresas como Nvidia, que vende a China.",
+     "valores": [
+      "Nvidia",
+      "Nasdaq"
+     ],
+     "paraTi": "Nvidia es una de las empresas que más pesa en el S&P 500 y el Nasdaq. Si tienes un fondo indexado de EE. UU., sus vaivenes se notan en él."
+    }
+   ]
+  },
+  {
+   "id": "economia",
+   "titulo": "Economía",
+   "emoji": "🏛",
+   "color": "#14B8A6",
+   "slides": [
+    {
+     "titulo": "Renfe confirma el robo de datos de sus clientes",
+     "texto": "Nuevo ciberataque: se han llevado correos, teléfonos, contraseñas cifradas y números de la tarjeta Más Renfe. La empresa dice que no hay tarjetas bancarias ni DNI afectados.",
+     "paraTi": "Si viajas en tren, Renfe pide cambiar tu contraseña y desconfiar de mensajes que pidan datos o códigos. Sirve para esquivar timos estas fiestas."
+    },
+    {
+     "titulo": "La luz paga 2,3 veces más impuestos que el gas en la UE",
+     "texto": "Según Bruegel, la electricidad sigue en el 23% del consumo final de energía de la UE desde hace una década. Pide bajar impuestos a la luz para que compense electrificar.",
+     "dato": "23%",
+     "valores": [
+      "Iberdrola"
+     ],
+     "paraTi": "Hoy en Europa calentar con electricidad sale más caro que con gas por los impuestos. Si cambian, una bomba de calor se pagaría antes."
+    },
+    {
+     "titulo": "Los fármacos para adelgazar cambian la cena de Navidad",
+     "texto": "ING calcula que el mercado de estos fármacos llegará a 100.000 M$ en 2027. En la UE ya los usa cerca del 3% de los adultos, y quien los toma gasta menos en comida.",
+     "dato": "100.000 M$",
+     "valores": [
+      "Novo Nordisk",
+      "Eli Lilly"
+     ],
+     "paraTi": "Si los usas o los usa alguien en casa, la compra del súper puede bajar. Para las empresas de alimentación es un cambio lento, de años."
+    },
+    {
+     "titulo": "La semana que viene: PCE, PIB y bolsa a medio gas",
+     "texto": "Martes 22: El Gordo y confianza del consumidor de EE. UU. Miércoles 23: PIB de España y, a las 14:30, PCE y PIB de EE. UU. Jueves 24: media sesión. Viernes 25: bolsas cerradas.",
+     "valores": [
+      "S&P 500",
+      "IBEX 35",
+      "EUR/USD"
+     ],
+     "paraTi": "Si el PCE sale alto, la Fed lo tendrá más difícil para dejar de subir tipos. Con menos volumen por Navidad, cualquier dato mueve más los precios."
+    }
+   ]
+  },
+  {
+   "id": "ideas",
+   "titulo": "Ideas",
+   "emoji": "💡",
+   "color": "#F59E0B",
+   "slides": [
+    {
+     "titulo": "Esto no son recomendaciones",
+     "texto": "Son ideas para investigar por tu cuenta, cada una con su riesgo. No es asesoramiento financiero.",
+     "aviso": true
+    },
+    {
+     "titulo": "Idea: alimentación frente a los fármacos para adelgazar",
+     "texto": "Por qué es interesante: ING ve gastos de comida más bajos en quien toma estos fármacos. Riesgo: el efecto real en las ventas es lento y difícil de medir.",
+     "aviso": true,
+     "valores": [
+      "Novo Nordisk",
+      "Eli Lilly"
+     ]
+    },
+    {
+     "titulo": "Idea: los rezagados del IBEX para 2027",
+     "texto": "Por qué es interesante: Cellnex, ACS y Santander son los que peor lo han hecho en 2026. Riesgo: lo que cae puede seguir cayendo si sus problemas siguen ahí.",
+     "aviso": true,
+     "valores": [
+      "Cellnex",
+      "ACS",
+      "Santander"
+     ]
+    },
+    {
+     "titulo": "Idea: la electrificación si bajan los impuestos a la luz",
+     "texto": "Por qué es interesante: Bruegel pide igualar impuestos de luz y gas para que compense electrificar. Riesgo: depende de decisiones políticas que pueden no llegar.",
+     "aviso": true,
+     "valores": [
+      "Iberdrola"
+     ]
+    },
+    {
+     "titulo": "Idea: las empresas que pagan dividendo en Navidad",
+     "texto": "Por qué es interesante: Viscofan, Elecnor, Metrovacesa y Prim pagan esta semana. Riesgo: el dividendo no está garantizado y la acción baja al descontarlo.",
+     "aviso": true,
+     "valores": [
+      "Viscofan",
+      "Elecnor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "agenda",
+   "titulo": "Agenda",
+   "emoji": "📅",
+   "color": "#8B5CF6",
+   "slides": [
+    {
+     "titulo": "02:15 · Tipos de referencia de China",
+     "texto": "El banco central chino fija sus tipos de préstamo a uno y cinco años, ahora en el 3% y el 3,5%. Influye en el ánimo de Asia y de las materias primas."
+    },
+    {
+     "titulo": "09:00 · Apertura de las bolsas europeas",
+     "texto": "El IBEX parte de 19.003,5 puntos, con Asia al alza y el Brent por encima de 90 $."
+    },
+    {
+     "titulo": "Viscofan paga su dividendo",
+     "texto": "1,434 € brutos por acción, en efectivo."
+    },
+    {
+     "titulo": "15:30 · Apertura de Wall Street",
+     "texto": "Primera sesión de una semana corta: el jueves cierra antes y el viernes no abre."
+    },
+    {
+     "titulo": "16:00 · Confianza del consumidor de la eurozona",
+     "texto": "Dato adelantado de diciembre. Mide el ánimo de las familias para gastar en plenas compras de Navidad."
+    },
+    {
+     "titulo": "La Cámara de EE. UU. vota leyes sobre chips",
+     "texto": "Se espera la votación de las leyes de exportación de chips que ya aprobó el Senado. Hora sin confirmar."
+    }
+   ]
+  }
+ ],
+ "reels": [
+  {
+   "categoria": "Mercados",
+   "emoji": "📊",
+   "color": "#0EA5E9",
+   "titulo": "Asia abre la semana en verde: el Nikkei sube un 1,3%",
+   "texto": "Tras el buen viernes de Wall Street, el Nikkei gana un 1,3% (61.236), el Kospi un 1% y Hong Kong un 0,7%. Los anuncios de gasto en IA de grandes tecnológicas calman las dudas.",
+   "dato": "61.236",
+   "cambio": "+1,3%",
+   "tendencia": "up",
+   "valores": [
+    "Nikkei 225",
+    "Kospi"
+   ],
+   "paraTi": "Si tienes un fondo indexado mundial, Japón y Corea pesan poco en él. Un día así apenas mueve tu saldo.",
+   "fuente": "Yahoo Finanzas / AP",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html"
+  },
+  {
+   "categoria": "Mercados",
+   "emoji": "📊",
+   "color": "#0EA5E9",
+   "titulo": "El Brent pasa de 90 $ tras los ataques sauditas en Yemen",
+   "texto": "El Brent sube un 0,8%, hasta 90,71 $, y el WTI otro 0,8%, hasta 81,36 $. Pesa la tensión en Oriente Medio tras los bombardeos de la coalición saudí contra los hutíes.",
+   "dato": "90,71 $",
+   "cambio": "+0,8%",
+   "tendencia": "up",
+   "valores": [
+    "Brent",
+    "Repsol"
+   ],
+   "paraTi": "El petróleo caro tarda unas semanas en llegar a la gasolinera. Si viajas en coche estas fiestas, el depósito puede salir algo más caro.",
+   "fuente": "Yahoo Finanzas / AP",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html"
+  },
+  {
+   "categoria": "EE. UU.",
+   "emoji": "🇺🇸",
+   "color": "#10B981",
+   "titulo": "El Senado de EE. UU. aprueba tres leyes sobre chips",
+   "texto": "Son leyes sobre la exportación de chips que aún necesita aprobar la Cámara de Representantes, que se espera que vote hoy. Es clave para empresas como Nvidia, que vende a China.",
+   "valores": [
+    "Nvidia",
+    "Nasdaq"
+   ],
+   "paraTi": "Nvidia es una de las empresas que más pesa en el S&P 500 y el Nasdaq. Si tienes un fondo indexado de EE. UU., sus vaivenes se notan en él.",
+   "fuente": "Yahoo Finanzas / AP",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html"
+  },
+  {
+   "categoria": "España",
+   "emoji": "🇪🇸",
+   "color": "#E11D48",
+   "titulo": "Cellnex, ACS y Santander, los rezagados del IBEX en 2026",
+   "texto": "Son los tres valores del IBEX que peor lo han hecho este año, según Bolsamanía. ACS cae cerca de un 40% desde su máximo histórico de principios de mayo.",
+   "valores": [
+    "Cellnex",
+    "ACS",
+    "Santander",
+    "IBEX 35"
+   ],
+   "paraTi": "Santander pesa mucho en el IBEX, así que su mal año se nota en los fondos que siguen al índice. Como cliente del banco no te afecta.",
+   "fuente": "Bolsamanía",
+   "url": "https://www.bolsamania.com/noticias/analisis-tecnico/estos-han-sido-los-perros-del-ibex-en-este-2026--24480146.html"
+  },
+  {
+   "categoria": "España",
+   "emoji": "🇪🇸",
+   "color": "#E11D48",
+   "titulo": "Viscofan paga hoy 1,434 € por acción de dividendo",
+   "texto": "Es el pago en efectivo de su dividendo. Esta semana también pagan Elecnor, Metrovacesa y Prim, y Sabadell cotiza el jueves sin su dividendo de 0,07 €.",
+   "dato": "1,434 €",
+   "valores": [
+    "Viscofan",
+    "Elecnor",
+    "Banco Sabadell"
+   ],
+   "paraTi": "Solo afecta a quien tiene estas acciones. El dividendo tributa en el IRPF como rendimiento del capital: Hacienda retiene una parte al cobrarlo.",
+   "fuente": "Bolsamanía",
+   "url": "https://www.bolsamania.com/noticias/mercados/pce-pib-eeuu-grandes-protagonistas-semana-navidad--24481309.html"
+  },
+  {
+   "categoria": "España",
+   "emoji": "🇪🇸",
+   "color": "#E11D48",
+   "titulo": "Casi la mitad de las compras de cripto en España son de menos de 50 €",
+   "texto": "Según datos de la plataforma Venga, el 49% de las compras de 2026 fueron de 50 € o menos (42% en 2025). Bitcoin baja del 42% al 29,8% de lo comprado.",
+   "dato": "49%",
+   "valores": [
+    "Bitcoin"
+   ],
+   "paraTi": "Comprar poco a poco reparte el precio de entrada, pero las criptos pueden caer mucho y no tienen la garantía de los depósitos bancarios.",
+   "fuente": "Bolsamanía",
+   "url": "https://www.bolsamania.com/noticias/criptodivisas/compras-criptos-menos-50-euros-mitad-operaciones-espana--24480896.html"
+  },
+  {
+   "categoria": "Economía",
+   "emoji": "🏛",
+   "color": "#14B8A6",
+   "tema": "bolsillo",
+   "titulo": "Renfe confirma el robo de datos de sus clientes",
+   "texto": "Nuevo ciberataque: se han llevado correos, teléfonos, contraseñas cifradas y números de la tarjeta Más Renfe. La empresa dice que no hay tarjetas bancarias ni DNI afectados.",
+   "paraTi": "Si viajas en tren, Renfe pide cambiar tu contraseña y desconfiar de mensajes que pidan datos o códigos. Sirve para esquivar timos estas fiestas.",
+   "fuente": "Bolsamanía / Europa Press",
+   "url": "https://www.bolsamania.com/noticias/empresas/economia--renfe-sufre-un-nuevo-ciberataque-y-confirma-el-robo-de-datos-a-usuarios--24485405.html"
+  },
+  {
+   "categoria": "Economía",
+   "emoji": "🏛",
+   "color": "#14B8A6",
+   "tema": "politica",
+   "titulo": "La luz paga 2,3 veces más impuestos que el gas en la UE",
+   "texto": "Según Bruegel, la electricidad sigue en el 23% del consumo final de energía de la UE desde hace una década. Pide bajar impuestos a la luz para que compense electrificar.",
+   "dato": "23%",
+   "valores": [
+    "Iberdrola"
+   ],
+   "paraTi": "Hoy en Europa calentar con electricidad sale más caro que con gas por los impuestos. Si cambian, una bomba de calor se pagaría antes.",
+   "fuente": "Bolsamanía / Europa Press",
+   "url": "https://www.bolsamania.com/noticias/empresas/economia--bruegel-advierte-de-que-la-electrificacion-de-la-ue-sigue-estancada-en-el-23-y-pide-reformar-impuestos-y-red--24485873.html"
+  },
+  {
+   "categoria": "Economía",
+   "emoji": "🏛",
+   "color": "#14B8A6",
+   "tema": "global",
+   "titulo": "Los fármacos para adelgazar cambian la cena de Navidad",
+   "texto": "ING calcula que el mercado de estos fármacos llegará a 100.000 M$ en 2027. En la UE ya los usa cerca del 3% de los adultos, y quien los toma gasta menos en comida.",
+   "dato": "100.000 M$",
+   "valores": [
+    "Novo Nordisk",
+    "Eli Lilly"
+   ],
+   "paraTi": "Si los usas o los usa alguien en casa, la compra del súper puede bajar. Para las empresas de alimentación es un cambio lento, de años.",
+   "fuente": "Bolsamanía / ING",
+   "url": "https://www.bolsamania.com/noticias/economia/farmacos-adelgazar-menu-navidad-desafian-industria-alimentaria--24481329.html"
+  },
+  {
+   "categoria": "Economía",
+   "emoji": "🏛",
+   "color": "#14B8A6",
+   "formato": "semana_que_viene",
+   "titulo": "La semana que viene: PCE, PIB y bolsa a medio gas",
+   "texto": "Martes 22: El Gordo y confianza del consumidor de EE. UU. Miércoles 23: PIB de España y, a las 14:30, PCE y PIB de EE. UU. Jueves 24: media sesión. Viernes 25: bolsas cerradas.",
+   "valores": [
+    "S&P 500",
+    "IBEX 35",
+    "EUR/USD"
+   ],
+   "paraTi": "Si el PCE sale alto, la Fed lo tendrá más difícil para dejar de subir tipos. Con menos volumen por Navidad, cualquier dato mueve más los precios.",
+   "fuente": "Bolsamanía",
+   "url": "https://www.bolsamania.com/noticias/mercados/pce-pib-eeuu-grandes-protagonistas-semana-navidad--24481309.html"
+  },
+  {
+   "categoria": "Ideas",
+   "emoji": "💡",
+   "color": "#F59E0B",
+   "aviso": true,
+   "titulo": "Idea: alimentación frente a los fármacos para adelgazar",
+   "texto": "Por qué es interesante: ING ve gastos de comida más bajos en quien toma estos fármacos. Riesgo: el efecto real en las ventas es lento y difícil de medir.",
+   "valores": [
+    "Novo Nordisk",
+    "Eli Lilly"
+   ],
+   "fuente": "Bolsamanía / ING",
+   "url": "https://www.bolsamania.com/noticias/economia/farmacos-adelgazar-menu-navidad-desafian-industria-alimentaria--24481329.html"
+  },
+  {
+   "categoria": "Ideas",
+   "emoji": "💡",
+   "color": "#F59E0B",
+   "aviso": true,
+   "titulo": "Idea: los rezagados del IBEX para 2027",
+   "texto": "Por qué es interesante: Cellnex, ACS y Santander son los que peor lo han hecho en 2026. Riesgo: lo que cae puede seguir cayendo si sus problemas siguen ahí.",
+   "valores": [
+    "Cellnex",
+    "ACS",
+    "Santander"
+   ],
+   "fuente": "Bolsamanía",
+   "url": "https://www.bolsamania.com/noticias/analisis-tecnico/estos-han-sido-los-perros-del-ibex-en-este-2026--24480146.html"
+  }
+ ],
+ "agenda": [
+  {
+   "hora": "02:15",
+   "titulo": "Tipos de referencia de China",
+   "texto": "El banco central chino fija sus tipos de préstamo a uno y cinco años, ahora en el 3% y el 3,5%. Influye en el ánimo de Asia y de las materias primas.",
+   "tipo": "banco_central",
+   "importancia": "media",
+   "pais": "China",
+   "valores": [
+    "Hang Seng"
+   ]
+  },
+  {
+   "hora": "09:00",
+   "titulo": "Apertura de las bolsas europeas",
+   "texto": "El IBEX parte de 19.003,5 puntos, con Asia al alza y el Brent por encima de 90 $.",
+   "tipo": "bolsa",
+   "importancia": "media",
+   "pais": "España",
+   "valores": [
+    "IBEX 35",
+    "Euro Stoxx 50"
+   ]
+  },
+  {
+   "hora": "",
+   "titulo": "Viscofan paga su dividendo",
+   "texto": "1,434 € brutos por acción, en efectivo.",
+   "tipo": "otro",
+   "importancia": "baja",
+   "pais": "España",
+   "valores": [
+    "Viscofan"
+   ]
+  },
+  {
+   "hora": "15:30",
+   "titulo": "Apertura de Wall Street",
+   "texto": "Primera sesión de una semana corta: el jueves cierra antes y el viernes no abre.",
+   "tipo": "bolsa",
+   "importancia": "media",
+   "pais": "EE. UU.",
+   "valores": [
+    "S&P 500",
+    "Nasdaq"
+   ]
+  },
+  {
+   "hora": "16:00",
+   "titulo": "Confianza del consumidor de la eurozona",
+   "texto": "Dato adelantado de diciembre. Mide el ánimo de las familias para gastar en plenas compras de Navidad.",
+   "tipo": "macro",
+   "importancia": "media",
+   "pais": "Eurozona",
+   "valores": [
+    "EUR/USD"
+   ]
+  },
+  {
+   "hora": "",
+   "titulo": "La Cámara de EE. UU. vota leyes sobre chips",
+   "texto": "Se espera la votación de las leyes de exportación de chips que ya aprobó el Senado. Hora sin confirmar.",
+   "tipo": "politica",
+   "importancia": "media",
+   "pais": "EE. UU.",
+   "valores": [
+    "Nvidia"
+   ]
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Yahoo Finanzas / AP: Asia, petróleo y divisas, 21 dic",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html"
+  },
+  {
+   "nombre": "Valencia Plaza: cierre del IBEX, 18 dic",
+   "url": "https://valenciaplaza.com/valenciaplaza/bolsas/el-ibex-35-no-presento-por-los-pelos-02-un-balance-semanal-positivo-pero-salvo-el-19000"
+  },
+  {
+   "nombre": "El Tiempo Latino: Wall Street, 18 dic",
+   "url": "https://eltiempolatino.com/2026/12/18/mercados/dow-jones-gana-600-puntos-y-s-p-500-1-5-y-nasdaq-1-9-cierran-una-semana-de-rebote-pese-al-tropiezo-de-micron/"
+  },
+  {
+   "nombre": "Bolsamanía: agenda de la semana de Navidad",
+   "url": "https://www.bolsamania.com/noticias/mercados/pce-pib-eeuu-grandes-protagonistas-semana-navidad--24481309.html"
+  },
+  {
+   "nombre": "Bolsamanía: los peores del IBEX en 2026",
+   "url": "https://www.bolsamania.com/noticias/analisis-tecnico/estos-han-sido-los-perros-del-ibex-en-este-2026--24480146.html"
+  },
+  {
+   "nombre": "Bolsamanía / Europa Press: ciberataque a Renfe",
+   "url": "https://www.bolsamania.com/noticias/empresas/economia--renfe-sufre-un-nuevo-ciberataque-y-confirma-el-robo-de-datos-a-usuarios--24485405.html"
+  },
+  {
+   "nombre": "Bolsamanía / Europa Press: informe de Bruegel",
+   "url": "https://www.bolsamania.com/noticias/empresas/economia--bruegel-advierte-de-que-la-electrificacion-de-la-ue-sigue-estancada-en-el-23-y-pide-reformar-impuestos-y-red--24485873.html"
+  },
+  {
+   "nombre": "Bolsamanía: fármacos para adelgazar (ING)",
+   "url": "https://www.bolsamania.com/noticias/economia/farmacos-adelgazar-menu-navidad-desafian-industria-alimentaria--24481329.html"
+  },
+  {
+   "nombre": "Bolsamanía: compras de cripto en España",
+   "url": "https://www.bolsamania.com/noticias/criptodivisas/compras-criptos-menos-50-euros-mitad-operaciones-espana--24480896.html"
+  },
+  {
+   "nombre": "OCU: horarios de bolsa en Navidad",
+   "url": "https://www.ocu.org/inversiones/invertir/acciones/articulos/cierre-bolsas-navidad-2026"
+  },
+  {
+   "nombre": "Thrive in Markets: calendario del 21 dic",
+   "url": "https://thriveinmarkets.com/calendar/2026-12-21/"
+  }
+ ]
+}
