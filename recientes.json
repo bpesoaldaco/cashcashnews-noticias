@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20",
+ "actualizado": "2026-12-21",
  "aviso": "Solo informativo. No es asesoramiento financiero ni una recomendación de compra o venta.",
  "valores": {
   "IBEX 35": {
@@ -1222,12 +1222,6 @@
      "titulo": "Puig recibe un préstamo de 100 millones a 60 meses de Sabadell",
      "fuente": "Estrategias de Inversión",
      "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-cierra-la-semana-sobre-los-19500-puntos-n-976607"
-    },
-    {
-     "fecha": "2026-11-05",
-     "titulo": "Puig sube un 2,67%, hasta 20 €, tras las 'midterms'",
-     "fuente": "FashionUnited",
-     "url": "https://fashionunited.es/noticias/empresas/las-acciones-de-inditex-y-puig-se-disparan-a-maximos-en-bolsa-al-calor-de-la-derrota-de-trump-en-las-midterms/2026110551131"
     }
    ],
    "variacion": {
@@ -2303,35 +2297,42 @@
    "resumen": "Bajó un 2,6% el 16 de diciembre por la subida de los tipos de los bonos y rebotó un 3,7% el 17."
   },
   "Siemens Energy": {
-   "revisado": "2026-12-12",
+   "revisado": "2026-12-21",
    "titulares": [
+    {
+     "fecha": "2026-12-13",
+     "titulo": "Siemens Energy cae un 5,4% en la semana y cierra el DAX",
+     "fuente": "Aktiencheck",
+     "url": "https://aktiencheck.de/artikel/deutsche-aktien-im-fokus-kw-50-2026"
+    },
+    {
+     "fecha": "2026-12-12",
+     "titulo": "Siemens Energy baja un 3,6% el viernes pese a buenos resultados anuales",
+     "fuente": "Börse Express",
+     "url": "https://www.boerse-express.com/news/articles/siemens-energy-aktie-donnerschlag-971116"
+    },
     {
      "fecha": "2026-12-07",
      "titulo": "Siemens Energy cae un 3,3% por las dudas sobre la inversión en IA",
      "fuente": "aktiencheck",
      "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-gewinner-verlierer-2026-12-07"
-    },
-    {
-     "fecha": "2026-11-30",
-     "titulo": "Siemens Energy firma un contrato marco de 1.400 M€ para la red de Arabia Saudí",
-     "fuente": "stock3",
-     "url": "https://stock3.com/news/evening-flash-rheinmetall-senkt-mittelfristziele-dax-leicht-im-minus-17421078"
-    },
-    {
-     "fecha": "2026-11-30",
-     "titulo": "Siemens Energy lidera las subidas del DAX (+2,5%)",
-     "fuente": "RTTNews",
-     "url": "https://www.finanzen.at/nachrichten/aktien/dax-extends-gains-on-monday-1036808582"
     }
    ],
-   "resumen": "Año récord en 2026: pedidos de 68.100 M€, dividendo de 2,30 € y recompras de hasta 9.000 M€ hasta 2030. En diciembre cede por dudas sobre la inversión en IA."
+   "resumen": "Fue el peor valor del DAX en la semana del 7 al 11 de diciembre por las dudas sobre la construcción de centros de datos de IA.",
+   "variacion": {
+    "cambio": "−5,40%",
+    "tendencia": "down",
+    "periodo": "7 días",
+    "hasta": "2026-12-11",
+    "fuente": "Aktiencheck"
+   }
   },
   "Stellantis": {
-   "revisado": "2026-12-12",
+   "revisado": "2026-12-21",
    "titulares": [
     {
      "fecha": "2026-12-07",
-     "titulo": "Los grandes accionistas de Stellantis apoyan a Filosa",
+     "titulo": "Los grandes accionistas de Stellantis apoyan a su CEO con la acción en mínimos",
      "fuente": "The Drive",
      "url": "https://www.thedrive.com/news/stellantis-largest-backers-pledge-support-for-ceo-filosa-despite-record-low-shares-tds"
     },
@@ -2342,13 +2343,13 @@
      "url": "https://www.milanofinanza.it/news/borsa-commento-di-chiusura-202611181828019684"
     }
    ],
-   "resumen": "Sus mayores accionistas, con Exor al frente, respaldaron al consejero delegado Filosa pese a que la acción está en mínimos."
+   "resumen": "Sus mayores accionistas, con Exor a la cabeza, respaldaron al consejero delegado Filosa con la acción en mínimos."
   },
   "TotalEnergies": {
-   "revisado": "2026-12-12"
+   "revisado": "2026-12-21"
   },
   "UniCredit": {
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-21",
    "titulares": [
     {
      "fecha": "2026-12-10",
@@ -2357,43 +2358,68 @@
      "url": "https://fortune.com/2026/12/10/can-the-unicredit-commerzbank-deal-create-the-first-successful-pan-european-bank/"
     },
     {
-     "fecha": "2026-11-27",
-     "titulo": "UniCredit estudia ampliar su participación en Generali",
-     "fuente": "Reuters",
-     "url": "https://live.euronext.com/en/financial-news/unicredit-considers-bigger-generali-stake-among-expanded-partnership-options"
+     "fecha": "2026-12-03",
+     "titulo": "UniCredit lleva a la junta de Commerzbank la confianza en su directiva",
+     "fuente": "Teleborsa",
+     "url": "https://www.teleborsa.it/DettaglioNews/185_2026-12-03_TLB/Unicredit-Commerzbank-non-disposta-a-transizione-consensuale-e-ordinata.html"
+    },
+    {
+     "fecha": "2026-12-03",
+     "titulo": "Commerzbank convoca junta extraordinaria el 4 de febrero a petición de UniCredit",
+     "fuente": "Soldionline",
+     "url": "https://www.soldionline.it/notizie/mercati-esteri/commerzbank-chiama-i-soci-il-4-febbraio-cosa-ce-dietro-la-richiesta-unicredit"
     }
    ],
-   "resumen": "Su oferta por Commerzbank se aprobó el 26 de noviembre y ya controla alrededor de la mitad del banco alemán."
+   "resumen": "Ha pedido a los accionistas de Commerzbank una junta extraordinaria, fijada para el 4 de febrero de 2027, para votar sobre su directiva."
   },
   "Volkswagen": {
-   "revisado": "2026-12-13",
-   "resumen": "El 8 de diciembre rebajó su previsión de ventas y margen de 2026, pero subió la de caja por la venta del 51% de Everllence a Bain.",
+   "revisado": "2026-12-21",
+   "resumen": "Mejoró su previsión de caja para 2026 gracias a la venta del 51% de Everllence a Bain Capital, aunque rebajó la de ingresos.",
    "titulares": [
+    {
+     "fecha": "2026-12-13",
+     "titulo": "Volkswagen eleva su previsión de caja por la venta de Everllence",
+     "fuente": "Aktiencheck",
+     "url": "https://aktiencheck.de/artikel/deutsche-aktien-im-fokus-kw-50-2026"
+    },
+    {
+     "fecha": "2026-12-11",
+     "titulo": "Volkswagen sube un 1,1% mientras el DAX cae un 1,7%",
+     "fuente": "Aktiencheck",
+     "url": "https://aktiencheck.de/artikel/volkswagen-aktie-dax-gewinner-am-mittag-2026-12-11"
+    },
     {
      "fecha": "2026-12-08",
      "titulo": "Volkswagen rebaja su previsión de ventas de 2026 a unos 310.000 M€",
      "fuente": "Volkswagen",
      "url": "https://www.volkswagen-group.com/en/ad-hoc/volkswagen-ag-updates-its-forecast-for-the-2026-financial-year-20907"
-    },
-    {
-     "fecha": "2026-11-30",
-     "titulo": "Accenture se queda con el 70% de IAV, la ingeniería de Volkswagen",
-     "fuente": "stock3",
-     "url": "https://stock3.com/news/evening-flash-rheinmetall-senkt-mittelfristziele-dax-leicht-im-minus-17421078"
     }
-   ]
-  },
-  "Alstom": {
-   "revisado": "2026-12-13",
-   "resumen": "Sigue castigada tras rebajar el 2 de noviembre su objetivo de margen al 1%: cae un 15,4% en un mes, aunque rebota un 2,8% en la semana.",
+   ],
    "variacion": {
-    "cambio": "+2,8%",
+    "cambio": "+0,66%",
     "tendencia": "up",
     "periodo": "7 días",
-    "hasta": "2026-12-08",
+    "hasta": "2026-12-11",
+    "fuente": "Aktiencheck"
+   }
+  },
+  "Alstom": {
+   "revisado": "2026-12-21",
+   "resumen": "Cayó cerca de un 15% en un mes pese a ganar un pedido de unos 1.200 millones de euros para los metros automáticos de Roissy-CDG.",
+   "variacion": {
+    "cambio": "−6,3%",
+    "tendencia": "down",
+    "periodo": "7 días",
+    "hasta": "2026-12-15",
     "fuente": "Idéal Investisseur"
    },
    "titulares": [
+    {
+     "fecha": "2026-12-15",
+     "titulo": "Alstom pierde casi un 15% en un mes pese al pedido de Roissy-CDG",
+     "fuente": "Idéal Investisseur",
+     "url": "https://www.ideal-investisseur.fr/actions-b/laction-alstom-lache-pres-de-15-sur-un-mois-malgre-la-commande-de-roissy-cdg/31739.html"
+    },
     {
      "fecha": "2026-12-08",
      "titulo": "Alstom cae un 1,5% y acumula un −15% en un mes",
@@ -2403,12 +2429,12 @@
    ]
   },
   "Antofagasta": {
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-21",
    "resumen": "Muy castigada por la caída del cobre en noviembre: bajó un 15,6% entre el 13 y el 20 de noviembre y un 21% en lo que va de 2026.",
    "titulares": [
     {
      "fecha": "2026-11-24",
-     "titulo": "Antofagasta cae un 6,6% en otro día malo para las mineras de cobre",
+     "titulo": "Antofagasta cae un 6,6% en una jornada de caídas de las mineras",
      "fuente": "Interactive Investor",
      "url": "https://www.ii.co.uk/analysis-commentary/new-broker-view-glencore-and-uk-mining-sector-ii540986"
     },
@@ -2421,7 +2447,7 @@
    ]
   },
   "AstraZeneca": {
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-21",
    "resumen": "Subió un 3,24% el 24 de noviembre, con el mercado animado por su cartera de fármacos contra el cáncer.",
    "titulares": [
     {
@@ -2433,7 +2459,7 @@
    ]
   },
   "Barclays": {
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-21",
    "titulares": [
     {
      "fecha": "2026-12-01",
@@ -2444,28 +2470,34 @@
    ]
   },
   "BP": {
-   "revisado": "2026-12-13",
-   "resumen": "Pagará el 18 de diciembre un dividendo de 8,66 centavos de dólar por acción, un 4,9% más que hace un año.",
+   "revisado": "2026-12-21",
+   "resumen": "Presentó su estrategia: producción +2% al año hasta 2030 y vuelta de las recompras de acciones a finales de 2027. Vende su negocio del mar del Norte.",
    "titulares": [
+    {
+     "fecha": "2026-12-15",
+     "titulo": "BP vende su negocio del mar del Norte británico a Serica por 2.450 millones $",
+     "fuente": "OilPrice",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Buckles-Under-the-Weight-of-2027-Oversupply-Fears.html"
+    },
+    {
+     "fecha": "2026-12-15",
+     "titulo": "BP prevé crecer un 2% al año y retomar las recompras a finales de 2027",
+     "fuente": "BOE Report",
+     "url": "https://boereport.com/2026/12/15/bps-modest-ambitions-still-hinge-on-high-oil-prices-bousso/"
+    },
     {
      "fecha": "2026-12-07",
      "titulo": "BP sube un 1,5% con las petroleras al alza en Londres",
      "fuente": "Kitco",
      "url": "https://www.kitco.com/news/off-the-wire/2026-12-07/ftse-100-near-record-highs-energy-stocks-gain-ahead-central-bank"
-    },
-    {
-     "fecha": "2026-11-26",
-     "titulo": "BP pagará 8,66 centavos por acción de dividendo el 18 de diciembre",
-     "fuente": "Interactive Investor",
-     "url": "https://www.ii.co.uk/analysis-commentary/festive-payday-bp-shell-and-hsbc-promise-dividend-windfall-ii541010"
     }
    ]
   },
   "Experian": {
-   "revisado": "2026-12-13"
+   "revisado": "2026-12-21"
   },
   "Glencore": {
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-21",
    "resumen": "El 7 de diciembre elevó su previsión de beneficio de trading a más de 5.500 M$ y fijó la meta de 1,6 Mt de cobre al año en 2035.",
    "titulares": [
     {
@@ -2476,7 +2508,7 @@
     },
     {
      "fecha": "2026-11-24",
-     "titulo": "Glencore cae un 3,6% y acumula un 11,9% de bajada en una semana",
+     "titulo": "Las mineras caen en Londres: Glencore baja un 3,6% en el día",
      "fuente": "Interactive Investor",
      "url": "https://www.ii.co.uk/analysis-commentary/new-broker-view-glencore-and-uk-mining-sector-ii540986"
     },
@@ -2489,7 +2521,7 @@
    ]
   },
   "GSK": {
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-21",
    "resumen": "En su tercer trimestre las ventas subieron un 5%, hasta 8.900 M£, y confirmó sus previsiones para 2026.",
    "titulares": [
     {
@@ -2507,7 +2539,7 @@
    ]
   },
   "HSBC": {
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-21",
    "resumen": "Pagará el 17 de diciembre un dividendo trimestral de 10 centavos de dólar por acción.",
    "titulares": [
     {
@@ -2525,19 +2557,19 @@
    ]
   },
   "Rio Tinto": {
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-21",
    "resumen": "Bajó un 10,4% entre el 13 y el 20 de noviembre con el resto de mineras; pierde un 6,4% en 2026.",
    "titulares": [
     {
      "fecha": "2026-11-24",
-     "titulo": "Rio Tinto cae un 2,7% en una nueva jornada de ventas en la minería",
+     "titulo": "Rio Tinto baja un 2,7% con el resto de mineras de Londres",
      "fuente": "Interactive Investor",
      "url": "https://www.ii.co.uk/analysis-commentary/new-broker-view-glencore-and-uk-mining-sector-ii540986"
     }
    ]
   },
   "Rolls-Royce": {
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-21",
    "resumen": "Mantiene su previsión de 4.700-4.900 millones de libras de beneficio operativo en 2026 y anunció recompras de 1.500 millones.",
    "titulares": [
     {
@@ -2555,9 +2587,15 @@
    ]
   },
   "Shell": {
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-21",
    "resumen": "Pagará el 21 de diciembre un dividendo de 39,06 centavos de dólar, un 9,1% más que el año pasado.",
    "titulares": [
+    {
+     "fecha": "2026-12-15",
+     "titulo": "Shell estudia qué hacer con su refinería parada de Convent (Luisiana)",
+     "fuente": "OilPrice",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Buckles-Under-the-Weight-of-2027-Oversupply-Fears.html"
+    },
     {
      "fecha": "2026-12-07",
      "titulo": "Shell sube un 1,5% con las petroleras al alza en Londres",
@@ -2573,7 +2611,7 @@
    ]
   },
   "Unilever": {
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-21",
    "resumen": "Pagará el 18 de diciembre un dividendo de 46,64 céntimos de euro; el pago total baja a 840 millones de libras.",
    "titulares": [
     {
@@ -2585,18 +2623,19 @@
    ]
   },
   "Nestlé": {
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-21",
    "titulares": [
     {
      "fecha": "2026-12-04",
-     "titulo": "Nestlé toca 88,69 CHF, su nivel más alto desde mayo de 2025",
+     "titulo": "Nestlé sube a máximos de 18 meses",
      "fuente": "Trading Economics",
      "url": "https://tradingeconomics.com/nesn:vx/news/606984"
     }
-   ]
+   ],
+   "resumen": "El 4 de diciembre tocó 88,69 francos, su nivel más alto desde mayo de 2025."
   },
   "Novartis": {
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-21",
    "resumen": "Cayó un 3,2% el 19 de noviembre al rebajar su objetivo de crecimiento de ventas al 5% anual para 2026-2031.",
    "titulares": [
     {
@@ -2608,8 +2647,14 @@
    ]
   },
   "Roche": {
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-21",
    "titulares": [
+    {
+     "fecha": "2026-12-14",
+     "titulo": "Roche ve fuerte interés por su nuevo fármaco contra el cáncer de mama en EE. UU.",
+     "fuente": "Börse Express",
+     "url": "https://www.boerse-express.com/news/articles/roche-aktie-wilserdly-startet-kraeftig-971828"
+    },
     {
      "fecha": "2026-12-09",
      "titulo": "Roche presenta su estrategia en cáncer de mama a inversores el 14 de diciembre",
@@ -2619,7 +2664,7 @@
    ]
   },
   "UBS": {
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-21",
    "resumen": "El Congreso suizo vota el 16 de diciembre las nuevas reglas de capital; UBS estudia recortar activos de riesgo y costes para absorberlas.",
    "titulares": [
     {
@@ -2643,7 +2688,7 @@
    ]
   },
   "3M": {
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-21",
    "titulares": [
     {
      "fecha": "2026-12-10",
@@ -2654,10 +2699,10 @@
    ]
   },
   "Abbott": {
-   "revisado": "2026-12-13"
+   "revisado": "2026-12-21"
   },
   "AbbVie": {
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-21",
    "titulares": [
     {
      "fecha": "2026-12-10",
@@ -2668,8 +2713,8 @@
    ]
   },
   "Adobe": {
-   "revisado": "2026-12-13",
-   "resumen": "Ingresó 6.870 M$ en el trimestre (+11%), pero prevé 27.900-28.100 M$ para 2027, por debajo de lo esperado; cayó más de un 5%.",
+   "revisado": "2026-12-21",
+   "resumen": "Cerró su año fiscal con ingresos récord, pero su previsión para 2027 quedó unos 1.000 millones $ por debajo de lo esperado y la acción cayó.",
    "titulares": [
     {
      "fecha": "2026-12-09",
@@ -2680,12 +2725,12 @@
    ]
   },
   "AMD": {
-   "revisado": "2026-12-13",
-   "resumen": "Subió un 7,7% el 1 de diciembre por un acuerdo con Waymo y otro 4,5% el 9 con el rally de los chips; Papermaster pasa a presidente.",
+   "revisado": "2026-12-21",
+   "resumen": "Subió con fuerza en diciembre tras el acuerdo con Waymo para sus coches autónomos y el rebote de los fabricantes de chips.",
    "titulares": [
     {
-     "fecha": "2026-12-09",
-     "titulo": "AMD sube un 4,5% hasta 437,85 $ con el rally de los chips",
+     "fecha": "2026-12-10",
+     "titulo": "AMD sube un 4,5% en un día de subidas de los chips",
      "fuente": "Gotrade",
      "url": "https://www.heygotrade.com/en/news/amd-amd-stock-news-december-10-2026/"
     },
@@ -2697,14 +2742,14 @@
     },
     {
      "fecha": "2026-12-01",
-     "titulo": "AMD sube un 7,7% tras un acuerdo con Waymo para coches autónomos",
+     "titulo": "AMD sube un 7,7% tras el acuerdo con Waymo para sus robotaxis",
      "fuente": "Journal Arta",
      "url": "https://journalarta.com/en/2026/12/02/amd-stock-gains-7-65-as-waymo-deal-lifts-shares/"
     }
    ]
   },
   "Airbnb": {
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-21",
    "resumen": "En lo que va de 2026 sube un 39,7%, frente al 4,2% del S&P 500, según Trefis (10 de diciembre).",
    "titulares": [
     {
@@ -2722,33 +2767,39 @@
    ]
   },
   "Alphabet (Google)": {
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-21",
    "resumen": "Encabezó el rebote de las tecnológicas de IA el 30 de noviembre con una subida de más del 7%.",
    "titulares": [
+    {
+     "fecha": "2026-12-17",
+     "titulo": "Alphabet sube cerca de un 5% con el rebote de las tecnológicas",
+     "fuente": "InsiderFinance",
+     "url": "https://www.insiderfinance.io/news/alphabet-shares-rise-about-5-on-dec-17"
+    },
+    {
+     "fecha": "2026-12-01",
+     "titulo": "Waymo, de Alphabet, elige procesadores de AMD para sus robotaxis",
+     "fuente": "Journal Arta",
+     "url": "https://journalarta.com/en/2026/12/02/amd-stock-gains-7-65-as-waymo-deal-lifts-shares/"
+    },
     {
      "fecha": "2026-12-01",
      "titulo": "Alphabet sube más de un 7% y lidera el rebote de la IA en Wall Street",
      "fuente": "Business Today",
      "url": "https://www.businesstoday.com.my/2026/12/01/wall-street-ends-higher-as-alphabet-leads-ai-stock-rebound/"
-    },
-    {
-     "fecha": "2026-12-01",
-     "titulo": "Waymo, de Alphabet, usará procesadores de AMD en sus coches autónomos",
-     "fuente": "Journal Arta",
-     "url": "https://journalarta.com/en/2026/12/02/amd-stock-gains-7-65-as-waymo-deal-lifts-shares/"
-    },
-    {
-     "fecha": "2026-11-30",
-     "titulo": "Alphabet sube un 5,5% en noviembre",
-     "fuente": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/01/amazon-won-november-among-the-magnificent-7-stocks-nvidia-lost-25/"
     }
    ]
   },
   "Amazon": {
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-21",
    "resumen": "Subió un 7,7% en noviembre, la mejor de las «7 magníficas», y cortó tres meses seguidos de caídas.",
    "titulares": [
+    {
+     "fecha": "2026-12-18",
+     "titulo": "Amazon sube un 3,7% el 17 de diciembre con el rebote tecnológico",
+     "fuente": "Gotrade",
+     "url": "https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-18-2026/"
+    },
     {
      "fecha": "2026-12-01",
      "titulo": "Amazon sube un 1,45% en una jornada de recuperación de la IA",
@@ -2908,12 +2959,6 @@
      "titulo": "BILL sube un 12,6% a máximos del año sin noticias propias",
      "fuente": "Trefis",
      "url": "https://www.trefis.com/stock/bill/articles/626273/why-is-bill-stock-going-up/2026-11-19"
-    },
-    {
-     "fecha": "2026-11-05",
-     "titulo": "BILL mejora su previsión de beneficio pese a ingresos por debajo de lo esperado",
-     "fuente": "Earnings Whispers",
-     "url": "https://finviz.com/news/418011/bills-profit-beat-and-raised-earnings-outlook-collide-with-a-headline-revenue-miss-created-by-an-accounting-change-and-slowing-card-growth"
     }
    ]
   },
@@ -3440,12 +3485,6 @@
      "titulo": "Micron sube un 7% tras la mejora de Goldman Sachs",
      "fuente": "The Motley Fool",
      "url": "https://fool.com/investing/2026/12/03/why-micron-stock-is-up-today"
-    },
-    {
-     "fecha": "2026-11-05",
-     "titulo": "Micron cae un 10% por las dudas sobre la demanda de memoria",
-     "fuente": "TIKR",
-     "url": "https://www.tikr.com/blog/sandisk-sinks-14-micron-down-10-as-a-top-phone-chipmaker-blames-weak-sales-on-industry-wide-memory-dynamics"
     }
    ],
    "resumen": "Sube un 158% en 2026 (a 10 de diciembre). Presenta resultados el 17 de diciembre y prevé ingresar unos 61.500 millones de dólares."
@@ -3644,12 +3683,6 @@
      "titulo": "Qualcomm cae un 5,6%, hasta 152,02 $",
      "fuente": "Zacks (SwingTradeBot)",
      "url": "https://swingtradebot.com/news-articles/23239714-heres-why-qualcomm-qcom-fell-more"
-    },
-    {
-     "fecha": "2026-11-05",
-     "titulo": "Los ingresos de Qualcomm por chips de móvil caen un 26%, a 5.140 M$",
-     "fuente": "TIKR",
-     "url": "https://www.tikr.com/blog/sandisk-sinks-14-micron-down-10-as-a-top-phone-chipmaker-blames-weak-sales-on-industry-wide-memory-dynamics"
     }
    ]
   },
@@ -3744,12 +3777,6 @@
      "titulo": "Goldman Sachs prefiere Sandisk dentro del sector de memoria",
      "fuente": "Newsquawk",
      "url": "https://www.newsquawk.com/headlines/daily-us-equity-opening-news----nvda-ceo-faces-the-senate-today-crm-slides-on-weak-guidance-snow-up-after-beat--raise"
-    },
-    {
-     "fecha": "2026-11-05",
-     "titulo": "Sandisk se hunde un 14% tras los malos datos de móviles de Qualcomm",
-     "fuente": "TIKR",
-     "url": "https://www.tikr.com/blog/sandisk-sinks-14-micron-down-10-as-a-top-phone-chipmaker-blames-weak-sales-on-industry-wide-memory-dynamics"
     }
    ]
   },
@@ -4142,12 +4169,6 @@
      "titulo": "Mercado Libre cae a 1.476 $ y pierde un 3,7% en cinco sesiones",
      "fuente": "Journal Arta",
      "url": "https://journalarta.com/en/2026/12/04/mercadolibre-falls-to-1476-17-as-five-day-losses-outpace-the-sp-500/"
-    },
-    {
-     "fecha": "2026-11-05",
-     "titulo": "Mercado Libre se hunde más de un 13% en Wall Street",
-     "fuente": "Forbes Argentina",
-     "url": "https://www.forbesargentina.com/money/mercado-libre-profundiza-su-caida-wall-street-sus-acciones-pierden-mas-13-su-valor-dia-n101871"
     }
    ]
   },
@@ -4178,21 +4199,22 @@
  },
  "enNuestrasNoticias": {
   "IBEX 35": {
-   "fecha": "2026-12-20",
-   "titulo": "IBEX 35: 19.003,5",
+   "fecha": "2026-12-21",
+   "titulo": "El IBEX parte de 19.003,5 puntos",
    "cambio": "+0,88%",
    "tendencia": "up"
   },
   "Euro Stoxx 50": {
-   "fecha": "2026-12-20",
-   "titulo": "Punto de partida para la semana de Navidad",
-   "frase": "Cierres del viernes 18: IBEX 35 en 19.003,5 (+0,88%), Euro Stoxx 50 en 6.120,59, S&P 500 en 7.301,33 y Nasdaq en 24.888,18."
-  },
-  "DAX": {
-   "fecha": "2026-12-19",
-   "titulo": "DAX: 25.464,88",
+   "fecha": "2026-12-21",
+   "titulo": "Europa cerró el viernes al alza",
+   "frase": "El Euro Stoxx 50 subió un 1,15% (6.120,59) y el DAX otro 1,15% (25.464,88).",
    "cambio": "+1,15%",
    "tendencia": "up"
+  },
+  "DAX": {
+   "fecha": "2026-12-21",
+   "titulo": "Europa cerró el viernes al alza",
+   "frase": "El Euro Stoxx 50 subió un 1,15% (6.120,59) y el DAX otro 1,15% (25.464,88)."
   },
   "CAC 40": {
    "fecha": "2026-12-15",
@@ -4210,17 +4232,19 @@
    "frase": "El Euro Stoxx 50 gana un 1,72%, el DAX un 1,42% y el FTSE MIB italiano un 2,04%."
   },
   "S&P 500": {
-   "fecha": "2026-12-20",
-   "titulo": "Un concepto: el PCE, la inflación que mira la Fed"
+   "fecha": "2026-12-21",
+   "titulo": "La semana que viene: PCE, PIB y bolsa a medio gas"
   },
   "Nasdaq": {
-   "fecha": "2026-12-20",
-   "titulo": "Punto de partida para la semana de Navidad",
-   "frase": "Cierres del viernes 18: IBEX 35 en 19.003,5 (+0,88%), Euro Stoxx 50 en 6.120,59, S&P 500 en 7.301,33 y Nasdaq en 24.888,18."
+   "fecha": "2026-12-21",
+   "titulo": "Wall Street cerró el viernes con el Nasdaq a +1,9%",
+   "cambio": "+1,46%",
+   "tendencia": "up"
   },
   "Dow Jones": {
-   "fecha": "2026-12-19",
-   "titulo": "El Nasdaq sube un 5,5% y Wall Street corta dos semanas rojas"
+   "fecha": "2026-12-21",
+   "titulo": "Wall Street cerró el viernes con el Nasdaq a +1,9%",
+   "frase": "El viernes el S&P 500 subió un 1,46% (7.301,33), el Nasdaq un 1,92% y el Dow Jones un 1,2% (49.574,63)."
   },
   "Russell 2000": {
    "fecha": "2026-12-05",
@@ -4228,9 +4252,9 @@
    "frase": "S&P 500 prácticamente plano; Nasdaq +0,2%; Russell 2000 +0,8%."
   },
   "Nikkei 225": {
-   "fecha": "2026-12-18",
-   "titulo": "Asia aguanta el tropiezo de Micron: Nikkei +1,4%",
-   "cambio": "+1,4%",
+   "fecha": "2026-12-21",
+   "titulo": "Asia abre la semana en verde: el Nikkei sube un 1,3%",
+   "cambio": "+1,3%",
    "tendencia": "up"
   },
   "Hang Seng": {
@@ -4239,17 +4263,18 @@
    "frase": "Kospi −4,59% y Nikkei −3,22% a media sesión; Hang Seng −1,71%."
   },
   "Bitcoin": {
-   "fecha": "2026-12-18",
-   "titulo": "Brent cerca de 89 $ y bitcoin +6,55%"
+   "fecha": "2026-12-21",
+   "titulo": "Casi la mitad de las compras de cripto en España son de menos de 50 €",
+   "frase": "Bitcoin baja del 42% al 29,8% de lo comprado."
   },
   "Ethereum": {
    "fecha": "2026-11-29",
    "titulo": "La cripto de Trump se hunde un 50% en un día"
   },
   "Brent": {
-   "fecha": "2026-12-20",
-   "titulo": "Brent, euro y bitcoin",
-   "cambio": "+0,69%",
+   "fecha": "2026-12-21",
+   "titulo": "El Brent pasa de 90 $ tras los ataques sauditas en Yemen",
+   "cambio": "+0,8%",
    "tendencia": "up"
   },
   "Oro": {
@@ -4259,8 +4284,8 @@
    "tendencia": "down"
   },
   "EUR/USD": {
-   "fecha": "2026-12-20",
-   "titulo": "Un concepto: el PCE, la inflación que mira la Fed"
+   "fecha": "2026-12-21",
+   "titulo": "La semana que viene: PCE, PIB y bolsa a medio gas"
   },
   "Acciona": {
    "fecha": "2026-12-19",
@@ -4279,10 +4304,8 @@
    "tendencia": "up"
   },
   "ACS": {
-   "fecha": "2026-12-19",
-   "titulo": "ACS, a la cola",
-   "cambio": "−0,99%",
-   "tendencia": "down"
+   "fecha": "2026-12-21",
+   "titulo": "Cellnex, ACS y Santander, los rezagados del IBEX en 2026"
   },
   "Aena": {
    "fecha": "2026-11-17",
@@ -4306,10 +4329,8 @@
    "tendencia": "up"
   },
   "Santander": {
-   "fecha": "2026-12-20",
-   "titulo": "Brasil recorta a la mitad lo que espera crecer en 2027",
-   "cambio": "−0,7 pp",
-   "tendencia": "down"
+   "fecha": "2026-12-21",
+   "titulo": "Cellnex, ACS y Santander, los rezagados del IBEX en 2026"
   },
   "Bankinter": {
    "fecha": "2026-12-10",
@@ -4327,10 +4348,8 @@
    "frase": "Pesan CaixaBank (−1,71%), BBVA (−1,60%) y Santander (−1,48%) en la víspera del BCE."
   },
   "Cellnex": {
-   "fecha": "2026-12-12",
-   "titulo": "IAG y Cellnex, arriba",
-   "cambio": "+3,04%",
-   "tendencia": "up"
+   "fecha": "2026-12-21",
+   "titulo": "Cellnex, ACS y Santander, los rezagados del IBEX en 2026"
   },
   "Colonial": {
    "fecha": "2026-12-09",
@@ -4370,9 +4389,8 @@
    "tendencia": "up"
   },
   "Iberdrola": {
-   "fecha": "2026-12-16",
-   "titulo": "La banca hunde al IBEX por debajo de 18.900",
-   "frase": "Iberdrola sube un 0,30%."
+   "fecha": "2026-12-21",
+   "titulo": "La luz paga 2,3 veces más impuestos que el gas en la UE"
   },
   "Inditex": {
    "fecha": "2026-12-04",
@@ -4415,13 +4433,13 @@
    "tendencia": "down"
   },
   "Repsol": {
-   "fecha": "2026-12-19",
-   "titulo": "El petróleo cierra la semana por encima de 90 $"
+   "fecha": "2026-12-21",
+   "titulo": "El Brent pasa de 90 $ tras los ataques sauditas en Yemen"
   },
   "Sabadell": {
-   "fecha": "2026-12-10",
-   "titulo": "Cataluña mantiene el tope al alquiler en 118 municipios",
-   "frase": "El BOE prorroga hasta marzo de 2028 las zonas tensionadas: Barcelona, Girona, Tarragona, Badalona o Sabadell."
+   "fecha": "2026-12-21",
+   "titulo": "Viscofan paga hoy 1,434 € por acción de dividendo",
+   "frase": "Esta semana también pagan Elecnor, Metrovacesa y Prim, y Sabadell cotiza el jueves sin su dividendo de 0,07 €."
   },
   "San José": {
    "fecha": "2026-11-19",
@@ -4442,6 +4460,10 @@
    "fecha": "2026-10-30",
    "titulo": "CaixaBank gana un 12,9% más",
    "frase": "Unicaja gana 543 millones (+8,1%)."
+  },
+  "Viscofan": {
+   "fecha": "2026-12-21",
+   "titulo": "Viscofan paga hoy 1,434 € por acción de dividendo"
   },
   "Aixtron": {
    "fecha": "2026-12-01",
@@ -4499,14 +4521,19 @@
    "titulo": "Vestas se hunde un 18,5% por un fallo en una pala",
    "frase": "En el Euro Stoxx 50 también cayeron Infineon (−3,48%) y Siemens Energy (−2,65%)."
   },
+  "ING": {
+   "fecha": "2026-12-21",
+   "titulo": "Los fármacos para adelgazar cambian la cena de Navidad",
+   "frase": "ING calcula que el mercado de estos fármacos llegará a 100.000 M$ en 2027."
+  },
   "Lanxess": {
    "fecha": "2026-11-19",
    "titulo": "Evonik se hunde un 16%",
    "frase": "Lanxess pierde un 4,14%."
   },
   "Novo Nordisk": {
-   "fecha": "2026-12-03",
-   "titulo": "Novo Nordisk logra el sí al Ozempic en pastilla"
+   "fecha": "2026-12-21",
+   "titulo": "Los fármacos para adelgazar cambian la cena de Navidad"
   },
   "Safran": {
    "fecha": "2026-12-03",
@@ -4647,6 +4674,10 @@
    "fecha": "2026-12-06",
    "titulo": "Disney y la animación"
   },
+  "Eli Lilly": {
+   "fecha": "2026-12-21",
+   "titulo": "Los fármacos para adelgazar cambian la cena de Navidad"
+  },
   "Ford": {
    "fecha": "2026-12-09",
    "titulo": "Ford Almussafes plantea un ERTE para 2027"
@@ -4705,10 +4736,9 @@
    "tendencia": "down"
   },
   "Nvidia": {
-   "fecha": "2026-12-18",
-   "titulo": "Nvidia gana un 12% y el Nasdaq vuela un 4,1%",
-   "cambio": "+3,19%",
-   "tendencia": "up"
+   "fecha": "2026-12-21",
+   "titulo": "El Senado de EE. UU. aprueba tres leyes sobre chips",
+   "frase": "Es clave para empresas como Nvidia, que vende a China."
   },
   "OpenAI": {
    "fecha": "2026-12-05",
