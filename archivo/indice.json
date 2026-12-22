@@ -1,6 +1,12 @@
 {
   "dias": [
     {
+      "fecha": "2026-12-22",
+      "fechaTexto": "Martes 22 dic 2026",
+      "titular": "El Congreso de EE. UU. cierra más el grifo de chips a China",
+      "noticias": 12
+    },
+    {
       "fecha": "2026-12-21",
       "fechaTexto": "Lunes 21 dic 2026",
       "titular": "Asia abre la semana en verde: el Nikkei sube un 1,3%",
