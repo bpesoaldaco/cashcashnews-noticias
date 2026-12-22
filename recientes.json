@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-22",
  "aviso": "Solo informativo. No es asesoramiento financiero ni una recomendación de compra o venta.",
  "valores": {
   "IBEX 35": {
@@ -682,12 +682,6 @@
      "titulo": "Amadeus cae un 3,21%, el peor del Ibex",
      "fuente": "Demócrata",
      "url": "https://www.democrata.es/economia/el-ibex-35-cede-un-1-15-y-termina-en-19-242-7-puntos-tras-el-dato-de-inflacion-de-eeuu/"
-    },
-    {
-     "fecha": "2026-11-06",
-     "titulo": "Amadeus crece un 3,7% en ingresos hasta septiembre",
-     "fuente": "Amadeus",
-     "url": "https://amadeus.com/es/sala-de-prensa/notas-de-prensa/amadeus-3t-2026-solido-crecimiento-colaboraciones-estrategicas-ia"
     }
    ]
   },
@@ -1506,12 +1500,6 @@
      "titulo": "ASM International abre con una subida del 1,2% tras caer el lunes",
      "fuente": "FourWeekMBA",
      "url": "https://fourweekmba.com/ai-europe-chip-stocks-at-the-open-8-dec-after-nvidia-drop/"
-    },
-    {
-     "fecha": "2026-11-06",
-     "titulo": "ASM International cae casi un 11% en la semana del 30 oct al 6 nov",
-     "fuente": "FourWeekMBA",
-     "url": "https://fourweekmba.com/ai-asml-ends-up-2-4-as-dax-falls-2-4-of-5-europe-chips-gain/"
     }
    ]
   },
@@ -2757,12 +2745,6 @@
      "titulo": "Airbnb sube casi un 40% en 2026, muy por encima del S&P 500",
      "fuente": "Trefis",
      "url": "https://www.trefis.com/stock/abnb/articles/633501/has-the-story-behind-airbnb-stock-run-out/2026-12-10"
-    },
-    {
-     "fecha": "2026-11-06",
-     "titulo": "Airbnb sube un 11% tras su mayor crecimiento en más de tres años",
-     "fuente": "24/7 Wall St",
-     "url": "https://247wallst.com/investing/2026/11/06/airbnb-jumps-11-after-hours-on-its-fastest-growth-in-more-than-3-years"
     }
    ]
   },
@@ -2815,7 +2797,7 @@
    ]
   },
   "Amer Sports": {
-   "revisado": "2026-12-13",
+   "revisado": "2026-12-22",
    "resumen": "Sus ingresos del tercer trimestre crecieron un 24%, hasta 2.170 M$; subió la previsión de beneficio para 2026 y aprobó recompras de hasta 1.000 M$.",
    "titulares": [
     {
@@ -2827,13 +2809,33 @@
    ]
   },
   "American Express": {
-   "revisado": "2026-12-13",
-   "resumen": "A 4 de noviembre la acción bajaba un 12% en 2026, aunque subía un 7,5% en el último mes; elevó su previsión de beneficio anual."
+   "revisado": "2026-12-22",
+   "resumen": "A 11 de diciembre caía un 17,9% en 2026 (300,52 $). El día 17 subió un 3,1% con el rebote de Wall Street.",
+   "titulares": [
+    {
+     "fecha": "2026-12-18",
+     "titulo": "American Express sube un 3,1% y amplía su acuerdo con Fiserv",
+     "fuente": "Money365",
+     "url": "https://www.money365.market/news/sector/finance/brief/2026-12-18"
+    },
+    {
+     "fecha": "2026-12-14",
+     "titulo": "American Express cae casi un 18% en 2026, pero su dividendo sigue creciendo",
+     "fuente": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/14/american-express-stock-is-down-nearly-18-but-its-dividend-keeps-growing/"
+    }
+   ]
   },
   "Anthropic": {
-   "revisado": "2026-12-13",
-   "resumen": "Salió a bolsa el 19 de noviembre a 83 $; tras caer hasta 73,85 $ el 25 de noviembre rebotó a un récord de 119,98 $ el 3 de diciembre.",
+   "revisado": "2026-12-22",
+   "resumen": "Salió a bolsa en noviembre a 83 $. El 18 de diciembre marcó un cierre récord de 155,07 $ y el lunes 21 bajó a 148,50 $.",
    "titulares": [
+    {
+     "fecha": "2026-12-19",
+     "titulo": "Anthropic sube un 12,8% y cierra en récord: 155,07 $",
+     "fuente": "InsiderFinance",
+     "url": "https://www.insiderfinance.io/news/anthropic-closes-at-record-155-07-ahead-of-nasdaq-100"
+    },
     {
      "fecha": "2026-12-03",
      "titulo": "Anthropic marca un récord de 119,98 $ y vale cerca de 1,6 billones de $",
@@ -2845,19 +2847,26 @@
      "titulo": "Anthropic sube un 16% hasta 106,45 $ en un rebote de las tecnológicas de IA",
      "fuente": "Business Today",
      "url": "https://www.businesstoday.com.my/2026/12/01/wall-street-ends-higher-as-alphabet-leads-ai-stock-rebound/"
-    },
-    {
-     "fecha": "2026-11-25",
-     "titulo": "Anthropic cae un 36% desde su máximo y baja de 1 billón de $ de valor",
-     "fuente": "Coinpaper",
-     "url": "https://coinpaper.com/39421/anthropic-stock-crashes-36-from-record-high-as-market-cap-falls-below-1-trillion"
     }
-   ]
+   ],
+   "variacion": {
+    "cambio": "+20,5%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-21",
+    "fuente": "FinancialContent"
+   }
   },
   "Apple": {
-   "revisado": "2026-12-14",
-   "resumen": "Cerca de máximos: el 27 de noviembre marcó 358,54 $. Amplía su demanda contra OpenAI por secretos comerciales.",
+   "revisado": "2026-12-22",
+   "resumen": "Sube un 21,3% en 2026, la que más de las siete grandes tecnológicas. Sus ventas del año fiscal crecieron un 15%.",
    "titulares": [
+    {
+     "fecha": "2026-12-18",
+     "titulo": "Apple, la gran tecnológica que más sube en 2026: un 21,3%",
+     "fuente": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/apple-emerged-as-the-unexpected-big-tech-winner-it-now-has-big-plans-for-2027/cNdd0W6RaPY"
+    },
     {
      "fecha": "2026-12-02",
      "titulo": "Apple baja a 351,19 $ mientras el S&P 500 sube",
@@ -2869,19 +2878,19 @@
      "titulo": "Apple amplía a 481 los secretos comerciales que acusa a OpenAI de llevarse",
      "fuente": "Journal Arta",
      "url": "https://journalarta.com/en/2026/12/02/apple-stock-holds-above-its-50-day-average-as-lawsuit-expands/"
-    },
-    {
-     "fecha": "2026-11-11",
-     "titulo": "Apple baja pese a un trimestre de ventas récord",
-     "fuente": "The Motley Fool",
-     "url": "https://fool.com/investing/2026/11/11/why-apple-stock-fell-despite-a-record-quarter"
     }
    ]
   },
   "Applied Materials": {
-   "revisado": "2026-12-14",
-   "resumen": "Superó previsiones en su cuarto trimestre (ingresos de unos 10.400 M$) y espera ingresos de 10.600-11.600 M$ el próximo.",
+   "revisado": "2026-12-22",
+   "resumen": "Subió un 5,1% el 16 de diciembre y un 7,1% el 17 con el rebote de los chips. Gana un 28,4% en el año, pero cae casi a la mitad en seis meses.",
    "titulares": [
+    {
+     "fecha": "2026-12-18",
+     "titulo": "Applied Materials sube un 7,1% con todo el sector de los chips",
+     "fuente": "Trefis",
+     "url": "https://www.trefis.com/stock/amat/articles2/636797/what-just-happened-to-applied-materials-stock/2026-12-18"
+    },
     {
      "fecha": "2026-11-30",
      "titulo": "Applied Materials acumula una subida del 32% en el año",
@@ -2893,19 +2902,25 @@
      "titulo": "Applied Materials supera previsiones y espera más demanda de chips",
      "fuente": "investingLive",
      "url": "https://investinglive.com/stocks/applied-materials-beats-on-q4-and-guides-above-forecasts-as-chip-equipment-demand-holds/"
-    },
-    {
-     "fecha": "2026-11-09",
-     "titulo": "Applied Materials sube un 11% antes de sus resultados",
-     "fuente": "24/7 Wall St",
-     "url": "https://247wallst.com/investing/2026/11/09/applied-materials-jumps-11-ahead-of-earnings-lam-research-surges-9-asml-rises-6/"
     }
    ]
   },
   "Arm": {
-   "revisado": "2026-12-14",
-   "resumen": "Débil en diciembre: el 7 de diciembre cayó un 4,7% en una jornada de ventas en valores ligados a la IA.",
+   "revisado": "2026-12-22",
+   "resumen": "Rebotó con los chips: subió un 9% el 16 de diciembre, hasta 170,79 $, y un 11,5% el 17. Aquel día 16 seguía un 61% por debajo de junio.",
    "titulares": [
+    {
+     "fecha": "2026-12-17",
+     "titulo": "Arm sube un 11,5% en plena remontada de los chips",
+     "fuente": "TradingKey",
+     "url": "https://www.tradingkey.com/news/market-movers/262353290-market-movers-arm-20261217"
+    },
+    {
+     "fecha": "2026-12-16",
+     "titulo": "Arm gana un 9%, aún un 61% por debajo de su máximo de junio",
+     "fuente": "FourWeekMBA",
+     "url": "https://fourweekmba.com/ai-arm-jumps-9-in-chip-rally-still-61-below-its-june-peak/"
+    },
     {
      "fecha": "2026-12-07",
      "titulo": "Arm cae un 4,7% arrastrada por las ventas en valores de IA",
@@ -2915,14 +2930,38 @@
    ]
   },
   "AT&T": {
-   "revisado": "2026-12-14"
+   "revisado": "2026-12-22",
+   "resumen": "Mejoró su previsión de resultado operativo (EBITDA) para 2026: espera que crezca un 4%. Mantiene el dividendo trimestral en 0,2775 $.",
+   "titulares": [
+    {
+     "fecha": "2026-12-14",
+     "titulo": "AT&T pagará un dividendo de 0,2775 $ por acción el 1 de febrero",
+     "fuente": "AT&T",
+     "url": "https://about.att.com/story/2026/february-stock-dividend-2027.html"
+    },
+    {
+     "fecha": "2026-12-07",
+     "titulo": "AT&T cae más de un 3% fuera de hora tras actualizar sus previsiones",
+     "fuente": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/t-stock-falls-3-overnight-at-and-t-sees-a-strong-q4-for-phone-and-internet-additions-but-one-fiber-metric-has-bears-watching/cN507L1R9u4"
+    }
+   ]
   },
   "Bank of America": {
-   "revisado": "2026-12-14"
+   "revisado": "2026-12-22",
+   "resumen": "Espera ingresar un 10% menos por banca de inversión en el cuarto trimestre, por la falta de operaciones.",
+   "titulares": [
+    {
+     "fecha": "2026-12-09",
+     "titulo": "Bank of America prevé un 10% menos de comisiones de banca de inversión",
+     "fuente": "Kitco (Reuters)",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-09/bank-america-ceo-sees-10-drop-fourth-quarter-investment-banking-fees"
+    }
+   ]
   },
   "Berkshire Hathaway": {
-   "revisado": "2026-12-14",
-   "resumen": "Warren Buffett murió a principios de diciembre a los 96 años; Greg Abel dirige ya Berkshire en solitario. En 2026 la acción supera al S&P 500 en más de 6 puntos.",
+   "revisado": "2026-12-22",
+   "resumen": "Warren Buffett murió el 1 de diciembre a los 96 años; Greg Abel dirige ya Berkshire en solitario.",
    "titulares": [
     {
      "fecha": "2026-12-03",
@@ -2945,8 +2984,8 @@
    ]
   },
   "BILL": {
-   "revisado": "2026-12-14",
-   "resumen": "Subió un 12,6% el 17 de noviembre, hasta 64,88 $, su máximo del año, y acumulaba un +42% en un mes.",
+   "revisado": "2026-12-22",
+   "resumen": "TPG y Corpay la comprarán por 63,25 $ por acción en efectivo; esperan cerrar la operación en la primera mitad de 2027.",
    "titulares": [
     {
      "fecha": "2026-11-20",
@@ -2963,8 +3002,14 @@
    ]
   },
   "BlackRock": {
-   "revisado": "2026-12-14",
+   "revisado": "2026-12-22",
    "titulares": [
+    {
+     "fecha": "2026-12-14",
+     "titulo": "BlackRock se une a la compra de Nucleus Network, valorada en 1.200 M$",
+     "fuente": "ad-hoc-news",
+     "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/blackrock-stock-joins-usd-1-2-billion-nucleus-network-buyout/70670748"
+    },
     {
      "fecha": "2026-11-18",
      "titulo": "BlackRock declara un dividendo trimestral de 5,73 $",
@@ -2974,36 +3019,57 @@
    ]
   },
   "Boeing": {
-   "revisado": "2026-12-14",
-   "resumen": "Pierde el rebote de finales de noviembre: tras tocar 177 $ el 2 de diciembre, el 10 de diciembre bajaba a 159,35 $ por retrasos en la producción del 737.",
+   "revisado": "2026-12-22",
+   "resumen": "El 14 de diciembre cayó un 5,4% al fallar el arreglo del motor del 777X, y el 15 tocó 149,62 $, su mínimo en un año.",
    "titulares": [
+    {
+     "fecha": "2026-12-16",
+     "titulo": "Boeing toca mínimos de un año pese al pedido chino que anuncia Trump",
+     "fuente": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/16/trump-says-china-ordered-250-boeing-jets-boeing-stock-hit-a-52-week-low-anyway/"
+    },
+    {
+     "fecha": "2026-12-14",
+     "titulo": "Boeing cae un 5% por un fallo en los motores del 777X",
+     "fuente": "The Motley Fool",
+     "url": "https://fool.com/investing/2026/12/14/why-boeing-stock-dropped-on-monday"
+    },
     {
      "fecha": "2026-12-10",
      "titulo": "Boeing cae un 1,9% hasta 159,35 $ al abrir Wall Street",
      "fuente": "Aktiencheck",
      "url": "https://aktiencheck.de/artikel/boeing-aktie-dow-jones-verlierer-handelsstart-2026-12-10"
-    },
-    {
-     "fecha": "2026-12-05",
-     "titulo": "Boeing baja a 169,49 $ por retrasos en Wichita que frenan el 737",
-     "fuente": "Journal Arta",
-     "url": "https://journalarta.com/en/2026/12/05/boeing-falls-to-169-49-as-wichita-delays-put-737-output-at-risk/"
-    },
-    {
-     "fecha": "2026-12-02",
-     "titulo": "Boeing sube a 177 $, su máximo en cuatro semanas",
-     "fuente": "Trading Economics",
-     "url": "https://tradingeconomics.com/ba:us/news/606355"
     }
    ]
   },
   "Booking": {
-   "revisado": "2026-12-14"
+   "revisado": "2026-12-22",
+   "resumen": "Recortó 900 M$ de ingresos del tercer trimestre por una investigación en EE. UU. a su filial Priceline. El 11 de diciembre subió un 4,3%.",
+   "titulares": [
+    {
+     "fecha": "2026-12-11",
+     "titulo": "Booking sube un 4,3% en el día",
+     "fuente": "TradingKey",
+     "url": "https://www.tradingkey.com/news/market-movers/262346230-market-movers-bkng-20261211"
+    },
+    {
+     "fecha": "2026-12-05",
+     "titulo": "Booking paga dividendo tras apartar 900 M$ por el caso de Priceline",
+     "fuente": "Kalkine",
+     "url": "https://kalkine.com.au/news/dividend-stocks/booking-holdings-nasdaqbkng-dividend-record-date-december-11-a-usd-042-distribution-after-a-usd-900-million-ftc-revenue-reduction"
+    }
+   ]
   },
   "Broadcom": {
-   "revisado": "2026-12-14",
-   "resumen": "Resultados del 9 de diciembre por encima de lo esperado: ingresos +97% y prevé 38.700 M$ el próximo trimestre. Subió más de un 4% tras el cierre.",
+   "revisado": "2026-12-22",
+   "resumen": "Subió un 7,9% el 17 de diciembre con todo el sector de los chips. Sus ingresos por chips de IA crecieron un 245% en el último trimestre.",
    "titulares": [
+    {
+     "fecha": "2026-12-18",
+     "titulo": "Broadcom gana un 7,9% en un día y un 13,9% en el último mes",
+     "fuente": "Trefis",
+     "url": "https://www.trefis.com/stock/avgo/articles2/636742/what-explains-the-move-in-broadcom-stock/2026-12-18"
+    },
     {
      "fecha": "2026-12-09",
      "titulo": "Broadcom ingresa 35.440 M$ (+97%) y sus chips de IA crecen un 245%",
@@ -3019,21 +3085,46 @@
    ]
   },
   "Caterpillar": {
-   "revisado": "2026-12-14",
-   "resumen": "Perdió un 27% en un mes con las ventas en valores ligados a la IA; el 20 de noviembre cerró en 510 $, mínimo anual, y después rebotó.",
+   "revisado": "2026-12-22",
+   "resumen": "Rebota tras caer más de un 32% en tres meses por las dudas sobre el gasto en IA. Barclays mejoró su opinión sobre la empresa.",
    "titulares": [
+    {
+     "fecha": "2026-12-17",
+     "titulo": "Caterpillar sube un 4,4% tras mejorar Barclays su opinión",
+     "fuente": "Journal Arta",
+     "url": "https://journalarta.com/en/2026/12/17/caterpillar-shares-climb-4-4-after-barclays-upgrade-shifts-focus-to-machinery/"
+    },
     {
      "fecha": "2026-11-23",
      "titulo": "Caterpillar cae a mínimos anuales con la venta de valores de IA",
      "fuente": "Trefis",
      "url": "https://www.trefis.com/stock/cat/articles2/627850/why-is-caterpillar-stock-falling/2026-11-23"
     }
-   ]
+   ],
+   "variacion": {
+    "cambio": "+7,76%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-18",
+    "fuente": "StockMarketWatch"
+   }
   },
   "Chevron": {
-   "revisado": "2026-12-14",
-   "resumen": "Cayó un 12% en un mes al bajar el Brent de 116 $ a unos 90 $ tras las señales de acuerdo con Irán.",
+   "revisado": "2026-12-22",
+   "resumen": "El 11 de diciembre cayó un 5,5%, su peor día desde abril de 2025, al hundirse el petróleo. Después recuperó algo con los ataques a petroleros.",
    "titulares": [
+    {
+     "fecha": "2026-12-18",
+     "titulo": "Chevron sube un 2% con los ataques a petroleros en el Golfo",
+     "fuente": "Money365",
+     "url": "https://www.money365.market/news/sector/energy/brief/2026-12-18"
+    },
+    {
+     "fecha": "2026-12-12",
+     "titulo": "Chevron cae un 5,5% y baja de 200 $ por primera vez desde agosto",
+     "fuente": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/12/exxon-and-chevron-stock-just-had-their-worst-day-since-the-tariff-crash/"
+    },
     {
      "fecha": "2026-11-24",
      "titulo": "Chevron cae un 12% en un mes con el petróleo a la baja",
@@ -3043,12 +3134,40 @@
    ]
   },
   "Cisco": {
-   "revisado": "2026-12-14"
+   "revisado": "2026-12-22",
+   "resumen": "Fue de las que más subieron del Dow Jones en la semana: ganó un 4,2% el 17 de diciembre y un 4,6% el 18.",
+   "variacion": {
+    "cambio": "+11,39%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-18",
+    "fuente": "StockMarketWatch"
+   },
+   "titulares": [
+    {
+     "fecha": "2026-12-18",
+     "titulo": "Cisco suma otro 4,6% por la demanda de redes para IA",
+     "fuente": "TradingKey",
+     "url": "https://www.tradingkey.com/news/market-movers/262354698-market-movers-csco-20261218"
+    },
+    {
+     "fecha": "2026-12-17",
+     "titulo": "Cisco sube un 4,2% con el sector tecnológico",
+     "fuente": "TradingKey",
+     "url": "https://www.tradingkey.com/news/market-movers/262353320-market-movers-csco-20261217"
+    }
+   ]
   },
   "Citigroup": {
-   "revisado": "2026-12-14",
-   "resumen": "El 19 de noviembre tocó 116,67 $, su nivel más bajo desde abril; perdía un 4,6% en cuatro semanas.",
+   "revisado": "2026-12-22",
+   "resumen": "El 10 de diciembre cayó a 109,92 $, su nivel más bajo desde marzo; perdía un 11,4% en cuatro semanas.",
    "titulares": [
+    {
+     "fecha": "2026-12-10",
+     "titulo": "Citigroup cae a su mínimo desde marzo",
+     "fuente": "Trading Economics",
+     "url": "https://tradingeconomics.com/c:us/news/608847"
+    },
     {
      "fecha": "2026-12-08",
      "titulo": "El director financiero de Citi dice que 2026 supera su previsión inicial",
@@ -3064,36 +3183,58 @@
    ]
   },
   "Coca-Cola": {
-   "revisado": "2026-12-14"
-  },
-  "Coinbase": {
-   "revisado": "2026-12-14",
-   "resumen": "Rebota desde cerca de su mínimo anual: el 9 de diciembre subió un 11%, hasta 109,77 $, por el impulso a la seguridad cuántica de bitcoin.",
+   "revisado": "2026-12-22",
+   "resumen": "Cerró el 27 de noviembre la venta del control de su embotelladora africana a Coca-Cola HBC; conserva un 25%.",
    "titulares": [
     {
-     "fecha": "2026-12-09",
-     "titulo": "Coinbase sube un 11% en su mayor alza desde septiembre",
-     "fuente": "Unusual Whales",
-     "url": "https://unusualwhales.com/news/coinbase-stock-jumps-biggest-gain-since-september-2026-12-09"
-    },
-    {
-     "fecha": "2026-12-03",
-     "titulo": "Coinbase cierra en 108 $, cerca de su mínimo anual",
-     "fuente": "Journalarta",
-     "url": "https://journalarta.com/en/2026/12/03/coinbase-shares-close-at-108-10-near-their-one-year-low/"
-    },
-    {
-     "fecha": "2026-12-01",
-     "titulo": "Coinbase sube un 8% mientras el bitcoin se estabiliza",
-     "fuente": "Unusual Whales",
-     "url": "https://unusualwhales.com/news/why-is-coinbase-stock-up-today-2026-12-01"
+     "fecha": "2026-11-27",
+     "titulo": "Coca-Cola cierra la venta del control de su embotelladora en África",
+     "fuente": "Coca-Cola",
+     "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1179/the-coca-cola-company-and-gutsche-family-investments-close-on-sale-of-controlling-interest-in-coca-cola-beverages-africa-to-coca-cola-hbc-ag"
     }
    ]
   },
-  "Costco": {
-   "revisado": "2026-12-14",
-   "resumen": "Primer trimestre fiscal con beneficio por acción de 5,66 $ (+26%) y ventas comparables +11%; la acción se movió menos de un 1% tras publicarlo.",
+  "Coinbase": {
+   "revisado": "2026-12-22",
+   "resumen": "El 16 de diciembre cerró en 86,57 $, mínimo de un año, arrastrada por el bitcoin; el 18 se recuperó hasta 93,67 $.",
    "titulares": [
+    {
+     "fecha": "2026-12-19",
+     "titulo": "Coinbase cierra en 93,67 $ y avisa de una filtración en un proveedor",
+     "fuente": "The Cryptonomist",
+     "url": "https://en.cryptonomist.ch/2026/12/19/coinbase-stock-analysis-closes-93-67/"
+    },
+    {
+     "fecha": "2026-12-18",
+     "titulo": "Coinbase rebota un 7,3% con toda la bolsa",
+     "fuente": "Trefis",
+     "url": "https://www.trefis.com/stock/coin/articles2/636741/why-did-coinbase-stock-jump-2/2026-12-18"
+    },
+    {
+     "fecha": "2026-12-17",
+     "titulo": "Coinbase cae un 19% en una semana, a mínimos de un año",
+     "fuente": "TIKR",
+     "url": "https://www.tikr.com/blog/coinbase-sinks-19-in-a-week-to-a-52-week-low-as-bitcoin-slides-dead-money-or-due-for-a-bounce"
+    }
+   ],
+   "variacion": {
+    "cambio": "−19%",
+    "tendencia": "down",
+    "periodo": "7 días",
+    "hasta": "2026-12-16",
+    "fuente": "TIKR"
+   }
+  },
+  "Costco": {
+   "revisado": "2026-12-22",
+   "resumen": "Cerró el 18 de diciembre en 1.040,86 $ (+2,1% en el día), una semana después de publicar sus resultados. Sube un 18,5% en un año.",
+   "titulares": [
+    {
+     "fecha": "2026-12-18",
+     "titulo": "Costco sube un 2,1%, hasta 1.040,86 $, días después de sus resultados",
+     "fuente": "Money365",
+     "url": "https://www.money365.market/news/latest/costco-shares-rise-2-08-days-after-quarterly-results-fell-bad45981"
+    },
     {
      "fecha": "2026-12-11",
      "titulo": "Costco gana un 26% más por acción, pero la acción apenas se mueve",
@@ -3109,27 +3250,39 @@
    ]
   },
   "CrowdStrike": {
-   "revisado": "2026-12-14",
+   "revisado": "2026-12-22",
    "titulares": [
+    {
+     "fecha": "2026-12-18",
+     "titulo": "CrowdStrike y Zscaler suben casi un 6% en el día",
+     "fuente": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/us-stock-indices-end-week-higher-amid-rebound-in-ai-trade-ant-bb-msft-nke-in-focus/cNdIQ0SRa5v"
+    },
+    {
+     "fecha": "2026-11-30",
+     "titulo": "CrowdStrike sube un 8,3% por el tirón de su seguridad en la nube",
+     "fuente": "The Motley Fool",
+     "url": "https://fool.com/investing/2026/11/30/why-crowdstrike-stock-rocketed-higher-today"
+    },
     {
      "fecha": "2026-11-23",
      "titulo": "CrowdStrike cae un 12,7% al anunciar la compra de Zscaler",
      "fuente": "Barchart",
      "url": "https://www.webull.com/news/15973514111873024"
-    },
-    {
-     "fecha": "2026-11-10",
-     "titulo": "CrowdStrike cae un 9,9% tras dos compras en IA por unos 495 millones $",
-     "fuente": "TIKR",
-     "url": "https://www.tikr.com/ja/blog/crowdstrike-sinks-10-two-days-after-a-495-million-bet-on-policing-ai-agents"
     }
    ],
-   "resumen": "Superó previsiones en el trimestre, pero cayó un 12,7% al anunciar la compra de Zscaler por 43.900 millones $ en acciones."
+   "resumen": "Se recupera del golpe por la compra de Zscaler (43.900 M$ en acciones): el 18 de diciembre subió cerca de un 6%."
   },
   "Dell": {
-   "revisado": "2026-12-14",
-   "resumen": "Ingresos récord de 54.900 millones $ (+103%) por los servidores de IA; elevó por tercera vez su previsión anual, a 202.000 millones $.",
+   "revisado": "2026-12-22",
+   "resumen": "El 17 de diciembre subía un 8%, hasta 348 $, en su segundo día de rebote. En noviembre elevó por tercera vez su previsión anual.",
    "titulares": [
+    {
+     "fecha": "2026-12-17",
+     "titulo": "Dell sube un 8% en su segundo día seguido de rebote",
+     "fuente": "Unusual Whales",
+     "url": "https://unusualwhales.com/news/dell-stock-extends-rally-second-day-2026-12-17"
+    },
     {
      "fecha": "2026-12-03",
      "titulo": "Dell sube un 8,2% hasta 386,50 $ tras ingresos récord de 54.900 M$",
@@ -3141,17 +3294,11 @@
      "titulo": "Dell dobla ingresos con los servidores de IA y eleva su previsión",
      "fuente": "Stocktwits",
      "url": "https://stocktwits.com/news-articles/markets/equity/dell-stock-gains-after-hours-as-ai-server-boom-leads-record-q3-prompts-third-annual-forecast-hike/cNbsV6sR9lG"
-    },
-    {
-     "fecha": "2026-11-16",
-     "titulo": "Dell llega a resultados con 95.000 millones $ de pedidos de IA",
-     "fuente": "Earnings Whispers",
-     "url": "https://finviz.com/news/423394/dell-must-prove-its-95-billion-ai-backlog-can-convert-despite-memory-constraints"
     }
    ]
   },
   "Disney": {
-   "revisado": "2026-12-14",
+   "revisado": "2026-12-22",
    "titulares": [
     {
      "fecha": "2026-12-04",
@@ -3175,27 +3322,45 @@
    "resumen": "Cotiza en máximos de un año: superó los 130 $ a principios de diciembre."
   },
   "Eli Lilly": {
-   "revisado": "2026-12-14",
-   "resumen": "Sube un 32,7% en 2026; el 8 de diciembre anunció recompras de acciones por 30.000 millones $ y cerró en 1.428,54 $.",
+   "revisado": "2026-12-22",
+   "resumen": "Su pastilla Foundayo logró en diciembre el visto bueno de EE. UU. para la diabetes tipo 2 y el de Europa para peso y diabetes.",
    "titulares": [
+    {
+     "fecha": "2026-12-16",
+     "titulo": "Bruselas aprueba la pastilla de Lilly para el peso y la diabetes",
+     "fuente": "PR Newswire",
+     "url": "https://finviz.com/news/434239/european-commission-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-weight-management-and-type-2-diabetes-in-adults"
+    },
+    {
+     "fecha": "2026-12-11",
+     "titulo": "EE. UU. aprueba la pastilla Foundayo de Lilly para la diabetes tipo 2",
+     "fuente": "RTTNews",
+     "url": "https://www.rttnews.com/3722785/lilly-s-foundayo-wins-fda-approval-for-type-2-diabetes.aspx?type=qf"
+    },
     {
      "fecha": "2026-12-08",
      "titulo": "Lilly anuncia recompras por 30.000 M$ tras subir un 33% en el año",
      "fuente": "Mitrade",
      "url": "https://www.mitrade.com/insights/news/live-news/article-3-2301555-20261208"
-    },
-    {
-     "fecha": "2026-12-02",
-     "titulo": "Lilly sube un 7% desde que mejoró su previsión de ingresos",
-     "fuente": "Trefis",
-     "url": "https://www.trefis.com/stock/lly/articles/630515/management-raised-the-bar-for-eli-lilly-stock-does-the-chart-agree-2/2026-12-02"
     }
    ]
   },
   "ExxonMobil": {
-   "revisado": "2026-12-14",
-   "resumen": "Cayó un 14% en un mes al bajar el Brent de 116 $ a unos 90 $ tras las señales de acuerdo con Irán.",
+   "revisado": "2026-12-22",
+   "resumen": "El 11 de diciembre cayó un 5,3%, su peor día desde abril de 2025, al hundirse el petróleo. Después aprobó un gran proyecto de gas en Papúa.",
    "titulares": [
+    {
+     "fecha": "2026-12-18",
+     "titulo": "Exxon sube tras aprobar un proyecto de gas de 13.850 M$ en Papúa",
+     "fuente": "Money365",
+     "url": "https://www.money365.market/news/sector/energy/brief/2026-12-18"
+    },
+    {
+     "fecha": "2026-12-12",
+     "titulo": "Exxon cae un 5,3%, a su cierre más bajo desde agosto",
+     "fuente": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/12/exxon-and-chevron-stock-just-had-their-worst-day-since-the-tariff-crash/"
+    },
     {
      "fecha": "2026-11-24",
      "titulo": "ExxonMobil cae un 14% en un mes con el petróleo a la baja",
@@ -3205,8 +3370,14 @@
    ]
   },
   "Ford": {
-   "revisado": "2026-12-14",
+   "revisado": "2026-12-22",
    "titulares": [
+    {
+     "fecha": "2026-12-18",
+     "titulo": "Ford sube 0,19 $ en la semana, hasta 11,86 $",
+     "fuente": "Ford Authority",
+     "url": "https://fordauthority.com/2026/12/ford-stock-value-analysis-performance-december-11-december-14-2026/"
+    },
     {
      "fecha": "2026-12-03",
      "titulo": "Ford cae un 6,9% por revisar 704.000 SUV y cerrar su planta de Colonia",
@@ -3218,19 +3389,26 @@
      "titulo": "Ford vende un 8,9% menos en EE. UU. en noviembre; eléctricos −72,5%",
      "fuente": "Newsquawk",
      "url": "https://www.newsquawk.com/headlines/ford-f-reports-us-november-total-sales-of-15026k--89-yy-and-us-november-electricvehicle-sales-1166--725-yy"
-    },
-    {
-     "fecha": "2026-11-19",
-     "titulo": "El vicepresidente de Ford, John Lawler, se jubilará en enero",
-     "fuente": "PR Newswire",
-     "url": "https://finviz.com/news/425249/robotaxis-exchange-switches-and-exits-the-auto-sectors-busy-week"
     }
    ],
-   "resumen": "Subió un 10% la semana del 23 al 27 de noviembre, pero el 2 de diciembre cayó un 6,9% por una llamada a revisión de 704.000 SUV."
+   "resumen": "Cerró el 18 de diciembre en 11,86 $, con una pequeña subida semanal tras dos semanas de caídas.",
+   "variacion": {
+    "cambio": "+1,63%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-18",
+    "fuente": "GM Authority"
+   }
   },
   "GameStop": {
-   "revisado": "2026-12-14",
+   "revisado": "2026-12-22",
    "titulares": [
+    {
+     "fecha": "2026-12-09",
+     "titulo": "GameStop cae tras revelar que no ha usado sus 2.000 M$ para recompras",
+     "fuente": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/gme-stock-retail-ryan-cohen-use-gamestop-untouched-2b-buyback/cN5jYVdR9vz"
+    },
     {
      "fecha": "2026-12-08",
      "titulo": "GameStop vende un 9% menos y su beneficio baja a 33,3 M$ en el trimestre",
@@ -3238,28 +3416,56 @@
      "url": "https://www.morningstar.com/news/business-wire/20261208514344/gamestop-discloses-third-quarter-2026-results"
     }
    ],
-   "resumen": "Tercer trimestre con ventas de 746 M$ (−9,1%) y beneficio de 33,3 M$, frente a 77,1 M$ un año antes."
+   "resumen": "Vendió un 9,1% menos en el trimestre, pero su resultado operativo casi se cuadruplicó. Aún no ha usado su plan de recompras de 2.000 M$."
   },
   "General Electric": {
-   "revisado": "2026-12-14"
+   "revisado": "2026-12-22",
+   "resumen": "GE Aerospace cayó tres sesiones seguidas al fallar el arreglo de su motor GE9X, el del Boeing 777X; el 17 de diciembre rebotó.",
+   "titulares": [
+    {
+     "fecha": "2026-12-18",
+     "titulo": "GE Aerospace busca otra solución para el motor del 777X",
+     "fuente": "TIKR",
+     "url": "https://www.tikr.com/blog/ge-aerospaces-777x-engine-fix-just-failed-its-170-billion-services-backlog-says-it-can-wait"
+    },
+    {
+     "fecha": "2026-12-14",
+     "titulo": "GE Aerospace baja al fallar el arreglo de su motor GE9X",
+     "fuente": "Finviz",
+     "url": "https://finviz.com/news/433254/why-is-ge-aerospace-stock-sliding-today"
+    }
+   ]
   },
   "General Motors": {
-   "revisado": "2026-12-14",
+   "revisado": "2026-12-22",
    "titulares": [
+    {
+     "fecha": "2026-12-19",
+     "titulo": "GM sube un 1,15% en la semana, hasta 85,10 $",
+     "fuente": "GM Authority",
+     "url": "https://gmauthority.com/blog/2026/12/gm-stock-value-analysis-performance-december-14-december-18-2026/"
+    },
+    {
+     "fecha": "2026-12-16",
+     "titulo": "GM nombra presidente a Sterling Anderson",
+     "fuente": "PR Newswire",
+     "url": "https://finviz.com/news/434374/driverless-rideshare-evs-under-50000-and-a-plants-second-life-headline-a-busy-auto-week"
+    },
     {
      "fecha": "2026-11-28",
      "titulo": "GM sube un 8,25% en la semana, hasta 85,20 $",
      "fuente": "GM Authority",
      "url": "https://gmauthority.com/blog/2026/11/gm-stock-value-analysis-performance-november-23-november-27-2026/"
-    },
-    {
-     "fecha": "2026-11-19",
-     "titulo": "GM empieza a cotizar en el Nasdaq tras dejar la Bolsa de Nueva York",
-     "fuente": "PR Newswire",
-     "url": "https://finviz.com/news/425249/robotaxis-exchange-switches-and-exits-the-auto-sectors-busy-week"
     }
    ],
-   "resumen": "Subió un 8,25% la semana del 23 al 27 de noviembre, hasta 85,20 $."
+   "resumen": "Cerró el 18 de diciembre en 85,10 $. Mark Reuss será vicepresidente del consejo y Sterling Anderson, presidente, desde el 11 de enero.",
+   "variacion": {
+    "cambio": "+1,15%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-18",
+    "fuente": "GM Authority"
+   }
   },
   "Goldman Sachs": {
    "revisado": "2026-12-14"
@@ -3291,12 +3497,6 @@
      "titulo": "Humana se hunde cerca de un 13% por una propuesta de regla de Medicare",
      "fuente": "Equity Insider",
      "url": "https://finviz.com/news/425325/before-the-bell-rate-hike-signals-health-insurer-losses-and-cyber-gains"
-    },
-    {
-     "fecha": "2026-11-06",
-     "titulo": "Humana eleva su previsión de beneficio para 2026",
-     "fuente": "Finviz",
-     "url": "https://finviz.com/news/418312/humana-raises-2026-earnings-outlook-after-third-quarter-revenue-jumps-26"
     }
    ]
   },
@@ -4199,22 +4399,23 @@
  },
  "enNuestrasNoticias": {
   "IBEX 35": {
-   "fecha": "2026-12-21",
-   "titulo": "El IBEX parte de 19.003,5 puntos",
-   "cambio": "+0,88%",
+   "fecha": "2026-12-22",
+   "titulo": "El IBEX suma tres subidas y pasa de 19.100",
+   "cambio": "+0,71%",
    "tendencia": "up"
   },
   "Euro Stoxx 50": {
-   "fecha": "2026-12-21",
-   "titulo": "Europa cerró el viernes al alza",
-   "frase": "El Euro Stoxx 50 subió un 1,15% (6.120,59) y el DAX otro 1,15% (25.464,88).",
-   "cambio": "+1,15%",
+   "fecha": "2026-12-22",
+   "titulo": "El Euro Stoxx 50 gana un 0,65%",
+   "cambio": "+0,65%",
    "tendencia": "up"
   },
   "DAX": {
-   "fecha": "2026-12-21",
-   "titulo": "Europa cerró el viernes al alza",
-   "frase": "El Euro Stoxx 50 subió un 1,15% (6.120,59) y el DAX otro 1,15% (25.464,88)."
+   "fecha": "2026-12-22",
+   "titulo": "Camiones, coches y aviones empujan a Alemania",
+   "frase": "El DAX subió un 1,26%.",
+   "cambio": "+1,26%",
+   "tendencia": "up"
   },
   "CAC 40": {
    "fecha": "2026-12-15",
@@ -4232,14 +4433,13 @@
    "frase": "El Euro Stoxx 50 gana un 1,72%, el DAX un 1,42% y el FTSE MIB italiano un 2,04%."
   },
   "S&P 500": {
-   "fecha": "2026-12-21",
-   "titulo": "La semana que viene: PCE, PIB y bolsa a medio gas"
+   "fecha": "2026-12-22",
+   "titulo": "Alphabet tira de Wall Street con su nueva IA",
+   "frase": "Subió cerca de un 3% tras lanzar Gemini Helium, y el S&P 500 ganó un 0,66%: cuarta alza seguida."
   },
   "Nasdaq": {
-   "fecha": "2026-12-21",
-   "titulo": "Wall Street cerró el viernes con el Nasdaq a +1,9%",
-   "cambio": "+1,46%",
-   "tendencia": "up"
+   "fecha": "2026-12-22",
+   "titulo": "Alphabet tira de Wall Street con su nueva IA"
   },
   "Dow Jones": {
    "fecha": "2026-12-21",
@@ -4252,10 +4452,8 @@
    "frase": "S&P 500 prácticamente plano; Nasdaq +0,2%; Russell 2000 +0,8%."
   },
   "Nikkei 225": {
-   "fecha": "2026-12-21",
-   "titulo": "Asia abre la semana en verde: el Nikkei sube un 1,3%",
-   "cambio": "+1,3%",
-   "tendencia": "up"
+   "fecha": "2026-12-22",
+   "titulo": "Asia se enfría con las leyes de chips: el Kospi, el peor"
   },
   "Hang Seng": {
    "fecha": "2026-12-11",
@@ -4263,29 +4461,27 @@
    "frase": "Kospi −4,59% y Nikkei −3,22% a media sesión; Hang Seng −1,71%."
   },
   "Bitcoin": {
-   "fecha": "2026-12-21",
-   "titulo": "Casi la mitad de las compras de cripto en España son de menos de 50 €",
-   "frase": "Bitcoin baja del 42% al 29,8% de lo comprado."
+   "fecha": "2026-12-22",
+   "titulo": "Oro, euro y bitcoin, casi quietos"
   },
   "Ethereum": {
    "fecha": "2026-11-29",
    "titulo": "La cripto de Trump se hunde un 50% en un día"
   },
   "Brent": {
-   "fecha": "2026-12-21",
-   "titulo": "El Brent pasa de 90 $ tras los ataques sauditas en Yemen",
-   "cambio": "+0,8%",
-   "tendencia": "up"
-  },
-  "Oro": {
-   "fecha": "2026-12-19",
-   "titulo": "Oro y bitcoin, a la baja",
-   "cambio": "−6,6% semana",
+   "fecha": "2026-12-22",
+   "titulo": "El petróleo aguanta en torno a 90 $",
+   "frase": "El Brent cede un 0,4%, hasta 90,25 $, tras subir casi un 9% en cuatro sesiones por los ataques a barcos en Oriente Medio.",
+   "cambio": "−0,4%",
    "tendencia": "down"
   },
+  "Oro": {
+   "fecha": "2026-12-22",
+   "titulo": "Oro, euro y bitcoin, casi quietos"
+  },
   "EUR/USD": {
-   "fecha": "2026-12-21",
-   "titulo": "La semana que viene: PCE, PIB y bolsa a medio gas"
+   "fecha": "2026-12-22",
+   "titulo": "Oro, euro y bitcoin, casi quietos"
   },
   "Acciona": {
    "fecha": "2026-12-19",
@@ -4318,9 +4514,9 @@
    "frase": "ArcelorMittal −2,14% y Amadeus −1,26%."
   },
   "ArcelorMittal": {
-   "fecha": "2026-12-15",
-   "titulo": "Lo mejor y lo peor",
-   "frase": "ArcelorMittal −2,14% y Amadeus −1,26%."
+   "fecha": "2026-12-22",
+   "titulo": "El IBEX suma tres subidas y pasa de 19.100",
+   "frase": "Ganó un 0,71%, hasta 19.138,5 puntos, con ArcelorMittal (+4,9%) e Indra (+3,5%) al frente."
   },
   "Atresmedia": {
    "fecha": "2026-12-14",
@@ -4343,9 +4539,8 @@
    "frase": "Pesan CaixaBank (−1,71%), BBVA (−1,60%) y Santander (−1,48%) en la víspera del BCE."
   },
   "CaixaBank": {
-   "fecha": "2026-12-17",
-   "titulo": "Tercer día rojo de la banca: IBEX en 18.785",
-   "frase": "Pesan CaixaBank (−1,71%), BBVA (−1,60%) y Santander (−1,48%) en la víspera del BCE."
+   "fecha": "2026-12-22",
+   "titulo": "CaixaBank será líder en crédito al consumo en Portugal"
   },
   "Cellnex": {
    "fecha": "2026-12-21",
@@ -4357,9 +4552,10 @@
    "frase": "Fluidra −2,35%, Colonial −1,91%, Iberdrola −1,75%, Merlin −1,73% y Endesa −1,72%."
   },
   "Enagás": {
-   "fecha": "2026-12-04",
-   "titulo": "Indra lidera",
-   "frase": "Indra +3,70%, Acciona +1,92% y Enagás +1,86%."
+   "fecha": "2026-12-22",
+   "titulo": "Enagás cae un 7%: la CNMC quiere pagarle menos",
+   "cambio": "−7,00%",
+   "tendencia": "down"
   },
   "Endesa": {
    "fecha": "2026-12-09",
@@ -4398,14 +4594,15 @@
    "frase": "3) Inditex gana más de 2.000 M€ en un trimestre."
   },
   "Indra": {
-   "fecha": "2026-12-10",
-   "titulo": "Indra y la banca suben el IBEX; Repsol cae un 3,11%",
-   "cambio": "+0,35%",
-   "tendencia": "up"
+   "fecha": "2026-12-22",
+   "titulo": "El IBEX suma tres subidas y pasa de 19.100",
+   "frase": "Ganó un 0,71%, hasta 19.138,5 puntos, con ArcelorMittal (+4,9%) e Indra (+3,5%) al frente."
   },
   "Logista": {
-   "fecha": "2026-12-15",
-   "titulo": "Logista compra el negocio aéreo y marítimo de Sesé"
+   "fecha": "2026-12-22",
+   "titulo": "Logista pierde un 9,2% al esfumarse una posible opa",
+   "cambio": "−9,21%",
+   "tendencia": "down"
   },
   "Mapfre": {
    "fecha": "2026-11-23",
@@ -4465,6 +4662,10 @@
    "fecha": "2026-12-21",
    "titulo": "Viscofan paga hoy 1,434 € por acción de dividendo"
   },
+  "Airbus": {
+   "fecha": "2026-12-22",
+   "titulo": "Camiones, coches y aviones empujan a Alemania"
+  },
   "Aixtron": {
    "fecha": "2026-12-01",
    "titulo": "Vistry se hunde más de un 60% tras pedir 500 M£",
@@ -4476,9 +4677,9 @@
    "frase": "Los resultados de Nvidia animan al sector: ASM International y Aixtron +3%, Infineon +2%."
   },
   "ASML": {
-   "fecha": "2026-12-01",
-   "titulo": "Chips al alza",
-   "frase": "ASML, Infineon, Aixtron y Soitec suben con la IA."
+   "fecha": "2026-12-22",
+   "titulo": "El Congreso de EE. UU. cierra más el grifo de chips a China",
+   "frase": "Vetan vender a China chips de IA punteros y limitan las máquinas de ASML, que cayó un 3,4% en Nueva York."
   },
   "BASF": {
    "fecha": "2026-11-21",
@@ -4487,9 +4688,9 @@
    "tendencia": "down"
   },
   "BNP Paribas": {
-   "fecha": "2026-12-09",
-   "titulo": "Wall Street respira: Microsoft e IBM tiran de la tecnología",
-   "frase": "Tesla cedió un 1,9% por una rebaja de BNP Paribas."
+   "fecha": "2026-12-22",
+   "titulo": "CaixaBank será líder en crédito al consumo en Portugal",
+   "frase": "Compra Cetelem Portugal a BNP Paribas por 620 M€ en efectivo."
   },
   "Deutsche Bank": {
    "fecha": "2026-11-19",
@@ -4562,6 +4763,11 @@
    "titulo": "Europa suma un 2,5% en la semana con banca y minería",
    "frase": "UniCredit y Santander ganan más de un 4% y la minería más de un 4% por el cobre y el oro."
   },
+  "Volkswagen": {
+   "fecha": "2026-12-22",
+   "titulo": "Camiones, coches y aviones empujan a Alemania",
+   "frase": "suaviza normas de emisiones para camiones, MTU un 7% y Volkswagen un 3,3%."
+  },
   "Alstom": {
    "fecha": "2026-11-18",
    "titulo": "Alstom se hunde tras perder 822 M€",
@@ -4632,6 +4838,10 @@
   "Apple": {
    "fecha": "2026-12-18",
    "titulo": "Micron gana más de lo esperado, pero su previsión enfría"
+  },
+  "Applied Materials": {
+   "fecha": "2026-12-22",
+   "titulo": "El Congreso de EE. UU. cierra más el grifo de chips a China"
   },
   "Berkshire Hathaway": {
    "fecha": "2026-12-04",
@@ -4710,9 +4920,9 @@
    "tendencia": "down"
   },
   "JPMorgan": {
-   "fecha": "2026-12-15",
-   "titulo": "Idea: la banca de EE. UU. con tipos altos",
-   "frase": "Por qué es interesante: fue el sector más castigado el lunes y JPMorgan está casi un 19% bajo su máximo."
+   "fecha": "2026-12-22",
+   "titulo": "Idea: Enagás hasta que decida la CNMC",
+   "frase": "Por qué es interesante: JPMorgan calcula hasta un 6,4% menos de beneficio por acción en 2027 si sale adelante."
   },
   "Meta": {
    "fecha": "2026-10-27",
@@ -4736,9 +4946,8 @@
    "tendencia": "down"
   },
   "Nvidia": {
-   "fecha": "2026-12-21",
-   "titulo": "El Senado de EE. UU. aprueba tres leyes sobre chips",
-   "frase": "Es clave para empresas como Nvidia, que vende a China."
+   "fecha": "2026-12-22",
+   "titulo": "El Congreso de EE. UU. cierra más el grifo de chips a China"
   },
   "OpenAI": {
    "fecha": "2026-12-05",
