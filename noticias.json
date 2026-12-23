@@ -1,69 +1,70 @@
 {
- "fecha": "2026-12-22",
- "fechaTexto": "Martes 22 dic 2026",
- "actualizado": "04:57 (hora de Madrid)",
+ "fecha": "2026-12-23",
+ "fechaTexto": "Miércoles 23 dic 2026",
+ "actualizado": "04:56 (hora de Madrid)",
  "aviso": "Contenido solo informativo y educativo. No es asesoramiento financiero ni una recomendación de compra o venta. Haz tu propia investigación.",
  "indicadores": [
   {
    "id": "ibex",
    "nombre": "IBEX 35",
-   "valor": "19.138,5",
-   "cambio": "+0,71%",
+   "valor": "19.300,1",
+   "cambio": "+0,84%",
    "tendencia": "up"
   },
   {
    "id": "eurostoxx",
    "nombre": "Euro Stoxx 50",
-   "valor": "6.160,26",
-   "cambio": "+0,65%",
+   "valor": "6.173,03",
+   "cambio": "+0,21%",
    "tendencia": "up"
   },
   {
    "id": "dax",
    "nombre": "DAX",
-   "valor": "25.786,97",
-   "cambio": "+1,26%",
+   "valor": "25.951,22",
+   "cambio": "+0,64%",
    "tendencia": "up"
   },
   {
    "id": "sp500",
    "nombre": "S&P 500",
-   "valor": "7.349,16",
-   "cambio": "+0,66%",
-   "tendencia": "up"
+   "valor": "7.318,07",
+   "cambio": "−0,42%",
+   "tendencia": "down"
   },
   {
    "id": "nasdaq",
    "nombre": "Nasdaq",
-   "valor": "25.017,28",
-   "cambio": "+0,52%",
-   "tendencia": "up"
+   "valor": "24.745,98",
+   "cambio": "−1,08%",
+   "tendencia": "down"
   },
   {
    "id": "brent",
    "nombre": "Brent",
-   "valor": "90,25 $",
-   "cambio": "−0,4%",
+   "valor": "93,42 $",
+   "cambio": "−0,5%",
    "tendencia": "down"
   },
   {
    "id": "oro",
    "nombre": "Oro",
-   "valor": "3.633,10 $",
-   "cambio": "−0,08%",
+   "valor": "3.620 $",
    "tendencia": "flat"
   },
   {
    "id": "eurusd",
    "nombre": "EUR/USD",
-   "valor": "1,0705",
-   "tendencia": "up"
+   "valor": "1,0702",
+   "cambio": "+0,03%",
+   "tendencia": "flat"
   },
   {
    "id": "bitcoin",
    "nombre": "Bitcoin",
-   "valor": "45.031 $",
-   "tendencia": "flat"
+   "valor": "46.863 $",
+   "cambio": "+3,2%",
+   "tendencia": "up"
   }
  ],
  "stories": [
@@ -74,38 +75,39 @@
    "color": "#0EA5E9",
    "slides": [
     {
-     "titulo": "Martes 22 de diciembre",
-     "texto": "Europa y Wall Street cerraron el lunes al alza. Esta madrugada Asia se enfría por las leyes de chips de EE. UU. Europa aún no ha abierto."
+     "titulo": "Miércoles 23 de diciembre",
+     "texto": "Ayer Europa subió y Wall Street cayó por la ley de chips. Esta madrugada Asia sube en general. Europa aún no ha abierto y hoy llega la inflación de EE. UU."
     },
     {
-     "titulo": "Asia se enfría con las leyes de chips: el Kospi, el peor",
-     "texto": "Seúl cedía entre un 1,3% y un 2% esta madrugada, con SK Hynix cayendo más de un 3%. Tokio y Hong Kong apenas se movían. Los futuros de Europa apuntan a una ligera subida.",
-     "tendencia": "down",
+     "titulo": "Asia respira: Hong Kong sube un 1,8%",
+     "texto": "El Kospi de Seúl ganaba más de un 1% y el Nikkei cedía un 0,4%. Los futuros de Europa subían un 0,4%; los de Wall Street apenas se movían.",
+     "tendencia": "up",
      "valores": [
+      "Hang Seng",
       "Kospi",
-      "SK Hynix",
       "Nikkei 225"
-     ],
-     "paraTi": "Corea y Japón pesan poco en un fondo indexado mundial. Con pocos inversores activos en Navidad, los movimientos de un día dicen menos."
-    },
-    {
-     "titulo": "El petróleo aguanta en torno a 90 $",
-     "texto": "El Brent cede un 0,4%, hasta 90,25 $, tras subir casi un 9% en cuatro sesiones por los ataques a barcos en Oriente Medio.",
-     "dato": "90,25 $",
-     "cambio": "−0,4%",
-     "tendencia": "down",
-     "valores": [
-      "Brent"
      ]
     },
     {
-     "titulo": "Oro, euro y bitcoin, casi quietos",
-     "texto": "El oro ronda los 3.633 $, cerca de su nivel más bajo en tres semanas. El euro se cambia a 1,0705 dólares y bitcoin, a unos 45.031 $.",
+     "titulo": "Petroleros en llamas en Ormuz: el Brent roza los 94 $",
+     "texto": "Irán dice que cuatro petroleros ardieron en el estrecho, y hay más ataques cerca de Irak y Emiratos. El Brent subió un 3,6%, a 93,90 $, su cierre más alto en casi tres semanas.",
+     "paraTi": "Si el petróleo se queda caro, la gasolina y la calefacción de gasóleo suelen subir en las semanas siguientes. No se nota de un día para otro.",
+     "dato": "93,90 $",
+     "cambio": "+3,6%",
+     "tendencia": "up",
+     "valores": [
+      "Brent",
+      "Repsol"
+     ]
+    },
+    {
+     "titulo": "El bitcoin rebota y el oro sigue parado",
+     "texto": "Bitcoin sube a unos 46.863 $, cerca de un 3% más. El oro ronda los 3.620 $ y el euro, 1,0702 dólares: el dólar sigue cerca de su nivel más alto en 21 meses.",
      "tendencia": "flat",
      "valores": [
+      "Bitcoin",
       "Oro",
-      "EUR/USD",
-      "Bitcoin"
+      "EUR/USD"
      ]
     }
    ]
@@ -117,62 +119,61 @@
    "color": "#E11D48",
    "slides": [
     {
-     "titulo": "El IBEX suma tres subidas y pasa de 19.100",
-     "texto": "Ganó un 0,71%, hasta 19.138,5 puntos, con ArcelorMittal (+4,9%) e Indra (+3,5%) al frente. Logista y Enagás fueron los peores.",
-     "dato": "19.138,5",
-     "cambio": "+0,71%",
+     "titulo": "Cuarta subida seguida: el IBEX llega a 19.300",
+     "texto": "Ganó un 0,84%, con Rovi (+3,17%), Logista (+2,66%) y Telefónica (+2,41%) al frente. IAG fue el peor (−0,95%). En 2026 sube un 11,5%.",
+     "dato": "19.300",
+     "cambio": "+0,84%",
      "tendencia": "up",
      "valores": [
       "IBEX 35",
-      "ArcelorMittal",
-      "Indra"
+      "Rovi",
+      "Logista",
+      "Telefónica"
      ],
      "grafica": {
       "valores": [
        18785,
        18838,
        19003.5,
-       19138.5
+       19138.5,
+       19300.1
       ],
       "etiquetas": [
        "16 dic",
        "17 dic",
        "18 dic",
-       "21 dic"
+       "21 dic",
+       "22 dic"
       ]
      }
     },
     {
-     "titulo": "Enagás cae un 7%: la CNMC quiere pagarle menos",
-     "texto": "El regulador propone recortar en 2027 lo que cobran las empresas de la red de gas por ser más eficientes: esa partida baja un 61%. No es definitivo: admite alegaciones hasta el 8 de enero.",
-     "cambio": "−7,00%",
-     "tendencia": "down",
+     "titulo": "CAF quiere duplicar su beneficio operativo en 2030",
+     "texto": "El fabricante vasco de trenes y autobuses prevé vender 6.700 M€, frente a 4.487 M€ en 2025, y ganar unos 490 M€ antes de intereses e impuestos. La acción llegó a subir un 4,3% durante la sesión.",
+     "paraTi": "Más trenes por fabricar suele significar más trabajo en sus plantas y proveedores. No está en el IBEX, así que un fondo del IBEX no lo nota.",
+     "dato": "6.700 M€",
+     "tendencia": "up",
      "valores": [
-      "Enagás",
-      "IBEX 35"
-     ],
-     "paraTi": "La red de gas se paga en parte con tu factura. El recorte propuesto es pequeño para todo el sector, así que apenas lo notarías en el recibo."
+      "CAF"
+     ]
     },
     {
-     "titulo": "Logista pierde un 9,2% al esfumarse una posible opa",
-     "texto": "Altria, que quiere comprar Imperial Brands con Japan Tobacco, bajaría del 30% en Logista para no tener que lanzar una oferta por ella. La acción cerró en 36,10 €, aunque en 2026 aún sube un 20%.",
-     "dato": "36,10 €",
-     "cambio": "−9,21%",
-     "tendencia": "down",
+     "titulo": "BBVA dejará de cotizar en Londres en enero",
+     "texto": "El banco pedirá salir de la Bolsa de Londres: el último día allí será el 21 de enero de 2027. En España sigue cotizando igual.",
+     "paraTi": "Si eres cliente, no cambia nada en tu cuenta. Quien tiene acciones de BBVA en la bolsa española las conserva igual.",
+     "dato": "21 ene",
+     "tendencia": "flat",
      "valores": [
-      "Logista",
-      "IBEX 35"
-     ],
-     "paraTi": "Solo importa a quien tiene acciones de Logista. Una opa suele pagar más que el mercado; si se aleja, ese extra desaparece del precio."
+      "BBVA"
+     ]
     },
     {
-     "titulo": "CaixaBank será líder en crédito al consumo en Portugal",
-     "texto": "Compra Cetelem Portugal a BNP Paribas por 620 M€ en efectivo. Pasa del 4% al 12% del mercado y suma más de 570.000 clientes. Espera cerrar a mediados de 2027, si Bruselas lo autoriza.",
-     "dato": "620 M€",
+     "titulo": "Repsol termina su recompra de acciones",
+     "texto": "Ha comprado 32,8 millones de títulos, el 3,06% de su capital, y los eliminará antes del 30 de diciembre. Con menos acciones, a cada una le toca más beneficio.",
+     "dato": "3,06%",
      "valores": [
-      "CaixaBank"
-     ],
-     "paraTi": "Si eres cliente de CaixaBank en España, no cambia nada en tu cuenta ni en tus préstamos. CaixaBank pesa bastante en los fondos que siguen al IBEX."
+      "Repsol"
+     ]
     }
    ]
   },
@@ -183,23 +184,21 @@
    "color": "#6366F1",
    "slides": [
     {
-     "titulo": "Camiones, coches y aviones empujan a Alemania",
-     "texto": "El DAX subió un 1,26%. Daimler Truck ganó un 5,3% porque EE. UU. suaviza normas de emisiones para camiones, MTU un 7% y Volkswagen un 3,3%.",
-     "dato": "25.787",
-     "cambio": "+1,26%",
+     "titulo": "El DAX sube, pero los chips se quedan atrás",
+     "texto": "Bancos y defensa llevaron el índice alemán a 25.951 puntos. Infineon perdió un 2,25% por las nuevas normas de EE. UU. sobre China.",
+     "dato": "25.951",
+     "cambio": "+0,64%",
      "tendencia": "up",
      "valores": [
       "DAX",
-      "Volkswagen",
-      "Airbus"
-     ],
-     "paraTi": "Si tienes un fondo de bolsa europea, Alemania es de lo que más pesa en él. Cuando a su industria le va mejor, también lo notan sus proveedores en España."
+      "Infineon"
+     ]
     },
     {
-     "titulo": "El Euro Stoxx 50 gana un 0,65%",
-     "texto": "Cerró en 6.160,26 puntos. Fráncfort no abre ni el 24 ni el 25 de diciembre.",
-     "dato": "6.160",
-     "cambio": "+0,65%",
+     "titulo": "El Euro Stoxx 50 suma un 0,21%",
+     "texto": "Cerró en 6.173,03 puntos. París y Londres también subieron. Mañana Fráncfort y Milán no abren, y Madrid y París harán media sesión.",
+     "dato": "6.173",
+     "cambio": "+0,21%",
      "tendencia": "up",
      "valores": [
       "Euro Stoxx 50"
@@ -214,47 +213,65 @@
    "color": "#10B981",
    "slides": [
     {
-     "titulo": "Alphabet tira de Wall Street con su nueva IA",
-     "texto": "Subió cerca de un 3% tras lanzar Gemini Helium, y el S&P 500 ganó un 0,66%: cuarta alza seguida. El freno: el bono de EE. UU. a 10 años vuelve a pasar del 5%.",
-     "dato": "7.349",
-     "cambio": "+0,66%",
-     "tendencia": "up",
+     "titulo": "Trump duda con la ley de chips y Wall Street frena",
+     "texto": "El Nasdaq cayó un 1,1% y cortó cuatro días de subidas por el veto a vender chips de IA a China. Ya de noche, Trump no aclaró si firmará la ley: «Ya veremos». Asia sube con esa duda.",
+     "paraTi": "El Nasdaq y el S&P 500 están en muchos fondos indexados. Una caída así en un día es normal; lo que decida Trump puede moverlos más.",
+     "dato": "24.746",
+     "cambio": "−1,08%",
+     "tendencia": "down",
+     "valores": [
+      "Nasdaq",
+      "S&P 500",
+      "Nvidia"
+     ]
+    },
+    {
+     "titulo": "El S&P 500 cede un 0,42%",
+     "texto": "Cierra en 7.318,07 puntos tras cuatro subidas. El bono de EE. UU. a 10 años sigue en torno al 5,01%.",
+     "dato": "7.318",
+     "cambio": "−0,42%",
+     "tendencia": "down",
+     "valores": [
+      "S&P 500"
+     ],
      "grafica": {
       "valores": [
        6974.08,
        7196.6,
        7301.33,
-       7349.16
+       7349.16,
+       7318.07
       ],
       "etiquetas": [
        "16 dic",
        "17 dic",
        "18 dic",
-       "21 dic"
+       "21 dic",
+       "22 dic"
       ]
-     },
-     "valores": [
-      "Alphabet",
-      "S&P 500",
-      "Nasdaq"
-     ],
-     "paraTi": "El S&P 500 es la base de muchos fondos indexados. Un bono al 5% encarece los créditos en EE. UU. y le resta atractivo a la bolsa."
+     }
     },
     {
-     "titulo": "El Congreso de EE. UU. cierra más el grifo de chips a China",
-     "texto": "La Cámara aprobó las tres leyes por 331 votos a 0 y ya solo falta la firma de Trump. Vetan vender a China chips de IA punteros y limitan las máquinas de ASML, que cayó un 3,4% en Nueva York.",
-     "dato": "331-0",
+     "titulo": "Un concepto: el rating, la nota de quien pide dinero",
+     "texto": "Mide si una empresa o un país devolverá lo que debe: de AAA, la mejor, a D, impago. S&P baja a Nvidia de AA a AA− por fallos en sus controles internos. Sigue siendo una nota muy alta.",
+     "paraTi": "A ti el banco también te examina antes de una hipoteca. Con mejor nota se paga menos interés; si baja la de un país, le cuesta más financiarse.",
+     "dato": "AA−",
+     "tendencia": "down",
      "valores": [
-      "ASML",
-      "Nvidia",
-      "Applied Materials"
-     ],
-     "paraTi": "ASML y Nvidia pesan en muchos fondos indexados de Europa y EE. UU., así que sus vaivenes se notan en ellos. En tu día a día, por ahora, nada cambia."
+      "Nvidia"
+     ]
     },
     {
-     "titulo": "Capital One compra Cars.com por 993 M$",
-     "texto": "El banco paga 17 $ por acción en efectivo por la web de venta de coches, que subió más de un 30%. Quiere unir el anuncio del coche y su financiación.",
-     "dato": "993 M$"
+     "titulo": "Cadence se hunde un 13,9%, su peor día desde 2008",
+     "texto": "Hace programas para diseñar chips, como Synopsys, que perdió un 10,7%. Pesaron la ley sobre China y un anuncio de OpenAI: dice que su IA ya diseña procesadores desde cero. Nadie lo ha verificado aún.",
+     "paraTi": "Son empresas poco conocidas, pero están en el S&P 500. Su peso es pequeño, así que un fondo indexado lo nota poco.",
+     "dato": "277,71 $",
+     "cambio": "−13,9%",
+     "tendencia": "down",
+     "valores": [
+      "Cadence",
+      "Synopsys"
+     ]
     }
    ]
   },
@@ -265,30 +282,43 @@
    "color": "#14B8A6",
    "slides": [
     {
-     "titulo": "La gasolina pierde 5 céntimos de descuento en enero",
-     "texto": "El Gobierno prorroga un mes las ayudas, hasta el 31 de enero, pero la rebaja de la gasolina baja de 20 a 15 céntimos por litro. La del diésel sigue en 20. El Congreso aún debe convalidarlo.",
-     "dato": "15 cént./l",
-     "paraTi": "Llenar 50 litros de gasolina tendrá 7,50 € de rebaja en vez de 10 €, antes de IVA. Si tu coche es diésel, el descuento no cambia."
+     "titulo": "Tope del 22% a las tarjetas «revolving» y los préstamos",
+     "texto": "El Congreso confirmó ayer el decreto que limita el coste del crédito al consumo al 22% TAE. Se espera que se aplique desde el 25 de febrero, también a las «revolving» ya firmadas.",
+     "paraTi": "Si aplazas pagos con una tarjeta «revolving» por encima de ese tipo, los intereses bajarían. Los préstamos personales ya firmados no cambian.",
+     "dato": "22% TAE"
     },
     {
-     "titulo": "793.000 empleos más en un año, a las puertas de Navidad",
-     "texto": "La Seguridad Social suma 22.659.401 afiliados en la primera quincena de diciembre, sin contar el efecto de la temporada. En las dos últimas quincenas se han creado 62.644 empleos.",
-     "dato": "22,66 M",
+     "titulo": "Autónomos: el IVA, una vez al año si facturas poco",
+     "texto": "Quien facture 85.000 € o menos podrá elegir una sola declaración anual de IVA, con tres pagos a cuenta. Es uno de los cinco decretos que el Congreso confirmó ayer.",
+     "paraTi": "Si eres autónomo, tendrías menos papeleo, pero el IVA se paga igual. El mismo día se confirmó también el abono de Cercanías a 20 € al mes.",
+     "dato": "85.000 €"
+    },
+    {
+     "titulo": "España compra más fuera: el déficit comercial sube un 35%",
+     "texto": "Hasta octubre vendió al exterior 337.207 M€, pero compró 398.872 M€. La diferencia llega a 61.666 M€. El coche pasó de sumar a restar: importamos un 10,9% más.",
+     "paraTi": "Que compremos más fuera indica que se consume, pero parte de ese dinero crea empleo en otros países. En tu día a día apenas se nota.",
+     "dato": "61.666 M€",
+     "cambio": "+34,6%",
+     "tendencia": "up"
+    },
+    {
+     "titulo": "Los estadounidenses pierden la confianza de golpe",
+     "texto": "Su índice de confianza cae 10,2 puntos en diciembre, hasta 92,2. Se esperaba 101,5. Preocupan el empleo, los precios y los tipos altos.",
+     "paraTi": "Si en EE. UU. se gasta menos, venden menos allí las marcas europeas y las grandes empresas de los fondos indexados. Tarda meses en notarse.",
+     "dato": "92,2",
+     "cambio": "−10,2 pts",
+     "tendencia": "down",
+     "valores": [
+      "S&P 500"
+     ]
+    },
+    {
+     "titulo": "La luz sube hoy un 6% en la tarifa regulada",
+     "texto": "Media de 0,2146 €/kWh. Lo más barato, de 3:00 a 4:00 (0,1348 €); lo más caro, de 20:00 a 21:00 (0,3183 €), justo a la hora de la cena.",
+     "dato": "0,2146 €/kWh",
+     "cambio": "+6,19%",
      "tendencia": "up",
-     "paraTi": "Con más gente cotizando suele ser algo más fácil encontrar o cambiar de trabajo. También entra más dinero para pagar las pensiones."
-    },
-    {
-     "titulo": "Las familias europeas, algo menos pesimistas en diciembre",
-     "texto": "La confianza del consumidor de la eurozona mejora 0,8 puntos, hasta −16,1. Aun así, sigue muy por debajo de su media histórica, según la Comisión Europea.",
-     "dato": "−16,1",
-     "tendencia": "up",
-     "paraTi": "Con miedo se gasta menos y se ahorra más, y eso frena ventas y empleo. La mejora es pequeña: no cambia tu bolsillo de un día para otro."
-    },
-    {
-     "titulo": "Si hoy toca el Gordo, Hacienda se lleva 72.000 € por décimo",
-     "texto": "El Gordo da 400.000 € al décimo y quedan 328.000 € limpios. Los primeros 40.000 € no pagan; el resto, un 20%. El segundo deja 108.000 € y el tercero, 48.000 €. Del cuarto para abajo, se cobra entero.",
-     "dato": "328.000 €",
-     "paraTi": "Si compartes décimo, los 40.000 € exentos se reparten entre todos. La pedrea (100 €) y el reintegro (20 €) se cobran sin descuento."
+     "paraTi": "Solo te afecta si tienes la tarifa regulada (PVPC). Si tu contrato es de precio fijo, pagas lo mismo a cualquier hora."
     }
    ]
   },
@@ -304,38 +334,37 @@
      "aviso": true
     },
     {
-     "titulo": "Idea: las máquinas de chips y su factura china",
-     "texto": "Por qué es interesante: ASML obtuvo en China el 29,1% de sus ventas de 2025, y la nueva ley las limita. Riesgo: China puede responder, y aún no se sabe si Trump firmará la ley ni cómo se aplicará.",
+     "titulo": "Idea: los programas para diseñar chips",
+     "texto": "Por qué es interesante: Cadence y Synopsys dominan este negocio y vienen de caer más de un 10% en un día. Riesgo: si la IA diseña chips por su cuenta o la ley limita sus ventas a China, su negocio puede sufrir.",
      "aviso": true,
      "valores": [
-      "ASML",
-      "Applied Materials"
+      "Cadence",
+      "Synopsys"
      ]
     },
     {
-     "titulo": "Idea: Enagás hasta que decida la CNMC",
-     "texto": "Por qué es interesante: JPMorgan calcula hasta un 6,4% menos de beneficio por acción en 2027 si sale adelante. Riesgo: la norma final puede ser igual de dura o peor, y los tipos altos pesan en las empresas de redes.",
+     "titulo": "Idea: CAF y su plan de trenes a 2030",
+     "texto": "Por qué es interesante: quiere vender un 8% más cada año y mejorar su margen del 5,5% al 7,3%. Riesgo: son objetivos, no resultados, y los contratos de trenes pueden retrasarse o encarecerse.",
      "aviso": true,
      "valores": [
-      "Enagás"
+      "CAF"
      ]
     },
     {
-     "titulo": "Idea: Logista sin la opa en el precio",
-     "texto": "Por qué es interesante: la acción pierde el extra que daba una posible oferta y vuelve a depender de su negocio. Riesgo: Altria podría vender cerca de un 20% del capital, y esas ventas suelen hacerse con descuento.",
+     "titulo": "Idea: el petróleo y las energéticas",
+     "texto": "Por qué es interesante: los ataques a barcos llevan el Brent cerca de 94 $, y Repsol acaba de terminar una recompra del 3,06% de su capital. Riesgo: si baja la tensión, el precio puede caer tan rápido como subió.",
      "aviso": true,
      "valores": [
-      "Logista"
+      "Brent",
+      "Repsol"
      ]
     },
     {
-     "titulo": "Idea: la industria alemana al alza",
-     "texto": "Por qué es interesante: camiones, coches y aviones lideraron ayer en Fráncfort. Riesgo: un solo día no hace tendencia, y dependen de aranceles, tipos y demanda mundial.",
+     "titulo": "Idea: Nvidia tras perder un escalón de nota",
+     "texto": "Por qué es interesante: S&P ve fuerte su negocio pese a la rebaja. Riesgo: la perspectiva es negativa, sigue investigada por posibles ventas prohibidas y la ley de chips está sin decidir.",
      "aviso": true,
      "valores": [
-      "DAX",
-      "Volkswagen",
-      "Airbus"
+      "Nvidia"
      ]
     }
    ]
@@ -347,40 +376,44 @@
    "color": "#8B5CF6",
    "slides": [
     {
-     "titulo": "PIB final de Reino Unido (3.er trimestre)",
-     "texto": "La primera estimación fue de un +0,7% trimestral y un +1,9% interanual. Hora sin confirmar."
+     "titulo": "PIB final de España (3.er trimestre)",
+     "texto": "Lo publica el INE. El avance fue de +0,6% trimestral y +2,7% interanual. Dice si la economía aguanta el ritmo. Hora sin confirmar."
     },
     {
-     "titulo": "09:00 · Sorteo de la Lotería de Navidad",
-     "texto": "En el Teatro Real de Madrid. Reparte 2.870 millones de euros; el Gordo da 400.000 € por décimo."
+     "titulo": "Precios industriales de España (noviembre)",
+     "texto": "Lo que cobran las fábricas. Si suben, parte puede acabar llegando a las tiendas. Hora sin confirmar."
     },
     {
      "titulo": "09:00 · Apertura de las bolsas europeas",
-     "texto": "Los futuros del Euro Stoxx 50 subían un 0,3% esta madrugada. El IBEX parte de 19.138,5 puntos."
+     "texto": "Los futuros europeos subían un 0,4% esta madrugada. El IBEX parte de 19.300,1 puntos y cuatro subidas seguidas."
     },
     {
-     "titulo": "Balanza comercial de España (octubre)",
-     "texto": "Compara lo que España vende y compra fuera. Dice cómo aguantan las exportaciones. Hora sin confirmar."
+     "titulo": "10:00 · Se constituyen el Congreso y el Senado",
+     "texto": "Arranca la legislatura tras las elecciones del 29 de noviembre: se eligen las presidencias de las dos cámaras. Es el paso previo a formar Gobierno."
     },
     {
-     "titulo": "Resultados de Paychex",
-     "texto": "Gestiona nóminas de empresas en EE. UU., así que da pistas sobre el empleo. Antes de la apertura de Wall Street."
+     "titulo": "14:30 · Inflación PCE de EE. UU. (noviembre)",
+     "texto": "La que mira la Fed. Se espera que baje al 3,7% desde el 3,8%, y la subyacente suba al 3,4%. Si sorprende al alza, pesaría la idea de más subidas de tipos."
+    },
+    {
+     "titulo": "14:30 · PIB de EE. UU. (3.er trimestre, 3.ª estimación)",
+     "texto": "La anterior fue de un +4,3% anualizado. Confirma si la economía corría tanto antes de que cayera la confianza."
+    },
+    {
+     "titulo": "14:30 · Ingresos y gastos de las familias de EE. UU.",
+     "texto": "Dato de noviembre. Enseña si los hogares siguen gastando pese a los tipos altos."
     },
     {
      "titulo": "15:30 · Apertura de Wall Street",
-     "texto": "El S&P 500 llega con cuatro subidas seguidas y las leyes de chips recién aprobadas."
+     "texto": "Vuelve tras su primera caída en cinco sesiones, pendiente de si Trump firma la ley de chips."
     },
     {
-     "titulo": "16:00 · Confianza del consumidor de EE. UU. (dic.)",
-     "texto": "Se espera que baje a 101,5 desde 103,3. Mide las ganas de gastar de las familias, que mueven la economía del país."
+     "titulo": "Pedidos de bienes duraderos de EE. UU. (nov.)",
+     "texto": "Mide compras grandes, como máquinas o aviones. Pista de si las empresas invierten. Hora sin confirmar."
     },
     {
-     "titulo": "Índice manufacturero de la Fed de Richmond",
-     "texto": "Termómetro de la industria en esa zona de EE. UU. en diciembre. Hora sin confirmar."
-    },
-    {
-     "titulo": "Resultados de KB Home",
-     "texto": "Constructora de viviendas de EE. UU. Publica tras el cierre: pista de cómo pesan los tipos altos en la vivienda."
+     "titulo": "Venta de viviendas nuevas en EE. UU.",
+     "texto": "Muestra cómo pesan los tipos altos en la compra de casas. Hora sin confirmar."
     }
    ]
   }
@@ -390,214 +423,207 @@
    "categoria": "EE. UU.",
    "emoji": "🇺🇸",
    "color": "#10B981",
-   "titulo": "El Congreso de EE. UU. cierra más el grifo de chips a China",
-   "texto": "La Cámara aprobó las tres leyes por 331 votos a 0 y ya solo falta la firma de Trump. Vetan vender a China chips de IA punteros y limitan las máquinas de ASML, que cayó un 3,4% en Nueva York.",
-   "dato": "331-0",
+   "titulo": "Trump duda con la ley de chips y Wall Street frena",
+   "texto": "El Nasdaq cayó un 1,1% y cortó cuatro días de subidas por el veto a vender chips de IA a China. Ya de noche, Trump no aclaró si firmará la ley: «Ya veremos». Asia sube con esa duda.",
+   "paraTi": "El Nasdaq y el S&P 500 están en muchos fondos indexados. Una caída así en un día es normal; lo que decida Trump puede moverlos más.",
+   "dato": "24.746",
+   "cambio": "−1,08%",
+   "tendencia": "down",
    "valores": [
-    "ASML",
-    "Nvidia",
-    "Applied Materials"
+    "Nasdaq",
+    "S&P 500",
+    "Nvidia"
    ],
-   "paraTi": "ASML y Nvidia pesan en muchos fondos indexados de Europa y EE. UU., así que sus vaivenes se notan en ellos. En tu día a día, por ahora, nada cambia.",
-   "fuente": "Pomegra",
-   "url": "https://pomegra.io/news/asml-lam-research-fall-as-house-passes-china-chip-bill"
+   "fuente": "Reuters / Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-edge-higher-trump-021036552.html"
   },
   {
    "categoria": "EE. UU.",
    "emoji": "🇺🇸",
    "color": "#10B981",
-   "titulo": "Alphabet tira de Wall Street con su nueva IA",
-   "texto": "Subió cerca de un 3% tras lanzar Gemini Helium, y el S&P 500 ganó un 0,66%: cuarta alza seguida. El freno: el bono de EE. UU. a 10 años vuelve a pasar del 5%.",
-   "dato": "7.349",
-   "cambio": "+0,66%",
-   "tendencia": "up",
-   "grafica": {
-    "valores": [
-     6974.08,
-     7196.6,
-     7301.33,
-     7349.16
-    ],
-    "etiquetas": [
-     "16 dic",
-     "17 dic",
-     "18 dic",
-     "21 dic"
-    ]
-   },
-   "valores": [
-    "Alphabet",
-    "S&P 500",
-    "Nasdaq"
-   ],
-   "paraTi": "El S&P 500 es la base de muchos fondos indexados. Un bono al 5% encarece los créditos en EE. UU. y le resta atractivo a la bolsa.",
-   "fuente": "El Tiempo Latino",
-   "url": "https://eltiempolatino.com/2026/12/21/mercados/wall-street-suma-cuatro-dias-al-alza-de-la-mano-de-alphabet-s-p-500-sube-0-66-nasdaq-0-52-y-dow-jones-225-puntos/"
-  },
-  {
-   "categoria": "España",
-   "emoji": "🇪🇸",
-   "color": "#E11D48",
-   "titulo": "Enagás cae un 7%: la CNMC quiere pagarle menos",
-   "texto": "El regulador propone recortar en 2027 lo que cobran las empresas de la red de gas por ser más eficientes: esa partida baja un 61%. No es definitivo: admite alegaciones hasta el 8 de enero.",
-   "cambio": "−7,00%",
+   "titulo": "Un concepto: el rating, la nota de quien pide dinero",
+   "texto": "Mide si una empresa o un país devolverá lo que debe: de AAA, la mejor, a D, impago. S&P baja a Nvidia de AA a AA− por fallos en sus controles internos. Sigue siendo una nota muy alta.",
+   "paraTi": "A ti el banco también te examina antes de una hipoteca. Con mejor nota se paga menos interés; si baja la de un país, le cuesta más financiarse.",
+   "formato": "concepto",
+   "dato": "AA−",
    "tendencia": "down",
    "valores": [
-    "Enagás",
-    "IBEX 35"
+    "Nvidia"
    ],
-   "paraTi": "La red de gas se paga en parte con tu factura. El recorte propuesto es pequeño para todo el sector, así que apenas lo notarías en el recibo.",
-   "fuente": "El Periódico de la Energía",
-   "url": "https://elperiodicodelaenergia.com/enagas-cae-un-7-16-en-bolsa-tras-plantear-la-cnmc-un-recorte-de-su-retribucion-para-2027"
+   "fuente": "Social News XYZ",
+   "url": "https://www.socialnews.xyz/2026/12/22/sp-cuts-nvidias-credit-rating-to-aa-with-negative-outlook-citing-governance-and-export-control-risks/"
   },
   {
-   "categoria": "España",
-   "emoji": "🇪🇸",
-   "color": "#E11D48",
-   "titulo": "Logista pierde un 9,2% al esfumarse una posible opa",
-   "texto": "Altria, que quiere comprar Imperial Brands con Japan Tobacco, bajaría del 30% en Logista para no tener que lanzar una oferta por ella. La acción cerró en 36,10 €, aunque en 2026 aún sube un 20%.",
-   "dato": "36,10 €",
-   "cambio": "−9,21%",
-   "tendencia": "down",
-   "valores": [
-    "Logista",
-    "IBEX 35"
-   ],
-   "paraTi": "Solo importa a quien tiene acciones de Logista. Una opa suele pagar más que el mercado; si se aleja, ese extra desaparece del precio.",
-   "fuente": "Demócrata",
-   "url": "https://www.democrata.es/economia/logista-cae-un-9-21-en-bolsa-despues-de-que-altria-descarte-lanzar-una-opa-sobre-la-empresa/"
-  },
-  {
-   "categoria": "España",
-   "emoji": "🇪🇸",
-   "color": "#E11D48",
-   "titulo": "CaixaBank será líder en crédito al consumo en Portugal",
-   "texto": "Compra Cetelem Portugal a BNP Paribas por 620 M€ en efectivo. Pasa del 4% al 12% del mercado y suma más de 570.000 clientes. Espera cerrar a mediados de 2027, si Bruselas lo autoriza.",
-   "dato": "620 M€",
-   "valores": [
-    "CaixaBank"
-   ],
-   "paraTi": "Si eres cliente de CaixaBank en España, no cambia nada en tu cuenta ni en tus préstamos. CaixaBank pesa bastante en los fondos que siguen al IBEX.",
-   "fuente": "Bolsamanía",
-   "url": "https://www.bolsamania.com/noticias/empresas/caixabank-compra-negocio-financiacion-consumo-bnp-paribas-portugal-620-millones--24486464.html"
-  },
-  {
-   "categoria": "Europa",
-   "emoji": "🇪🇺",
-   "color": "#6366F1",
-   "titulo": "Camiones, coches y aviones empujan a Alemania",
-   "texto": "El DAX subió un 1,26%. Daimler Truck ganó un 5,3% porque EE. UU. suaviza normas de emisiones para camiones, MTU un 7% y Volkswagen un 3,3%.",
-   "dato": "25.787",
-   "cambio": "+1,26%",
+   "categoria": "Mercados",
+   "emoji": "📊",
+   "color": "#0EA5E9",
+   "titulo": "Petroleros en llamas en Ormuz: el Brent roza los 94 $",
+   "texto": "Irán dice que cuatro petroleros ardieron en el estrecho, y hay más ataques cerca de Irak y Emiratos. El Brent subió un 3,6%, a 93,90 $, su cierre más alto en casi tres semanas.",
+   "paraTi": "Si el petróleo se queda caro, la gasolina y la calefacción de gasóleo suelen subir en las semanas siguientes. No se nota de un día para otro.",
+   "dato": "93,90 $",
+   "cambio": "+3,6%",
    "tendencia": "up",
    "valores": [
-    "DAX",
-    "Volkswagen",
-    "Airbus"
+    "Brent",
+    "Repsol"
    ],
-   "paraTi": "Si tienes un fondo de bolsa europea, Alemania es de lo que más pesa en él. Cuando a su industria le va mejor, también lo notan sus proveedores en España.",
-   "fuente": "BBN Times",
-   "url": "https://www.bbntimes.com/financial/germany-s-dax-40-jumps-1-26-to-25-786-97-as-mtu-daimler-truck-and-carmakers-lead-europe"
+   "fuente": "Investing.com",
+   "url": "https://es.investing.com/news/commodities-news/el-petroleo-se-estabiliza-tras-subir-un-3-por-ataques-en-oriente-proximo-3973238"
   },
   {
    "categoria": "Economía",
    "emoji": "🏛",
    "color": "#14B8A6",
+   "titulo": "Tope del 22% a las tarjetas «revolving» y los préstamos",
+   "texto": "El Congreso confirmó ayer el decreto que limita el coste del crédito al consumo al 22% TAE. Se espera que se aplique desde el 25 de febrero, también a las «revolving» ya firmadas.",
+   "paraTi": "Si aplazas pagos con una tarjeta «revolving» por encima de ese tipo, los intereses bajarían. Los préstamos personales ya firmados no cambian.",
    "tema": "bolsillo",
-   "titulo": "La gasolina pierde 5 céntimos de descuento en enero",
-   "texto": "El Gobierno prorroga un mes las ayudas, hasta el 31 de enero, pero la rebaja de la gasolina baja de 20 a 15 céntimos por litro. La del diésel sigue en 20. El Congreso aún debe convalidarlo.",
-   "dato": "15 cént./l",
-   "paraTi": "Llenar 50 litros de gasolina tendrá 7,50 € de rebaja en vez de 10 €, antes de IVA. Si tu coche es diésel, el descuento no cambia.",
-   "fuente": "Roams",
-   "url": "https://roams.es/actualidad/energia/gasolina-pierde-5-centimos-descuento-enero-gasoleo-20/"
+   "dato": "22% TAE",
+   "fuente": "Infobae / EFE",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/22/diputacion-permanente-convalida-decreto-ley-que-limita-al-22-coste-de-creditos-al-consumo/"
   },
   {
-   "categoria": "Economía",
-   "emoji": "🏛",
-   "color": "#14B8A6",
-   "tema": "empleo_vivienda",
-   "titulo": "793.000 empleos más en un año, a las puertas de Navidad",
-   "texto": "La Seguridad Social suma 22.659.401 afiliados en la primera quincena de diciembre, sin contar el efecto de la temporada. En las dos últimas quincenas se han creado 62.644 empleos.",
-   "dato": "22,66 M",
+   "categoria": "EE. UU.",
+   "emoji": "🇺🇸",
+   "color": "#10B981",
+   "titulo": "Cadence se hunde un 13,9%, su peor día desde 2008",
+   "texto": "Hace programas para diseñar chips, como Synopsys, que perdió un 10,7%. Pesaron la ley sobre China y un anuncio de OpenAI: dice que su IA ya diseña procesadores desde cero. Nadie lo ha verificado aún.",
+   "paraTi": "Son empresas poco conocidas, pero están en el S&P 500. Su peso es pequeño, así que un fondo indexado lo nota poco.",
+   "dato": "277,71 $",
+   "cambio": "−13,9%",
+   "tendencia": "down",
+   "valores": [
+    "Cadence",
+    "Synopsys"
+   ],
+   "fuente": "AIStockWire",
+   "url": "https://aistockwire.com/blog/cadence-cdns-synopsys-snps-stock-worst-day-chip-export-bill-december-2026"
+  },
+  {
+   "categoria": "España",
+   "emoji": "🇪🇸",
+   "color": "#E11D48",
+   "titulo": "CAF quiere duplicar su beneficio operativo en 2030",
+   "texto": "El fabricante vasco de trenes y autobuses prevé vender 6.700 M€, frente a 4.487 M€ en 2025, y ganar unos 490 M€ antes de intereses e impuestos. La acción llegó a subir un 4,3% durante la sesión.",
+   "paraTi": "Más trenes por fabricar suele significar más trabajo en sus plantas y proveedores. No está en el IBEX, así que un fondo del IBEX no lo nota.",
+   "dato": "6.700 M€",
    "tendencia": "up",
-   "paraTi": "Con más gente cotizando suele ser algo más fácil encontrar o cambiar de trabajo. También entra más dinero para pagar las pensiones.",
-   "fuente": "Bolsamanía / Europa Press",
-   "url": "https://www.bolsamania.com/noticias/economia/seguridad-social-supera-227-millones-afiliados-primera-quincena-diciembre--24487172.html"
+   "valores": [
+    "CAF"
+   ],
+   "fuente": "Estrategias de Inversión",
+   "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/caf-preve-elevar-sus-ventas-a-6700-millones-de-n-981217"
   },
   {
    "categoria": "Economía",
    "emoji": "🏛",
    "color": "#14B8A6",
-   "tema": "macro",
-   "titulo": "Las familias europeas, algo menos pesimistas en diciembre",
-   "texto": "La confianza del consumidor de la eurozona mejora 0,8 puntos, hasta −16,1. Aun así, sigue muy por debajo de su media histórica, según la Comisión Europea.",
-   "dato": "−16,1",
-   "tendencia": "up",
-   "paraTi": "Con miedo se gasta menos y se ahorra más, y eso frena ventas y empleo. La mejora es pequeña: no cambia tu bolsillo de un día para otro.",
-   "fuente": "Bolsamanía",
-   "url": "https://www.bolsamania.com/noticias/economia/confianza-consumidor-eurozona-mejora-diciembre-mas-esperado--24489569.html"
-  },
-  {
-   "categoria": "Economía",
-   "emoji": "🏛",
-   "color": "#14B8A6",
+   "titulo": "Autónomos: el IVA, una vez al año si facturas poco",
+   "texto": "Quien facture 85.000 € o menos podrá elegir una sola declaración anual de IVA, con tres pagos a cuenta. Es uno de los cinco decretos que el Congreso confirmó ayer.",
+   "paraTi": "Si eres autónomo, tendrías menos papeleo, pero el IVA se paga igual. El mismo día se confirmó también el abono de Cercanías a 20 € al mes.",
    "tema": "politica",
-   "titulo": "Si hoy toca el Gordo, Hacienda se lleva 72.000 € por décimo",
-   "texto": "El Gordo da 400.000 € al décimo y quedan 328.000 € limpios. Los primeros 40.000 € no pagan; el resto, un 20%. El segundo deja 108.000 € y el tercero, 48.000 €. Del cuarto para abajo, se cobra entero.",
-   "dato": "328.000 €",
-   "paraTi": "Si compartes décimo, los 40.000 € exentos se reparten entre todos. La pedrea (100 €) y el reintegro (20 €) se cobran sin descuento.",
-   "fuente": "Demócrata",
-   "url": "https://www.democrata.es/sorteos/cuanto-se-queda-hacienda-loteria-navidad-2026-premios-netos/"
+   "dato": "85.000 €",
+   "fuente": "Estrella Digital",
+   "url": "https://www.estrelladigital.es/espana/decretos-diputacion-permanente-pensiones-permisos-abono-transporte-que-cambia/20261222175000455492.html"
+  },
+  {
+   "categoria": "Economía",
+   "emoji": "🏛",
+   "color": "#14B8A6",
+   "titulo": "España compra más fuera: el déficit comercial sube un 35%",
+   "texto": "Hasta octubre vendió al exterior 337.207 M€, pero compró 398.872 M€. La diferencia llega a 61.666 M€. El coche pasó de sumar a restar: importamos un 10,9% más.",
+   "paraTi": "Que compremos más fuera indica que se consume, pero parte de ese dinero crea empleo en otros países. En tu día a día apenas se nota.",
+   "tema": "macro",
+   "dato": "61.666 M€",
+   "cambio": "+34,6%",
+   "tendencia": "up",
+   "fuente": "Infobae / EFE",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/22/el-deficit-comercial-sube-un-346-hasta-octubre-con-las-importaciones-al-alza/"
+  },
+  {
+   "categoria": "Economía",
+   "emoji": "🏛",
+   "color": "#14B8A6",
+   "titulo": "Los estadounidenses pierden la confianza de golpe",
+   "texto": "Su índice de confianza cae 10,2 puntos en diciembre, hasta 92,2. Se esperaba 101,5. Preocupan el empleo, los precios y los tipos altos.",
+   "paraTi": "Si en EE. UU. se gasta menos, venden menos allí las marcas europeas y las grandes empresas de los fondos indexados. Tarda meses en notarse.",
+   "tema": "global",
+   "dato": "92,2",
+   "cambio": "−10,2 pts",
+   "tendencia": "down",
+   "valores": [
+    "S&P 500"
+   ],
+   "fuente": "The Conference Board",
+   "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
+  },
+  {
+   "categoria": "España",
+   "emoji": "🇪🇸",
+   "color": "#E11D48",
+   "titulo": "BBVA dejará de cotizar en Londres en enero",
+   "texto": "El banco pedirá salir de la Bolsa de Londres: el último día allí será el 21 de enero de 2027. En España sigue cotizando igual.",
+   "paraTi": "Si eres cliente, no cambia nada en tu cuenta. Quien tiene acciones de BBVA en la bolsa española las conserva igual.",
+   "dato": "21 ene",
+   "tendencia": "flat",
+   "valores": [
+    "BBVA"
+   ],
+   "fuente": "El Español / Invertia",
+   "url": "https://www.elespanol.com/invertia/mercados/20261222/ibex-bolsa-directo-hoy-cotizaciones-noticias-tiempo-real/1003744503136_10.html"
   },
   {
    "categoria": "Ideas",
    "emoji": "💡",
    "color": "#F59E0B",
-   "titulo": "Idea: las máquinas de chips y su factura china",
-   "texto": "Por qué es interesante: ASML obtuvo en China el 29,1% de sus ventas de 2025, y la nueva ley las limita. Riesgo: China puede responder, y aún no se sabe si Trump firmará la ley ni cómo se aplicará.",
+   "titulo": "Idea: los programas para diseñar chips",
+   "texto": "Por qué es interesante: Cadence y Synopsys dominan este negocio y vienen de caer más de un 10% en un día. Riesgo: si la IA diseña chips por su cuenta o la ley limita sus ventas a China, su negocio puede sufrir.",
    "aviso": true,
    "valores": [
-    "ASML",
-    "Applied Materials"
+    "Cadence",
+    "Synopsys"
    ],
-   "fuente": "Pomegra",
-   "url": "https://pomegra.io/news/asml-lam-research-fall-as-house-passes-china-chip-bill"
+   "fuente": "Global Eye 24",
+   "url": "https://globaleye24.com/news/cadence-and-synopsys-slump-after-openais-gpt-ada-chip-design-claim-6617"
   },
   {
    "categoria": "Ideas",
    "emoji": "💡",
    "color": "#F59E0B",
-   "titulo": "Idea: Enagás hasta que decida la CNMC",
-   "texto": "Por qué es interesante: JPMorgan calcula hasta un 6,4% menos de beneficio por acción en 2027 si sale adelante. Riesgo: la norma final puede ser igual de dura o peor, y los tipos altos pesan en las empresas de redes.",
+   "titulo": "Idea: CAF y su plan de trenes a 2030",
+   "texto": "Por qué es interesante: quiere vender un 8% más cada año y mejorar su margen del 5,5% al 7,3%. Riesgo: son objetivos, no resultados, y los contratos de trenes pueden retrasarse o encarecerse.",
    "aviso": true,
    "valores": [
-    "Enagás"
+    "CAF"
    ],
-   "fuente": "El Periódico de la Energía",
-   "url": "https://elperiodicodelaenergia.com/enagas-cae-un-7-16-en-bolsa-tras-plantear-la-cnmc-un-recorte-de-su-retribucion-para-2027"
+   "fuente": "Estrategias de Inversión",
+   "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/caf-preve-elevar-sus-ventas-a-6700-millones-de-n-981217"
   }
  ],
  "agenda": [
   {
    "hora": "",
-   "titulo": "PIB final de Reino Unido (3.er trimestre)",
-   "texto": "La primera estimación fue de un +0,7% trimestral y un +1,9% interanual. Hora sin confirmar.",
+   "titulo": "PIB final de España (3.er trimestre)",
+   "texto": "Lo publica el INE. El avance fue de +0,6% trimestral y +2,7% interanual. Dice si la economía aguanta el ritmo. Hora sin confirmar.",
    "tipo": "macro",
-   "importancia": "media",
-   "pais": "Reino Unido"
+   "importancia": "alta",
+   "pais": "España",
+   "valores": [
+    "IBEX 35"
+   ]
   },
   {
-   "hora": "09:00",
-   "titulo": "Sorteo de la Lotería de Navidad",
-   "texto": "En el Teatro Real de Madrid. Reparte 2.870 millones de euros; el Gordo da 400.000 € por décimo.",
-   "tipo": "otro",
-   "importancia": "media",
+   "hora": "",
+   "titulo": "Precios industriales de España (noviembre)",
+   "texto": "Lo que cobran las fábricas. Si suben, parte puede acabar llegando a las tiendas. Hora sin confirmar.",
+   "tipo": "macro",
+   "importancia": "baja",
    "pais": "España"
   },
   {
    "hora": "09:00",
    "titulo": "Apertura de las bolsas europeas",
-   "texto": "Los futuros del Euro Stoxx 50 subían un 0,3% esta madrugada. El IBEX parte de 19.138,5 puntos.",
+   "texto": "Los futuros europeos subían un 0,4% esta madrugada. El IBEX parte de 19.300,1 puntos y cuatro subidas seguidas.",
    "tipo": "bolsa",
    "importancia": "media",
    "pais": "Europa",
@@ -607,40 +633,17 @@
    ]
   },
   {
-   "hora": "",
-   "titulo": "Balanza comercial de España (octubre)",
-   "texto": "Compara lo que España vende y compra fuera. Dice cómo aguantan las exportaciones. Hora sin confirmar.",
-   "tipo": "macro",
+   "hora": "10:00",
+   "titulo": "Se constituyen el Congreso y el Senado",
+   "texto": "Arranca la legislatura tras las elecciones del 29 de noviembre: se eligen las presidencias de las dos cámaras. Es el paso previo a formar Gobierno.",
+   "tipo": "politica",
    "importancia": "media",
-   "pais": "España",
-   "valores": [
-    "IBEX 35"
-   ]
+   "pais": "España"
   },
   {
-   "hora": "",
-   "titulo": "Resultados de Paychex",
-   "texto": "Gestiona nóminas de empresas en EE. UU., así que da pistas sobre el empleo. Antes de la apertura de Wall Street.",
-   "tipo": "resultados",
-   "importancia": "baja",
-   "pais": "EE. UU."
-  },
-  {
-   "hora": "15:30",
-   "titulo": "Apertura de Wall Street",
-   "texto": "El S&P 500 llega con cuatro subidas seguidas y las leyes de chips recién aprobadas.",
-   "tipo": "bolsa",
-   "importancia": "media",
-   "pais": "EE. UU.",
-   "valores": [
-    "S&P 500",
-    "Nasdaq"
-   ]
-  },
-  {
-   "hora": "16:00",
-   "titulo": "Confianza del consumidor de EE. UU. (dic.)",
-   "texto": "Se espera que baje a 101,5 desde 103,3. Mide las ganas de gastar de las familias, que mueven la economía del país.",
+   "hora": "14:30",
+   "titulo": "Inflación PCE de EE. UU. (noviembre)",
+   "texto": "La que mira la Fed. Se espera que baje al 3,7% desde el 3,8%, y la subyacente suba al 3,4%. Si sorprende al alza, pesaría la idea de más subidas de tipos.",
    "tipo": "macro",
    "importancia": "alta",
    "pais": "EE. UU.",
@@ -650,110 +653,149 @@
    ]
   },
   {
-   "hora": "",
-   "titulo": "Índice manufacturero de la Fed de Richmond",
-   "texto": "Termómetro de la industria en esa zona de EE. UU. en diciembre. Hora sin confirmar.",
+   "hora": "14:30",
+   "titulo": "PIB de EE. UU. (3.er trimestre, 3.ª estimación)",
+   "texto": "La anterior fue de un +4,3% anualizado. Confirma si la economía corría tanto antes de que cayera la confianza.",
    "tipo": "macro",
-   "importancia": "baja",
+   "importancia": "alta",
+   "pais": "EE. UU.",
+   "valores": [
+    "S&P 500"
+   ]
+  },
+  {
+   "hora": "14:30",
+   "titulo": "Ingresos y gastos de las familias de EE. UU.",
+   "texto": "Dato de noviembre. Enseña si los hogares siguen gastando pese a los tipos altos.",
+   "tipo": "macro",
+   "importancia": "media",
+   "pais": "EE. UU."
+  },
+  {
+   "hora": "15:30",
+   "titulo": "Apertura de Wall Street",
+   "texto": "Vuelve tras su primera caída en cinco sesiones, pendiente de si Trump firma la ley de chips.",
+   "tipo": "bolsa",
+   "importancia": "media",
+   "pais": "EE. UU.",
+   "valores": [
+    "S&P 500",
+    "Nasdaq"
+   ]
+  },
+  {
+   "hora": "",
+   "titulo": "Pedidos de bienes duraderos de EE. UU. (nov.)",
+   "texto": "Mide compras grandes, como máquinas o aviones. Pista de si las empresas invierten. Hora sin confirmar.",
+   "tipo": "macro",
+   "importancia": "media",
    "pais": "EE. UU."
   },
   {
    "hora": "",
-   "titulo": "Resultados de KB Home",
-   "texto": "Constructora de viviendas de EE. UU. Publica tras el cierre: pista de cómo pesan los tipos altos en la vivienda.",
-   "tipo": "resultados",
+   "titulo": "Venta de viviendas nuevas en EE. UU.",
+   "texto": "Muestra cómo pesan los tipos altos en la compra de casas. Hora sin confirmar.",
+   "tipo": "macro",
    "importancia": "baja",
    "pais": "EE. UU."
   }
  ],
  "fuentes": [
   {
-   "nombre": "El Tiempo Latino: cierre de Wall Street, 21 dic",
-   "url": "https://eltiempolatino.com/2026/12/21/mercados/wall-street-suma-cuatro-dias-al-alza-de-la-mano-de-alphabet-s-p-500-sube-0-66-nasdaq-0-52-y-dow-jones-225-puntos/"
+   "nombre": "El Tiempo Latino: cierre de Wall Street, 22 dic",
+   "url": "https://eltiempolatino.com/2026/12/22/mercados/ley-de-chips-corta-la-racha-de-wall-street-nasdaq-se-hunde-1-1-s-p-500-cede-0-4-y-dow-jones-cierra-casi-plano-0-04/"
   },
   {
-   "nombre": "elFolio: cierre del IBEX, 21 dic",
-   "url": "https://elfolio.es/la-bolsa-hoy-21-de-diciembre/"
+   "nombre": "AP / myMotherLode: cierres exactos de EE. UU., 22 dic",
+   "url": "https://mymotherlode.com/news/national/11410433/how-major-us-stock-indexes-fared-tuesday-12-22-2026.html"
   },
   {
-   "nombre": "BBN Times: cierre del DAX, 21 dic",
-   "url": "https://www.bbntimes.com/financial/germany-s-dax-40-jumps-1-26-to-25-786-97-as-mtu-daimler-truck-and-carmakers-lead-europe"
+   "nombre": "Reuters / Yahoo Finance: Asia, Trump y los chips, 23 dic",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-edge-higher-trump-021036552.html"
   },
   {
-   "nombre": "ad-hoc-news: cierre del Euro Stoxx 50, 21 dic",
-   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-closes-monday-0-65-prozent-higher-at-6-160-26/70693497"
+   "nombre": "Infobae / EFE: cierre del IBEX, 22 dic",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/22/la-bolsa-espanola-sube-un-084-hasta-los-19300-puntos-frente-a-la-caida-de-wall-street/"
   },
   {
-   "nombre": "Reuters / Free Malaysia Today: Asia, futuros y divisas, 22 dic",
-   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/22/asian-shares-drift-as-us-chip-curb-sours-ai-mood"
+   "nombre": "Forbes / Europa Press: bolsas europeas y bonos, 22 dic",
+   "url": "https://forbes.es/ultima-hora/1095405/el-ibex-35-sube-un-084-al-cierre-y-firma-los-19-300-puntos"
   },
   {
-   "nombre": "Kaohoon International: bolsas de Asia y materias primas, 22 dic",
-   "url": "https://www.kaohooninternational.com/markets/596898"
+   "nombre": "Ariva: cierre del Euro Stoxx 50, 22 dic",
+   "url": "https://www.ariva.de/news/aktien-europa-schluss-anleger-bleiben-optimistisch-12249789"
   },
   {
-   "nombre": "Trading Economics: Brent, 22 dic",
-   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+   "nombre": "ad-hoc-news: cierre del DAX, 22 dic",
+   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-0-64-prozent-hoeher-weihnachtsrally-haelt-an/70695635"
   },
   {
-   "nombre": "The Inference: leyes de chips",
-   "url": "https://theinference.org/article/congress-passes-china-chip-curbs-331-0-and-sends-them-to-trump"
+   "nombre": "Investing.com: petróleo, 23 dic",
+   "url": "https://es.investing.com/news/commodities-news/el-petroleo-se-estabiliza-tras-subir-un-3-por-ataques-en-oriente-proximo-3973238"
   },
   {
-   "nombre": "Pomegra: ASML y los fabricantes de equipos",
-   "url": "https://pomegra.io/news/asml-lam-research-fall-as-house-passes-china-chip-bill"
+   "nombre": "CNBC TV18 / TradingView: oro y petróleo, 23 dic",
+   "url": "https://www.tradingview.com/news/cnbctv:10e2aa4dc094b:0/"
   },
   {
-   "nombre": "El Periódico de la Energía: Enagás y la CNMC",
-   "url": "https://elperiodicodelaenergia.com/enagas-cae-un-7-16-en-bolsa-tras-plantear-la-cnmc-un-recorte-de-su-retribucion-para-2027"
+   "nombre": "Estrategias de Inversión: euro, bonos y valores de EE. UU., 22 dic",
+   "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-eeuu/dow-jones-sp-500-y-nasdaq-caen-al-cierre-tras-n-981311"
   },
   {
-   "nombre": "Demócrata: Logista y Altria",
-   "url": "https://www.democrata.es/economia/logista-cae-un-9-21-en-bolsa-despues-de-que-altria-descarte-lanzar-una-opa-sobre-la-empresa/"
+   "nombre": "Social News XYZ: S&P rebaja la nota de Nvidia",
+   "url": "https://www.socialnews.xyz/2026/12/22/sp-cuts-nvidias-credit-rating-to-aa-with-negative-outlook-citing-governance-and-export-control-risks/"
   },
   {
-   "nombre": "Bolsamanía: CaixaBank compra Cetelem Portugal",
-   "url": "https://www.bolsamania.com/noticias/empresas/caixabank-compra-negocio-financiacion-consumo-bnp-paribas-portugal-620-millones--24486464.html"
+   "nombre": "AIStockWire: caída de Cadence y Synopsys",
+   "url": "https://aistockwire.com/blog/cadence-cdns-synopsys-snps-stock-worst-day-chip-export-bill-december-2026"
   },
   {
-   "nombre": "Capital One: compra de Cars.com",
-   "url": "https://www.capitalone.com/about/newsroom/capital-one-to-acquire-carscom/"
+   "nombre": "Global Eye 24: OpenAI y el diseño de chips",
+   "url": "https://globaleye24.com/news/cadence-and-synopsys-slump-after-openais-gpt-ada-chip-design-claim-6617"
   },
   {
-   "nombre": "Roams: el descuento de los carburantes en enero",
-   "url": "https://roams.es/actualidad/energia/gasolina-pierde-5-centimos-descuento-enero-gasoleo-20/"
+   "nombre": "Estrategias de Inversión: plan de CAF a 2030",
+   "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/caf-preve-elevar-sus-ventas-a-6700-millones-de-n-981217"
   },
   {
-   "nombre": "Infobae: prórroga de ayudas hasta el 31 de enero",
-   "url": "https://www.infobae.com/espana/2026/12/21/el-gobierno-prorroga-a-enero-los-descuentos-a-la-gasolina-al-diesel-y-al-bono-social-tras-la-subida-de-los-precios/"
+   "nombre": "El Español / Invertia: empresas españolas, 22 dic",
+   "url": "https://www.elespanol.com/invertia/mercados/20261222/ibex-bolsa-directo-hoy-cotizaciones-noticias-tiempo-real/1003744503136_10.html"
   },
   {
-   "nombre": "Bolsamanía / Europa Press: afiliación en diciembre",
-   "url": "https://www.bolsamania.com/noticias/economia/seguridad-social-supera-227-millones-afiliados-primera-quincena-diciembre--24487172.html"
+   "nombre": "Infobae / EFE: tope del 22% al crédito al consumo",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/22/diputacion-permanente-convalida-decreto-ley-que-limita-al-22-coste-de-creditos-al-consumo/"
   },
   {
-   "nombre": "Bolsamanía: confianza del consumidor de la eurozona",
-   "url": "https://www.bolsamania.com/noticias/economia/confianza-consumidor-eurozona-mejora-diciembre-mas-esperado--24489569.html"
+   "nombre": "Bankkers: a qué préstamos afecta el tope y desde cuándo",
+   "url": "https://bankkers.com/limite-22-tae-prestamos-revolving/"
   },
   {
-   "nombre": "Demócrata: premios netos de la Lotería de Navidad",
-   "url": "https://www.democrata.es/sorteos/cuanto-se-queda-hacienda-loteria-navidad-2026-premios-netos/"
+   "nombre": "Estrella Digital: los cinco decretos convalidados",
+   "url": "https://www.estrelladigital.es/espana/decretos-diputacion-permanente-pensiones-permisos-abono-transporte-que-cambia/20261222175000455492.html"
   },
   {
-   "nombre": "Vozpópuli: hora y premios del sorteo",
-   "url": "https://www.vozpopuli.com/loterias/loteria-navidad/cuando-es-el-sorteo-de-la-loteria-de-navidad-2026-fecha-dia-y-hora-en-la-que-se-reparte-el-gordo-y-otros-premios.html"
+   "nombre": "Infobae / EFE: déficit comercial hasta octubre",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/22/el-deficit-comercial-sube-un-346-hasta-octubre-con-las-importaciones-al-alza/"
+  },
+  {
+   "nombre": "The Conference Board: confianza del consumidor de EE. UU.",
+   "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
+  },
+  {
+   "nombre": "Merca2: precio de la luz del 23 dic",
+   "url": "https://www.merca2.es/2026/12/22/precio-de-la-luz-23-diciembre-2587246/"
   },
   {
    "nombre": "Bolsamanía: agenda de la semana de Navidad",
-   "url": "https://bolsamania.com/noticias/mercados/pce-pib-eeuu-grandes-protagonistas-semana-navidad--24481309.html"
+   "url": "https://www.bolsamania.com/noticias/mercados/pce-pib-eeuu-grandes-protagonistas-semana-navidad--24481309.html"
   },
   {
-   "nombre": "Aktiencheck: previsión de confianza del consumidor de EE. UU.",
-   "url": "https://aktiencheck.de/en/artikel/us-verbrauchervertrauen-conference-board-meldet-sich-am-dienstag-um-16-uhr-was"
+   "nombre": "Admiral Markets: previa del PCE y el PIB de EE. UU.",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/us-pce-and-gdp-preview-23-december-2026"
   },
   {
-   "nombre": "Financial Frontier: resultados de la semana",
-   "url": "https://kellyabbott1.substack.com/p/financial-frontier-daily-2026-12-20"
+   "nombre": "Politicheck: constitución de las Cortes",
+   "url": "https://politicheck.es/explicador-sesion-constitutiva-cortes"
   }
  ]
 }

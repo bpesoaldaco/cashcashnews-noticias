@@ -1,6 +1,12 @@
 {
   "dias": [
     {
+      "fecha": "2026-12-23",
+      "fechaTexto": "Miércoles 23 dic 2026",
+      "titular": "Trump duda con la ley de chips y Wall Street frena",
+      "noticias": 12
+    },
+    {
       "fecha": "2026-12-22",
       "fechaTexto": "Martes 22 dic 2026",
       "titular": "El Congreso de EE. UU. cierra más el grifo de chips a China",
