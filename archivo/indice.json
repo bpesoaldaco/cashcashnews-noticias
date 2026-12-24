@@ -1,6 +1,12 @@
 {
   "dias": [
     {
+      "fecha": "2026-12-24",
+      "fechaTexto": "Jueves 24 dic 2026",
+      "titular": "EE. UU. y China alargan su tregua comercial hasta julio",
+      "noticias": 12
+    },
+    {
       "fecha": "2026-12-23",
       "fechaTexto": "Miércoles 23 dic 2026",
       "titular": "Trump duda con la ley de chips y Wall Street frena",
