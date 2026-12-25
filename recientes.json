@@ -1,615 +1,741 @@
 {
- "actualizado": "2026-12-24",
+ "actualizado": "2026-12-25",
  "aviso": "Solo informativo. No es asesoramiento financiero ni una recomendación de compra o venta.",
  "valores": {
   "IBEX 35": {
-   "revisado": "2026-12-17",
-   "resumen": "Cerró el viernes 11 en 19.042,4 puntos y perdió un 2,18% en la semana, tras la subida de tipos de la Fed.",
+   "revisado": "2026-12-25",
+   "resumen": "Cerró en Nochebuena en 19.532,3 puntos (+0,35%), su sexta subida seguida.",
    "variacion": {
-    "cambio": "−2,18%",
-    "tendencia": "down",
+    "cambio": "+2,75%",
+    "tendencia": "up",
     "periodo": "7 días",
-    "hasta": "2026-12-11",
-    "fuente": "Demócrata"
+    "hasta": "2026-12-24",
+    "fuente": "Estrategias de Inversión"
    },
    "titulares": [
     {
-     "fecha": "2026-12-11",
-     "titulo": "El IBEX cae un 2,18% en la semana y aguanta los 19.000 puntos",
-     "fuente": "Demócrata",
-     "url": "https://www.democrata.es/en/economy/the-ibex-35-falls-2-18-over-the-week-and-maintains-the-level-of-19-000-points/"
+     "fecha": "2026-12-24",
+     "titulo": "El IBEX cierra la Nochebuena por encima de 19.500 puntos",
+     "fuente": "The Objective",
+     "url": "https://theobjective.com/economia/2026-12-24/bolsa-cierra-nochebuena-19500-puntos/"
     },
     {
-     "fecha": "2026-12-10",
-     "titulo": "Técnicas Reunidas entra en el IBEX en lugar de Acciona Energía",
-     "fuente": "Merca2",
-     "url": "https://www.merca2.es/2026/12/10/tecnicas-reunidas-ibex-35-2571731/"
+     "fecha": "2026-12-23",
+     "titulo": "El IBEX sube un 0,85% y suma cinco sesiones al alza",
+     "fuente": "Capital",
+     "url": "https://capital.es/economia/mercados-e-inversion/el-ibex-cierra-con-una-subida-del-0-85-y-encadena-cinco-sesiones-al-alza/244471/"
     },
     {
-     "fecha": "2026-12-04",
-     "titulo": "El IBEX encadena dos semanas al alza y roza los 19.500 puntos",
-     "fuente": "Demócrata",
-     "url": "https://www.democrata.es/economia/economia-ibex-35-cierre-semanal-4-diciembre-2026-nvidia/"
+     "fecha": "2026-12-18",
+     "titulo": "El IBEX salva los 19.000 puntos en una semana casi plana",
+     "fuente": "Artículo14",
+     "url": "https://www.articulo14.es/economia/ibex-semana-19000-puntos-20261218.html"
     }
    ]
   },
   "Euro Stoxx 50": {
-   "revisado": "2026-12-17",
-   "resumen": "El viernes 4 cerró en 6.208 puntos (−0,21%), tras una semana al alza en Europa.",
+   "revisado": "2026-12-25",
+   "resumen": "Cerró en Nochebuena en 6.257,19 puntos (+0,25%) y ganó algo más de un 2% en la semana.",
+   "variacion": {
+    "cambio": "+2%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "Finanzen.net (dpa-AFX)"
+   },
    "titulares": [
     {
-     "fecha": "2026-11-20",
-     "titulo": "El Euro Stoxx 50 cae un 2,64% y cierra otra semana débil",
-     "fuente": "ad-hoc-news",
-     "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-falls-2-64-prozent-as-ai-selloff-caps-weak-week/70540943"
+     "fecha": "2026-12-24",
+     "titulo": "El Euro Stoxx 50 sube un 0,25% en una Nochebuena con pocas bolsas abiertas",
+     "fuente": "Finanzen.net (dpa-AFX)",
+     "url": "https://www.finanzen.net/nachricht/aktien/aktien-europa-schluss-leichte-gewinne-nur-wenige-boersen-geoeffnet-16132426"
     }
    ]
   },
   "DAX": {
-   "revisado": "2026-12-17",
-   "resumen": "Fue el índice europeo que más cayó en la semana hasta el viernes 11: un 2,50%, con un −1,31% solo el viernes.",
+   "revisado": "2026-12-25",
+   "resumen": "Cerró el día 23 en 26.305,62 puntos (+1,41%). Sube un 6,2% en cinco sesiones y se acerca a su récord de noviembre.",
    "titulares": [
+    {
+     "fecha": "2026-12-23",
+     "titulo": "El rally navideño acerca al DAX a su récord",
+     "fuente": "Finanzen.net (dpa-AFX)",
+     "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-richtung-rekordhoch-16131534"
+    },
+    {
+     "fecha": "2026-12-22",
+     "titulo": "El DAX sube un 0,6% con los fabricantes de coches al frente",
+     "fuente": "Börsen-Zeitung",
+     "url": "https://www.boersen-zeitung.de/kapitalmaerkte/dax-setzt-seine-weihnachtsrally-fort"
+    },
     {
      "fecha": "2026-12-11",
      "titulo": "El DAX lidera las caídas semanales en Europa con un −2,5%",
      "fuente": "InvestingLive",
      "url": "https://investinglive.com/stocks/european-stocks-close-lower-across-the-board-as-the-dax-leads-the-weekly-declines"
-    },
-    {
-     "fecha": "2026-11-20",
-     "titulo": "El DAX baja de 25.000 puntos por la caída de las tecnológicas",
-     "fuente": "finanzen.at (dpa-AFX)",
-     "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-fallt-unter-25-000-punkte-schwache-techs-1036788557"
     }
-   ],
-   "variacion": {
-    "cambio": "−2,50%",
-    "tendencia": "down",
-    "periodo": "7 días",
-    "hasta": "2026-12-11",
-    "fuente": "InvestingLive"
-   }
+   ]
   },
   "CAC 40": {
-   "revisado": "2026-12-17",
-   "resumen": "El viernes 4 cerró en 8.347 puntos (−0,22%), tras una semana al alza en Europa."
+   "revisado": "2026-12-25",
+   "resumen": "Cerró en Nochebuena en 8.382 puntos (+0,32%), su sexta subida seguida.",
+   "variacion": {
+    "cambio": "+2,79%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "Boursorama"
+   },
+   "titulares": [
+    {
+     "fecha": "2026-12-24",
+     "titulo": "El CAC 40 suma seis subidas seguidas antes de Navidad",
+     "fuente": "Boursorama",
+     "url": "https://www.boursorama.com/bourse/actualites/cac-40-une-sixieme-seance-dans-le-vert-avant-noel-9ac5f51b205335b3aa11b96a54c59b27"
+    },
+    {
+     "fecha": "2026-12-19",
+     "titulo": "El CAC 40 pierde un 0,92% en la semana del 14 al 18",
+     "fuente": "Culture Financière",
+     "url": "https://culture-financiere.com/cac-40-recap-semaine-18-decembre-2026/"
+    }
+   ]
   },
   "FTSE 100": {
-   "revisado": "2026-12-17",
-   "resumen": "El viernes 4 cerró en 10.981 puntos (+0,49%), tras una semana al alza en Europa."
+   "revisado": "2026-12-25",
+   "resumen": "Cerró en Nochebuena en 10.946,32 puntos (+0,4%), su sexta subida seguida, con Imperial Brands al alza por su oferta de compra.",
+   "titulares": [
+    {
+     "fecha": "2026-12-24",
+     "titulo": "El FTSE 100 suma seis subidas con la oferta por Imperial Brands",
+     "fuente": "Share Talk",
+     "url": "https://www.share-talk.com/ftse-100-closes-higher-as-imperial-brands-takeover-fuels-christmas-eve-santa-rally/"
+    },
+    {
+     "fecha": "2026-12-22",
+     "titulo": "El FTSE 100 sube un 0,45% pese a la caída de los chips en EE. UU.",
+     "fuente": "InvestingLive",
+     "url": "https://investinglive.com/stocks/european-stocks-close-higher-as-ai-and-chip-stocks-move-lower-in-the-us/"
+    }
+   ]
   },
   "FTSE MIB": {
-   "revisado": "2026-12-17",
-   "resumen": "Bajó un 1,32% en la semana hasta el viernes 11, la menor caída entre los grandes índices europeos.",
-   "variacion": {
-    "cambio": "−1,32%",
-    "tendencia": "down",
-    "periodo": "7 días",
-    "hasta": "2026-12-11",
-    "fuente": "InvestingLive"
-   }
+   "revisado": "2026-12-25",
+   "resumen": "Subió un 1,1% el 23 de diciembre, última sesión antes de Navidad, con Stellantis entre las que más ganaron.",
+   "titulares": [
+    {
+     "fecha": "2026-12-23",
+     "titulo": "La bolsa de Milán sube un 1,1% antes de Navidad",
+     "fuente": "ANSA",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/borsa-rialzo-pre-natalizio-a-milano-11-balzo-di-stellantis_e81e9d98-79cd-4629-bac7-09ea406c26d0.html"
+    },
+    {
+     "fecha": "2026-12-22",
+     "titulo": "Milán sube un 0,59% con Banco BPM y Azimut en cabeza",
+     "fuente": "Money.it",
+     "url": "https://www.money.it/piazza-affari-chiude-in-rialzo-22-12-2026"
+    }
+   ]
   },
   "S&P 500": {
-   "revisado": "2026-12-17",
-   "resumen": "El lunes 14 cayó un 1,2%, hasta 6.984,58 puntos. En el año sube un 2%.",
+   "revisado": "2026-12-25",
+   "resumen": "Cerró en Nochebuena en 7.430,93 puntos (+0,7%). Segunda semana al alza; en el año sube un 8,6%.",
+   "variacion": {
+    "cambio": "+1,8%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "AP"
+   },
    "titulares": [
+    {
+     "fecha": "2026-12-24",
+     "titulo": "El S&P 500 sube con la tregua entre EE. UU. y China",
+     "fuente": "GSM Global News",
+     "url": "https://gsmglobalnews.com/article/d20261224-mktclose1.html"
+    },
+    {
+     "fecha": "2026-12-18",
+     "titulo": "El S&P 500 gana un 3,3% en la semana",
+     "fuente": "AP/La Nación",
+     "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+    },
     {
      "fecha": "2026-12-14",
      "titulo": "El S&P 500 cae un 1,2% y baja de los 7.000 puntos",
      "fuente": "La Nación",
      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12142026-nid14122026/"
-    },
-    {
-     "fecha": "2026-12-04",
-     "titulo": "El S&P 500 cae un 1,44% el viernes y cierra la semana a la baja",
-     "fuente": "Business Today",
-     "url": "https://www.businesstoday.com.my/2026/12/06/sp-500-ends-week-lower-after-fridays-1-44-drop/"
-    },
-    {
-     "fecha": "2026-11-30",
-     "titulo": "El S&P 500 firma su mejor semana desde abril de 2025",
-     "fuente": "Bloomberg (Swissinfo)",
-     "url": "https://www.swissinfo.ch/eng/asian-stocks,-nasdaq-futures-rise-as-ai-rebounds:-markets-wrap/92458630"
     }
    ]
   },
   "Nasdaq": {
-   "revisado": "2026-12-17",
-   "resumen": "El lunes 14 cayó un 1,2%, hasta 23.308,75 puntos. En el año apenas sube un 0,3%.",
+   "revisado": "2026-12-25",
+   "resumen": "Cerró en Nochebuena en 25.187,15 puntos (+0,6%), su nivel más alto desde el 12 de noviembre. En el año sube un 8,4%.",
+   "variacion": {
+    "cambio": "+1,2%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "AP"
+   },
    "titulares": [
+    {
+     "fecha": "2026-12-24",
+     "titulo": "El Nasdaq sube un 0,6% y cierra otra semana en verde",
+     "fuente": "AP/Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-182648531.html"
+    },
+    {
+     "fecha": "2026-12-18",
+     "titulo": "El Nasdaq rebota un 5,5% en la semana",
+     "fuente": "AP/La Nación",
+     "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+    },
     {
      "fecha": "2026-12-14",
      "titulo": "El Nasdaq cae un 1,2% y casi borra lo ganado en el año",
      "fuente": "La Nación",
      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12142026-nid14122026/"
-    },
-    {
-     "fecha": "2026-12-04",
-     "titulo": "El Nasdaq cae un 2,4% arrastrado por Nvidia",
-     "fuente": "AP/La Nación",
-     "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
-    },
-    {
-     "fecha": "2026-11-20",
-     "titulo": "El Nasdaq cae un 5,3% y borra lo que ganaba en 2026",
-     "fuente": "AP",
-     "url": "https://vinnews.com/2026/11/20/sp-500-sinks-3-7-and-the-nasdaq-composite-goes-negative-for-the-year/"
     }
    ]
   },
   "Dow Jones": {
-   "revisado": "2026-12-17",
-   "resumen": "El lunes 14 cayó un 1% (−494 puntos), hasta 48.499,55. En el año sube un 0,9%.",
+   "revisado": "2026-12-25",
+   "resumen": "Cerró en Nochebuena en 50.539,15 puntos (+0,9%), su nivel más alto desde el 9 de diciembre. En el año sube un 5,2%.",
+   "variacion": {
+    "cambio": "+1,9%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "AP"
+   },
    "titulares": [
+    {
+     "fecha": "2026-12-24",
+     "titulo": "El Dow Jones sube 433 puntos en Nochebuena",
+     "fuente": "AP/Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-182648531.html"
+    },
+    {
+     "fecha": "2026-12-18",
+     "titulo": "El Dow Jones gana un 1,2% en la semana",
+     "fuente": "AP/La Nación",
+     "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+    },
     {
      "fecha": "2026-12-14",
      "titulo": "El Dow Jones pierde casi 500 puntos",
      "fuente": "La Nación",
      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12142026-nid14122026/"
-    },
-    {
-     "fecha": "2026-12-04",
-     "titulo": "El Dow Jones cae un 0,8% y deja la semana casi plana",
-     "fuente": "AP/La Nación",
-     "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
-    },
-    {
-     "fecha": "2026-11-20",
-     "titulo": "El Dow cae un 1,9% y cierra su peor semana desde marzo de 2020",
-     "fuente": "Yahoo Finance",
-     "url": "https://sg.finance.yahoo.com/news/live/stock-market-today-friday-november-19-dow-sp-500-nasdaq-anthropic-nvidia-141644188.html"
     }
    ]
   },
   "Russell 2000": {
-   "revisado": "2026-12-17",
-   "resumen": "El lunes 14 cayó un 1%, hasta 2.620,58 puntos. En el año sube un 5,6%, más que los otros grandes índices.",
+   "revisado": "2026-12-25",
+   "resumen": "Cerró en Nochebuena en 2.701,40 puntos (+0,5%). En el año sube un 8,8%.",
+   "variacion": {
+    "cambio": "+0,5%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "AP"
+   },
    "titulares": [
+    {
+     "fecha": "2026-12-24",
+     "titulo": "El Russell 2000 supera los 2.700 puntos",
+     "fuente": "AP/Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-182648531.html"
+    },
+    {
+     "fecha": "2026-12-18",
+     "titulo": "El Russell 2000 gana un 1,5% en la semana",
+     "fuente": "AP/La Nación",
+     "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+    },
     {
      "fecha": "2026-12-14",
      "titulo": "El Russell 2000 cae un 1%, hasta 2.620 puntos",
      "fuente": "La Nación",
      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12142026-nid14122026/"
-    },
-    {
-     "fecha": "2026-12-04",
-     "titulo": "El Russell 2000 gana un 0,8% en la semana",
-     "fuente": "AP/La Nación",
-     "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
-    },
-    {
-     "fecha": "2026-11-20",
-     "titulo": "Las pequeñas cotizadas del Russell 2000 pierden un 7,5% en la semana",
-     "fuente": "Yahoo Finance",
-     "url": "https://sg.finance.yahoo.com/news/live/stock-market-today-friday-november-19-dow-sp-500-nasdaq-anthropic-nvidia-141644188.html"
     }
    ]
   },
   "Nikkei 225": {
-   "revisado": "2026-12-17",
-   "resumen": "El martes 8 subió un 0,7% y cerró en 60.012,33 puntos, tras las caídas de Wall Street por la IA.",
+   "revisado": "2026-12-25",
+   "resumen": "Cerró el 24 de diciembre en 60.615 puntos (+0,7%), tras dos días de caídas por los chips.",
    "titulares": [
+    {
+     "fecha": "2026-12-24",
+     "titulo": "El Nikkei sube un 0,7% y rompe dos días de caídas",
+     "fuente": "AP/KSAT",
+     "url": "https://www.ksat.com/business/2026/12/24/shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/"
+    },
+    {
+     "fecha": "2026-12-24",
+     "titulo": "El Nikkei cae un 1,34% el miércoles por los chips de EE. UU.",
+     "fuente": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455125/nikkei-falls-as-us-chip-stock-rout-hits-tech-shares"
+    },
     {
      "fecha": "2026-12-08",
      "titulo": "El Nikkei sube un 0,7% y supera los 60.000 puntos",
      "fuente": "ITV",
      "url": "https://www.itv.com/news/2026-12-08/asian-stocks-rally-after-turmoil-on-wall-street"
-    },
-    {
-     "fecha": "2026-12-04",
-     "titulo": "El Nikkei cae un 2,7% y baja de los 60.000 puntos",
-     "fuente": "Nikkei Indexes",
-     "url": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=20261204"
-    },
-    {
-     "fecha": "2026-11-16",
-     "titulo": "La bolsa de Tokio cae un 2,42% por la venta de tecnológicas",
-     "fuente": "Trading Economics",
-     "url": "https://tradingeconomics.com/japan/stock-market/news/601436"
     }
    ]
   },
   "Hang Seng": {
-   "revisado": "2026-12-17",
-   "resumen": "El 10 de diciembre cerró casi plano, en 22.424,43 puntos (−0,08%).",
+   "revisado": "2026-12-25",
+   "resumen": "Cerró en Nochebuena en 22.697 puntos (+0,5%) y rompió una racha de tres semanas a la baja.",
+   "variacion": {
+    "cambio": "+3,1%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "Longbridge"
+   },
    "titulares": [
+    {
+     "fecha": "2026-12-24",
+     "titulo": "El Hang Seng sube un 3,1% en la semana tras tres de caídas",
+     "fuente": "Longbridge",
+     "url": "https://longbridge.com/en/news/309671987"
+    },
+    {
+     "fecha": "2026-12-24",
+     "titulo": "El Hang Seng sube un 1,6% el miércoles con Tencent y Alibaba",
+     "fuente": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455126/hk-stocks-rise-for-fourth-session-on-tech-gains"
+    },
     {
      "fecha": "2026-12-08",
      "titulo": "El Hang Seng sube un 1%, hasta 22.581 puntos",
      "fuente": "ITV",
      "url": "https://www.itv.com/news/2026-12-08/asian-stocks-rally-after-turmoil-on-wall-street"
-    },
-    {
-     "fecha": "2026-12-04",
-     "titulo": "El Hang Seng pierde un 1,86% en la semana por las dudas sobre la IA",
-     "fuente": "Business Today",
-     "url": "https://www.businesstoday.com.my/2026/12/06/hang-seng-falls-1-86-for-the-week-ai-concerns-weigh-on-hong-kong-stocks/"
     }
    ]
   },
   "Bitcoin": {
-   "revisado": "2026-12-17",
-   "resumen": "Rebotó un 9,8% en la semana hasta el 13 de diciembre (48.047 $), pero el 14 seguía un 31% por debajo de hace un mes.",
+   "revisado": "2026-12-25",
+   "resumen": "Roza los 50.000 $ tras la tregua comercial, pero pierde alrededor de un 43% en el año.",
+   "variacion": {
+    "cambio": "+11%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-25",
+    "fuente": "CoinGecko"
+   },
    "titulares": [
+    {
+     "fecha": "2026-12-24",
+     "titulo": "El bitcoin sube cerca de un 6% en Nochebuena y roza los 50.000 $",
+     "fuente": "DólarHoy",
+     "url": "https://dolarhoy.com/bitcoins/bitcoin-sube-6-en-nochebuena-y-roza-los-us-50-000-pero-va-camino-a-un-record-negativo-20261224151300"
+    },
+    {
+     "fecha": "2026-12-20",
+     "titulo": "El bitcoin baja un 3,1% en la semana, hasta 46.406 $",
+     "fuente": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/crypto-market-week-51-2026-winners-losers-options-expiry/"
+    },
     {
      "fecha": "2026-12-14",
      "titulo": "El bitcoin cae un 1,6%, hasta 46.886 $",
      "fuente": "Fortune",
      "url": "https://fortune.com/article/price-of-bitcoin-12-14-2026/"
-    },
-    {
-     "fecha": "2026-12-13",
-     "titulo": "El bitcoin sube casi un 10% en la semana pese a la subida de tipos",
-     "fuente": "CryptoTicker",
-     "url": "https://cryptoticker.io/en/crypto-market-week-50-2026-bitcoin-fed/"
-    },
-    {
-     "fecha": "2026-12-06",
-     "titulo": "El bitcoin pierde un 26% en la semana, hasta 44.189 $",
-     "fuente": "CryptoTicker",
-     "url": "https://cryptoticker.io/sv/kryptomarknaden-vecka-49-2026/"
     }
-   ],
-   "variacion": {
-    "cambio": "+9,8%",
-    "tendencia": "up",
-    "periodo": "7 días",
-    "hasta": "2026-12-13",
-    "fuente": "CryptoTicker"
-   }
+   ]
   },
   "Ethereum": {
-   "revisado": "2026-12-17",
-   "resumen": "Subió un 7,5% en la semana hasta el 13 de diciembre, hasta 1.474 $.",
+   "revisado": "2026-12-25",
+   "resumen": "Ronda los 1.560 $ el 25 de diciembre, tras subir con el resto de criptomonedas en Nochebuena.",
+   "variacion": {
+    "cambio": "+10,1%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-25",
+    "fuente": "CoinGecko"
+   },
    "titulares": [
+    {
+     "fecha": "2026-12-25",
+     "titulo": "El ether sube un 2,4% en el día, hasta 1.561 $",
+     "fuente": "KuCoin",
+     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-25-2026"
+    },
+    {
+     "fecha": "2026-12-20",
+     "titulo": "El ether sube un 5,2% en la semana, hasta 1.546 $",
+     "fuente": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/crypto-market-week-51-2026-winners-losers-options-expiry/"
+    },
     {
      "fecha": "2026-12-13",
      "titulo": "Ethereum sube un 7,5% en la semana, hasta 1.474 $",
      "fuente": "CryptoTicker",
      "url": "https://cryptoticker.io/en/crypto-market-week-50-2026-bitcoin-fed/"
-    },
-    {
-     "fecha": "2026-12-06",
-     "titulo": "El ether cae un 16,6% en la semana, hasta 1.396 $",
-     "fuente": "CryptoTicker",
-     "url": "https://cryptoticker.io/sv/kryptomarknaden-vecka-49-2026/"
-    },
-    {
-     "fecha": "2026-11-22",
-     "titulo": "El ether sube un 6,1% y vuelve a 1.654 $",
-     "fuente": "CoinCodex",
-     "url": "https://coincodex.com/article/95777/daily-market-update-for-november-22-2026/"
     }
-   ],
-   "variacion": {
-    "cambio": "+7,5%",
-    "tendencia": "up",
-    "periodo": "7 días",
-    "hasta": "2026-12-13",
-    "fuente": "CryptoTicker"
-   }
+   ]
   },
   "Solana": {
-   "revisado": "2026-12-17",
-   "resumen": "Bajó un 2,5% en la semana hasta el 13 de diciembre (57,83 $). El protocolo Hylo, en Solana, sufrió un ataque de unos 5,2 millones $.",
+   "revisado": "2026-12-25",
+   "resumen": "Ronda los 61 $ el 25 de diciembre, tras subir casi un 4% en un día.",
    "variacion": {
-    "cambio": "−2,5%",
-    "tendencia": "down",
+    "cambio": "+11,2%",
+    "tendencia": "up",
     "periodo": "7 días",
-    "hasta": "2026-12-13",
-    "fuente": "CryptoTicker"
+    "hasta": "2026-12-25",
+    "fuente": "CoinGecko"
    },
    "titulares": [
+    {
+     "fecha": "2026-12-25",
+     "titulo": "Solana sube un 3,9% en el día, hasta 61,34 $",
+     "fuente": "IT Times",
+     "url": "https://www.ittimes.com/news/articleView.html?idxno=88678"
+    },
+    {
+     "fecha": "2026-12-20",
+     "titulo": "Solana sube un 3% en la semana, hasta 59,40 $",
+     "fuente": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/crypto-market-week-51-2026-winners-losers-options-expiry/"
+    },
     {
      "fecha": "2026-12-13",
      "titulo": "Solana baja un 2,5% y el protocolo Hylo sufre un ataque",
      "fuente": "CryptoTicker",
      "url": "https://cryptoticker.io/en/crypto-market-week-50-2026-bitcoin-fed/"
-    },
-    {
-     "fecha": "2026-12-06",
-     "titulo": "Solana cae un 16,1% en la semana, hasta 59,27 $",
-     "fuente": "CryptoTicker",
-     "url": "https://cryptoticker.io/sv/kryptomarknaden-vecka-49-2026/"
     }
    ]
   },
   "XRP": {
-   "revisado": "2026-12-17",
-   "resumen": "Subió un 5,5% en la semana hasta el 13 de diciembre, hasta 0,785 $.",
+   "revisado": "2026-12-25",
+   "resumen": "Ronda los 0,81 $ el 25 de diciembre. Sube en la semana, pero pierde un 11,6% en el mes.",
+   "variacion": {
+    "cambio": "+5,15%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-25",
+    "fuente": "CoinMarketCap"
+   },
    "titulares": [
+    {
+     "fecha": "2026-12-25",
+     "titulo": "XRP sube un 5% en la semana, pero cae casi un 12% en el mes",
+     "fuente": "CoinMarketCap",
+     "url": "https://coinmarketcap.com/top-stories/6b2dc7cc132d002d808ec4ac/"
+    },
+    {
+     "fecha": "2026-12-20",
+     "titulo": "XRP acaba la semana plano, en 0,781 $",
+     "fuente": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/crypto-market-week-51-2026-winners-losers-options-expiry/"
+    },
     {
      "fecha": "2026-12-13",
      "titulo": "XRP sube un 5,5% en la semana, hasta 0,785 $",
      "fuente": "CryptoTicker",
      "url": "https://cryptoticker.io/en/crypto-market-week-50-2026-bitcoin-fed/"
-    },
-    {
-     "fecha": "2026-12-06",
-     "titulo": "XRP se desploma un 20,9% en la semana, hasta 0,744 $",
-     "fuente": "CryptoTicker",
-     "url": "https://cryptoticker.io/sv/kryptomarknaden-vecka-49-2026/"
-    },
-    {
-     "fecha": "2026-11-18",
-     "titulo": "XRP vuelve a 1 $ tras subir un 4,6% en el día",
-     "fuente": "TradingNews",
-     "url": "https://www.tradingnews.com/news/xrp-reclaims-1-00-with-whales-draining-binance-a-close-above-1-05-opens-a-1-12-usd-target"
     }
-   ],
-   "variacion": {
-    "cambio": "+5,5%",
-    "tendencia": "up",
-    "periodo": "7 días",
-    "hasta": "2026-12-13",
-    "fuente": "CryptoTicker"
-   }
+   ]
   },
   "Brent": {
-   "revisado": "2026-12-17",
-   "resumen": "Cayó más de un 7% en la semana hasta el 11 de diciembre, hasta unos 83 $, y un 11,5% en el mes.",
+   "revisado": "2026-12-25",
+   "resumen": "Cerró el 24 de diciembre en 90,80 $. El martes llegó a unos 94 $ por los ataques a petroleros en el Golfo y luego se frenó.",
+   "variacion": {
+    "cambio": "+0,9%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "The Nation"
+   },
    "titulares": [
     {
-     "fecha": "2026-12-12",
-     "titulo": "El Brent se hunde más de un 7% en la semana",
-     "fuente": "Upstox",
-     "url": "https://upstox.com/news/market-news/commodities/crude-oil-tanks-7-over-the-week-gold-silver-prices-tumble-key-factors-to-know/article-204939/"
-    },
-    {
-     "fecha": "2026-12-04",
-     "titulo": "El Brent cae a 91,39 $ por el temor a un excedente de crudo",
-     "fuente": "Morningstar (Dow Jones)",
-     "url": "https://www.morningstar.com/news/dow-jones/202612045861/the-week-in-oil-crude-between-surplus-prospects-middle-east-attacks"
-    },
-    {
-     "fecha": "2026-12-03",
-     "titulo": "El Brent cae un 2,5% con la producción de EE. UU. en récord",
+     "fecha": "2026-12-24",
+     "titulo": "El Brent se estabiliza en 90,80 $ en Nochebuena",
      "fuente": "The Nation",
-     "url": "https://www.nationthailand.com/news/world/40074244"
+     "url": "https://www.nationthailand.com/news/world/40075037"
+    },
+    {
+     "fecha": "2026-12-22",
+     "titulo": "El Brent sube a 94 $ por los ataques a petroleros",
+     "fuente": "OilPrice",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html"
+    },
+    {
+     "fecha": "2026-12-18",
+     "titulo": "El Brent sube un 6,2% en la semana y vuelve a 90 $",
+     "fuente": "The Nation",
+     "url": "https://www.nationthailand.com/news/40074805"
     }
    ]
   },
   "Petróleo WTI": {
-   "revisado": "2026-12-17",
-   "resumen": "Bajó cerca de un 7% en la semana hasta el 11 de diciembre, cerca de 75 $, y un 13% en el mes.",
+   "revisado": "2026-12-25",
+   "resumen": "Cerró el 24 de diciembre en 80,93 $ (−0,44%), tras subir un 5,2% la semana anterior.",
+   "variacion": {
+    "cambio": "−0,4%",
+    "tendencia": "down",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "The Nation"
+   },
    "titulares": [
+    {
+     "fecha": "2026-12-24",
+     "titulo": "El WTI baja a 80,93 $ en Nochebuena",
+     "fuente": "The Nation",
+     "url": "https://www.nationthailand.com/news/world/40075037"
+    },
+    {
+     "fecha": "2026-12-18",
+     "titulo": "El WTI sube un 5,2% en la semana por los ataques a petroleros",
+     "fuente": "The Nation",
+     "url": "https://www.nationthailand.com/news/40074805"
+    },
     {
      "fecha": "2026-12-12",
      "titulo": "El WTI cae un 7% en la semana, cerca de 75 $",
      "fuente": "Upstox",
      "url": "https://upstox.com/news/market-news/commodities/crude-oil-tanks-7-over-the-week-gold-silver-prices-tumble-key-factors-to-know/article-204939/"
-    },
-    {
-     "fecha": "2026-12-04",
-     "titulo": "El WTI baja a 82,89 $ por el temor a un excedente de crudo",
-     "fuente": "Morningstar (Dow Jones)",
-     "url": "https://www.morningstar.com/news/dow-jones/202612045861/the-week-in-oil-crude-between-surplus-prospects-middle-east-attacks"
     }
    ]
   },
   "Oro": {
-   "revisado": "2026-12-17",
-   "resumen": "El 10 de diciembre cayó un 3,9%, hasta 3.683 $ la onza, tras la subida de tipos de la Fed. Cortó dos semanas de subidas.",
+   "revisado": "2026-12-25",
+   "resumen": "Subió el 24 de diciembre hasta unos 3.646 $ la onza, pero suma tres semanas seguidas a la baja.",
+   "variacion": {
+    "cambio": "−0,8%",
+    "tendencia": "down",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "The Company Chronicle"
+   },
    "titulares": [
+    {
+     "fecha": "2026-12-24",
+     "titulo": "El oro rebota en Nochebuena, pero cae por tercera semana seguida",
+     "fuente": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/gold-silver-rise-christmas-eve-down-from-year-ago-december-24-2026"
+    },
+    {
+     "fecha": "2026-12-21",
+     "titulo": "El oro baja un 1%, hasta 3.619 $ la onza",
+     "fuente": "MetalCharts",
+     "url": "https://metalcharts.org/market-report/2026-12-21"
+    },
     {
      "fecha": "2026-12-10",
      "titulo": "El oro cae un 3,9%, hasta 3.683 $ la onza",
      "fuente": "MetalCharts",
      "url": "https://metalcharts.org/market-report/2026-12-10"
-    },
-    {
-     "fecha": "2026-12-04",
-     "titulo": "El oro sube un 1,6%, hasta 3.794,59 $ la onza",
-     "fuente": "MetalCharts",
-     "url": "https://metalcharts.org/market-report/2026-12-04"
-    },
-    {
-     "fecha": "2026-11-13",
-     "titulo": "El oro sufre una fuerte caída semanal por la subida de los bonos",
-     "fuente": "Kitco",
-     "url": "https://www.kitco.com/news/article/2026-11-13/gold-posts-steep-weekly-loss-treasury-yields-rise-fed-tightening-bets"
     }
-   ],
-   "variacion": {
-    "cambio": "−1,7%",
-    "tendencia": "down",
-    "periodo": "7 días",
-    "hasta": "2026-12-11",
-    "fuente": "FXStreet"
-   }
+   ]
   },
   "Plata": {
-   "revisado": "2026-12-17",
-   "resumen": "El 10 de diciembre se hundió un 8,2%, hasta 43,14 $ la onza, y el viernes 11 bajó de 43 $ por la subida de tipos de la Fed.",
+   "revisado": "2026-12-25",
+   "resumen": "Subió algo más de un 1% el 24 de diciembre, hasta unos 42,50 $ la onza, y acabó la semana casi igual que la anterior.",
+   "variacion": {
+    "cambio": "0%",
+    "tendencia": "flat",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "The Company Chronicle"
+   },
    "titulares": [
+    {
+     "fecha": "2026-12-24",
+     "titulo": "La plata rebota en Nochebuena y acaba la semana plana",
+     "fuente": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/gold-silver-rise-christmas-eve-down-from-year-ago-december-24-2026"
+    },
+    {
+     "fecha": "2026-12-21",
+     "titulo": "La plata cae un 1,7%, hasta 42,10 $ la onza",
+     "fuente": "MetalCharts",
+     "url": "https://metalcharts.org/market-report/2026-12-21"
+    },
     {
      "fecha": "2026-12-11",
      "titulo": "La plata baja de 43 $ y va a por una caída semanal",
      "fuente": "Trading Economics",
      "url": "https://tradingeconomics.com/commodity/silver/news/608910"
-    },
-    {
-     "fecha": "2026-12-10",
-     "titulo": "La plata se hunde un 8,2%, hasta 43,14 $ la onza",
-     "fuente": "MetalCharts",
-     "url": "https://metalcharts.org/market-report/2026-12-10"
-    },
-    {
-     "fecha": "2026-12-04",
-     "titulo": "La plata sube un 0,9%, hasta 46,36 $ la onza",
-     "fuente": "MetalCharts",
-     "url": "https://metalcharts.org/market-report/2026-12-04"
     }
-   ],
-   "variacion": {
-    "cambio": "−5%",
-    "tendencia": "down",
-    "periodo": "7 días",
-    "hasta": "2026-12-11",
-    "fuente": "Upstox"
-   }
+   ]
   },
   "Cobre": {
-   "revisado": "2026-12-17",
-   "resumen": "Bajó a 4,97 $ la libra, su nivel más bajo desde noviembre de 2025, por la Fed, el dólar fuerte y menos gasto en IA.",
+   "revisado": "2026-12-25",
+   "resumen": "Ha vuelto a superar los 12.000 $ la tonelada tras el cierre de la mina Los Bronces, en Chile.",
    "titulares": [
+    {
+     "fecha": "2026-12-24",
+     "titulo": "El cobre sube a 12.004 $ por el cierre de una mina en Chile",
+     "fuente": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455148/copper-rises-as-chile-orders-mine-closure-us-china-trade-truce-extended"
+    },
+    {
+     "fecha": "2026-12-21",
+     "titulo": "El cobre supera los 12.000 $ y toca máximos desde el 10 de diciembre",
+     "fuente": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40454604"
+    },
     {
      "fecha": "2026-12-13",
      "titulo": "El cobre cae a su nivel más bajo en 13 meses",
      "fuente": "Trading Economics",
      "url": "https://tradingeconomics.com/commodity/copper/news/609279"
-    },
-    {
-     "fecha": "2026-12-04",
-     "titulo": "El cobre cierra casi plano en 5,68 $ la libra",
-     "fuente": "MetalCharts",
-     "url": "https://metalcharts.org/market-report/2026-12-04"
     }
-   ],
-   "variacion": {
-    "cambio": "−12,8%",
-    "tendencia": "down",
-    "periodo": "1 mes",
-    "hasta": "2026-12-13",
-    "fuente": "Trading Economics"
-   }
+   ]
   },
   "Gas natural": {
-   "revisado": "2026-12-17",
-   "resumen": "El 11 de diciembre superó un momento los 4 $/MMBtu por el frío previsto, pero se desinfló por el exceso de reservas.",
+   "revisado": "2026-12-25",
+   "resumen": "El gas de EE. UU. bajó el 24 de diciembre a unos 3,44 $/MMBtu y va por su segunda semana de caídas, con producción récord y tiempo suave.",
+   "variacion": {
+    "cambio": "−9,9%",
+    "tendencia": "down",
+    "periodo": "7 días",
+    "hasta": "2026-12-18",
+    "fuente": "LPL Research"
+   },
    "titulares": [
+    {
+     "fecha": "2026-12-21",
+     "titulo": "El gas de EE. UU. cae a 3,51 $, su mínimo en dos semanas",
+     "fuente": "Hellenic Shipping News",
+     "url": "https://www.hellenicshippingnews.com/us-natural-gas-prices-hit-2-week-low/"
+    },
+    {
+     "fecha": "2026-12-17",
+     "titulo": "El gas de EE. UU. se hunde un 6% por la producción casi récord",
+     "fuente": "Pipeline & Gas Journal",
+     "url": "https://www.pgjonline.com/news/2026/december/368mmbtu-us-natural-gas-futures-fall-6-on-near-record-output-milder-weather"
+    },
     {
      "fecha": "2026-12-11",
      "titulo": "El gas natural supera los 4 $ y luego se desinfla",
      "fuente": "NGI vía edgeX",
      "url": "https://pro.edgex.exchange/en-US/news/article/natural-gas-futures-battle-for-4"
-    },
-    {
-     "fecha": "2026-12-04",
-     "titulo": "El gas de EE. UU. cae un 2% por la producción casi récord",
-     "fuente": "Pipeline & Gas Journal",
-     "url": "https://www.pgjonline.com/news/2026/december/2-us-natural-gas-futures-slide-on-near-record-output-mild-weather-and-ample-storage"
-    },
-    {
-     "fecha": "2026-11-12",
-     "titulo": "El gas de EE. UU. sube casi un 13% en lo que va de noviembre",
-     "fuente": "AGA",
-     "url": "https://www.aga.org/research-policy/resource-library/natural-gas-market-indicators-november-12-2026/"
     }
    ]
   },
   "EUR/USD": {
-   "revisado": "2026-12-17",
-   "resumen": "El 14 de diciembre estaba por debajo de 1,08 $ antes del BCE del jueves 17, del que se espera una subida de 0,25 puntos.",
+   "revisado": "2026-12-25",
+   "resumen": "El euro ronda 1,067 $, cerca de su nivel más bajo en 21 meses, pese a que el BCE subió los tipos al 2,75%.",
    "titulares": [
     {
-     "fecha": "2026-12-14",
-     "titulo": "El euro baja de 1,08 $ antes de la semana de bancos centrales",
-     "fuente": "FXStreet",
-     "url": "https://www.fxstreet.com/news/forex-today-calm-start-to-week-ahead-of-key-events-and-data-releases-202612140709"
+     "fecha": "2026-12-24",
+     "titulo": "El euro sigue en torno a 1,067 $ en Nochebuena",
+     "fuente": "Kurs",
+     "url": "https://kurs.com.ua/en/novost/1493773-rizdvjane-zatishshja-na-forex-evro-zalishaetsja-pid-tiskom"
     },
     {
-     "fecha": "2026-12-04",
-     "titulo": "El dólar va a por su sexta semana seguida de subidas",
-     "fuente": "MUFG Research",
-     "url": "https://www.mufgresearch.com/fx/fx-weekly-04-december-2026/"
+     "fecha": "2026-12-21",
+     "titulo": "El euro se aleja un poco de su mínimo en 21 meses frente al dólar",
+     "fuente": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40454581"
     },
     {
-     "fecha": "2026-11-16",
-     "titulo": "El dólar se dispara por las apuestas de subida de tipos de la Fed",
-     "fuente": "RTTNews",
-     "url": "https://www.rttnews.com/3715050/dollar-surges-on-increased-fed-rate-hike-bets.aspx"
+     "fecha": "2026-12-18",
+     "titulo": "El dólar lidera la semana de los bancos centrales",
+     "fuente": "Babypips",
+     "url": "https://www.babypips.com/analysis/forex-weekly-recap-dollar-leads-boe-ecb-boj-decisions-major-currencies-2026-12-18"
     }
-   ],
-   "variacion": {
-    "cambio": "−0,4%",
-    "tendencia": "down",
-    "periodo": "7 días",
-    "hasta": "2026-12-14",
-    "fuente": "FXStreet"
-   }
+   ]
   },
   "EUR/GBP": {
-   "revisado": "2026-12-17",
-   "resumen": "Subió un 0,2% en la semana hasta el 14 de diciembre. BCE y Banco de Inglaterra deciden el jueves 17.",
-   "variacion": {
-    "cambio": "+0,2%",
-    "tendencia": "up",
-    "periodo": "7 días",
-    "hasta": "2026-12-14",
-    "fuente": "FXStreet"
-   }
+   "revisado": "2026-12-25",
+   "resumen": "El euro ronda 0,837 libras. Subió cuando el Banco de Inglaterra mantuvo los tipos en el 4% por sorpresa.",
+   "titulares": [
+    {
+     "fecha": "2026-12-24",
+     "titulo": "El euro se queda en torno a 0,837 libras antes de Navidad",
+     "fuente": "FXStreet",
+     "url": "https://www.fxstreet.com/news/eur-gbp-price-forecast-euro-consolidates-around-08370-in-calm-christmas-trade-202612240936"
+    },
+    {
+     "fecha": "2026-12-22",
+     "titulo": "El euro sube a 0,8384 libras al crecer menos el Reino Unido",
+     "fuente": "FinScans",
+     "url": "https://finscans.com/news/2026/12/22/eurgbp-rallies-to-08384-as-uk-q3-gdp-growth-revised-down-to"
+    },
+    {
+     "fecha": "2026-12-17",
+     "titulo": "La libra cae frente al euro: Londres no sube los tipos",
+     "fuente": "Pound Sterling Live",
+     "url": "https://www.poundsterlinglive.com/gbp-live-today/24068-pound-to-euro-and-dollar-bank-of-england-holds-interest-rates-december"
+    }
+   ]
   },
   "USD/JPY": {
-   "revisado": "2026-12-17",
-   "resumen": "El dólar rondaba los 161,50 yenes el 14 de diciembre, a la espera del Banco de Japón del jueves 17.",
+   "revisado": "2026-12-25",
+   "resumen": "El dólar ronda los 161,9 yenes. La subida de tipos del Banco de Japón al 1,5% apenas ha reforzado al yen.",
    "titulares": [
+    {
+     "fecha": "2026-12-24",
+     "titulo": "El dólar sube a 161,92 yenes",
+     "fuente": "AP/KSAT",
+     "url": "https://www.ksat.com/business/2026/12/24/shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/"
+    },
+    {
+     "fecha": "2026-12-21",
+     "titulo": "El yen no despega pese a la subida de tipos en Japón",
+     "fuente": "MUFG Research",
+     "url": "https://www.mufgresearch.com/fx/jpy-weekly-21-december-2026/"
+    },
     {
      "fecha": "2026-12-14",
      "titulo": "El dólar ronda los 161,50 yenes antes del Banco de Japón",
      "fuente": "FXStreet",
      "url": "https://www.fxstreet.com/news/forex-today-calm-start-to-week-ahead-of-key-events-and-data-releases-202612140709"
-    },
-    {
-     "fecha": "2026-12-04",
-     "titulo": "El dólar vuelve a superar los 160 yenes",
-     "fuente": "MUFG Research",
-     "url": "https://www.mufgresearch.com/fx/fx-weekly-04-december-2026/"
-    },
-    {
-     "fecha": "2026-11-16",
-     "titulo": "El dólar se dispara frente al yen y roza los 160",
-     "fuente": "RTTNews",
-     "url": "https://www.rttnews.com/3715050/dollar-surges-on-increased-fed-rate-hike-bets.aspx"
     }
-   ],
-   "variacion": {
-    "cambio": "+0,6%",
-    "tendencia": "up",
-    "periodo": "7 días",
-    "hasta": "2026-12-14",
-    "fuente": "FXStreet"
-   }
+   ]
   },
   "Acciona": {
-   "revisado": "2026-12-17",
-   "resumen": "El 10 de diciembre subió un 1,26%, hasta 193,60 €, en un día de caídas del IBEX.",
+   "revisado": "2026-12-25",
+   "resumen": "Absorberá Acciona Energía: 0,1067 acciones suyas por cada una de la filial. Cayó un 4% al anunciarlo y el día 23 subió un 1,79%.",
    "titulares": [
+    {
+     "fecha": "2026-12-18",
+     "titulo": "Acciona absorberá a su filial Acciona Energía",
+     "fuente": "Alimarket",
+     "url": "https://www.alimarket.es/construccion/noticia/436179/acciona-y-acciona-energia-se-fusionaran-en-una-unica-compania"
+    },
+    {
+     "fecha": "2026-12-17",
+     "titulo": "Acciona cae un 3,97% tras anunciar la fusión",
+     "fuente": "Demócrata",
+     "url": "https://www.democrata.es/economia/acciona-energia-y-acciona-caen-cerca-del-4-en-bolsa-tras-anunciar-su-fusion/"
+    },
     {
      "fecha": "2026-12-10",
      "titulo": "Acciona sube un 1,26%, hasta 193,60 €",
      "fuente": "Aktiencheck",
      "url": "https://aktiencheck.de/artikel/acciona-aktie-ibex-35-gewinner-des-tages-2026-12-10"
-    },
-    {
-     "fecha": "2026-11-13",
-     "titulo": "Acciona se hunde casi un 8% tras reiterar sus objetivos para 2026",
-     "fuente": "Demócrata",
-     "url": "https://www.democrata.es/economia/acciona-se-hunde-casi-un-8-tras-reiterar-sus-objetivos-para-2026-y-arrastra-a-acciona-energia/"
     }
    ]
   },
   "Acciona Energía": {
-   "revisado": "2026-12-17",
-   "resumen": "Saldrá del IBEX 35 el 21 de diciembre: no llegó a la capitalización media mínima y tiene poco capital en bolsa. Entra Técnicas Reunidas.",
+   "revisado": "2026-12-25",
+   "resumen": "Acciona la absorberá y dejará de cotizar; las juntas serán en 2027. El 21 de diciembre salió del IBEX 35.",
    "titulares": [
     {
-     "fecha": "2026-12-10",
-     "titulo": "Acciona Energía saldrá del IBEX 35 el 21 de diciembre",
-     "fuente": "Merca2",
-     "url": "https://www.merca2.es/2026/12/10/tecnicas-reunidas-ibex-35-2571731/"
-    },
-    {
-     "fecha": "2026-11-13",
-     "titulo": "Acciona Energía recorta su inversión neta de 2026 a 700-750 millones",
+     "fecha": "2026-12-21",
+     "titulo": "Acciona Energía sale del IBEX 35 y entra Técnicas Reunidas",
      "fuente": "Energías Renovables",
-     "url": "https://www.energias-renovables.com/panorama/acciona-energ-a-un-gigavatio-de-potencia-20261113"
+     "url": "https://www.energias-renovables.com/panorama/acciona-energ-a-sale-del-ibex-35-20261221"
     },
     {
-     "fecha": "2026-11-13",
-     "titulo": "Acciona Energía cae un 6,9% arrastrada por Acciona",
+     "fecha": "2026-12-18",
+     "titulo": "Acciona Energía dejará de cotizar tras fusionarse con su matriz",
+     "fuente": "Alimarket",
+     "url": "https://www.alimarket.es/construccion/noticia/436179/acciona-y-acciona-energia-se-fusionaran-en-una-unica-compania"
+    },
+    {
+     "fecha": "2026-12-17",
+     "titulo": "Acciona Energía cae un 4,06%, hasta 18,65 €, tras anunciarse la fusión",
      "fuente": "Demócrata",
-     "url": "https://www.democrata.es/economia/acciona-se-hunde-casi-un-8-tras-reiterar-sus-objetivos-para-2026-y-arrastra-a-acciona-energia/"
+     "url": "https://www.democrata.es/economia/acciona-energia-y-acciona-caen-cerca-del-4-en-bolsa-tras-anunciar-su-fusion/"
     }
    ]
   },
@@ -1456,13 +1582,6 @@
   },
   "Allianz": {
    "revisado": "2026-12-19",
-   "variacion": {
-    "cambio": "−1,22%",
-    "tendencia": "down",
-    "periodo": "1 semana",
-    "hasta": "2026-12-10",
-    "fuente": "Börse Express"
-   },
    "titulares": [
     {
      "fecha": "2026-12-16",
@@ -4680,43 +4799,68 @@
    ]
   },
   "Tencent": {
-   "revisado": "2026-12-16",
-   "resumen": "Ingresó 207.340 M de yuanes en el trimestre (+8%), menos de lo previsto; cayó un 7,9% en la semana hasta el 13 de noviembre.",
+   "revisado": "2026-12-25",
+   "resumen": "Saltó un 5% el 23 de diciembre tras saberse que se ha comprometido a comprar chips de IA de Intel, según Reuters.",
    "titulares": [
     {
-     "fecha": "2026-11-18",
-     "titulo": "Tencent ingresa menos de lo esperado y su beneficio ajustado baja un 5,7%",
-     "fuente": "The Standard",
-     "url": "https://www.thestandard.com.hk/finance/article/348892/Tencent-Q3-adjusted-profit-down-57pc"
+     "fecha": "2026-12-23",
+     "titulo": "Tencent sube cerca de un 5% por un posible acuerdo de chips con Intel",
+     "fuente": "Investing.com (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/technology/ai/articles/prosus-shares-rise-tencent-jumps-090817123.html"
     },
     {
-     "fecha": "2026-11-13",
-     "titulo": "Alibaba y Tencent pierden 74.900 M$ en bolsa en una semana",
-     "fuente": "FourWeekMBA",
-     "url": "https://fourweekmba.com/ai-alibaba-tencent-lose-749b-in-a-week-cambricon-gains-22/"
+     "fecha": "2026-12-23",
+     "titulo": "Tencent recompra acciones propias por 635,8 millones de dólares de Hong Kong",
+     "fuente": "El Fondo",
+     "url": "https://www.el-fondo.com/en/news/tencent-buys-back-hk6358m-in-shares-as-stock-rises-253"
     }
    ]
   },
   "Xiaomi": {
-   "revisado": "2026-12-16",
-   "resumen": "Su beneficio neto cayó un 68% en el tercer trimestre por el encarecimiento de la memoria; vendió un 29% menos de móviles.",
+   "revisado": "2026-12-25",
+   "resumen": "Subió un 2,3% el día 24, hasta 25,28 dólares de Hong Kong, tras acordar una inversión en el fabricante de baterías CALB.",
    "titulares": [
     {
-     "fecha": "2026-11-24",
-     "titulo": "Xiaomi gana un 68% menos por el coste de la memoria",
-     "fuente": "The Next Web",
-     "url": "https://thenextweb.com/news/xiaomi-q3-2026-earnings-profit-falls-memory-costs-ev-ai-loss"
+     "fecha": "2026-12-24",
+     "titulo": "Xiaomi invertirá 779 millones de dólares de Hong Kong en las baterías de CALB",
+     "fuente": "ad-hoc-news",
+     "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/xiaomi-stock-company-to-invest-hk-779-1-million-in-calb-shares/70698870"
+    },
+    {
+     "fecha": "2026-12-06",
+     "titulo": "Lin Bin, cofundador de Xiaomi, vende 152 millones de acciones",
+     "fuente": "ad-hoc-news",
+     "url": "https://www.ad-hoc-news.de/boerse/unternehmensnachrichten/xiaomi-balances-insider-share-sale-against-buyback-and-brussels-tariff-review/70650917"
+    },
+    {
+     "fecha": "2026-12-01",
+     "titulo": "Xiaomi subirá el precio del coche YU7 GT desde el 1 de enero",
+     "fuente": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/01/xiaomi-to-raise-yu7-gt-price-jan-1-2027/"
     }
    ]
   },
   "Samsung": {
-   "revisado": "2026-12-16",
+   "revisado": "2026-12-25",
+   "resumen": "Cerró el 24 de diciembre en 183.700 wones (+1,6%), con la tregua entre EE. UU. y China y el rebote de los chips.",
    "titulares": [
     {
-     "fecha": "2026-11-17",
-     "titulo": "Samsung llega a caer un 1,7% por los nuevos límites de EE. UU. a chips de IA",
-     "fuente": "FourWeekMBA",
-     "url": "https://fourweekmba.com/ai-samsung-advantest-softbank-shed-25b-tsmc-up-pre-nvidia/"
+     "fecha": "2026-12-24",
+     "titulo": "Samsung sube un 1,6% al alejarse los límites a los chips para China",
+     "fuente": "SBS",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008908905"
+    },
+    {
+     "fecha": "2026-12-22",
+     "titulo": "Samsung sube un 4,2% el lunes con las exportaciones de chips disparadas",
+     "fuente": "Journalarta",
+     "url": "https://journalarta.com/en/2026/12/22/samsung-jumps-4-21-as-koreas-chip-exports-rise-237-3/"
+    },
+    {
+     "fecha": "2026-12-18",
+     "titulo": "Samsung cae un 0,5% arrastrada por Micron",
+     "fuente": "SBS",
+     "url": "https://news.sbs.co.kr/english/endPagePrintPopup.do?news_id=N1008899859"
     }
    ]
   },
@@ -4798,8 +4942,8 @@
  },
  "enNuestrasNoticias": {
   "IBEX 35": {
-   "fecha": "2026-12-24",
-   "titulo": "España creció más de lo que se creía: un 0,7% en verano"
+   "fecha": "2026-12-25",
+   "titulo": "Lo que viene: inflación de España el miércoles y fin de año"
   },
   "Euro Stoxx 50": {
    "fecha": "2026-12-24",
@@ -4829,10 +4973,8 @@
    "frase": "El Euro Stoxx 50 gana un 1,72%, el DAX un 1,42% y el FTSE MIB italiano un 2,04%."
   },
   "S&P 500": {
-   "fecha": "2026-12-24",
-   "titulo": "El S&P 500, en su mejor cierre en tres semanas",
-   "cambio": "+0,82%",
-   "tendencia": "up"
+   "fecha": "2026-12-25",
+   "titulo": "Lo que ha pasado esta semana: tregua, chips y tabaco"
   },
   "Nasdaq": {
    "fecha": "2026-12-24",
@@ -4849,33 +4991,37 @@
    "frase": "S&P 500 prácticamente plano; Nasdaq +0,2%; Russell 2000 +0,8%."
   },
   "Nikkei 225": {
-   "fecha": "2026-12-24",
-   "titulo": "Japón prepara el mayor presupuesto de su historia",
-   "cambio": "+24%",
-   "tendencia": "up"
+   "fecha": "2026-12-25",
+   "titulo": "La luz y el gas disparan los precios en Tokio"
   },
   "Hang Seng": {
    "fecha": "2026-12-23",
    "titulo": "Asia respira: Hong Kong sube un 1,8%"
   },
   "Bitcoin": {
-   "fecha": "2026-12-24",
-   "titulo": "Oro, euro y bitcoin, casi quietos",
-   "frase": "Bitcoin se mueve en torno a 47.000 $."
+   "fecha": "2026-12-25",
+   "titulo": "Bitcoin roza los 50.000 $, pero va a cerrar otro año en rojo",
+   "cambio": "+4,6%",
+   "tendencia": "up"
   },
   "Ethereum": {
    "fecha": "2026-11-29",
    "titulo": "La cripto de Trump se hunde un 50% en un día"
   },
   "Brent": {
-   "fecha": "2026-12-24",
-   "titulo": "Trump descarta atacar Irán por ahora y el Brent cae un 3,5%",
-   "cambio": "−3,46%",
-   "tendencia": "down"
+   "fecha": "2026-12-25",
+   "titulo": "Feliz Navidad: hoy no hay bolsa",
+   "frase": "El Brent acabó en 90,80 $."
   },
   "Oro": {
    "fecha": "2026-12-24",
    "titulo": "Oro, euro y bitcoin, casi quietos"
+  },
+  "Cobre": {
+   "fecha": "2026-12-25",
+   "titulo": "Chile cierra una de sus grandes minas de cobre",
+   "cambio": "+0,88%",
+   "tendencia": "up"
   },
   "EUR/USD": {
    "fecha": "2026-12-24",
@@ -4931,8 +5077,8 @@
    "frase": "Lideraron Indra (+2,61%) y Bankinter (+2,30%), con BBVA +1,74%."
   },
   "BBVA": {
-   "fecha": "2026-12-23",
-   "titulo": "BBVA dejará de cotizar en Londres en enero"
+   "fecha": "2026-12-25",
+   "titulo": "México subirá un 10,5% el salario mínimo, con la inflación al alza"
   },
   "CaixaBank": {
    "fecha": "2026-12-24",
@@ -5173,9 +5319,8 @@
    "tendencia": "down"
   },
   "Antofagasta": {
-   "fecha": "2026-11-18",
-   "titulo": "Mineras, a la baja",
-   "frase": "Glencore cae un 3% y Antofagasta un 5,7%."
+   "fecha": "2026-12-25",
+   "titulo": "Idea: el cobre, con una gran mina parada"
   },
   "AstraZeneca": {
    "fecha": "2026-12-16",
@@ -5280,8 +5425,8 @@
    "tendencia": "up"
   },
   "Disney": {
-   "fecha": "2026-12-06",
-   "titulo": "Disney y la animación"
+   "fecha": "2026-12-25",
+   "titulo": "Idea: Disney después del taquillazo"
   },
   "Eli Lilly": {
    "fecha": "2026-12-21",
@@ -5345,10 +5490,8 @@
    "tendencia": "down"
   },
   "Nvidia": {
-   "fecha": "2026-12-24",
-   "titulo": "SpaceX gastaría 250.000 M$ en chips de Nvidia en 2027",
-   "cambio": "+4,4%",
-   "tendencia": "up"
+   "fecha": "2026-12-25",
+   "titulo": "Lo que ha pasado esta semana: tregua, chips y tabaco"
   },
   "OpenAI": {
    "fecha": "2026-12-23",
