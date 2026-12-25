@@ -1,6 +1,12 @@
 {
   "dias": [
     {
+      "fecha": "2026-12-25",
+      "fechaTexto": "Viernes 25 dic 2026",
+      "titular": "Lo que ha pasado esta semana: tregua, chips y tabaco",
+      "noticias": 12
+    },
+    {
       "fecha": "2026-12-24",
       "fechaTexto": "Jueves 24 dic 2026",
       "titular": "EE. UU. y China alargan su tregua comercial hasta julio",
