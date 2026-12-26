@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25",
+ "actualizado": "2026-12-26",
  "aviso": "Solo informativo. No es asesoramiento financiero ni una recomendación de compra o venta.",
  "valores": {
   "IBEX 35": {
@@ -740,9 +740,21 @@
    ]
   },
   "Acerinox": {
-   "revisado": "2026-12-18",
-   "resumen": "El 15 de diciembre subió un 3,63% tras publicarse que prepara una salida a bolsa en EE. UU. para la primavera de 2027.",
+   "revisado": "2026-12-26",
+   "resumen": "Encadena subidas: +2,14% el 18 de diciembre, +2,90% el 21, +1,82% el 23 y +0,96% el 24.",
    "titulares": [
+    {
+     "fecha": "2026-12-23",
+     "titulo": "Acerinox sube un 1,82%, de lo mejor del Ibex",
+     "fuente": "Demócrata",
+     "url": "https://www.democrata.es/en/economy/the-ibex-35-rises-0-85-and-strings-together-five-sessions-higher-without-reaching-19-500-points/"
+    },
+    {
+     "fecha": "2026-12-21",
+     "titulo": "Acerinox sube un 2,90% con el sector del acero al alza",
+     "fuente": "Forbes",
+     "url": "https://forbes.es/ultima-hora/1094482/el-ibex-35-avanza-un-071-al-cierre-y-se-afianza-por-encima-de-los-19-100-puntos/"
+    },
     {
      "fecha": "2026-12-15",
      "titulo": "Acerinox sube un 3,63% por su posible salida a bolsa en EE. UU.",
@@ -752,51 +764,57 @@
    ]
   },
   "ACS": {
-   "revisado": "2026-12-18",
-   "resumen": "Movimientos fuertes: −2,96% el 4 de diciembre y +2,57% el 17. Abertis, participada de ACS, negocia comprar Globalvia.",
+   "revisado": "2026-12-26",
+   "resumen": "Altibajos: −0,99% el 18 de diciembre, −0,17% el 22, +1,63% el 23 y +0,69% el 24.",
    "titulares": [
     {
-     "fecha": "2026-12-17",
-     "titulo": "ACS sube un 2,57% en el rebote del Ibex tras el BCE",
-     "fuente": "Demócrata",
-     "url": "https://www.democrata.es/economia/el-ibex-35-gana-un-1-04-y-cierra-en-18-838-puntos-tras-la-subida-de-tipos-del-bce/"
+     "fecha": "2026-12-24",
+     "titulo": "ACS sube un 0,69% en la sesión de Nochebuena",
+     "fuente": "Aktiencheck",
+     "url": "https://aktiencheck.de/en/artikel/ibex-35-analyse-des-tages-2026-12-24"
     },
     {
-     "fecha": "2026-12-09",
-     "titulo": "ACS sube un 1,67% el 9 de diciembre",
-     "fuente": "Infobae (Europa Press)",
-     "url": "https://www.infobae.com/america/agencias/2026/12/09/el-ibex-35-sube-un-035-hasta-rozar-los-19470-puntos-a-la-espera-de-la-fed/"
+     "fecha": "2026-12-23",
+     "titulo": "ACS sube un 1,63% el 23 de diciembre",
+     "fuente": "Aktiencheck",
+     "url": "https://aktiencheck.de/en/artikel/ibex-35-analyse-des-tages-2026-12-23"
     },
     {
-     "fecha": "2026-12-04",
-     "titulo": "ACS cae un 2,96%, de lo peor del Ibex el 4 de diciembre",
-     "fuente": "Demócrata",
-     "url": "https://www.democrata.es/economia/economia-ibex-35-cierre-semanal-4-diciembre-2026-nvidia/"
+     "fecha": "2026-12-18",
+     "titulo": "ACS cae un 0,99%, el peor del Ibex el viernes 18",
+     "fuente": "Artículo14",
+     "url": "https://www.articulo14.es/economia/ibex-semana-19000-puntos-20261218.html"
     }
    ]
   },
   "Aena": {
-   "revisado": "2026-12-18",
-   "resumen": "Sus aeropuertos tuvieron 28,3 millones de pasajeros en noviembre, un 1,3% más que un año antes.",
+   "revisado": "2026-12-26",
+   "resumen": "Ha aprobado licitar obras por más de 1.000 millones para ampliar las terminales de Madrid-Barajas.",
    "titulares": [
+    {
+     "fecha": "2026-12-23",
+     "titulo": "Aena licita obras por más de 1.000 millones en Barajas",
+     "fuente": "Merca2",
+     "url": "https://www.merca2.es/2026/12/23/aena-ampliacion-aeropuertos-barajas-el-prat-2588113/"
+    },
     {
      "fecha": "2026-12-14",
      "titulo": "Aena suma 28,3 millones de pasajeros en noviembre, un 1,3% más",
      "fuente": "Aena",
      "url": "https://www.aena.es/en/press/aena-group-airports-recorded-28.3-million-passengers-in-november.html"
-    },
-    {
-     "fecha": "2026-11-12",
-     "titulo": "Los aeropuertos de Aena cierran octubre con 36,6 millones de pasajeros, un 3,1% más",
-     "fuente": "Bolsamanía",
-     "url": "https://www.bolsamania.com/noticias_print/empresas/aeropuertos-aena-cierran-octubre-366-millones-pasajeros-31-mas--24141674.html"
     }
    ]
   },
   "Amadeus": {
-   "revisado": "2026-12-18",
-   "resumen": "Cayó un 3,21% el 10 de diciembre y un 1,26% el 14, entre los peores del Ibex por las dudas sobre la IA.",
+   "revisado": "2026-12-26",
+   "resumen": "Negocia comprar Ideas, de software para hoteles, por 1.200-1.500 millones de dólares, según Skift. El 24 cayó un 0,79%.",
    "titulares": [
+    {
+     "fecha": "2026-12-24",
+     "titulo": "Amadeus cae un 0,79%, de los peores del Ibex en Nochebuena",
+     "fuente": "Aktiencheck",
+     "url": "https://aktiencheck.de/en/artikel/ibex-35-analyse-des-tages-2026-12-24"
+    },
     {
      "fecha": "2026-12-14",
      "titulo": "Amadeus cae un 1,26% y está entre los peores del Ibex",
@@ -804,82 +822,90 @@
      "url": "https://www.democrata.es/economia/el-ibex-35-cede-un-0-13-y-mantiene-los-19-000-puntos-a-la-espera-de-la-reunion-del-bce/"
     },
     {
-     "fecha": "2026-12-10",
-     "titulo": "Amadeus cae un 3,21%, el peor del Ibex",
-     "fuente": "Demócrata",
-     "url": "https://www.democrata.es/economia/el-ibex-35-cede-un-1-15-y-termina-en-19-242-7-puntos-tras-el-dato-de-inflacion-de-eeuu/"
+     "fecha": "2026-12-07",
+     "titulo": "Amadeus negocia comprar la firma de software hotelero Ideas",
+     "fuente": "Skift",
+     "url": "https://skift.com/2026/12/07/amadeus-nears-billion-dollar-deal-to-buy-hotel-revenue-management-leader-ideas/"
     }
    ]
   },
   "ArcelorMittal": {
-   "revisado": "2026-12-18",
-   "resumen": "Bajó un 2,90% el 10 de diciembre y un 2,14% el 14. Ha pactado reanudar del todo su planta de Lázaro Cárdenas (México).",
+   "revisado": "2026-12-26",
+   "resumen": "Subió un 4,94% el 21 de diciembre, el mejor del Ibex, con el precio del acero europeo al alza.",
    "titulares": [
+    {
+     "fecha": "2026-12-22",
+     "titulo": "ArcelorMittal suma cerca de un 6% en dos sesiones",
+     "fuente": "XTB",
+     "url": "https://www.xtb.com/es/analisis-de-mercado/las-acciones-de-arcelormittal-prolongan-su-rally-hasta-donde-pueden-llegar"
+    },
+    {
+     "fecha": "2026-12-21",
+     "titulo": "ArcelorMittal sube un 4,94% y lidera el Ibex",
+     "fuente": "Forbes",
+     "url": "https://forbes.es/ultima-hora/1094482/el-ibex-35-avanza-un-071-al-cierre-y-se-afianza-por-encima-de-los-19-100-puntos/"
+    },
     {
      "fecha": "2026-12-16",
      "titulo": "ArcelorMittal reanudará por completo su planta de Lázaro Cárdenas",
      "fuente": "Estrategias de Inversión",
      "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-baja-por-quinto-dia-y-pone-en-riesgo-n-979181"
-    },
-    {
-     "fecha": "2026-12-14",
-     "titulo": "ArcelorMittal cae un 2,14%, el peor del Ibex",
-     "fuente": "Demócrata",
-     "url": "https://www.democrata.es/economia/el-ibex-35-cede-un-0-13-y-mantiene-los-19-000-puntos-a-la-espera-de-la-reunion-del-bce/"
-    },
-    {
-     "fecha": "2026-12-09",
-     "titulo": "ArcelorMittal sube un 1,58% el 9 de diciembre",
-     "fuente": "Infobae (Europa Press)",
-     "url": "https://www.infobae.com/america/agencias/2026/12/09/el-ibex-35-sube-un-035-hasta-rozar-los-19470-puntos-a-la-espera-de-la-fed/"
     }
    ]
   },
   "Atresmedia": {
-   "revisado": "2026-12-18",
-   "resumen": "Repartirá un dividendo de 0,83 € brutos por acción el 16 de diciembre.",
+   "revisado": "2026-12-26",
+   "resumen": "El 16 de diciembre pagaba un dividendo de 0,83 € brutos por acción. Cerró el día 24 en 5,39 €.",
+   "variacion": {
+    "cambio": "+4,66%",
+    "tendencia": "up",
+    "periodo": "1 semana",
+    "hasta": "2026-12-24",
+    "fuente": "Bolsamanía"
+   },
    "titulares": [
     {
      "fecha": "2026-11-30",
      "titulo": "Atresmedia paga 0,83 € brutos por acción el 16 de diciembre",
      "fuente": "Bolsamanía",
      "url": "https://www.bolsamania.com/noticias/mercados/dividendos-diciembre-bolsa-espanola-quien-paga-cuanto-fechas-clave--24316000.html"
-    },
-    {
-     "fecha": "2026-11-19",
-     "titulo": "Atresmedia pagará 0,83 € por acción el 16 de diciembre",
-     "fuente": "Demócrata",
-     "url": "https://www.democrata.es/en/economy/atresmedia-will-distribute-almost-187-million-in-dividends-on-december-16-at-0-83-per-share/"
     }
    ]
   },
   "Santander": {
-   "revisado": "2026-12-18",
-   "resumen": "Prevé superar los 15.000 millones de beneficio ordinario en 2026. El 16 de diciembre cayó un 2,5% a mediodía, el peor del Ibex.",
+   "revisado": "2026-12-26",
+   "resumen": "Sube un 7,5% desde el 16 de diciembre. Brasil ha aprobado su oferta por el 10% de Santander Brasil que no controla.",
    "titulares": [
     {
-     "fecha": "2026-12-16",
-     "titulo": "Santander cae un 2,5% y lidera las bajadas del Ibex",
-     "fuente": "Estrategias de Inversión",
-     "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-baja-por-quinto-dia-y-pone-en-riesgo-n-979181"
+     "fecha": "2026-12-24",
+     "titulo": "Santander sube un 1% y suma un 7,5% desde el día 16",
+     "fuente": "Aktiencheck",
+     "url": "https://aktiencheck.de/en/artikel/ibex-35-analyse-des-tages-2026-12-24"
     },
     {
-     "fecha": "2026-12-15",
-     "titulo": "Santander espera superar los 15.000 millones de beneficio en 2026",
-     "fuente": "Estrategias de Inversión",
-     "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-muestra-su-peor-cara-de-diciembre-cierra-n-979017"
+     "fecha": "2026-12-23",
+     "titulo": "Brasil aprueba la oferta de Santander por el 10% de su filial",
+     "fuente": "El Español",
+     "url": "https://www.elespanol.com/invertia/mercados/20261223/ibex-bolsa-directo-hoy-cotizaciones-noticias-tiempo-real/1003744504869_10.html"
     },
     {
-     "fecha": "2026-12-04",
-     "titulo": "Santander cae un 1,86% el 4 de diciembre",
-     "fuente": "Demócrata",
-     "url": "https://www.democrata.es/economia/economia-ibex-35-cierre-semanal-4-diciembre-2026-nvidia/"
+     "fecha": "2026-12-22",
+     "titulo": "Santander pacta recortar 1.730 empleos de tecnología",
+     "fuente": "Aktiencheck",
+     "url": "https://aktiencheck.de/en/artikel/ibex-35-analyse-des-tages-2026-12-22"
     }
    ]
   },
   "Bankinter": {
-   "revisado": "2026-12-18",
+   "revisado": "2026-12-26",
+   "resumen": "Bank of America vuelve a tener más del 3% de su capital. El 24 de diciembre subió un 0,42%.",
    "titulares": [
+    {
+     "fecha": "2026-12-21",
+     "titulo": "Bank of America vuelve a superar el 3% de Bankinter",
+     "fuente": "Estrategias de Inversión",
+     "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-remonta-por-encima-de-los-19100-puntos-n-980863"
+    },
     {
      "fecha": "2026-12-15",
      "titulo": "Bankinter cae un 2,50% con la banca a la baja",
@@ -891,44 +917,49 @@
      "titulo": "Bankinter sube un 2,30%, de lo mejor del Ibex el 9 de diciembre",
      "fuente": "Infobae (Europa Press)",
      "url": "https://www.infobae.com/america/agencias/2026/12/09/el-ibex-35-sube-un-035-hasta-rozar-los-19470-puntos-a-la-espera-de-la-fed/"
-    },
-    {
-     "fecha": "2026-11-30",
-     "titulo": "Bankinter paga 0,3378 € brutos por acción el 2 de diciembre",
-     "fuente": "Bolsamanía",
-     "url": "https://www.bolsamania.com/noticias/mercados/dividendos-diciembre-bolsa-espanola-quien-paga-cuanto-fechas-clave--24316000.html"
     }
-   ],
-   "resumen": "Cayó un 2,50% el 15 de diciembre, en un día de bajadas para la banca."
+   ]
   },
   "BBVA": {
-   "revisado": "2026-12-18",
-   "resumen": "Cayó un 2,03% el 10 de diciembre y un 2,27% a mediodía el 15. El BEI le dio una garantía de 150 millones para la industria de defensa.",
+   "revisado": "2026-12-26",
+   "resumen": "Ha vendido un 1,77% de Telefónica y se queda con un 0,2%, según El Español. El 21 subió un 1,82%.",
    "titulares": [
+    {
+     "fecha": "2026-12-22",
+     "titulo": "BBVA vende un 1,77% de Telefónica y se queda con un 0,2%",
+     "fuente": "El Español",
+     "url": "https://www.elespanol.com/invertia/empresas/20261222/bbva-deshace-participacion-telefonica-ventas-mercado-queda-testimonial/1003744500342_0.html"
+    },
+    {
+     "fecha": "2026-12-21",
+     "titulo": "BBVA completa el 75% del segundo tramo de su recompra",
+     "fuente": "Estrategias de Inversión",
+     "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-remonta-por-encima-de-los-19100-puntos-n-980863"
+    },
     {
      "fecha": "2026-12-16",
      "titulo": "El BEI firma con BBVA una garantía de 150 millones para defensa",
      "fuente": "Demócrata",
      "url": "https://www.democrata.es/economia/el-ibex-35-cede-un-1-24-y-encadena-cinco-caidas-hasta-los-18-643-80-puntos/"
-    },
-    {
-     "fecha": "2026-12-15",
-     "titulo": "BBVA cae un 2,27% y lidera las bajadas de la banca",
-     "fuente": "Estrategias de Inversión",
-     "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-pone-en-peligro-los-19000-puntos-con-n-978647"
-    },
-    {
-     "fecha": "2026-12-09",
-     "titulo": "BBVA sube un 1,74% el 9 de diciembre",
-     "fuente": "Infobae (Europa Press)",
-     "url": "https://www.infobae.com/america/agencias/2026/12/09/el-ibex-35-sube-un-035-hasta-rozar-los-19470-puntos-a-la-espera-de-la-fed/"
     }
    ]
   },
   "CaixaBank": {
-   "revisado": "2026-12-18",
-   "resumen": "Cayó un 1,99% el 10 de diciembre y un 2,46% el 15, con la banca a la baja.",
+   "revisado": "2026-12-26",
+   "resumen": "Comprará Cetelem Portugal, de créditos al consumo, a BNP Paribas por 620 millones de euros.",
    "titulares": [
+    {
+     "fecha": "2026-12-21",
+     "titulo": "CaixaBank comprará Cetelem Portugal por 620 millones",
+     "fuente": "Forbes",
+     "url": "https://forbes.es/ultima-hora/1094482/el-ibex-35-avanza-un-071-al-cierre-y-se-afianza-por-encima-de-los-19-100-puntos/"
+    },
+    {
+     "fecha": "2026-12-18",
+     "titulo": "CaixaBank ha ejecutado el 95% de su recompra de 500 millones",
+     "fuente": "Estrategias de Inversión",
+     "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-cierra-la-semana-a-las-puertas-de-los-n-980463"
+    },
     {
      "fecha": "2026-12-15",
      "titulo": "CaixaBank cae un 2,46% con la banca a la baja",
@@ -938,80 +969,96 @@
    ]
   },
   "Cellnex": {
-   "revisado": "2026-12-18",
+   "revisado": "2026-12-26",
+   "resumen": "Subió un 1,78% el 23 de diciembre, tras dos días de ligeras bajadas, y cedió un 0,15% el 24.",
    "titulares": [
+    {
+     "fecha": "2026-12-23",
+     "titulo": "Cellnex sube un 1,78%, de lo mejor del Ibex",
+     "fuente": "Demócrata",
+     "url": "https://www.democrata.es/en/economy/the-ibex-35-rises-0-85-and-strings-together-five-sessions-higher-without-reaching-19-500-points/"
+    },
+    {
+     "fecha": "2026-12-22",
+     "titulo": "Cellnex cae un 0,34% en un Ibex al alza",
+     "fuente": "Forbes",
+     "url": "https://forbes.es/ultima-hora/1095405/el-ibex-35-sube-un-084-al-cierre-y-firma-los-19-300-puntos/"
+    },
     {
      "fecha": "2026-12-16",
      "titulo": "Cellnex sube un 1,34% en un Ibex que cae un 1,24%",
      "fuente": "Demócrata",
      "url": "https://www.democrata.es/economia/el-ibex-35-cede-un-1-24-y-encadena-cinco-caidas-hasta-los-18-643-80-puntos/"
-    },
-    {
-     "fecha": "2026-12-11",
-     "titulo": "Cellnex sube un 2,76% el viernes 11",
-     "fuente": "Demócrata",
-     "url": "https://www.democrata.es/en/economy/the-ibex-35-falls-2-18-over-the-week-and-maintains-the-level-of-19-000-points/"
-    },
-    {
-     "fecha": "2026-12-09",
-     "titulo": "Cellnex cae un 2,15% el 9 de diciembre",
-     "fuente": "Infobae (Europa Press)",
-     "url": "https://www.infobae.com/america/agencias/2026/12/09/el-ibex-35-sube-un-035-hasta-rozar-los-19470-puntos-a-la-espera-de-la-fed/"
     }
-   ],
-   "resumen": "Subió varios días seguidos: +2,76% el 11 de diciembre, +1,12% el 15 y +1,34% el 16, entre los mejores del Ibex."
+   ]
   },
   "CIE Automotive": {
-   "revisado": "2026-12-18"
+   "revisado": "2026-12-26"
   },
   "Colonial": {
-   "revisado": "2026-12-18",
+   "revisado": "2026-12-26",
+   "resumen": "Subió un 2,04% el 18 de diciembre y un 0,69% el 23.",
    "titulares": [
+    {
+     "fecha": "2026-12-18",
+     "titulo": "Colonial sube un 2,04%, de lo mejor del Ibex el viernes 18",
+     "fuente": "Artículo14",
+     "url": "https://www.articulo14.es/economia/ibex-semana-19000-puntos-20261218.html"
+    },
     {
      "fecha": "2026-12-14",
      "titulo": "Colonial sube un 1,01% en un Ibex casi plano",
      "fuente": "Demócrata",
      "url": "https://www.democrata.es/economia/el-ibex-35-cede-un-0-13-y-mantiene-los-19-000-puntos-a-la-espera-de-la-reunion-del-bce/"
-    },
-    {
-     "fecha": "2026-11-11",
-     "titulo": "Colonial, a la cola del IBEX en un día de subidas",
-     "fuente": "Bolsamanía",
-     "url": "https://www.bolsamania.com/noticias/cronica-ibex/ibex-europa-subidas-huelga-general-espana--24122918.html"
     }
-   ],
-   "resumen": "Bajó un 1,91% el 8 de diciembre y después subió un 1,59% el 11 y un 1,01% el 14."
+   ]
   },
   "Ebro Foods": {
-   "revisado": "2026-12-18"
+   "revisado": "2026-12-26",
+   "resumen": "Propone repartir 0,78 € brutos por acción en 2027, en tres pagos de 0,26 €: abril, junio y octubre.",
+   "titulares": [
+    {
+     "fecha": "2026-12-18",
+     "titulo": "Ebro Foods propone un dividendo de 0,78 € por acción en 2027",
+     "fuente": "Corresponsables",
+     "url": "https://www.corresponsables.com/actualidad/ebro-foods-plantea-remunerar-a-sus-accionistas-con-tres-pagos-de-026-euros-por-titulo-en-2027/"
+    }
+   ]
   },
   "Enagás": {
-   "revisado": "2026-12-18",
-   "resumen": "Cotizó sin dividendo el 14 de diciembre y cayó un 1,21% ese día.",
+   "revisado": "2026-12-26",
+   "resumen": "Cayó un 7% el 21 de diciembre, tras plantear la CNMC cambios en lo que cobra por la red de gas en 2027.",
    "titulares": [
+    {
+     "fecha": "2026-12-24",
+     "titulo": "Enagás cae un 0,72% el día de Nochebuena",
+     "fuente": "Aktiencheck",
+     "url": "https://aktiencheck.de/en/artikel/ibex-35-analyse-des-tages-2026-12-24"
+    },
+    {
+     "fecha": "2026-12-21",
+     "titulo": "Enagás cae un 7% por los planes de la CNMC para el gas",
+     "fuente": "Estrategias de Inversión",
+     "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-remonta-por-encima-de-los-19100-puntos-n-980863"
+    },
     {
      "fecha": "2026-12-14",
      "titulo": "Enagás cae un 1,21% por el pago del dividendo",
      "fuente": "Demócrata",
      "url": "https://www.democrata.es/economia/el-ibex-35-cede-un-0-13-y-mantiene-los-19-000-puntos-a-la-espera-de-la-reunion-del-bce/"
-    },
-    {
-     "fecha": "2026-11-30",
-     "titulo": "Enagás paga 0,40 € brutos por acción el 16 de diciembre",
-     "fuente": "Bolsamanía",
-     "url": "https://www.bolsamania.com/noticias/mercados/dividendos-diciembre-bolsa-espanola-quien-paga-cuanto-fechas-clave--24316000.html"
-    },
-    {
-     "fecha": "2026-11-20",
-     "titulo": "Enagás sube un 0,8% y aguanta en un IBEX en rojo",
-     "fuente": "El Debate (Europa Press)",
-     "url": "https://www.eldebate.com/economia/20261120/ibex-35-desploma-57-semana-pierde-19000-puntos_483468.html"
     }
    ]
   },
   "Endesa": {
-   "revisado": "2026-12-18",
+   "revisado": "2026-12-26",
+   "resumen": "Subió un 1,15% el 22 de diciembre y un 1,73% el 23, y cedió un 0,43% el 24. S&P mejoró su nota a BBB+ el día 16.",
    "titulares": [
+    {
+     "fecha": "2026-12-23",
+     "titulo": "Endesa sube un 1,73%, de lo mejor del Ibex",
+     "fuente": "Aktiencheck",
+     "url": "https://aktiencheck.de/en/artikel/ibex-35-analyse-des-tages-2026-12-23"
+    },
     {
      "fecha": "2026-12-16",
      "titulo": "S&P mejora la nota de Endesa a BBB+",
@@ -1023,35 +1070,41 @@
      "titulo": "Endesa sube un 1,57%, de lo mejor del Ibex el 7 de diciembre",
      "fuente": "Demócrata",
      "url": "https://www.democrata.es/en/economy/the-ibex-35-adds-a-slight-0-16-supported-by-puig-endesa-cellnex-and-naturgy/"
-    },
-    {
-     "fecha": "2026-11-20",
-     "titulo": "Endesa, de los pocos que suben el viernes (+0,14%)",
-     "fuente": "El Debate (Europa Press)",
-     "url": "https://www.eldebate.com/economia/20261120/ibex-35-desploma-57-semana-pierde-19000-puntos_483468.html"
     }
-   ],
-   "resumen": "S&P subió su nota a BBB+ (16 de diciembre). Antes, JP Morgan rebajó su recomendación y cayó un 1,74% el día 10."
+   ]
   },
   "Ercros": {
-   "revisado": "2026-12-18"
+   "revisado": "2026-12-26",
+   "resumen": "Ya no cotiza: salió de la bolsa el 22 de septiembre de 2026, tras la opa de Bondalti."
   },
   "Faes Farma": {
-   "revisado": "2026-12-18",
-   "resumen": "Pagará el 12 de enero un dividendo a cuenta de 0,041 euros por acción; cotiza sin él desde el 8 de enero.",
+   "revisado": "2026-12-26",
+   "resumen": "El organismo sanitario británico recomienda financiar su colirio Akantior. Paga 0,041 € por acción el 12 de enero.",
    "titulares": [
     {
-     "fecha": "2026-11-25",
-     "titulo": "Faes Farma paga 0,041 euros por acción el 12 de enero",
-     "fuente": "Demócrata",
-     "url": "https://www.democrata.es/en/economy/faes-farma-will-pay-an-interim-dividend-of-0-041-euros-per-share-on-january-12/"
+     "fecha": "2026-12-10",
+     "titulo": "El NICE británico respalda financiar Akantior, de Faes Farma",
+     "fuente": "Bolsamanía",
+     "url": "https://www.bolsamania.com/noticias/empresas/faes-farma-nice-britanico-akantior--24434468.html"
+    },
+    {
+     "fecha": "2026-12-04",
+     "titulo": "Faes distribuirá en España un fármaco de LEO Pharma",
+     "fuente": "Bolsamanía",
+     "url": "https://www.bolsamania.com/noticias/empresas/faes-alia-leo-pharma-distribuir-tratamiento-psoriasis-espana--24376378.html"
     }
    ]
   },
   "Ferrovial": {
-   "revisado": "2026-12-18",
-   "resumen": "Pujará por el nuevo contrato de Heathrow y prepara la segunda fase de JFK. Cayó un 1,20% el 17 de diciembre.",
+   "revisado": "2026-12-26",
+   "resumen": "Subió un 1,42% el 22 de diciembre y un 1,08% el 23. Pujará por el nuevo contrato de Heathrow.",
    "titulares": [
+    {
+     "fecha": "2026-12-22",
+     "titulo": "Ferrovial sube un 1,42% el 22 de diciembre",
+     "fuente": "Forbes",
+     "url": "https://forbes.es/ultima-hora/1095405/el-ibex-35-sube-un-084-al-cierre-y-firma-los-19-300-puntos/"
+    },
     {
      "fecha": "2026-12-17",
      "titulo": "Ferrovial cae un 1,20% en un Ibex al alza",
@@ -1063,18 +1116,19 @@
      "titulo": "Ferrovial pujará por el nuevo contrato de Heathrow",
      "fuente": "Estrategias de Inversión",
      "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-baja-por-quinto-dia-y-pone-en-riesgo-n-979181"
-    },
-    {
-     "fecha": "2026-12-09",
-     "titulo": "Ferrovial sube un 1,76% el 9 de diciembre",
-     "fuente": "Infobae (Europa Press)",
-     "url": "https://www.infobae.com/america/agencias/2026/12/09/el-ibex-35-sube-un-035-hasta-rozar-los-19470-puntos-a-la-espera-de-la-fed/"
     }
    ]
   },
   "Fluidra": {
-   "revisado": "2026-12-18",
+   "revisado": "2026-12-26",
+   "resumen": "Subió un 0,80% el 24 de diciembre, hasta 18,89 €, tras ceder un 0,22% el 22.",
    "titulares": [
+    {
+     "fecha": "2026-12-24",
+     "titulo": "Fluidra sube un 0,80% en la sesión de Nochebuena",
+     "fuente": "Aktiencheck",
+     "url": "https://aktiencheck.de/en/artikel/ibex-35-analyse-des-tages-2026-12-24"
+    },
     {
      "fecha": "2026-12-11",
      "titulo": "Fluidra sube un 1,93% el viernes 11",
@@ -1086,86 +1140,91 @@
      "titulo": "Fluidra cae un 2,35% por el pago del dividendo",
      "fuente": "Demócrata",
      "url": "https://www.democrata.es/en/economy/the-ibex-35-falls-0-51-this-tuesday-and-ends-at-19-399-points/"
-    },
-    {
-     "fecha": "2026-12-04",
-     "titulo": "Fluidra sube un 1,57% el 4 de diciembre",
-     "fuente": "Demócrata",
-     "url": "https://www.democrata.es/economia/economia-ibex-35-cierre-semanal-4-diciembre-2026-nvidia/"
     }
-   ],
-   "resumen": "Cayó un 2,35% el 8 de diciembre al cotizar sin dividendo y subió un 1,93% el 11."
+   ]
   },
   "Grifols": {
-   "revisado": "2026-12-18",
-   "resumen": "Cae cerca de un 19% desde que el 1 de diciembre anunció que no renueva a su consejero delegado, Nacho Abia. Nombrará sustituto en enero.",
+   "revisado": "2026-12-26",
+   "resumen": "Rebota tras tocar casi 9 €: +1,71% el 23 de diciembre y +1,24% el 24. En diciembre caía un 15,3% hasta el día 22.",
    "titulares": [
     {
-     "fecha": "2026-12-15",
-     "titulo": "Grifols anunciará a su nuevo consejero delegado en enero",
-     "fuente": "Ara",
-     "url": "https://es.ara.cat/economia/farmaceuticas/grifols-espera-anunciar-nuevo-consejero-delegado-enero_1_5944205.html"
+     "fecha": "2026-12-24",
+     "titulo": "Grifols sube un 1,24%, de lo mejor del Ibex",
+     "fuente": "Aktiencheck",
+     "url": "https://aktiencheck.de/en/artikel/ibex-35-analyse-des-tages-2026-12-24"
     },
     {
-     "fecha": "2026-11-30",
-     "titulo": "Grifols paga 0,15 € brutos por acción el 4 de diciembre",
-     "fuente": "Bolsamanía",
-     "url": "https://www.bolsamania.com/noticias/mercados/dividendos-diciembre-bolsa-espanola-quien-paga-cuanto-fechas-clave--24316000.html"
+     "fecha": "2026-12-23",
+     "titulo": "BlackRock sube al 5,16% en Grifols, que cae un 15,3% en el mes",
+     "fuente": "Merca2",
+     "url": "https://www.merca2.es/2026/12/23/grifols-bolsa-rebote-banca-eeuu-2587491/"
     },
     {
-     "fecha": "2026-11-28",
-     "titulo": "Grifols compra 47 centros de plasma de Biotest por 220 millones",
-     "fuente": "Bolsamanía",
-     "url": "https://www.bolsamania.com/noticias/empresas/indra-pasa-infierno-cielo-lidera-rebote-semanal-ibex-repsol-cae--24312946.html"
+     "fecha": "2026-12-23",
+     "titulo": "Grifols rebota más de un 2% desde mínimos",
+     "fuente": "XTB",
+     "url": "https://www.xtb.com/es/analisis-de-mercado/las-acciones-de-grifols-rebotan-desde-minimos-gracias-a-las-compras-desde-ee-uu"
     }
    ]
   },
   "IAG": {
-   "revisado": "2026-12-18",
-   "resumen": "Subió un 3,04% el 11 de diciembre, el mejor del Ibex ese día.",
+   "revisado": "2026-12-26",
+   "resumen": "Bajó un 0,95% el 22 de diciembre, el peor del Ibex ese día, y subió un 1,51% el 23.",
    "titulares": [
+    {
+     "fecha": "2026-12-23",
+     "titulo": "IAG sube un 1,51% el 23 de diciembre",
+     "fuente": "Aktiencheck",
+     "url": "https://aktiencheck.de/en/artikel/ibex-35-analyse-des-tages-2026-12-23"
+    },
+    {
+     "fecha": "2026-12-22",
+     "titulo": "IAG cae un 0,95%, el peor del Ibex",
+     "fuente": "Forbes",
+     "url": "https://forbes.es/ultima-hora/1095405/el-ibex-35-sube-un-084-al-cierre-y-firma-los-19-300-puntos/"
+    },
     {
      "fecha": "2026-12-11",
      "titulo": "IAG sube un 3,04% y lidera el Ibex el viernes 11",
      "fuente": "Demócrata",
      "url": "https://www.democrata.es/en/economy/the-ibex-35-falls-2-18-over-the-week-and-maintains-the-level-of-19-000-points/"
-    },
-    {
-     "fecha": "2026-11-30",
-     "titulo": "IAG paga 0,053 € brutos por acción desde el 7 de diciembre",
-     "fuente": "Bolsamanía",
-     "url": "https://www.bolsamania.com/noticias/mercados/dividendos-diciembre-bolsa-espanola-quien-paga-cuanto-fechas-clave--24316000.html"
     }
    ]
   },
   "Iberdrola": {
-   "revisado": "2026-12-18",
+   "revisado": "2026-12-26",
+   "resumen": "Compra a Aer Soléir proyectos eólicos de 403 MW en Grecia y recibe del BEI una línea verde de hasta 310 millones.",
    "titulares": [
+    {
+     "fecha": "2026-12-23",
+     "titulo": "El BEI aprueba hasta 310 millones para Iberdrola",
+     "fuente": "El Español",
+     "url": "https://www.elespanol.com/invertia/mercados/20261223/ibex-bolsa-directo-hoy-cotizaciones-noticias-tiempo-real/1003744504869_10.html"
+    },
+    {
+     "fecha": "2026-12-18",
+     "titulo": "Iberdrola compra 403 MW eólicos en Grecia",
+     "fuente": "Artículo14",
+     "url": "https://www.articulo14.es/economia/ibex-semana-19000-puntos-20261218.html"
+    },
     {
      "fecha": "2026-12-16",
      "titulo": "Iberdrola supera a NextEra Energy en valor en bolsa",
      "fuente": "Estrategias de Inversión",
      "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-baja-por-quinto-dia-y-pone-en-riesgo-n-979181"
-    },
-    {
-     "fecha": "2026-12-14",
-     "titulo": "Iberdrola sube un 1,17%",
-     "fuente": "Demócrata",
-     "url": "https://www.democrata.es/economia/el-ibex-35-cede-un-0-13-y-mantiene-los-19-000-puntos-a-la-espera-de-la-reunion-del-bce/"
-    },
-    {
-     "fecha": "2026-12-09",
-     "titulo": "Iberdrola cae un 1,62% el 9 de diciembre",
-     "fuente": "Infobae (Europa Press)",
-     "url": "https://www.infobae.com/america/agencias/2026/12/09/el-ibex-35-sube-un-035-hasta-rozar-los-19470-puntos-a-la-espera-de-la-fed/"
     }
-   ],
-   "resumen": "Sube más de un 26% en 2026 y ha superado a NextEra en valor en bolsa. El 14 de diciembre ganó un 1,17%."
+   ]
   },
   "Inditex": {
-   "revisado": "2026-12-18",
-   "resumen": "Ha superado a LVMH en valor en bolsa, con más de 181.000 millones de dólares (16 de diciembre).",
+   "revisado": "2026-12-26",
+   "resumen": "Cayó un 0,37% el 21 de diciembre y subió un 0,30% el 23. A mediados de mes superó a LVMH en valor en bolsa.",
    "titulares": [
+    {
+     "fecha": "2026-12-23",
+     "titulo": "Inditex sube un 0,30%, menos que el Ibex",
+     "fuente": "Aktiencheck",
+     "url": "https://aktiencheck.de/en/artikel/ibex-35-analyse-des-tages-2026-12-23"
+    },
     {
      "fecha": "2026-12-16",
      "titulo": "Inditex supera a LVMH en valor en bolsa",
@@ -1177,86 +1236,87 @@
      "titulo": "Inditex gana 2.002 millones en el trimestre, un 9,3% más",
      "fuente": "Merca2",
      "url": "https://www.merca2.es/2026/12/02/resultados-inditex-2026-2562743/"
-    },
-    {
-     "fecha": "2026-11-29",
-     "titulo": "Inditex presenta resultados del tercer trimestre el 2 de diciembre",
-     "fuente": "Bolsamanía",
-     "url": "https://www.bolsamania.com/noticias/mercados/inditex-ipc-europeo-empleo-eeuu-marcaran-arranque-bursatil-diciembre--24306394.html"
     }
    ]
   },
   "Indra": {
-   "revisado": "2026-12-18",
-   "resumen": "Semana movida: +1,98% el 15 de diciembre y −2,96% el 16. Su filial Minsait sufrió un ciberataque en su plataforma de pagos.",
+   "revisado": "2026-12-26",
+   "resumen": "Subió un 3,47% el 21 de diciembre. Prisa, a través de Joseph Oughourlian, bajó su participación al 1,792%.",
    "titulares": [
+    {
+     "fecha": "2026-12-21",
+     "titulo": "Indra sube un 3,47% y Prisa reduce su participación",
+     "fuente": "Estrategias de Inversión",
+     "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-remonta-por-encima-de-los-19100-puntos-n-980863"
+    },
+    {
+     "fecha": "2026-12-18",
+     "titulo": "El presidente de Indra prepara su salida, según Expansión",
+     "fuente": "Estrategias de Inversión",
+     "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-cierra-la-semana-a-las-puertas-de-los-n-980463"
+    },
     {
      "fecha": "2026-12-16",
      "titulo": "Indra cae un 2,96%, de los peores del Ibex",
      "fuente": "Demócrata",
      "url": "https://www.democrata.es/economia/el-ibex-35-cede-un-1-24-y-encadena-cinco-caidas-hasta-los-18-643-80-puntos/"
-    },
-    {
-     "fecha": "2026-12-15",
-     "titulo": "Un ciberataque obliga a Minsait a parar su plataforma de pagos",
-     "fuente": "Estrategias de Inversión",
-     "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-muestra-su-peor-cara-de-diciembre-cierra-n-979017"
-    },
-    {
-     "fecha": "2026-12-09",
-     "titulo": "Indra sube un 2,61% y lidera el Ibex el 9 de diciembre",
-     "fuente": "Infobae (Europa Press)",
-     "url": "https://www.infobae.com/america/agencias/2026/12/09/el-ibex-35-sube-un-035-hasta-rozar-los-19470-puntos-a-la-espera-de-la-fed/"
     }
    ]
   },
   "Laboratorios Rovi": {
-   "revisado": "2026-12-18",
-   "resumen": "Subió un 2,87% el 17 de diciembre, de los mejores del Ibex en el día del BCE.",
+   "revisado": "2026-12-26",
+   "resumen": "Subió un 3,17% el 22 de diciembre, tras modificar un contrato de jeringas, y bajó un 1,36% el 23.",
    "titulares": [
     {
-     "fecha": "2026-12-17",
-     "titulo": "Rovi sube un 2,87% en el rebote del Ibex",
+     "fecha": "2026-12-23",
+     "titulo": "Rovi cae un 1,36%, el único del Ibex en rojo",
      "fuente": "Demócrata",
-     "url": "https://www.democrata.es/economia/el-ibex-35-gana-un-1-04-y-cierra-en-18-838-puntos-tras-la-subida-de-tipos-del-bce/"
+     "url": "https://www.democrata.es/en/economy/the-ibex-35-rises-0-85-and-strings-together-five-sessions-higher-without-reaching-19-500-points/"
     },
     {
-     "fecha": "2026-12-09",
-     "titulo": "Rovi cae un 1,07% el 9 de diciembre",
-     "fuente": "Infobae (Europa Press)",
-     "url": "https://www.infobae.com/america/agencias/2026/12/09/el-ibex-35-sube-un-035-hasta-rozar-los-19470-puntos-a-la-espera-de-la-fed/"
+     "fecha": "2026-12-22",
+     "titulo": "Rovi sube un 3,17% y lidera el Ibex",
+     "fuente": "Forbes",
+     "url": "https://forbes.es/ultima-hora/1095405/el-ibex-35-sube-un-084-al-cierre-y-firma-los-19-300-puntos/"
     },
     {
-     "fecha": "2026-12-04",
-     "titulo": "Rovi sube un 2,35% el 4 de diciembre",
-     "fuente": "Demócrata",
-     "url": "https://www.democrata.es/economia/economia-ibex-35-cierre-semanal-4-diciembre-2026-nvidia/"
+     "fecha": "2026-12-22",
+     "titulo": "Rovi modifica un contrato para fabricar jeringas",
+     "fuente": "Estrategias de Inversión",
+     "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/empresas/rovi-adapta-un-contrato-de-fabricacion-de-jeringas-n-980941"
     }
    ]
   },
   "Logista": {
-   "revisado": "2026-12-18",
+   "revisado": "2026-12-26",
+   "resumen": "Cayó un 9,21% el 21 de diciembre: su dueño, Imperial Brands, podría bajar del 30% y se aleja una opa.",
+   "variacion": {
+    "cambio": "−6,9%",
+    "tendencia": "down",
+    "periodo": "1 semana",
+    "hasta": "2026-12-24",
+    "fuente": "Aktiencheck"
+   },
    "titulares": [
     {
-     "fecha": "2026-12-17",
-     "titulo": "Logista cae un 1,16% en un Ibex al alza",
-     "fuente": "Demócrata",
-     "url": "https://www.democrata.es/economia/el-ibex-35-gana-un-1-04-y-cierra-en-18-838-puntos-tras-la-subida-de-tipos-del-bce/"
+     "fecha": "2026-12-24",
+     "titulo": "Logista cae un 1,44% y pierde un 6,9% en la semana",
+     "fuente": "Aktiencheck",
+     "url": "https://aktiencheck.de/en/artikel/ibex-35-analyse-des-tages-2026-12-24"
     },
     {
-     "fecha": "2026-12-14",
-     "titulo": "Logista compra el negocio aéreo y marítimo de Sesé",
-     "fuente": "Demócrata",
-     "url": "https://www.democrata.es/economia/el-ibex-35-cede-un-0-13-y-mantiene-los-19-000-puntos-a-la-espera-de-la-reunion-del-bce/"
+     "fecha": "2026-12-22",
+     "titulo": "Logista sube un 2,66% tras el desplome del lunes",
+     "fuente": "Forbes",
+     "url": "https://forbes.es/ultima-hora/1095405/el-ibex-35-sube-un-084-al-cierre-y-firma-los-19-300-puntos/"
     },
     {
-     "fecha": "2026-11-28",
-     "titulo": "Logista sube un 7,07% en la semana y marca máximos históricos",
-     "fuente": "Bolsamanía",
-     "url": "https://www.bolsamania.com/noticias/empresas/indra-pasa-infierno-cielo-lidera-rebote-semanal-ibex-repsol-cae--24312946.html"
+     "fecha": "2026-12-21",
+     "titulo": "Logista se hunde un 9,21% al alejarse una posible opa",
+     "fuente": "Estrategias de Inversión",
+     "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-remonta-por-encima-de-los-19100-puntos-n-980863"
     }
-   ],
-   "resumen": "Compra el negocio de transporte aéreo y marítimo de Sesé (cierre hacia febrero de 2027). Cayó un 1,16% el 17 de diciembre."
+   ]
   },
   "Mapfre": {
    "revisado": "2026-12-18",
@@ -1302,14 +1362,7 @@
      "url": "https://www.bolsamania.com/noticias/mercados/dividendos-diciembre-bolsa-espanola-quien-paga-cuanto-fechas-clave--24316000.html"
     }
    ],
-   "resumen": "Baja por la subida de tipos y el parón de obras del operador de centros de datos Nscale.",
-   "variacion": {
-    "cambio": "−3,95%",
-    "tendencia": "down",
-    "periodo": "7 días",
-    "hasta": "2026-12-11",
-    "fuente": "aktiencheck"
-   }
+   "resumen": "Baja por la subida de tipos y el parón de obras del operador de centros de datos Nscale."
   },
   "Naturgy": {
    "revisado": "2026-12-19",
@@ -1343,14 +1396,7 @@
      "fuente": "Estrategias de Inversión",
      "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-cierra-la-semana-sobre-los-19500-puntos-n-976607"
     }
-   ],
-   "variacion": {
-    "cambio": "−0,54%",
-    "tendencia": "down",
-    "periodo": "7 días",
-    "hasta": "2026-12-11",
-    "fuente": "aktiencheck"
-   }
+   ]
   },
   "Redeia": {
    "revisado": "2026-12-19",
@@ -1362,13 +1408,6 @@
      "url": "https://www.democrata.es/economia/el-ibex-35-defiende-los-20-000-puntos-tras-avanzar-un-3-36-en-una-semana-dominada-por-nvidia-y-los-resultados/"
     }
    ],
-   "variacion": {
-    "cambio": "+1,00%",
-    "tendencia": "up",
-    "periodo": "7 días",
-    "hasta": "2026-12-11",
-    "fuente": "aktiencheck"
-   },
    "resumen": "Sube con el giro de los inversores hacia negocios regulados y previsibles."
   },
   "Repsol": {
@@ -1387,13 +1426,6 @@
      "url": "https://www.democrata.es/economia/el-ibex-35-defiende-los-20-000-puntos-tras-avanzar-un-3-36-en-una-semana-dominada-por-nvidia-y-los-resultados/"
     }
    ],
-   "variacion": {
-    "cambio": "−8,34%",
-    "tendencia": "down",
-    "periodo": "7 días",
-    "hasta": "2026-12-11",
-    "fuente": "aktiencheck"
-   },
    "resumen": "Fue el que más cayó del Ibex del 7 al 11 de diciembre por el desplome del petróleo."
   },
   "Sabadell": {
@@ -1406,24 +1438,10 @@
      "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-cierra-la-semana-sobre-los-19500-puntos-n-976607"
     }
    ],
-   "variacion": {
-    "cambio": "−2,98%",
-    "tendencia": "down",
-    "periodo": "7 días",
-    "hasta": "2026-12-11",
-    "fuente": "aktiencheck"
-   },
    "resumen": "Segunda semana seguida de caídas para la banca española."
   },
   "Sacyr": {
-   "revisado": "2026-12-19",
-   "variacion": {
-    "cambio": "−0,27%",
-    "tendencia": "down",
-    "periodo": "7 días",
-    "hasta": "2026-12-11",
-    "fuente": "aktiencheck"
-   }
+   "revisado": "2026-12-19"
   },
   "San José": {
    "revisado": "2026-12-19"
@@ -1443,14 +1461,7 @@
      "fuente": "Demócrata",
      "url": "https://www.democrata.es/economia/el-ibex-35-defiende-los-20-000-puntos-tras-avanzar-un-3-36-en-una-semana-dominada-por-nvidia-y-los-resultados/"
     }
-   ],
-   "variacion": {
-    "cambio": "−4,56%",
-    "tendencia": "down",
-    "periodo": "7 días",
-    "hasta": "2026-12-11",
-    "fuente": "aktiencheck"
-   }
+   ]
   },
   "Talgo": {
    "revisado": "2026-12-19"
@@ -1474,13 +1485,6 @@
      "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-cierra-la-semana-sobre-los-19500-puntos-n-976607"
     }
    ],
-   "variacion": {
-    "cambio": "+2,03%",
-    "tendencia": "up",
-    "periodo": "7 días",
-    "hasta": "2026-12-11",
-    "fuente": "aktiencheck"
-   },
    "resumen": "Sube por informaciones sobre la posible venta de su filial alemana BE-terna, sin confirmar."
   },
   "Unicaja": {
@@ -1503,13 +1507,6 @@
   },
   "Adidas": {
    "revisado": "2026-12-19",
-   "variacion": {
-    "cambio": "−3,93%",
-    "tendencia": "down",
-    "periodo": "7 días",
-    "hasta": "2026-12-11",
-    "fuente": "aktiencheck"
-   },
    "titulares": [
     {
      "fecha": "2026-12-05",
@@ -1547,14 +1544,7 @@
      "url": "https://www.ideal-investisseur.fr/en/stock-news/airbus-shares-fall-back-below-eur200-this-monday-down-0-8/31162.html"
     }
    ],
-   "resumen": "Hasta finales de noviembre entregó 709 aviones; para llegar a unos 870 en el año necesita un diciembre fuerte.",
-   "variacion": {
-    "cambio": "+0,85%",
-    "tendencia": "up",
-    "periodo": "7 días",
-    "hasta": "2026-12-11",
-    "fuente": "aktiencheck"
-   }
+   "resumen": "Hasta finales de noviembre entregó 709 aviones; para llegar a unos 870 en el año necesita un diciembre fuerte."
   },
   "Aixtron": {
    "revisado": "2026-12-19",
@@ -1630,13 +1620,6 @@
      "url": "https://www.boerse-express.com/news/articles/asml-aktie-am-freitag-im-ki-sog-abgerutscht-969669"
     }
    ],
-   "variacion": {
-    "cambio": "−1,64%",
-    "tendencia": "down",
-    "periodo": "7 días",
-    "hasta": "2026-12-11",
-    "fuente": "aktiencheck"
-   },
    "resumen": "Cae en la semana por las dudas sobre el gasto en IA y la propuesta de ley MATCH de EE. UU., que podría limitar más sus ventas a China."
   },
   "AXA": {
@@ -1659,13 +1642,6 @@
   },
   "BASF": {
    "revisado": "2026-12-19",
-   "variacion": {
-    "cambio": "−3,65%",
-    "tendencia": "down",
-    "periodo": "7 días",
-    "hasta": "2026-12-11",
-    "fuente": "aktiencheck"
-   },
    "titulares": [
     {
      "fecha": "2026-12-13",
@@ -1708,24 +1684,10 @@
      "fuente": "stock3",
      "url": "https://stock3.com/news/wochenausblick-starke-zahlen-befluegeln-den-dax-17396615"
     }
-   ],
-   "variacion": {
-    "cambio": "−3,40%",
-    "tendencia": "down",
-    "periodo": "7 días",
-    "hasta": "2026-12-11",
-    "fuente": "aktiencheck"
-   }
+   ]
   },
   "BMW": {
    "revisado": "2026-12-19",
-   "variacion": {
-    "cambio": "0,00%",
-    "tendencia": "flat",
-    "periodo": "7 días",
-    "hasta": "2026-12-11",
-    "fuente": "aktiencheck"
-   },
    "titulares": [
     {
      "fecha": "2026-12-16",
@@ -1946,13 +1908,6 @@
   "Hermès": {
    "revisado": "2026-12-20",
    "resumen": "Cayó un 5,5% en la semana hasta el 11 de diciembre y pierde un 42% en 2026, muy cerca de su mínimo de finales de noviembre.",
-   "variacion": {
-    "cambio": "−5,5%",
-    "tendencia": "down",
-    "periodo": "7 días",
-    "hasta": "2026-12-11",
-    "fuente": "aktiencheck"
-   },
    "titulares": [
     {
      "fecha": "2026-12-13",
@@ -2082,14 +2037,7 @@
      "fuente": "Idéal Investisseur",
      "url": "https://www.ideal-investisseur.fr/actions-b/laction-lvmh-revient-au-contact-des-400-et-efface-son-repli-de-la-veille/31345.html"
     }
-   ],
-   "variacion": {
-    "cambio": "−2,7%",
-    "tendencia": "down",
-    "periodo": "7 días",
-    "hasta": "2026-12-11",
-    "fuente": "Börse Express"
-   }
+   ]
   },
   "Mercedes-Benz": {
    "revisado": "2026-12-20",
@@ -2383,14 +2331,7 @@
      "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-gewinner-verlierer-2026-12-07"
     }
    ],
-   "resumen": "Fue el peor valor del DAX en la semana del 7 al 11 de diciembre por las dudas sobre la construcción de centros de datos de IA.",
-   "variacion": {
-    "cambio": "−5,40%",
-    "tendencia": "down",
-    "periodo": "7 días",
-    "hasta": "2026-12-11",
-    "fuente": "Aktiencheck"
-   }
+   "resumen": "Fue el peor valor del DAX en la semana del 7 al 11 de diciembre por las dudas sobre la construcción de centros de datos de IA."
   },
   "Stellantis": {
    "revisado": "2026-12-21",
@@ -2459,14 +2400,7 @@
      "fuente": "Volkswagen",
      "url": "https://www.volkswagen-group.com/en/ad-hoc/volkswagen-ag-updates-its-forecast-for-the-2026-financial-year-20907"
     }
-   ],
-   "variacion": {
-    "cambio": "+0,66%",
-    "tendencia": "up",
-    "periodo": "7 días",
-    "hasta": "2026-12-11",
-    "fuente": "Aktiencheck"
-   }
+   ]
   },
   "Alstom": {
    "revisado": "2026-12-21",
@@ -4865,9 +4799,22 @@
    ]
   },
   "Sony": {
-   "revisado": "2026-12-17",
-   "resumen": "El 10 de diciembre bajó un 1,95%, hasta 4.118 yenes, y fue el segundo valor que más lastró al Nikkei ese día.",
+   "revisado": "2026-12-26",
+   "resumen": "Ha retirado su oferta para comprar el fabricante de objetivos Tamron. El lunes 21 subió un 2,7%.",
+   "variacion": {
+    "cambio": "+3,75%",
+    "tendencia": "up",
+    "periodo": "1 semana",
+    "hasta": "2026-12-23",
+    "fuente": "Börse Express"
+   },
    "titulares": [
+    {
+     "fecha": "2026-12-22",
+     "titulo": "Sony retira su oferta para comprar Tamron",
+     "fuente": "Börse Express",
+     "url": "https://www.boerse-express.com/news/articles/sony-aktie-tamron-uebernahme-ist-vom-tisch-973693"
+    },
     {
      "fecha": "2026-12-10",
      "titulo": "Sony cae casi un 2% y lastra al Nikkei",
@@ -4877,23 +4824,58 @@
    ]
   },
   "Toyota": {
-   "revisado": "2026-12-17"
+   "revisado": "2026-12-26",
+   "resumen": "El 22 de diciembre tocó su nivel más alto en unos nueve meses. Planea fabricar 10 millones de vehículos en 2027.",
+   "variacion": {
+    "cambio": "+9,3%",
+    "tendencia": "up",
+    "periodo": "1 semana",
+    "hasta": "2026-12-23",
+    "fuente": "Börse Express"
+   },
+   "titulares": [
+    {
+     "fecha": "2026-12-23",
+     "titulo": "Toyota planea fabricar 10 millones de vehículos en 2027",
+     "fuente": "SMM",
+     "url": "https://news.metal.com/newscontent/QQDLKTM2RJNRHBKOMOSN4445UK5J57RAF4AAXBA-toyota-aims-for-10m-global-vehicles-in-2027-boosting-hybrid-and-ev-output"
+    },
+    {
+     "fecha": "2026-12-22",
+     "titulo": "Toyota sube un 2,3% y toca máximos de nueve meses",
+     "fuente": "Börse Global",
+     "url": "https://www.boerse-global.de/toyota-aktie-goldman-sachs-kuert-sie-zum-autofavoriten/852299"
+    }
+   ]
   },
   "TSMC": {
-   "revisado": "2026-12-17",
-   "resumen": "Sus ingresos de noviembre subieron un 63,5% interanual, hasta 561.907 millones de dólares taiwaneses, aunque bajaron un 4,3% frente a octubre.",
+   "revisado": "2026-12-26",
+   "resumen": "Cayó un 3,73% en Taiwán el 23 de diciembre, tras votar EE. UU. más límites a la venta de chips. Antes subió por su plan de fábrica en Texas.",
+   "variacion": {
+    "cambio": "+0,09%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "Kalshi"
+   },
    "titulares": [
+    {
+     "fecha": "2026-12-23",
+     "titulo": "TSMC cae un 3,73% por la ley de EE. UU. sobre exportar chips",
+     "fuente": "FinanceFeeds",
+     "url": "https://financefeeds.com/tsmc-stock-falls-3-7-to-nt2065-as-the-taiex-drops-1396-points-on-the-chip-export-bill/"
+    },
+    {
+     "fecha": "2026-12-19",
+     "titulo": "TSMC sube un 7,28% en la semana de su plan de fábrica en Texas",
+     "fuente": "Longbridge",
+     "url": "https://longbridge.com/news/309263358"
+    },
     {
      "fecha": "2026-12-10",
      "titulo": "TSMC sube un 63,5% sus ingresos de noviembre por la IA",
      "fuente": "Focus Taiwan",
      "url": "https://focustaiwan.tw/business/202612100011"
-    },
-    {
-     "fecha": "2026-11-10",
-     "titulo": "TSMC dispara un 59,7% sus ingresos de octubre por la IA",
-     "fuente": "Finviz",
-     "url": "https://finviz.com/news/419780/tsmc-reports-597-rise-in-october-revenue-to-nt36747-billion-amid-ai-chip-demand"
     }
    ]
   },
@@ -4942,20 +4924,22 @@
  },
  "enNuestrasNoticias": {
   "IBEX 35": {
-   "fecha": "2026-12-25",
-   "titulo": "Lo que viene: inflación de España el miércoles y fin de año"
-  },
-  "Euro Stoxx 50": {
-   "fecha": "2026-12-24",
-   "titulo": "Europa sube con fuerza antes de Navidad",
-   "frase": "El Euro Stoxx 50 ganó un 1,11% y el DAX un 1,41%, con Rheinmetall (+3,56%) y Siemens Energy (+3,12%) al frente.",
-   "cambio": "+1,11%",
+   "fecha": "2026-12-26",
+   "titulo": "El acero tira del IBEX; Logista y Enagás se quedan atrás",
+   "cambio": "+2,78%",
    "tendencia": "up"
   },
+  "Euro Stoxx 50": {
+   "fecha": "2026-12-26",
+   "titulo": "La semana en verde a los dos lados",
+   "frase": "En la semana: DAX +3,3%, IBEX 35 +2,8%, Euro Stoxx 50 +2,2%, S&P 500 +1,8% y Nasdaq +1,2%."
+  },
   "DAX": {
-   "fecha": "2026-12-24",
-   "titulo": "Europa sube con fuerza antes de Navidad",
-   "frase": "El Euro Stoxx 50 ganó un 1,11% y el DAX un 1,41%, con Rheinmetall (+3,56%) y Siemens Energy (+3,12%) al frente."
+   "fecha": "2026-12-26",
+   "titulo": "La semana en verde a los dos lados",
+   "frase": "En la semana: DAX +3,3%, IBEX 35 +2,8%, Euro Stoxx 50 +2,2%, S&P 500 +1,8% y Nasdaq +1,2%.",
+   "cambio": "+2,8%",
+   "tendencia": "up"
   },
   "CAC 40": {
    "fecha": "2026-12-15",
@@ -4973,17 +4957,20 @@
    "frase": "El Euro Stoxx 50 gana un 1,72%, el DAX un 1,42% y el FTSE MIB italiano un 2,04%."
   },
   "S&P 500": {
-   "fecha": "2026-12-25",
-   "titulo": "Lo que ha pasado esta semana: tregua, chips y tabaco"
+   "fecha": "2026-12-26",
+   "titulo": "Wall Street suma dos semanas al alza, pero sin los chips",
+   "frase": "El S&P 500 gana un 1,8% en la semana y el Dow Jones, casi un 2%.",
+   "cambio": "+1,78%",
+   "tendencia": "up"
   },
   "Nasdaq": {
-   "fecha": "2026-12-24",
-   "titulo": "EE. UU. y China alargan su tregua comercial hasta julio"
+   "fecha": "2026-12-26",
+   "titulo": "Wall Street suma dos semanas al alza, pero sin los chips"
   },
   "Dow Jones": {
-   "fecha": "2026-12-24",
-   "titulo": "El S&P 500, en su mejor cierre en tres semanas",
-   "frase": "Subió un 0,82%, hasta 7.378,44 puntos, y el Dow Jones volvió a pasar de 50.000."
+   "fecha": "2026-12-26",
+   "titulo": "Wall Street suma dos semanas al alza, pero sin los chips",
+   "frase": "El S&P 500 gana un 1,8% en la semana y el Dow Jones, casi un 2%."
   },
   "Russell 2000": {
    "fecha": "2026-12-05",
@@ -4991,17 +4978,19 @@
    "frase": "S&P 500 prácticamente plano; Nasdaq +0,2%; Russell 2000 +0,8%."
   },
   "Nikkei 225": {
-   "fecha": "2026-12-25",
-   "titulo": "La luz y el gas disparan los precios en Tokio"
+   "fecha": "2026-12-26",
+   "titulo": "Tokio cierra la semana a la baja",
+   "cambio": "−0,61%",
+   "tendencia": "down"
   },
   "Hang Seng": {
    "fecha": "2026-12-23",
    "titulo": "Asia respira: Hong Kong sube un 1,8%"
   },
   "Bitcoin": {
-   "fecha": "2026-12-25",
-   "titulo": "Bitcoin roza los 50.000 $, pero va a cerrar otro año en rojo",
-   "cambio": "+4,6%",
+   "fecha": "2026-12-26",
+   "titulo": "Bitcoin vuelve a pasar de 50.000 $",
+   "cambio": "+4,5%",
    "tendencia": "up"
   },
   "Ethereum": {
@@ -5009,9 +4998,11 @@
    "titulo": "La cripto de Trump se hunde un 50% en un día"
   },
   "Brent": {
-   "fecha": "2026-12-25",
-   "titulo": "Feliz Navidad: hoy no hay bolsa",
-   "frase": "El Brent acabó en 90,80 $."
+   "fecha": "2026-12-26",
+   "titulo": "Atacan más barcos en Ormuz y el petróleo casi ni se mueve",
+   "frase": "Aun así, el Brent solo sube un 0,9% en la semana.",
+   "cambio": "+0,9%",
+   "tendencia": "up"
   },
   "Oro": {
    "fecha": "2026-12-24",
@@ -5024,8 +5015,10 @@
    "tendencia": "up"
   },
   "EUR/USD": {
-   "fecha": "2026-12-24",
-   "titulo": "La inflación de fondo de EE. UU., la más alta en tres años"
+   "fecha": "2026-12-26",
+   "titulo": "El euro va camino de su peor año desde 2015",
+   "cambio": "−9%",
+   "tendencia": "down"
   },
   "Acciona": {
    "fecha": "2026-12-24",
@@ -5038,9 +5031,9 @@
    "frase": "Caen Acciona Energía (−4,06%) y Acciona (−3,97%)."
   },
   "Acerinox": {
-   "fecha": "2026-12-24",
-   "titulo": "Quinta subida seguida: el IBEX llega a 19.464",
-   "frase": "Técnicas Reunidas (+3,51%), Acerinox (+1,82%) y Acciona (+1,79%) fueron las mejores."
+   "fecha": "2026-12-26",
+   "titulo": "El acero tira del IBEX; Logista y Enagás se quedan atrás",
+   "frase": "Lideran ArcelorMittal (+7,1%), Acerinox (+6,9%) y Técnicas Reunidas (+6,7%)."
   },
   "ACS": {
    "fecha": "2026-12-21",
@@ -5057,9 +5050,9 @@
    "frase": "ArcelorMittal −2,14% y Amadeus −1,26%."
   },
   "ArcelorMittal": {
-   "fecha": "2026-12-22",
-   "titulo": "El IBEX suma tres subidas y pasa de 19.100",
-   "frase": "Ganó un 0,71%, hasta 19.138,5 puntos, con ArcelorMittal (+4,9%) e Indra (+3,5%) al frente."
+   "fecha": "2026-12-26",
+   "titulo": "El acero tira del IBEX; Logista y Enagás se quedan atrás",
+   "frase": "Lideran ArcelorMittal (+7,1%), Acerinox (+6,9%) y Técnicas Reunidas (+6,7%)."
   },
   "Atresmedia": {
    "fecha": "2026-12-14",
@@ -5095,14 +5088,15 @@
    "frase": "Fluidra −2,35%, Colonial −1,91%, Iberdrola −1,75%, Merlin −1,73% y Endesa −1,72%."
   },
   "Enagás": {
-   "fecha": "2026-12-22",
-   "titulo": "Enagás cae un 7%: la CNMC quiere pagarle menos",
-   "cambio": "−7,00%",
-   "tendencia": "down"
+   "fecha": "2026-12-26",
+   "titulo": "El acero tira del IBEX; Logista y Enagás se quedan atrás",
+   "cambio": "+2,78%",
+   "tendencia": "up"
   },
   "Endesa": {
-   "fecha": "2026-12-24",
-   "titulo": "Endesa seguirá comprando sus propias acciones"
+   "fecha": "2026-12-26",
+   "titulo": "Las tres que más suben del IBEX en 2026",
+   "frase": "Repsol gana más de un 85% en el año; Endesa, más de un 50%, y ArcelorMittal, cerca de un 50%."
   },
   "Ferrovial": {
    "fecha": "2026-12-05",
@@ -5140,8 +5134,10 @@
    "frase": "Ganó un 0,71%, hasta 19.138,5 puntos, con ArcelorMittal (+4,9%) e Indra (+3,5%) al frente."
   },
   "Logista": {
-   "fecha": "2026-12-24",
-   "titulo": "Tabaco: última oferta por la dueña de Fortuna y Nobel"
+   "fecha": "2026-12-26",
+   "titulo": "El acero tira del IBEX; Logista y Enagás se quedan atrás",
+   "cambio": "+2,78%",
+   "tendencia": "up"
   },
   "Mapfre": {
    "fecha": "2026-11-23",
@@ -5169,8 +5165,8 @@
    "tendencia": "down"
   },
   "Repsol": {
-   "fecha": "2026-12-24",
-   "titulo": "Trump descarta atacar Irán por ahora y el Brent cae un 3,5%"
+   "fecha": "2026-12-26",
+   "titulo": "Idea: Repsol, la que más sube del IBEX en 2026"
   },
   "Sabadell": {
    "fecha": "2026-12-21",
@@ -5468,9 +5464,14 @@
    "titulo": "Idea: Enagás hasta que decida la CNMC",
    "frase": "Por qué es interesante: JPMorgan calcula hasta un 6,4% menos de beneficio por acción en 2027 si sale adelante."
   },
+  "Merck": {
+   "fecha": "2026-12-26",
+   "titulo": "De olvidada tras la covid a subir un 755%: el año de Moderna",
+   "frase": "La razón: su vacuna contra el melanoma, hecha con Merck, redujo un 42% el riesgo de recaída o muerte frente a usar solo Keytruda."
+  },
   "Meta": {
-   "fecha": "2026-10-27",
-   "titulo": "Nvidia invertirá 3.000 millones en Meta"
+   "fecha": "2026-12-26",
+   "titulo": "Países Bajos prohíbe vender las gafas con cámara de Meta"
   },
   "Micron": {
    "fecha": "2026-12-19",
@@ -5482,6 +5483,10 @@
    "fecha": "2026-12-10",
    "titulo": "Wall Street cae un 1,4% tras la Fed y lo recupera todo",
    "frase": "Micron subió un 11,1% y Microsoft cayó un 4%."
+  },
+  "Moderna": {
+   "fecha": "2026-12-26",
+   "titulo": "De olvidada tras la covid a subir un 755%: el año de Moderna"
   },
   "Nike": {
    "fecha": "2026-12-19",
