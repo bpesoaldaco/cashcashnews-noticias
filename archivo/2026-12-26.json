@@ -1,0 +1,660 @@
+{
+  "fecha": "2026-12-26",
+  "fechaTexto": "Sábado 26 dic 2026",
+  "actualizado": "04:57 (hora de Madrid)",
+  "aviso": "Contenido solo informativo y educativo. No es asesoramiento financiero ni una recomendación de compra o venta. Haz tu propia investigación.",
+  "indicadores": [
+    {
+      "id": "ibex",
+      "nombre": "IBEX 35",
+      "valor": "19.532,3",
+      "cambio": "+0,35%",
+      "tendencia": "up"
+    },
+    {
+      "id": "eurostoxx",
+      "nombre": "Euro Stoxx 50",
+      "valor": "6.257,19",
+      "cambio": "+0,25%",
+      "tendencia": "up"
+    },
+    {
+      "id": "dax",
+      "nombre": "DAX",
+      "valor": "26.305,62",
+      "cambio": "+1,41%",
+      "tendencia": "up"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "valor": "7.430,93",
+      "cambio": "+0,71%",
+      "tendencia": "up"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq",
+      "valor": "25.187,15",
+      "cambio": "+0,63%",
+      "tendencia": "up"
+    },
+    {
+      "id": "brent",
+      "nombre": "Brent",
+      "valor": "90,80 $",
+      "cambio": "+0,17%",
+      "tendencia": "up"
+    },
+    {
+      "id": "oro",
+      "nombre": "Oro",
+      "valor": "3.651,5 $",
+      "cambio": "+0,91%",
+      "tendencia": "up"
+    },
+    {
+      "id": "eurusd",
+      "nombre": "EUR/USD",
+      "valor": "1,0695",
+      "tendencia": "flat"
+    },
+    {
+      "id": "bitcoin",
+      "nombre": "Bitcoin",
+      "valor": "50.342 $",
+      "cambio": "+4,5%",
+      "tendencia": "up"
+    }
+  ],
+  "stories": [
+    {
+      "id": "mercados",
+      "titulo": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "slides": [
+        {
+          "titulo": "La semana en verde a los dos lados",
+          "texto": "En la semana: DAX +3,3%, IBEX 35 +2,8%, Euro Stoxx 50 +2,2%, S&P 500 +1,8% y Nasdaq +1,2%. El oro, casi igual. Los mercados están cerrados y vuelven el lunes.",
+          "dato": "19.532",
+          "cambio": "+2,8%",
+          "tendencia": "up",
+          "valores": [
+            "DAX",
+            "IBEX 35",
+            "Euro Stoxx 50",
+            "S&P 500"
+          ]
+        },
+        {
+          "titulo": "Bitcoin vuelve a pasar de 50.000 $",
+          "texto": "El día de Navidad llegó a unos 50.340 $: un 13,7% más en siete días. Con poca gente operando, los precios se mueven más. Aun así, sigue un 60% por debajo de su récord de 2025.",
+          "dato": "50.342 $",
+          "cambio": "+4,5%",
+          "tendencia": "up",
+          "valores": [
+            "Bitcoin"
+          ]
+        },
+        {
+          "titulo": "Atacan más barcos en Ormuz y el petróleo casi ni se mueve",
+          "texto": "En Nochebuena alcanzaron a un petrolero frente a Omán: tres heridos y dos desaparecidos. Aun así, el Brent solo sube un 0,9% en la semana. Pesan más que Trump descarte atacar Irán por ahora y que EE. UU. tenga más reservas.",
+          "dato": "90,80 $",
+          "cambio": "+0,9%",
+          "tendencia": "up",
+          "valores": [
+            "Brent",
+            "Repsol"
+          ],
+          "paraTi": "Mientras el barril no se dispare, la gasolina no tiene por qué subir por esto. Si los ataques cortaran el paso, sí se notaría, con unas semanas de retraso."
+        },
+        {
+          "titulo": "Tokio cierra la semana a la baja",
+          "texto": "El Nikkei perdió un 0,6% el viernes, hasta 60.245 puntos. La culpa fue de tres valores ligados a los chips, tras decir Trump que firmará la ley que limita sus ventas a China.",
+          "dato": "60.245",
+          "cambio": "−0,61%",
+          "tendencia": "down",
+          "valores": [
+            "Nikkei 225"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espana",
+      "titulo": "España",
+      "emoji": "🇪🇸",
+      "color": "#E11D48",
+      "slides": [
+        {
+          "titulo": "El acero tira del IBEX; Logista y Enagás se quedan atrás",
+          "texto": "El índice sube un 2,8% en la semana. Lideran ArcelorMittal (+7,1%), Acerinox (+6,9%) y Técnicas Reunidas (+6,7%). Logista pierde casi un 7% al alejarse una opa, y Enagás un 6,2% por el plan de la CNMC para el gas.",
+          "dato": "19.532,3",
+          "cambio": "+2,78%",
+          "tendencia": "up",
+          "valores": [
+            "IBEX 35",
+            "ArcelorMittal",
+            "Logista",
+            "Enagás"
+          ],
+          "grafica": {
+            "valores": [
+              19003.5,
+              19138.5,
+              19300.1,
+              19464.3,
+              19532.3
+            ],
+            "etiquetas": [
+              "18 dic",
+              "21 dic",
+              "22 dic",
+              "23 dic",
+              "24 dic"
+            ]
+          },
+          "paraTi": "Si tu plan de pensiones o tu fondo invierte en bolsa española, ha sido una buena semana. Si no, no notarás nada en tu día a día."
+        },
+        {
+          "titulo": "Las tres que más suben del IBEX en 2026",
+          "texto": "Repsol gana más de un 85% en el año; Endesa, más de un 50%, y ArcelorMittal, cerca de un 50%. Quedan tres sesiones y media para cerrar 2026.",
+          "dato": "+85%",
+          "tendencia": "up",
+          "valores": [
+            "Repsol",
+            "Endesa",
+            "ArcelorMittal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "europa",
+      "titulo": "Europa",
+      "emoji": "🇪🇺",
+      "color": "#6366F1",
+      "slides": [
+        {
+          "titulo": "Países Bajos prohíbe vender las gafas con cámara de Meta",
+          "texto": "Un juez de Ámsterdam ve riesgo de que te graben sin saberlo: parecen gafas normales y su luz de aviso se ve poco. Si Meta no cumple, pagará 100.000 € al día desde el 18 de enero, hasta 10 millones. La empresa recurrirá.",
+          "dato": "100.000 €/día",
+          "valores": [
+            "Meta"
+          ],
+          "paraTi": "En España se pueden seguir vendiendo: el fallo solo vale en Países Bajos y es provisional. Pero puede animar a otros países europeos a poner límites."
+        }
+      ]
+    },
+    {
+      "id": "eeuu",
+      "titulo": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "slides": [
+        {
+          "titulo": "Wall Street suma dos semanas al alza, pero sin los chips",
+          "texto": "El S&P 500 gana un 1,8% en la semana y el Dow Jones, casi un 2%. Ayuda la tregua comercial con China. Los fabricantes de chips van al revés: su índice cae un 4,4%, en plena polémica por la ley que limita sus ventas a China.",
+          "dato": "7.430,93",
+          "cambio": "+1,78%",
+          "tendencia": "up",
+          "valores": [
+            "S&P 500",
+            "Dow Jones",
+            "Nasdaq"
+          ],
+          "grafica": {
+            "valores": [
+              7301.33,
+              7349.16,
+              7318.07,
+              7378.44,
+              7430.93
+            ],
+            "etiquetas": [
+              "18 dic",
+              "21 dic",
+              "22 dic",
+              "23 dic",
+              "24 dic"
+            ]
+          },
+          "paraTi": "Si tienes un fondo del S&P 500, la semana ha sido buena en dólares. Las tecnológicas pesan mucho en él, así que un mal rato de los chips también se nota."
+        },
+        {
+          "titulo": "De olvidada tras la covid a subir un 755%: el año de Moderna",
+          "texto": "Es la acción que más sube del S&P 500 en 2026. La razón: su vacuna contra el melanoma, hecha con Merck, redujo un 42% el riesgo de recaída o muerte frente a usar solo Keytruda. EE. UU. prevé decidir el 28 de junio.",
+          "dato": "+755%",
+          "tendencia": "up",
+          "valores": [
+            "Moderna",
+            "S&P 500"
+          ],
+          "paraTi": "Aún no es un tratamiento aprobado: falta el visto bueno en EE. UU. y otro aparte en Europa. En un fondo del S&P 500, Moderna es una de unas 500 empresas."
+        }
+      ]
+    },
+    {
+      "id": "economia",
+      "titulo": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "slides": [
+        {
+          "titulo": "La gasolina llega a Navidad en su precio más bajo desde enero",
+          "texto": "El litro cuesta 1,432 € de media, un 7,6% menos que hace un mes. El diésel baja un 10%, a 1,603 €. En septiembre la gasolina llegó a 1,94 €. En enero el descuento fiscal se reduce y subirá unos 6 céntimos.",
+          "dato": "1,432 €/l",
+          "cambio": "−7,6%",
+          "tendencia": "down",
+          "valores": [
+            "Repsol",
+            "Brent"
+          ],
+          "paraTi": "Llenar un depósito de 55 litros de gasolina cuesta unos 79 €. Con 6 céntimos más por litro, serían algo más de 3 € extra. El diésel mantiene su descuento en enero."
+        },
+        {
+          "titulo": "El euro va camino de su peor año desde 2015",
+          "texto": "Ha pasado de 1,175 a 1,07 dólares: casi un 9% menos en 2026. Los tipos son más altos en EE. UU. (4-4,25%) que en la eurozona (2,75%), y eso atrae dinero al dólar. La energía cara también pesa sobre Europa.",
+          "dato": "1,0695 $",
+          "cambio": "−9%",
+          "tendencia": "down",
+          "valores": [
+            "EUR/USD"
+          ],
+          "paraTi": "Lo que cuesta 1.000 $ te sale por unos 935 €; hace un año, 851 €. Se nota al viajar a EE. UU. A cambio, si tienes un fondo en dólares, vale más en euros."
+        },
+        {
+          "titulo": "El sueldo medio sube, pero los precios corren más",
+          "texto": "El salario medio creció un 3,4% en el tercer trimestre, hasta 2.345 € brutos al mes. Los precios subían un 4,9% en septiembre y un 4% en noviembre. El Rey citó en Nochebuena esa brecha entre las grandes cifras y la calle.",
+          "dato": "+3,4%",
+          "cambio": "frente a un 4% de inflación",
+          "tendencia": "up",
+          "paraTi": "Si este año tu sueldo ha subido menos de un 4%, compras algo menos que hace un año aunque cobres más. Es lo que se llama perder poder adquisitivo."
+        },
+        {
+          "titulo": "China retoca su «plan renove»: ya no anima tanto a comprar",
+          "texto": "Da ayudas por cambiar el coche o la nevera viejos. Desde 2024 ha movido 2,4 billones de yuanes en ventas, unos 358.000 M$. Seguirá en 2027 con cambios, porque pierde fuerza: muchos ya adelantaron esas compras.",
+          "dato": "2,4 billones ¥",
+          "paraTi": "No lo notarás de forma directa. Pero si los chinos gastan menos, las marcas europeas de coches y de lujo venden menos allí, y sus fábricas buscan más clientes fuera."
+        },
+        {
+          "titulo": "La luz hoy: barata a mediodía, cara a las 20:00",
+          "texto": "En la tarifa regulada, la hora más barata es de 13:00 a 14:00 (0,102 €/kWh) y la más cara, de 20:00 a 21:00 (0,213 €). La media baja un 3,5% frente a ayer.",
+          "dato": "0,162 €/kWh",
+          "cambio": "−3,45%",
+          "tendencia": "down"
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "titulo": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "slides": [
+        {
+          "titulo": "Esto no son recomendaciones",
+          "texto": "Son ideas para investigar por tu cuenta, cada una con su riesgo. No es asesoramiento financiero.",
+          "aviso": true
+        },
+        {
+          "titulo": "Idea: Moderna, a la espera del 28 de junio",
+          "texto": "Por qué es interesante: podría lanzar el primer tratamiento de ARN mensajero contra el cáncer en EE. UU. Riesgo: casi todo depende de una decisión. Tras subir un 755%, un retraso o una negativa puede hundir la acción.",
+          "aviso": true,
+          "valores": [
+            "Moderna"
+          ]
+        },
+        {
+          "titulo": "Idea: las gafas inteligentes tras el veto holandés",
+          "texto": "Por qué es interesante: el año pasado se vendieron más de siete millones de pares de las de Meta. Conviene seguir su recurso. Riesgo: si más países europeos ponen límites, el negocio puede crecer menos de lo esperado.",
+          "aviso": true,
+          "valores": [
+            "Meta"
+          ]
+        },
+        {
+          "titulo": "Idea: Repsol, la que más sube del IBEX en 2026",
+          "texto": "Por qué es interesante: gana más de un 85% en el año, por delante de Endesa y ArcelorMittal. Riesgo: depende mucho del petróleo. Si se calma Oriente Próximo y baja el barril, puede devolver parte de lo ganado.",
+          "aviso": true,
+          "valores": [
+            "Repsol",
+            "Brent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agenda",
+      "titulo": "Agenda",
+      "emoji": "📅",
+      "color": "#8B5CF6",
+      "slides": [
+        {
+          "titulo": "Este fin de semana",
+          "texto": "No hay bolsa. Vuelven el lunes Madrid, Fráncfort y Nueva York. Londres espera al martes."
+        },
+        {
+          "titulo": "Lunes 28",
+          "texto": "14:30: comercio exterior de bienes de EE. UU. en noviembre. 19:00: subastas de deuda de EE. UU. a 2 y 5 años, por 139.000 M$."
+        },
+        {
+          "titulo": "Martes 29",
+          "texto": "Reabre Londres. 15:00: precio de la vivienda en EE. UU. (índice Case-Shiller de octubre)."
+        },
+        {
+          "titulo": "Miércoles 30 · El día clave",
+          "texto": "9:00: IPC adelantado de diciembre en España; en noviembre fue del 4%. 15:45: PMI de Chicago. 20:00: actas de la Fed."
+        },
+        {
+          "titulo": "Jueves 31 y viernes 1",
+          "texto": "El 31, Madrid abre solo hasta las 14:00. A las 14:30, peticiones de paro en EE. UU. El 1 de enero no hay bolsa en Europa ni en EE. UU."
+        }
+      ]
+    }
+  ],
+  "reels": [
+    {
+      "categoria": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "titulo": "Wall Street suma dos semanas al alza, pero sin los chips",
+      "texto": "El S&P 500 gana un 1,8% en la semana y el Dow Jones, casi un 2%. Ayuda la tregua comercial con China. Los fabricantes de chips van al revés: su índice cae un 4,4%, en plena polémica por la ley que limita sus ventas a China.",
+      "dato": "7.430,93",
+      "cambio": "+1,78%",
+      "tendencia": "up",
+      "valores": [
+        "S&P 500",
+        "Dow Jones",
+        "Nasdaq"
+      ],
+      "grafica": {
+        "valores": [
+          7301.33,
+          7349.16,
+          7318.07,
+          7378.44,
+          7430.93
+        ],
+        "etiquetas": [
+          "18 dic",
+          "21 dic",
+          "22 dic",
+          "23 dic",
+          "24 dic"
+        ]
+      },
+      "paraTi": "Si tienes un fondo del S&P 500, la semana ha sido buena en dólares. Las tecnológicas pesan mucho en él, así que un mal rato de los chips también se nota.",
+      "fuente": "Kalkine",
+      "url": "https://kalkine.com/news/general-news/why-did-the-sp-500-post-a-second-straight-weekly-gain-of-178-before-christmas"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "titulo": "La gasolina llega a Navidad en su precio más bajo desde enero",
+      "texto": "El litro cuesta 1,432 € de media, un 7,6% menos que hace un mes. El diésel baja un 10%, a 1,603 €. En septiembre la gasolina llegó a 1,94 €. En enero el descuento fiscal se reduce y subirá unos 6 céntimos.",
+      "tema": "bolsillo",
+      "dato": "1,432 €/l",
+      "cambio": "−7,6%",
+      "tendencia": "down",
+      "valores": [
+        "Repsol",
+        "Brent"
+      ],
+      "paraTi": "Llenar un depósito de 55 litros de gasolina cuesta unos 79 €. Con 6 céntimos más por litro, serían algo más de 3 € extra. El diésel mantiene su descuento en enero.",
+      "fuente": "El Periódico de la Energía",
+      "url": "https://elperiodicodelaenergia.com/la-gasolina-marca-su-precio-mas-bajo-del-ano-en-la-vispera-de-navidad-1-432-euros-el-litro"
+    },
+    {
+      "categoria": "Europa",
+      "emoji": "🇪🇺",
+      "color": "#6366F1",
+      "titulo": "Países Bajos prohíbe vender las gafas con cámara de Meta",
+      "texto": "Un juez de Ámsterdam ve riesgo de que te graben sin saberlo: parecen gafas normales y su luz de aviso se ve poco. Si Meta no cumple, pagará 100.000 € al día desde el 18 de enero, hasta 10 millones. La empresa recurrirá.",
+      "dato": "100.000 €/día",
+      "valores": [
+        "Meta"
+      ],
+      "paraTi": "En España se pueden seguir vendiendo: el fallo solo vale en Países Bajos y es provisional. Pero puede animar a otros países europeos a poner límites.",
+      "fuente": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+    },
+    {
+      "categoria": "España",
+      "emoji": "🇪🇸",
+      "color": "#E11D48",
+      "titulo": "El acero tira del IBEX; Logista y Enagás se quedan atrás",
+      "texto": "El índice sube un 2,8% en la semana. Lideran ArcelorMittal (+7,1%), Acerinox (+6,9%) y Técnicas Reunidas (+6,7%). Logista pierde casi un 7% al alejarse una opa, y Enagás un 6,2% por el plan de la CNMC para el gas.",
+      "dato": "19.532,3",
+      "cambio": "+2,78%",
+      "tendencia": "up",
+      "valores": [
+        "IBEX 35",
+        "ArcelorMittal",
+        "Logista",
+        "Enagás"
+      ],
+      "grafica": {
+        "valores": [
+          19003.5,
+          19138.5,
+          19300.1,
+          19464.3,
+          19532.3
+        ],
+        "etiquetas": [
+          "18 dic",
+          "21 dic",
+          "22 dic",
+          "23 dic",
+          "24 dic"
+        ]
+      },
+      "paraTi": "Si tu plan de pensiones o tu fondo invierte en bolsa española, ha sido una buena semana. Si no, no notarás nada en tu día a día.",
+      "fuente": "El Conciso",
+      "url": "https://www.elconciso.es/finanzas/ibex-35-cierra-semana-ganancias_0_2008813720.html"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "titulo": "El euro va camino de su peor año desde 2015",
+      "texto": "Ha pasado de 1,175 a 1,07 dólares: casi un 9% menos en 2026. Los tipos son más altos en EE. UU. (4-4,25%) que en la eurozona (2,75%), y eso atrae dinero al dólar. La energía cara también pesa sobre Europa.",
+      "tema": "macro",
+      "dato": "1,0695 $",
+      "cambio": "−9%",
+      "tendencia": "down",
+      "valores": [
+        "EUR/USD"
+      ],
+      "paraTi": "Lo que cuesta 1.000 $ te sale por unos 935 €; hace un año, 851 €. Se nota al viajar a EE. UU. A cambio, si tienes un fondo en dólares, vale más en euros.",
+      "fuente": "El Folio",
+      "url": "https://elfolio.es/caida-del-euro-frente-al-dolar/"
+    },
+    {
+      "categoria": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "titulo": "De olvidada tras la covid a subir un 755%: el año de Moderna",
+      "texto": "Es la acción que más sube del S&P 500 en 2026. La razón: su vacuna contra el melanoma, hecha con Merck, redujo un 42% el riesgo de recaída o muerte frente a usar solo Keytruda. EE. UU. prevé decidir el 28 de junio.",
+      "dato": "+755%",
+      "tendencia": "up",
+      "valores": [
+        "Moderna",
+        "S&P 500"
+      ],
+      "paraTi": "Aún no es un tratamiento aprobado: falta el visto bueno en EE. UU. y otro aparte en Europa. En un fondo del S&P 500, Moderna es una de unas 500 empresas.",
+      "fuente": "Pomegra",
+      "url": "https://pomegra.io/news/moderna-stock-up-755-in-2026-on-melanoma-vaccine-review"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "titulo": "El sueldo medio sube, pero los precios corren más",
+      "texto": "El salario medio creció un 3,4% en el tercer trimestre, hasta 2.345 € brutos al mes. Los precios subían un 4,9% en septiembre y un 4% en noviembre. El Rey citó en Nochebuena esa brecha entre las grandes cifras y la calle.",
+      "tema": "empleo_vivienda",
+      "dato": "+3,4%",
+      "cambio": "frente a un 4% de inflación",
+      "tendencia": "up",
+      "paraTi": "Si este año tu sueldo ha subido menos de un 4%, compras algo menos que hace un año aunque cobres más. Es lo que se llama perder poder adquisitivo.",
+      "fuente": "El Diario de Madrid",
+      "url": "https://www.eldiariodemadrid.es/economia/rey-felipe-vi-poder-adquisitivo-espanoles-economia-salarios-vivienda/20261225111103150250.html"
+    },
+    {
+      "categoria": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "titulo": "Atacan más barcos en Ormuz y el petróleo casi ni se mueve",
+      "texto": "En Nochebuena alcanzaron a un petrolero frente a Omán: tres heridos y dos desaparecidos. Aun así, el Brent solo sube un 0,9% en la semana. Pesan más que Trump descarte atacar Irán por ahora y que EE. UU. tenga más reservas.",
+      "dato": "90,80 $",
+      "cambio": "+0,9%",
+      "tendencia": "up",
+      "valores": [
+        "Brent",
+        "Repsol"
+      ],
+      "paraTi": "Mientras el barril no se dispare, la gasolina no tiene por qué subir por esto. Si los ataques cortaran el paso, sí se notaría, con unas semanas de retraso.",
+      "fuente": "The National",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "titulo": "China retoca su «plan renove»: ya no anima tanto a comprar",
+      "texto": "Da ayudas por cambiar el coche o la nevera viejos. Desde 2024 ha movido 2,4 billones de yuanes en ventas, unos 358.000 M$. Seguirá en 2027 con cambios, porque pierde fuerza: muchos ya adelantaron esas compras.",
+      "tema": "global",
+      "dato": "2,4 billones ¥",
+      "paraTi": "No lo notarás de forma directa. Pero si los chinos gastan menos, las marcas europeas de coches y de lujo venden menos allí, y sus fábricas buscan más clientes fuera.",
+      "fuente": "Caixin Global",
+      "url": "https://www.caixinglobal.com/2026-12-24/china-to-refine-trade-in-subsidies-in-2027-as-spending-boost-fades-102518727.html"
+    },
+    {
+      "categoria": "Agenda",
+      "emoji": "📅",
+      "color": "#8B5CF6",
+      "titulo": "La Fed enseña sus cartas el miércoles a las 20:00",
+      "texto": "Publica las actas de la reunión en la que subió tipos al 4-4,25%. El mercado ve un 85% de probabilidad de otra subida el 27 de enero. Antes, a las 9:00, el IPC de diciembre en España. El jueves, Madrid cierra a las 14:00.",
+      "dato": "30 dic, 20:00",
+      "valores": [
+        "S&P 500",
+        "EUR/USD",
+        "IBEX 35"
+      ],
+      "paraTi": "Tu hipoteca depende del euríbor y del BCE, no de la Fed. Pero si EE. UU. sube más los tipos, el dólar tiende a encarecerse, y con él el petróleo que pagamos en euros.",
+      "fuente": "Kalkine",
+      "url": "https://kalkine.com/news/general-news/how-will-markets-read-the-fed-minutes-on-december-30-with-january-hike-odds-near-85"
+    },
+    {
+      "categoria": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "titulo": "Idea: Moderna, a la espera del 28 de junio",
+      "texto": "Por qué es interesante: podría lanzar el primer tratamiento de ARN mensajero contra el cáncer en EE. UU. Riesgo: casi todo depende de una decisión. Tras subir un 755%, un retraso o una negativa puede hundir la acción.",
+      "aviso": true,
+      "valores": [
+        "Moderna"
+      ],
+      "fuente": "Pomegra",
+      "url": "https://pomegra.io/news/moderna-stock-up-755-in-2026-on-melanoma-vaccine-review"
+    },
+    {
+      "categoria": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "titulo": "Idea: las gafas inteligentes tras el veto holandés",
+      "texto": "Por qué es interesante: el año pasado se vendieron más de siete millones de pares de las de Meta. Conviene seguir su recurso. Riesgo: si más países europeos ponen límites, el negocio puede crecer menos de lo esperado.",
+      "aviso": true,
+      "valores": [
+        "Meta"
+      ],
+      "fuente": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+    }
+  ],
+  "fuentes": [
+    {
+      "nombre": "Kalkine: Wall Street suma dos semanas al alza, pero sin los chips",
+      "url": "https://kalkine.com/news/general-news/why-did-the-sp-500-post-a-second-straight-weekly-gain-of-178-before-christmas"
+    },
+    {
+      "nombre": "El Periódico de la Energía: La gasolina llega a Navidad en su precio más bajo desde enero",
+      "url": "https://elperiodicodelaenergia.com/la-gasolina-marca-su-precio-mas-bajo-del-ano-en-la-vispera-de-navidad-1-432-euros-el-litro"
+    },
+    {
+      "nombre": "Al Jazeera: Países Bajos prohíbe vender las gafas con cámara de Meta",
+      "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+    },
+    {
+      "nombre": "El Conciso: El acero tira del IBEX; Logista y Enagás se quedan atrás",
+      "url": "https://www.elconciso.es/finanzas/ibex-35-cierra-semana-ganancias_0_2008813720.html"
+    },
+    {
+      "nombre": "El Folio: El euro va camino de su peor año desde 2015",
+      "url": "https://elfolio.es/caida-del-euro-frente-al-dolar/"
+    },
+    {
+      "nombre": "Pomegra: De olvidada tras la covid a subir un 755%: el año de Moderna",
+      "url": "https://pomegra.io/news/moderna-stock-up-755-in-2026-on-melanoma-vaccine-review"
+    },
+    {
+      "nombre": "El Diario de Madrid: El sueldo medio sube, pero los precios corren más",
+      "url": "https://www.eldiariodemadrid.es/economia/rey-felipe-vi-poder-adquisitivo-espanoles-economia-salarios-vivienda/20261225111103150250.html"
+    },
+    {
+      "nombre": "The National: Atacan más barcos en Ormuz y el petróleo casi ni se mueve",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
+    },
+    {
+      "nombre": "Caixin Global: China retoca su «plan renove»: ya no anima tanto a comprar",
+      "url": "https://www.caixinglobal.com/2026-12-24/china-to-refine-trade-in-subsidies-in-2027-as-spending-boost-fades-102518727.html"
+    },
+    {
+      "nombre": "Kalkine: La Fed enseña sus cartas el miércoles a las 20:00",
+      "url": "https://kalkine.com/news/general-news/how-will-markets-read-the-fed-minutes-on-december-30-with-january-hike-odds-near-85"
+    },
+    {
+      "nombre": "Bolsamanía: mejores valores del IBEX en 2026",
+      "url": "https://www.bolsamania.com/noticias/analisis-tecnico/mejores-valores-ibex-2026--24504348.html"
+    },
+    {
+      "nombre": "GSM Global News: cierre de Wall Street, 24 dic",
+      "url": "https://gsmglobalnews.com/article/d20261224-mktclose1.html"
+    },
+    {
+      "nombre": "Vista Partners: resumen semanal de Wall Street, 24 dic",
+      "url": "https://vistapglobal.com/weekly-market-summary-wall-street-starts-the-santa-claus-rally-window-with-a-christmas-eve-gain-dow-at-50-5k-thursday-december-24-2026-ant-eprx-modd-mrna-nvda-panw-ser-spcx-tsla/"
+    },
+    {
+      "nombre": "Infobae: cierre del IBEX, 24 dic",
+      "url": "https://www.infobae.com/america/agencias/2026/12/24/amp-el-ibex-35-prolonga-el-rally-navideno-y-despide-la-semana-por-encima-de-19500-puntos/"
+    },
+    {
+      "nombre": "El Independiente: gasolina y descuento de enero",
+      "url": "https://www.elindependiente.com/economia/2026/12/24/gasolina-precio-mas-bajo-navidad-subira-enero/"
+    },
+    {
+      "nombre": "Crypto Times: bitcoin, 25 dic",
+      "url": "https://cryptotimes.io/2026/12/25/bitcoin-price-today-btc-retakes-50k-on-christmas-day-wiping-out-343m-in-bearish-bets"
+    },
+    {
+      "nombre": "Nero Signal: cierre del Nikkei, 25 dic",
+      "url": "https://nerosignal.substack.com/p/three-stocks-supplied-about-265-of"
+    },
+    {
+      "nombre": "JerezNews: precio de la luz, 26 dic",
+      "url": "https://jereznews.com/precio-de-la-luz-hoy-26-de-diciembre-de-2026-en-espana-baja-hasta-los-016188-e-kwh-y-esta-es-la-hora-mas-barata-pvpc"
+    },
+    {
+      "nombre": "Investrade: calendario de la semana en EE. UU.",
+      "url": "https://investrade.com/weekly-event-calendar-12-27-2026-12-31-2026/"
+    },
+    {
+      "nombre": "Baremus: IPC adelantado del 30 de diciembre",
+      "url": "https://www.baremus.com/noticias/ipc-adelantado-diciembre-2026-30-diciembre-cierre-del-ano-que-esperar/"
+    }
+  ]
+}

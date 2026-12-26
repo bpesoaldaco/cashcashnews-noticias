@@ -1,6 +1,12 @@
 {
   "dias": [
     {
+      "fecha": "2026-12-26",
+      "fechaTexto": "Sábado 26 dic 2026",
+      "titular": "Wall Street suma dos semanas al alza, pero sin los chips",
+      "noticias": 12
+    },
+    {
       "fecha": "2026-12-25",
       "fechaTexto": "Viernes 25 dic 2026",
       "titular": "Lo que ha pasado esta semana: tregua, chips y tabaco",
