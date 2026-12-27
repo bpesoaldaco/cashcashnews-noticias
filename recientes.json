@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26",
+ "actualizado": "2026-12-27",
  "aviso": "Solo informativo. No es asesoramiento financiero ni una recomendación de compra o venta.",
  "valores": {
   "IBEX 35": {
@@ -1319,318 +1319,548 @@
    ]
   },
   "Mapfre": {
-   "revisado": "2026-12-18",
-   "resumen": "Cayó un 3,19% el 11 de diciembre, de los peores del Ibex, y subió un 0,31% el 16.",
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "+6,44%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "Estrategias de Inversión"
+   },
+   "resumen": "Sube en la semana de Navidad, en la que ha anunciado cambios en las vicepresidencias de su consejo.",
    "titulares": [
     {
-     "fecha": "2026-12-11",
-     "titulo": "Mapfre cae un 3,19% el viernes 11",
+     "fecha": "2026-12-22",
+     "titulo": "Mapfre nombra vicepresidentes a José Luis Jiménez y Elena Sanz",
      "fuente": "Demócrata",
-     "url": "https://www.democrata.es/en/economy/the-ibex-35-falls-2-18-over-the-week-and-maintains-the-level-of-19-000-points/"
-    },
-    {
-     "fecha": "2026-11-17",
-     "titulo": "Mapfre cae un 3% tras un informe de Barclays",
-     "fuente": "Bolsamanía",
-     "url": "https://www.bolsamania.com/noticias/cronica-ibex/ibex-europa-caidas-nvidia-deutsche-bank--24198684.html"
+     "url": "https://www.democrata.es/en/economy/mapfre-appoints-jose-luis-jimenez-and-elena-sanz-as-vice-presidents-ahead-of-inchausti-s-retirement/"
     }
    ]
   },
   "Meliá": {
-   "revisado": "2026-12-19",
-   "resumen": "Ganó 93,5 M€ hasta septiembre, un 47,4% menos, por el golpe de su salida de Cuba (−79,8 M€)."
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "+1,04%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "Estrategias de Inversión"
+   },
+   "resumen": "Sube cerca de un 49% en 2026 y prepara nuevos hoteles en La Gomera y Marruecos.",
+   "titulares": [
+    {
+     "fecha": "2026-12-23",
+     "titulo": "Meliá anuncia un hotel en La Gomera y dos contratos en Marruecos",
+     "fuente": "Estrategias de Inversión",
+     "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/melia-hotels-crece-en-bolsa-y-refuerza-su-apuesta-n-981415"
+    }
+   ]
   },
   "Merlin": {
-   "revisado": "2026-12-19",
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "+7,58%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "Estrategias de Inversión"
+   },
+   "resumen": "Se recupera tras caer a mediados de mes y empieza a recomprar acciones propias para pagar a directivos y empleados.",
    "titulares": [
+    {
+     "fecha": "2026-12-22",
+     "titulo": "Merlin recomprará acciones propias por hasta 22,5 millones de euros",
+     "fuente": "Forbes",
+     "url": "https://forbes.es/ultima-hora/1094755/merlin-inicia-un-programa-temporal-de-recompra-de-acciones-propias-de-hasta-225-millones-de-euros/"
+    },
     {
      "fecha": "2026-12-16",
      "titulo": "Merlin cae un 3,1% y es el peor valor del Ibex",
      "fuente": "aktiencheck",
      "url": "https://aktiencheck.de/artikel/ibex-35-analyse-des-tages-gewinner-verlierer-2026-12-16"
-    },
-    {
-     "fecha": "2026-11-30",
-     "titulo": "Merlin sube tras el 29N por menos riesgo regulatorio",
-     "fuente": "Bolsamanía",
-     "url": "https://www.bolsamania.com/noticias/empresas/merlin-celebra-nuevo-escenario-29n-menos-riesgo-regulatorio-potencial-30--24318554.html"
-    },
-    {
-     "fecha": "2026-11-30",
-     "titulo": "Merlin paga 0,20 € brutos por acción el 10 de diciembre",
-     "fuente": "Bolsamanía",
-     "url": "https://www.bolsamania.com/noticias/mercados/dividendos-diciembre-bolsa-espanola-quien-paga-cuanto-fechas-clave--24316000.html"
     }
-   ],
-   "resumen": "Baja por la subida de tipos y el parón de obras del operador de centros de datos Nscale."
+   ]
   },
   "Naturgy": {
-   "revisado": "2026-12-19",
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "+2,32%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "Estrategias de Inversión"
+   },
+   "resumen": "Sube en la semana de Navidad y acumula un 6% en el último mes.",
    "titulares": [
     {
-     "fecha": "2026-12-07",
-     "titulo": "Naturgy sube un 1,39% el 7 de diciembre",
-     "fuente": "Demócrata",
-     "url": "https://www.democrata.es/en/economy/the-ibex-35-adds-a-slight-0-16-supported-by-puig-endesa-cellnex-and-naturgy/"
-    },
-    {
-     "fecha": "2026-11-20",
-     "titulo": "Naturgy, uno de los siete valores que suben el viernes",
-     "fuente": "El Debate (Europa Press)",
-     "url": "https://www.eldebate.com/economia/20261120/ibex-35-desploma-57-semana-pierde-19000-puntos_483468.html"
+     "fecha": "2026-12-23",
+     "titulo": "Naturgy sube un 0,70% en un día de alzas casi generales en el Ibex",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/en/artikel/ibex-35-analyse-des-tages-2026-12-23"
     }
    ]
   },
   "Neinor Homes": {
-   "revisado": "2026-12-19"
-  },
-  "Pharma Mar": {
-   "revisado": "2026-12-19"
-  },
-  "Puig": {
-   "revisado": "2026-12-19",
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "+2,73%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "Estrategias de Inversión"
+   },
+   "resumen": "Paga 0,82 € brutos por acción el 31 de diciembre; el último día para comprar con derecho a cobrarlo es el 28.",
    "titulares": [
     {
-     "fecha": "2026-12-04",
-     "titulo": "Puig recibe un préstamo de 100 millones a 60 meses de Sabadell",
-     "fuente": "Estrategias de Inversión",
-     "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-cierra-la-semana-sobre-los-19500-puntos-n-976607"
+     "fecha": "2026-12-23",
+     "titulo": "Neinor repartirá 80 millones entre sus accionistas el 31 de diciembre",
+     "fuente": "Merca2",
+     "url": "https://www.merca2.es/2026/12/23/neinor-dividendo-2026-280-millones-2587955/"
+    }
+   ]
+  },
+  "Pharma Mar": {
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "+1,43%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "Estrategias de Inversión"
+   },
+   "resumen": "Sube algo en la semana, pero en el último mes pierde un 8,45%.",
+   "titulares": [
+    {
+     "fecha": "2026-12-17",
+     "titulo": "PharmaMar lanza un proyecto de IA para predecir cómo avanzan los tumores",
+     "fuente": "OKDIARIO",
+     "url": "https://okdiario.com/salud/pharmamar-inicia-uniqo-inteligencia-artificial-predecir-progresion-tumoral-optimizar-diseno-ensayos-clinicos-apoyar-toma-decisiones-21423760"
+    }
+   ]
+  },
+  "Puig": {
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "−1,10%",
+    "tendencia": "down",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "Estrategias de Inversión"
+   },
+   "resumen": "Baja en una semana alcista para el Ibex; en el último mes sube un 5,56%.",
+   "titulares": [
+    {
+     "fecha": "2026-12-23",
+     "titulo": "Puig sube un 1,50% tras caer un 2,37% el lunes",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/en/artikel/ibex-35-analyse-des-tages-2026-12-23"
+    },
+    {
+     "fecha": "2026-12-11",
+     "titulo": "Sabadell podría financiar parte de las compras de Puig, de unos 2.400 millones",
+     "fuente": "OKDIARIO",
+     "url": "https://okdiario.com/economia/banco-sabadell-financia-compras-puig-2-400-millones-no-perder-peso-como-acreedor-21374079"
     }
    ]
   },
   "Redeia": {
-   "revisado": "2026-12-19",
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "+0,53%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "Estrategias de Inversión"
+   },
+   "resumen": "Pagará 0,204 € brutos por acción el 7 de enero y sube un 11,5% en el año.",
    "titulares": [
     {
-     "fecha": "2026-11-13",
-     "titulo": "Redeia sube un 2,90% en la sesión del viernes",
-     "fuente": "Demócrata",
-     "url": "https://www.democrata.es/economia/el-ibex-35-defiende-los-20-000-puntos-tras-avanzar-un-3-36-en-una-semana-dominada-por-nvidia-y-los-resultados/"
+     "fecha": "2026-12-24",
+     "titulo": "Redeia pagará un dividendo de 0,204 € brutos el 7 de enero",
+     "fuente": "Vozpópuli",
+     "url": "https://www.vozpopuli.com/economia/acciones-del-ibex-35-muy-fuertes-y-con-dividendo-en-enero-para-consolarte-si-no-te-ha-tocado-el-gordo.html"
     }
-   ],
-   "resumen": "Sube con el giro de los inversores hacia negocios regulados y previsibles."
+   ]
   },
   "Repsol": {
-   "revisado": "2026-12-19",
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "+7,55%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "Estrategias de Inversión"
+   },
+   "resumen": "Rebota tras la caída de mediados de mes y amplía su red de gasolineras en Canarias.",
    "titulares": [
     {
-     "fecha": "2026-12-11",
-     "titulo": "Repsol negocia con Reliance y ONGC el campo venezolano Petrocarabobo",
-     "fuente": "aktiencheck",
-     "url": "https://aktiencheck.de/artikel/ibex-35-analyse-des-tages-gewinner-verlierer-2026-12-11"
+     "fecha": "2026-12-24",
+     "titulo": "Repsol compra 14 gasolineras en Canarias",
+     "fuente": "Merca2",
+     "url": "https://www.merca2.es/2026/12/24/repsol-compra-gasolineras-canarias-2589388/"
     },
     {
-     "fecha": "2026-11-13",
-     "titulo": "Repsol sube un 3,31% y lidera el Ibex en la semana de los 20.000 puntos",
-     "fuente": "Demócrata",
-     "url": "https://www.democrata.es/economia/el-ibex-35-defiende-los-20-000-puntos-tras-avanzar-un-3-36-en-una-semana-dominada-por-nvidia-y-los-resultados/"
+     "fecha": "2026-12-21",
+     "titulo": "Repsol sube un 2,31% el lunes",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/en/artikel/ibex-35-analyse-des-tages-2026-12-21"
     }
-   ],
-   "resumen": "Fue el que más cayó del Ibex del 7 al 11 de diciembre por el desplome del petróleo."
+   ]
   },
   "Sabadell": {
-   "revisado": "2026-12-19",
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "+4,86%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "Estrategias de Inversión"
+   },
+   "resumen": "Paga 0,07 € brutos por acción el 29 de diciembre y fue el que más subió del Ibex en Nochebuena.",
    "titulares": [
     {
-     "fecha": "2026-12-04",
-     "titulo": "Sabadell aprueba un préstamo de 100 millones a Puig Brands",
+     "fecha": "2026-12-24",
+     "titulo": "Sabadell sube un 1,61% y lidera el Ibex en Nochebuena",
+     "fuente": "Merca2",
+     "url": "https://www.merca2.es/2026/12/24/ibex-35-rally-navideno-19500-puntos-2589779/"
+    },
+    {
+     "fecha": "2026-12-18",
+     "titulo": "Sabadell pagará 0,07 € brutos por acción el 29 de diciembre",
      "fuente": "Estrategias de Inversión",
-     "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-cierra-la-semana-sobre-los-19500-puntos-n-976607"
+     "url": "https://www.estrategiasdeinversion.com/actualidad/dividendos/un-banco-del-ibex-35-a-punto-de-pagar-dividendo-n-979823"
     }
-   ],
-   "resumen": "Segunda semana seguida de caídas para la banca española."
+   ]
   },
   "Sacyr": {
-   "revisado": "2026-12-19"
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "+5,81%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "Estrategias de Inversión"
+   },
+   "resumen": "Sube un 14% en un mes y pagará un dividendo de 0,05 € brutos por acción el 22 de enero.",
+   "titulares": [
+    {
+     "fecha": "2026-12-18",
+     "titulo": "El grupo que lidera Sacyr refinancia un tren en Uruguay por 1.159 millones de dólares",
+     "fuente": "Estrategias de Inversión",
+     "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/empresas/liderado-por-sacyr-el-grupo-via-central-refinancia-n-980215"
+    },
+    {
+     "fecha": "2026-12-17",
+     "titulo": "Sacyr pagará 0,05 € brutos por acción el 22 de enero",
+     "fuente": "Demócrata",
+     "url": "https://www.democrata.es/en/economy/sacyr-will-pay-on-january-22-0-05-gross-euros-per-share-as-the-2026-dividend/"
+    }
+   ]
   },
   "San José": {
-   "revisado": "2026-12-19"
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "+12,97%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "Estrategias de Inversión"
+   },
+   "resumen": "Sube un 22% en un mes. Ganó 37,2 millones de euros hasta septiembre, un 35% más."
   },
   "Solaria": {
-   "revisado": "2026-12-19",
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "+2,96%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "Estrategias de Inversión"
+   },
+   "resumen": "Sube un 9% en un mes y cambia a uno de sus consejeros independientes.",
    "titulares": [
+    {
+     "fecha": "2026-12-24",
+     "titulo": "Solaria nombra consejero independiente a Roberto Centeno",
+     "fuente": "Estrategias de Inversión",
+     "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/solaria-nombra-a-roberto-centeno-consejero-independiente-n-981665"
+    },
     {
      "fecha": "2026-12-11",
      "titulo": "Solaria cae un 4,2% en el día",
      "fuente": "aktiencheck",
      "url": "https://aktiencheck.de/artikel/ibex-35-analyse-des-tages-gewinner-verlierer-2026-12-11"
-    },
-    {
-     "fecha": "2026-11-13",
-     "titulo": "Solaria cae un 3,70% en una semana alcista para el Ibex",
-     "fuente": "Demócrata",
-     "url": "https://www.democrata.es/economia/el-ibex-35-defiende-los-20-000-puntos-tras-avanzar-un-3-36-en-una-semana-dominada-por-nvidia-y-los-resultados/"
     }
    ]
   },
   "Talgo": {
-   "revisado": "2026-12-19"
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "+4,00%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "Estrategias de Inversión"
+   },
+   "resumen": "Sube en la semana, pero en un mes apenas se mueve (+0,23%)."
   },
   "Tubacex": {
-   "revisado": "2026-12-19"
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "+9,03%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "Estrategias de Inversión"
+   },
+   "resumen": "Rebota en la semana, aunque en un mes pierde un 3,1%. Perdió 5,5 millones de euros hasta septiembre."
   },
   "Telefónica": {
-   "revisado": "2026-12-19",
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "+5,89%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "Estrategias de Inversión"
+   },
+   "resumen": "Acumula casi un 12% de subida en un mes, mientras vende filiales y BBVA sale casi del todo de su capital.",
    "titulares": [
     {
-     "fecha": "2026-12-11",
-     "titulo": "Telefónica estudia vender su filial BE-terna, según Expansión",
-     "fuente": "aktiencheck",
-     "url": "https://aktiencheck.de/artikel/ibex-35-analyse-des-tages-gewinner-verlierer-2026-12-11"
+     "fecha": "2026-12-22",
+     "titulo": "BBVA vende casi toda su participación en Telefónica y se queda con un 0,2%",
+     "fuente": "El Español",
+     "url": "https://www.elespanol.com/invertia/empresas/20261222/bbva-deshace-participacion-telefonica-ventas-mercado-queda-testimonial/1003744500342_0.html"
     },
     {
-     "fecha": "2026-12-04",
-     "titulo": "El presidente de Telefónica dice que la victoria del PP no afecta a la empresa",
-     "fuente": "Estrategias de Inversión",
-     "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-cierra-la-semana-sobre-los-19500-puntos-n-976607"
+     "fecha": "2026-12-15",
+     "titulo": "Telefónica cierra la venta de Zeleris a Ontime",
+     "fuente": "Telefónica",
+     "url": "https://www.telefonica.com/es/wp-content/uploads/sites/4/2026/12/NdP_Telefonica_Ontime_Zeleris.pdf"
+    },
+    {
+     "fecha": "2026-12-11",
+     "titulo": "Telefónica pone a la venta su filial alemana BE-terna",
+     "fuente": "Demócrata",
+     "url": "https://www.democrata.es/economia/telefonica-tech-inicia-la-venta-de-be-terna-tras-deterioros-de-109-millones-de-euros/"
     }
-   ],
-   "resumen": "Sube por informaciones sobre la posible venta de su filial alemana BE-terna, sin confirmar."
+   ]
   },
   "Unicaja": {
-   "revisado": "2026-12-19",
-   "resumen": "Reparte un dividendo a cuenta de 0,0642 € brutos por acción en diciembre.",
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "+4,80%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "Estrategias de Inversión"
+   },
+   "resumen": "Se recupera en la semana. El 17 de diciembre pagó 0,064 € brutos por acción.",
    "titulares": [
     {
      "fecha": "2026-12-16",
      "titulo": "Unicaja cae un 2% y es el banco que más baja del día",
      "fuente": "aktiencheck",
      "url": "https://aktiencheck.de/artikel/ibex-35-analyse-des-tages-gewinner-verlierer-2026-12-16"
+    },
+    {
+     "fecha": "2026-12-14",
+     "titulo": "Último día para cobrar el dividendo de Unicaja, de 0,064 € brutos",
+     "fuente": "Merca2",
+     "url": "https://www.merca2.es/2026/12/14/dividendo-unicaja-ultima-sesion-2575612/"
     }
    ]
   },
   "Vidrala": {
-   "revisado": "2026-12-19"
-  },
-  "Viscofan": {
-   "revisado": "2026-12-19"
-  },
-  "Adidas": {
-   "revisado": "2026-12-19",
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "+3,25%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "Estrategias de Inversión"
+   },
+   "resumen": "Pagará 1,355 € brutos por acción el 15 de febrero, un 15% más que el año anterior.",
    "titulares": [
     {
-     "fecha": "2026-12-05",
-     "titulo": "Adidas cae un 1,3% en la semana sin noticias propias",
-     "fuente": "Aktiencheck",
-     "url": "https://aktiencheck.de/artikel/adidas-aktie-dax-verlierer-der-woche-rekordgewinn-aber-der-kurs-tritt-auf-der"
-    },
+     "fecha": "2026-12-18",
+     "titulo": "Vidrala pagará 1,355 € por acción en febrero, un 15% más",
+     "fuente": "Demócrata",
+     "url": "https://www.democrata.es/economia/vidrala-abonara-en-febrero-1-355-euros-por-accion-como-primer-dividendo-de-2026/"
+    }
+   ]
+  },
+  "Viscofan": {
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "+2,69%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "Estrategias de Inversión"
+   },
+   "resumen": "Su dividendo de diciembre era a elegir: 1,434 € brutos por acción o acciones nuevas, con pago el día 21."
+  },
+  "Adidas": {
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "−0,03%",
+    "tendencia": "down",
+    "periodo": "7 días",
+    "hasta": "2026-12-23",
+    "fuente": "aktiencheck"
+   },
+   "resumen": "Plana en una semana en la que casi todo el DAX subió. Su rival Nike vendió un 11% menos en el último trimestre.",
+   "titulares": [
     {
-     "fecha": "2026-12-02",
-     "titulo": "Adidas cotiza un 9% bajo su máximo anual pese a su récord trimestral",
-     "fuente": "Aktiencheck",
-     "url": "https://aktiencheck.de/artikel/adidas-aktie-rekordgewinn-noch-ein-kauf-2026-12-02"
+     "fecha": "2026-12-21",
+     "titulo": "Adidas nombra a Daniel Barnicle responsable de tecnología",
+     "fuente": "Börse Express",
+     "url": "https://www.boerse-express.com/news/articles/adidas-aktie-barnicle-rueckt-in-den-vorstand-973581"
     }
    ]
   },
   "Airbus": {
-   "revisado": "2026-12-19",
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "+5,44%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-23",
+    "fuente": "aktiencheck"
+   },
+   "resumen": "Hasta el 21 de diciembre entregó 780 aviones; le faltan 90 para los 870 que quiere entregar en 2026.",
    "titulares": [
+    {
+     "fecha": "2026-12-22",
+     "titulo": "A Airbus le faltan 90 aviones por entregar para cumplir el año",
+     "fuente": "Option Finance",
+     "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-22-airbus-doit-encore-livrer-90-appareils-pour-atteindre-lobjectif-annuel.html"
+    },
     {
      "fecha": "2026-12-12",
      "titulo": "Airbus recupera los 200 euros y cierra la semana en positivo",
      "fuente": "aktiencheck",
      "url": "https://aktiencheck.de/artikel/cac-40-analyse-der-woche-kw-50-2026"
-    },
-    {
-     "fecha": "2026-12-08",
-     "titulo": "Airbus lleva entregado el 81,5% de los 870 aviones previstos para 2026",
-     "fuente": "Idéal Investisseur",
-     "url": "https://www.ideal-investisseur.fr/en/stock-news/airbus-shares-slip-0-6-boeing-falls-much-more-across-the-atlantic/31287.html"
-    },
-    {
-     "fecha": "2026-12-07",
-     "titulo": "Airbus baja un 0,8% y vuelve por debajo de 200 €",
-     "fuente": "Idéal Investisseur",
-     "url": "https://www.ideal-investisseur.fr/en/stock-news/airbus-shares-fall-back-below-eur200-this-monday-down-0-8/31162.html"
     }
-   ],
-   "resumen": "Hasta finales de noviembre entregó 709 aviones; para llegar a unos 870 en el año necesita un diciembre fuerte."
+   ]
   },
   "Aixtron": {
-   "revisado": "2026-12-19",
-   "resumen": "Compra la surcoreana ISAC Research y recompra hasta 2,5 millones de acciones; subió un 6,7% en la primera semana de diciembre.",
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "−5,67%",
+    "tendencia": "down",
+    "periodo": "7 días",
+    "hasta": "2026-12-23",
+    "fuente": "aktiencheck"
+   },
+   "resumen": "Cae después de que la Cámara de EE. UU. votara limitar más la venta de tecnología de chips a China.",
    "titulares": [
     {
-     "fecha": "2026-12-05",
-     "titulo": "Aixtron sube un 6,7% en la semana con la vuelta a los chips",
-     "fuente": "Aktiencheck",
-     "url": "https://aktiencheck.de/artikel/aixtron-aktie-tecdax-gewinner-der-woche-kw49-2026"
+     "fecha": "2026-12-23",
+     "titulo": "Goldman Sachs sube al 8,62% su posición en Aixtron",
+     "fuente": "Börse Express",
+     "url": "https://www.boerse-express.com/news/articles/aixtron-aktie-goldman-sachs-knackt-eine-meldeschwelle-974147"
     },
     {
      "fecha": "2026-12-02",
      "titulo": "Aixtron compra la surcoreana ISAC Research y aprueba recomprar acciones",
      "fuente": "Börse Express",
      "url": "https://www.boerse-express.com/news/articles/aixtron-aktie-zukauf-in-daejeon-968855"
-    },
-    {
-     "fecha": "2026-12-02",
-     "titulo": "Aixtron compra ISAC Research y recompra hasta 2,5 millones de acciones",
-     "fuente": "Börse Express",
-     "url": "https://www.boerse-express.com/news/articles/aixtron-aktie-zukauf-in-daejeon-968855"
     }
    ]
   },
   "Allianz": {
-   "revisado": "2026-12-19",
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "+4,38%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-23",
+    "fuente": "Börse Express"
+   },
+   "resumen": "Marca un récord en bolsa, por encima de 484 €. Cambiará de director financiero en mayo de 2027.",
    "titulares": [
     {
-     "fecha": "2026-12-16",
-     "titulo": "Allianz cierra plana en un DAX sin noticias propias",
-     "fuente": "aktiencheck",
-     "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-16"
+     "fecha": "2026-12-23",
+     "titulo": "Allianz marca un máximo histórico en torno a 484 €",
+     "fuente": "Börse Express",
+     "url": "https://www.boerse-express.com/news/articles/allianz-aktie-schon-ueber-dem-mittleren-kursziel-974144"
     },
     {
-     "fecha": "2026-11-27",
-     "titulo": "Allianz llegó a ceder un 6% desde su récord del 16 de noviembre",
-     "fuente": "Börse Express",
-     "url": "https://www.boerse-express.com/news/articles/allianz-aktie-rekordhoch-trifft-vorsicht-967333"
+     "fecha": "2026-12-13",
+     "titulo": "Allianz cae un 4,3% en dos días y anuncia relevo en la dirección financiera",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/allianz-aktie-ruhigste-dax-aktie-zwei-tage-minus-4-prozent-neuer-finanzchef"
     }
    ]
   },
   "ASM International": {
-   "revisado": "2026-12-19",
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "−3,60%",
+    "tendencia": "down",
+    "periodo": "7 días",
+    "hasta": "2026-12-23",
+    "fuente": "Börse Express"
+   },
+   "resumen": "Subió un 5,65% la semana del 14 al 18 de diciembre y ha perdido parte de esa subida en la de Navidad.",
    "titulares": [
     {
-     "fecha": "2026-12-08",
-     "titulo": "ASM International abre con una subida del 1,2% tras caer el lunes",
-     "fuente": "FourWeekMBA",
-     "url": "https://fourweekmba.com/ai-europe-chip-stocks-at-the-open-8-dec-after-nvidia-drop/"
+     "fecha": "2026-12-19",
+     "titulo": "ASM International sube un 5,65% en la semana del 14 al 18 de diciembre",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/asm-international-aktie-wochenbilanz"
+    },
+    {
+     "fecha": "2026-11-29",
+     "titulo": "ASM International cae un 3,3% en la semana por las dudas sobre el gasto en IA",
+     "fuente": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/asm-international-aktie-ist-aex-verlierer-der-woche-minus-33-prozent-auf-61860"
     }
    ]
   },
   "ASML": {
-   "revisado": "2026-12-19",
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "−3,84%",
+    "tendencia": "down",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "aktiencheck"
+   },
+   "resumen": "Cae tras aprobar el Congreso de EE. UU. más límites a la venta de tecnología de chips a China; la semana anterior subió un 8,87%.",
    "titulares": [
     {
-     "fecha": "2026-12-09",
-     "titulo": "ASML baja por la ley MATCH de EE. UU. sobre exportaciones de chips a China",
+     "fecha": "2026-12-26",
+     "titulo": "ASML cae un 3,84% en la semana por la ley de EE. UU. sobre chips y China",
      "fuente": "aktiencheck",
-     "url": "https://aktiencheck.de/artikel/aex-analyse-der-woche-kw-50-2026"
+     "url": "https://aktiencheck.de/artikel/asml-aktie-wochenbilanz"
     },
     {
-     "fecha": "2026-12-08",
-     "titulo": "ASML sube un 1,9% en la apertura tras la caída de Nvidia",
-     "fuente": "FourWeekMBA",
-     "url": "https://fourweekmba.com/ai-europe-chip-stocks-at-the-open-8-dec-after-nvidia-drop/"
-    },
-    {
-     "fecha": "2026-12-06",
-     "titulo": "ASML cae un 3,3% por las dudas sobre la IA y la ley MATCH",
-     "fuente": "Börse Express",
-     "url": "https://www.boerse-express.com/news/articles/asml-aktie-am-freitag-im-ki-sog-abgerutscht-969669"
+     "fecha": "2026-12-19",
+     "titulo": "ASML gana un 9,24% en Nueva York en la semana del 14 al 18 de diciembre",
+     "fuente": "Longbridge",
+     "url": "https://longbridge.com/en/news/309256042"
     }
-   ],
-   "resumen": "Cae en la semana por las dudas sobre el gasto en IA y la propuesta de ley MATCH de EE. UU., que podría limitar más sus ventas a China."
+   ]
   },
   "AXA": {
-   "revisado": "2026-12-19",
-   "resumen": "Marcó un récord intradía de 47,89 € el 8 de diciembre y sube un 6,85% en un mes.",
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "+5,98%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-24",
+    "fuente": "Idéal Investisseur"
+   },
+   "resumen": "Marca un récord en bolsa de 48,75 € tras anunciar un nuevo negocio de reaseguro en Lloyd’s con Oaktree.",
    "titulares": [
     {
-     "fecha": "2026-12-11",
-     "titulo": "AXA cae un 2,2% a mediodía arrastrada por el mercado",
+     "fecha": "2026-12-24",
+     "titulo": "AXA marca un récord de 48,75 € y sube un 6% en una semana",
      "fuente": "Idéal Investisseur",
-     "url": "https://www.ideal-investisseur.fr/en/stock-news/axa-shares-among-the-biggest-decliners-in-the-cac-40-at-midday/31518.html"
+     "url": "https://www.ideal-investisseur.fr/en/stock-news/axa-shares-hit-an-unprecedented-high-at-eur48-75-and-climb-6-in-one-week/32425.html"
     },
     {
      "fecha": "2026-12-08",
@@ -1641,31 +1871,47 @@
    ]
   },
   "BASF": {
-   "revisado": "2026-12-19",
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "+1,42%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-23",
+    "fuente": "Börse Express"
+   },
+   "resumen": "Ha recomprado y eliminado 11,8 millones de acciones propias desde agosto. Presenta resultados anuales el 26 de febrero.",
    "titulares": [
+    {
+     "fecha": "2026-12-21",
+     "titulo": "BASF elimina los 11,8 millones de acciones que recompró desde agosto",
+     "fuente": "Börse Express",
+     "url": "https://www.boerse-express.com/news/articles/basf-aktie-schlussquartal-muss-es-richten-973595"
+    },
     {
      "fecha": "2026-12-13",
      "titulo": "BASF podría recortar al menos 2.000 empleos en Berlín, según el sindicato IGBCE",
      "fuente": "aktiencheck",
      "url": "https://aktiencheck.de/artikel/deutsche-aktien-im-fokus-kw-50-2026"
-    },
-    {
-     "fecha": "2026-12-08",
-     "titulo": "BASF lleva recompradas unos 11,2 millones de acciones desde agosto",
-     "fuente": "Börse Express",
-     "url": "https://www.boerse-express.com/news/articles/basf-aktie-gruenes-ammoniak-hat-den-stempel-969924"
-    },
-    {
-     "fecha": "2026-12-05",
-     "titulo": "BASF crea una empresa conjunta en India con Aether Industries",
-     "fuente": "Börse Express",
-     "url": "https://www.boerse-express.com/news/articles/basf-aktie-partner-fuer-suedchina-ist-gefunden-969381"
     }
    ]
   },
   "Bayer": {
-   "revisado": "2026-12-19",
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "+2,68%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-23",
+    "fuente": "Börse Express"
+   },
+   "resumen": "Sube en la semana sin grandes noticias. Las provisiones por el glifosato explican buena parte de sus pérdidas.",
    "titulares": [
+    {
+     "fecha": "2026-12-23",
+     "titulo": "Bayer pierde unos 1.400 millones en doce meses por el glifosato",
+     "fuente": "Börse Express",
+     "url": "https://www.boerse-express.com/news/articles/bayer-aktie-us-urteil-hob-den-kurs-glyphosat-praegt-den-verlust-974082"
+    },
     {
      "fecha": "2026-12-16",
      "titulo": "Bayer firma un acuerdo de investigación con la china Suzhou Ribo",
@@ -1677,12 +1923,6 @@
      "titulo": "La EMA recomienda aprobar en la UE el contraste Gadoquatrane de Bayer",
      "fuente": "aktiencheck",
      "url": "https://aktiencheck.de/artikel/dax-unter-25000-gewinner-verlierer-der-woche-kw50-2026"
-    },
-    {
-     "fecha": "2026-11-16",
-     "titulo": "Bayer, entre los valores más fuertes del DAX en 2026",
-     "fuente": "stock3",
-     "url": "https://stock3.com/news/wochenausblick-starke-zahlen-befluegeln-den-dax-17396615"
     }
    ]
   },
@@ -4880,54 +5120,59 @@
    ]
   },
   "Mercado Libre": {
-   "revisado": "2026-12-18",
-   "resumen": "Cerró en 1.420 $ el 10 de diciembre (−2,87% ese día) y en 2026 pierde alrededor de un 30%.",
+   "revisado": "2026-12-27",
+   "variacion": {
+    "cambio": "+6,98%",
+    "tendencia": "up",
+    "periodo": "7 días",
+    "hasta": "2026-12-23",
+    "fuente": "Journal Arta"
+   },
+   "resumen": "Encadena seis sesiones de subidas y cierra en 1.517 $ el 23 de diciembre; preocupa la morosidad de sus créditos en Brasil.",
    "titulares": [
     {
-     "fecha": "2026-12-11",
-     "titulo": "Mercado Libre cierra en 1.420 $ y pierde un 30% en el año",
-     "fuente": "Admiral Markets",
-     "url": "https://admiralmarkets.com/education/articles/shares/mercadolibre-stock-analysis-meli"
+     "fecha": "2026-12-24",
+     "titulo": "Mercado Libre suma seis días al alza y cierra en 1.517 $",
+     "fuente": "Journal Arta",
+     "url": "https://journalarta.com/en/2026/12/24/mercadolibre-extends-rally-to-six-sessions-as-credit-costs-cloud-recovery/"
     },
     {
-     "fecha": "2026-12-04",
-     "titulo": "Mercado Libre cae a 1.476 $ y pierde un 3,7% en cinco sesiones",
+     "fecha": "2026-12-23",
+     "titulo": "Mercado Libre rebota un 8% en cinco sesiones; su cartera de créditos llega a 14.600 M$",
      "fuente": "Journal Arta",
-     "url": "https://journalarta.com/en/2026/12/04/mercadolibre-falls-to-1476-17-as-five-day-losses-outpace-the-sp-500/"
+     "url": "https://journalarta.com/en/2026/12/24/mercadolibre-rebounds-8-in-five-sessions-but-its-14-6-billion-loan-book-is-the-catch/"
     }
    ]
   },
   "Petrobras": {
-   "revisado": "2026-12-18",
-   "resumen": "Paga el 23 de diciembre un dividendo extraordinario de 15.600 millones de reales (1,21 reales por acción).",
+   "revisado": "2026-12-27",
+   "resumen": "Subió un 2,16% el 21 de diciembre con el petróleo y un 0,59% el 23, aunque ese día el crudo cayó más de un 3%.",
    "titulares": [
     {
-     "fecha": "2026-11-23",
-     "titulo": "Petrobras aprueba pagar 15.600 millones de reales a sus accionistas",
-     "fuente": "Jovem Pan",
-     "url": "https://jovempan.com.br/economia/petrobras-aprova-pagamento-de-r-15-6-bilhoes-a-acionistas/"
+     "fecha": "2026-12-23",
+     "titulo": "Petrobras alarga hasta junio de 2027 la revisión de sus precios de gasolina y diésel",
+     "fuente": "Investidor10",
+     "url": "https://investidor10.com.br/noticias/petrobras-petr4-estende-prazo-de-avaliacao-dos-precos-dos-combustiveis-e-elege-diretor-124642/"
     },
     {
-     "fecha": "2026-11-23",
-     "titulo": "Petrobras pagará 15.600 millones de reales en dividendos antes de Navidad",
-     "fuente": "Seu Dinheiro",
-     "url": "https://www.seudinheiro.com/2026/empresas/dividendos-extraordinarios-da-petrobras-petr4-r-156-bilhoes-serao-pagos-antes-do-natal-ccgg/"
+     "fecha": "2026-12-23",
+     "titulo": "Petrobras sube un 0,59% pese a la caída del petróleo",
+     "fuente": "InvesTalk (Banco do Brasil)",
+     "url": "https://investalk.bb.com.br/noticias/mercado/mercado-agora-23-12-26"
     },
     {
-     "fecha": "2026-11-11",
-     "titulo": "Petrobras cae un 2% tras un dividendo menor de lo esperado",
-     "fuente": "Times Brasil (CNBC)",
-     "url": "https://timesbrasil.com.br/empresas-e-negocios/acoes-da-petrobras-caem-2-apos-divulgacao-de-resultados-do-terceiro-trimestre/"
+     "fecha": "2026-12-21",
+     "titulo": "Petrobras sube un 2,16% con el alza del crudo",
+     "fuente": "InvesTalk (Banco do Brasil)",
+     "url": "https://investalk.bb.com.br/noticias/mercado/mercado-agora-21-12-26"
     }
    ]
   }
  },
  "enNuestrasNoticias": {
   "IBEX 35": {
-   "fecha": "2026-12-26",
-   "titulo": "El acero tira del IBEX; Logista y Enagás se quedan atrás",
-   "cambio": "+2,78%",
-   "tendencia": "up"
+   "fecha": "2026-12-27",
+   "titulo": "Última semana del año: el IPC, la Fed y las uvas"
   },
   "Euro Stoxx 50": {
    "fecha": "2026-12-26",
@@ -4957,11 +5202,8 @@
    "frase": "El Euro Stoxx 50 gana un 1,72%, el DAX un 1,42% y el FTSE MIB italiano un 2,04%."
   },
   "S&P 500": {
-   "fecha": "2026-12-26",
-   "titulo": "Wall Street suma dos semanas al alza, pero sin los chips",
-   "frase": "El S&P 500 gana un 1,8% en la semana y el Dow Jones, casi un 2%.",
-   "cambio": "+1,78%",
-   "tendencia": "up"
+   "fecha": "2026-12-27",
+   "titulo": "Última semana del año: el IPC, la Fed y las uvas"
   },
   "Nasdaq": {
    "fecha": "2026-12-26",
@@ -4988,21 +5230,19 @@
    "titulo": "Asia respira: Hong Kong sube un 1,8%"
   },
   "Bitcoin": {
-   "fecha": "2026-12-26",
-   "titulo": "Bitcoin vuelve a pasar de 50.000 $",
-   "cambio": "+4,5%",
-   "tendencia": "up"
+   "fecha": "2026-12-27",
+   "titulo": "Bitcoin pierde los 50.000 $ tras la Navidad",
+   "cambio": "−1,0%",
+   "tendencia": "down"
   },
   "Ethereum": {
    "fecha": "2026-11-29",
    "titulo": "La cripto de Trump se hunde un 50% en un día"
   },
   "Brent": {
-   "fecha": "2026-12-26",
-   "titulo": "Atacan más barcos en Ormuz y el petróleo casi ni se mueve",
-   "frase": "Aun así, el Brent solo sube un 0,9% en la semana.",
-   "cambio": "+0,9%",
-   "tendencia": "up"
+   "fecha": "2026-12-27",
+   "titulo": "La foto antes del lunes",
+   "frase": "Últimos cierres, del jueves 24: IBEX 35 en 19.532,3, S&P 500 en 7.430,93 y Brent en 90,80 $."
   },
   "Oro": {
    "fecha": "2026-12-24",
@@ -5185,8 +5425,10 @@
    "frase": "Telefónica +2,28%, Solaria +1,97% e Iberdrola +1,17%."
   },
   "Telefónica": {
-   "fecha": "2026-12-24",
-   "titulo": "Telefónica: sus socios irán a los tribunales"
+   "fecha": "2026-12-27",
+   "titulo": "Enero sube el móvil y la fibra: hasta 7 € más al mes",
+   "cambio": "≈ +3% de media",
+   "tendencia": "up"
   },
   "Unicaja": {
    "fecha": "2026-10-30",
@@ -5361,8 +5603,9 @@
    "frase": "Nvidia gana un 12%, AMD un 11,6% y Broadcom un 7,9%: rebotan los chips tras días de fuertes caídas."
   },
   "Amazon": {
-   "fecha": "2026-11-22",
-   "titulo": "Black Friday: 3 de cada 4 españoles comprarán"
+   "fecha": "2026-12-27",
+   "titulo": "Fútbol en Boxing Day: de día libre a negocio millonario",
+   "frase": "Amazon también lo probó: en 2019 batió ese día su récord de altas de Prime en el país."
   },
   "Amer Sports": {
    "fecha": "2026-11-18",
@@ -5404,10 +5647,10 @@
    "frase": "Tras cuatro días malos, la tecnología rebotó: IBM +7%, Cisco +6% y Microsoft +4%."
   },
   "Coinbase": {
-   "fecha": "2026-12-04",
-   "titulo": "El bitcoin pierde los 52.000 $ y arrastra a Coinbase",
-   "cambio": "−2,5%",
-   "tendencia": "down"
+   "fecha": "2026-12-27",
+   "titulo": "Roban a Coinbase el día de Navidad por un fallo informático",
+   "cambio": "cifra sin confirmar",
+   "tendencia": "flat"
   },
   "CrowdStrike": {
    "fecha": "2026-12-04",
@@ -5563,6 +5806,12 @@
    "fecha": "2026-11-23",
    "titulo": "China y Hong Kong, a la baja",
    "frase": "Alibaba pierde un 4,02% y Tencent un 2,79%."
+  },
+  "BYD": {
+   "fecha": "2026-12-27",
+   "titulo": "China gana menos: sus fábricas de coches pierden fuelle",
+   "cambio": "desde +20,1% en octubre",
+   "tendencia": "down"
   },
   "Tencent": {
    "fecha": "2026-11-23",
