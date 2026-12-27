@@ -1,0 +1,525 @@
+{
+  "fecha": "2026-12-27",
+  "fechaTexto": "Domingo 27 dic 2026",
+  "actualizado": "04:57 (hora de Madrid)",
+  "aviso": "Contenido solo informativo y educativo. No es asesoramiento financiero ni una recomendación de compra o venta. Domingo: los índices son del último cierre, el jueves 24 de diciembre (el DAX, del miércoles 23).",
+  "indicadores": [
+    {
+      "id": "ibex",
+      "nombre": "IBEX 35",
+      "valor": "19.532,3",
+      "cambio": "+0,35%",
+      "tendencia": "up"
+    },
+    {
+      "id": "eurostoxx",
+      "nombre": "Euro Stoxx 50",
+      "valor": "6.257,19",
+      "cambio": "+0,25%",
+      "tendencia": "up"
+    },
+    {
+      "id": "dax",
+      "nombre": "DAX",
+      "valor": "26.305,62",
+      "cambio": "+1,41%",
+      "tendencia": "up"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "valor": "7.430,93",
+      "cambio": "+0,71%",
+      "tendencia": "up"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq",
+      "valor": "25.187,15",
+      "cambio": "+0,63%",
+      "tendencia": "up"
+    },
+    {
+      "id": "brent",
+      "nombre": "Brent",
+      "valor": "90,80 $",
+      "cambio": "+0,17%",
+      "tendencia": "up"
+    },
+    {
+      "id": "oro",
+      "nombre": "Oro",
+      "valor": "3.651,5 $",
+      "cambio": "+0,91%",
+      "tendencia": "up"
+    },
+    {
+      "id": "eurusd",
+      "nombre": "EUR/USD",
+      "valor": "1,0695",
+      "tendencia": "flat"
+    },
+    {
+      "id": "bitcoin",
+      "nombre": "Bitcoin",
+      "valor": "49.267 $",
+      "cambio": "−1,0%",
+      "tendencia": "down"
+    }
+  ],
+  "stories": [
+    {
+      "id": "mercados",
+      "titulo": "Mercados",
+      "emoji": "📊",
+      "color": "#0EA5E9",
+      "slides": [
+        {
+          "titulo": "La foto antes del lunes",
+          "texto": "Últimos cierres, del jueves 24: IBEX 35 en 19.532,3, S&P 500 en 7.430,93 y Brent en 90,80 $. Hoy no hay bolsa.",
+          "dato": "19.532,3",
+          "cambio": "+0,35%",
+          "tendencia": "up",
+          "valores": [
+            "IBEX 35",
+            "S&P 500",
+            "Brent"
+          ]
+        },
+        {
+          "titulo": "Bitcoin pierde los 50.000 $ tras la Navidad",
+          "texto": "Tocó 50.681 $ el día 25 y el sábado al mediodía rondaba los 49.270 $. En fin de semana opera menos gente. Aun así, sube cerca de un 5% en siete días.",
+          "dato": "49.267 $",
+          "cambio": "−1,0%",
+          "tendencia": "down",
+          "valores": [
+            "Bitcoin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espana",
+      "titulo": "España",
+      "emoji": "🇪🇸",
+      "color": "#E11D48",
+      "slides": [
+        {
+          "titulo": "Un concepto: el fondo que protege tus ahorros",
+          "texto": "Si un banco quiebra, el Fondo de Garantía de Depósitos te devuelve hasta 100.000 € por persona y banco. Una pareja con 240.000 € en una cuenta tendría cubiertos 200.000. Protege cuentas y depósitos, y actúa cuando el banco cae.",
+          "dato": "100.000 €",
+          "paraTi": "Cuenta por persona y banco, no por cuenta: dos cuentas tuyas en el mismo banco suman. Un fraude con tu tarjeta es otra cosa: eso se reclama al banco, no a este fondo."
+        }
+      ]
+    },
+    {
+      "id": "europa",
+      "titulo": "Europa",
+      "emoji": "🇪🇺",
+      "color": "#6366F1",
+      "slides": [
+        {
+          "titulo": "El gas baja seis semanas seguidas en Europa",
+          "texto": "El jueves se pagaba a unos 64 € por MWh, un 10% menos en la semana. Es la racha de bajadas más larga desde junio de 2023. Llegan más barcos de gas que nunca. Aun así, cuesta más del doble que hace un año y los almacenes están al 55%.",
+          "dato": "64,47 €/MWh",
+          "cambio": "−10% en la semana",
+          "tendencia": "down",
+          "paraTi": "El gas influye en tu calefacción y también en la luz, porque parte se produce con él. Si sigue bajando, ayuda a las facturas, pero tarda en notarse y aún está caro."
+        },
+        {
+          "titulo": "Fútbol en Boxing Day: de día libre a negocio millonario",
+          "texto": "La Premier programó siete partidos para ayer. Sus derechos de televisión en Reino Unido valen 6.700 millones de libras por cuatro temporadas. Amazon también lo probó: en 2019 batió ese día su récord de altas de Prime en el país.",
+          "dato": "6.700 M£",
+          "valores": [
+            "Amazon"
+          ],
+          "paraTi": "Si pagas por ver fútbol, parte de tu cuota acaba en estos derechos. Por eso los paquetes con fútbol suelen ser los más caros."
+        }
+      ]
+    },
+    {
+      "id": "eeuu",
+      "titulo": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "slides": [
+        {
+          "titulo": "Roban a Coinbase el día de Navidad por un fallo informático",
+          "texto": "Un error al procesar depósitos permitió sacar dinero de la propia empresa. Los rastreadores calculan más de 80 M$; Coinbase habla de «una pequeña cantidad». Dice que el fallo está corregido y que los clientes no han perdido nada.",
+          "dato": "80 M$",
+          "cambio": "cifra sin confirmar",
+          "valores": [
+            "Coinbase"
+          ],
+          "paraTi": "Si tienes cripto en Coinbase, la empresa dice que tu dinero no se ha tocado. Recuerda que las criptomonedas no están cubiertas por el fondo que protege las cuentas del banco."
+        },
+        {
+          "titulo": "Nueva York frena los grandes centros de datos de la IA",
+          "texto": "El estado no dará permisos durante un año a los de 20 megavatios o más. En enero votará cambios: el freno sería desde 36 megavatios, lo que gastan unos 22.000 hogares, y pagarían al menos 1 M$ por megavatio a los vecinos.",
+          "dato": "1 año",
+          "paraTi": "No cambia nada en tu móvil ni en la IA que usas. Pero muestra un debate que también existe en Europa: quién paga la luz y el agua que necesitan estos centros."
+        },
+        {
+          "titulo": "Canadá: el 1 de enero, posible arancel del 50%",
+          "texto": "Trump amenaza con doblar el arancel a los coches, piezas y acero canadienses. Aún no hay orden oficial y los dos países dicen que el acuerdo está cerca.",
+          "dato": "50%"
+        }
+      ]
+    },
+    {
+      "id": "economia",
+      "titulo": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "slides": [
+        {
+          "titulo": "Canadá pide guardar algo de efectivo y faltan billetes",
+          "texto": "El Gobierno aconsejó tener algo de dinero en casa, para 72 horas, por si un ciberataque corta los pagos. Mucha gente fue al cajero y alguna oficina se quedó sin billetes pequeños. El banco central asegura que hay efectivo de sobra.",
+          "dato": "72 horas",
+          "paraTi": "Es un consejo para Canadá, no para España, y allí ningún banco ha quebrado. La idea vale para cualquier apagón: si fallan las tarjetas, solo sirve el efectivo que lleves."
+        },
+        {
+          "titulo": "China gana menos: sus fábricas de coches pierden fuelle",
+          "texto": "Los beneficios de la industria china subieron un 4,9% en noviembre; en octubre crecían un 20,1%. En lo que va de año, la electrónica los duplica (+103%), pero los fabricantes de coches ganan un 28,5% menos.",
+          "dato": "+4,9%",
+          "cambio": "desde +20,1% en octubre",
+          "tendencia": "down",
+          "valores": [
+            "BYD"
+          ],
+          "paraTi": "De entrada, apenas te afecta. Pero cuando a las marcas chinas les va peor en casa, suelen buscar más ventas fuera, y eso aumenta la competencia de precios también en Europa."
+        },
+        {
+          "titulo": "Enero sube el móvil y la fibra: hasta 7 € más al mes",
+          "texto": "Vodafone sube el día 1, Orange el 11 y Movistar el 13, cerca de un 3% de media. Vodafone, entre 1,10 y 3,50 € al mes. En Orange, los paquetes completos con fútbol pueden subir hasta 7 €: 84 € al año.",
+          "dato": "hasta +7 €/mes",
+          "cambio": "≈ +3% de media",
+          "tendencia": "up",
+          "valores": [
+            "Telefónica"
+          ],
+          "paraTi": "Según la OCU, si no aceptas la subida puedes irte sin pagar penalización, aunque tengas permanencia. Tienen que avisarte con un mes de antelación."
+        },
+        {
+          "titulo": "Seis de cada diez inquilinos pagan el alquiler con apuros",
+          "texto": "El metro cuadrado costó 14,80 € al mes en noviembre, un 5% más en un año. Cada anuncio recibe 43 contactos de media; en Barcelona, 92. Fotocasa calcula que en 2027 los alquileres subirán en torno a un 8%.",
+          "dato": "59%",
+          "cambio": "+5% el alquiler",
+          "tendencia": "up",
+          "paraTi": "A 14,80 € el metro, un piso de 80 m² sale por unos 1.184 € al mes. Son precios de anuncios nuevos: si ya tienes contrato, tu subida depende de lo que firmaste y del tope legal."
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "titulo": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "slides": [
+        {
+          "titulo": "Esto no son recomendaciones",
+          "texto": "Son ideas para investigar por tu cuenta, cada una con su riesgo. No es asesoramiento financiero.",
+          "aviso": true
+        },
+        {
+          "titulo": "Idea: Coinbase, tras el robo de Navidad",
+          "texto": "Por qué es interesante: el lunes vuelve a cotizar y se verá cómo reacciona. Tenía 8.600 M$ en caja en septiembre; lo robado sería en torno a un 1%. Riesgo: la cifra no está confirmada, y un fallo de seguridad daña la confianza.",
+          "aviso": true,
+          "valores": [
+            "Coinbase"
+          ]
+        },
+        {
+          "titulo": "Idea: los coches chinos, con menos beneficios",
+          "texto": "Por qué es interesante: el sector gana un 28,5% menos en 2026 y conviene mirar qué marcas aguantan mejor, como BYD. Riesgo: es un dato de todo el sector, no de cada empresa, y la demanda en China sigue floja.",
+          "aviso": true,
+          "valores": [
+            "BYD"
+          ]
+        },
+        {
+          "titulo": "Idea: el gas europeo, a la baja pero caro",
+          "texto": "Por qué es interesante: lleva seis semanas bajando y eso alivia a la industria que más gas consume. Riesgo: los almacenes están al 55%. Una ola de frío o más tensión en Oriente Próximo pueden darle la vuelta.",
+          "aviso": true
+        }
+      ]
+    },
+    {
+      "id": "agenda",
+      "titulo": "Agenda",
+      "emoji": "📅",
+      "color": "#8B5CF6",
+      "slides": [
+        {
+          "titulo": "Lunes 28",
+          "texto": "Vuelven las bolsas de Madrid y Nueva York; Londres sigue cerrada. 14:30: comercio exterior de bienes de EE. UU. 16:30: industria de Texas (Fed de Dallas)."
+        },
+        {
+          "titulo": "Martes 29",
+          "texto": "Reabre Londres. 15:00: precio de la vivienda en EE. UU. (Case-Shiller de octubre)."
+        },
+        {
+          "titulo": "Miércoles 30: precios y Fed",
+          "texto": "9:00: IPC adelantado de España; Funcas espera un 3,9% (4% en noviembre). 15:45: PMI de Chicago. 20:00: actas de la Fed."
+        },
+        {
+          "titulo": "Jueves 31: cierre del año",
+          "texto": "2:30: PMI de China (hora prevista); se espera 49,4 en la industria, y menos de 50 es contracción. 14:00: cierra la bolsa de Madrid. 14:30: peticiones de paro en EE. UU."
+        },
+        {
+          "titulo": "Viernes 1 de enero",
+          "texto": "Bolsas cerradas. Suben el salario mínimo y las pensiones, y baja la rebaja fiscal de la gasolina de 20 a 15 céntimos por litro."
+        }
+      ]
+    }
+  ],
+  "reels": [
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "titulo": "Canadá pide guardar algo de efectivo y faltan billetes",
+      "texto": "El Gobierno aconsejó tener algo de dinero en casa, para 72 horas, por si un ciberataque corta los pagos. Mucha gente fue al cajero y alguna oficina se quedó sin billetes pequeños. El banco central asegura que hay efectivo de sobra.",
+      "tema": "global",
+      "dato": "72 horas",
+      "paraTi": "Es un consejo para Canadá, no para España, y allí ningún banco ha quebrado. La idea vale para cualquier apagón: si fallan las tarjetas, solo sirve el efectivo que lleves.",
+      "fuente": "The Next Web",
+      "url": "https://thenextweb.com/news/canadian-banks-cash-shortage-cyberattack-warning"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "titulo": "China gana menos: sus fábricas de coches pierden fuelle",
+      "texto": "Los beneficios de la industria china subieron un 4,9% en noviembre; en octubre crecían un 20,1%. En lo que va de año, la electrónica los duplica (+103%), pero los fabricantes de coches ganan un 28,5% menos.",
+      "tema": "macro",
+      "dato": "+4,9%",
+      "cambio": "desde +20,1% en octubre",
+      "tendencia": "down",
+      "valores": [
+        "BYD"
+      ],
+      "paraTi": "De entrada, apenas te afecta. Pero cuando a las marcas chinas les va peor en casa, suelen buscar más ventas fuera, y eso aumenta la competencia de precios también en Europa.",
+      "fuente": "Free Malaysia Today (Reuters)",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/27/china-s-industrial-profit-growth-slows-to-3-month-low-in-november"
+    },
+    {
+      "categoria": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "titulo": "Roban a Coinbase el día de Navidad por un fallo informático",
+      "texto": "Un error al procesar depósitos permitió sacar dinero de la propia empresa. Los rastreadores calculan más de 80 M$; Coinbase habla de «una pequeña cantidad». Dice que el fallo está corregido y que los clientes no han perdido nada.",
+      "dato": "80 M$",
+      "cambio": "cifra sin confirmar",
+      "valores": [
+        "Coinbase"
+      ],
+      "paraTi": "Si tienes cripto en Coinbase, la empresa dice que tu dinero no se ha tocado. Recuerda que las criptomonedas no están cubiertas por el fondo que protege las cuentas del banco.",
+      "fuente": "Trending Topics",
+      "url": "https://www.trendingtopics.eu/coinbase-exploit-80-million-dollars-christmas/"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "titulo": "Enero sube el móvil y la fibra: hasta 7 € más al mes",
+      "texto": "Vodafone sube el día 1, Orange el 11 y Movistar el 13, cerca de un 3% de media. Vodafone, entre 1,10 y 3,50 € al mes. En Orange, los paquetes completos con fútbol pueden subir hasta 7 €: 84 € al año.",
+      "tema": "bolsillo",
+      "dato": "hasta +7 €/mes",
+      "cambio": "≈ +3% de media",
+      "tendencia": "up",
+      "valores": [
+        "Telefónica"
+      ],
+      "paraTi": "Según la OCU, si no aceptas la subida puedes irte sin pagar penalización, aunque tengas permanencia. Tienen que avisarte con un mes de antelación.",
+      "fuente": "Demócrata",
+      "url": "https://www.democrata.es/economia/todo-sube-precios-2027/"
+    },
+    {
+      "categoria": "Europa",
+      "emoji": "🇪🇺",
+      "color": "#6366F1",
+      "titulo": "El gas baja seis semanas seguidas en Europa",
+      "texto": "El jueves se pagaba a unos 64 € por MWh, un 10% menos en la semana. Es la racha de bajadas más larga desde junio de 2023. Llegan más barcos de gas que nunca. Aun así, cuesta más del doble que hace un año y los almacenes están al 55%.",
+      "dato": "64,47 €/MWh",
+      "cambio": "−10% en la semana",
+      "tendencia": "down",
+      "paraTi": "El gas influye en tu calefacción y también en la luz, porque parte se produce con él. Si sigue bajando, ayuda a las facturas, pero tarda en notarse y aún está caro.",
+      "fuente": "World Today Journal",
+      "url": "https://world-today-journal.com/european-natural-gas-falls-lowest-since-august-sixth-straight/"
+    },
+    {
+      "categoria": "Economía",
+      "emoji": "🏛",
+      "color": "#14B8A6",
+      "titulo": "Seis de cada diez inquilinos pagan el alquiler con apuros",
+      "texto": "El metro cuadrado costó 14,80 € al mes en noviembre, un 5% más en un año. Cada anuncio recibe 43 contactos de media; en Barcelona, 92. Fotocasa calcula que en 2027 los alquileres subirán en torno a un 8%.",
+      "tema": "empleo_vivienda",
+      "dato": "59%",
+      "cambio": "+5% el alquiler",
+      "tendencia": "up",
+      "paraTi": "A 14,80 € el metro, un piso de 80 m² sale por unos 1.184 € al mes. Son precios de anuncios nuevos: si ya tienes contrato, tu subida depende de lo que firmaste y del tope legal.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/espana/2026/12/26/alquiler-en-2026-la-crisis-habitacional-no-da-tregua-y-seis-de-cada-diez-inquilinos-ya-tienen-dificultades-para-pagar-la-renta/"
+    },
+    {
+      "categoria": "España",
+      "emoji": "🇪🇸",
+      "color": "#E11D48",
+      "titulo": "Un concepto: el fondo que protege tus ahorros",
+      "texto": "Si un banco quiebra, el Fondo de Garantía de Depósitos te devuelve hasta 100.000 € por persona y banco. Una pareja con 240.000 € en una cuenta tendría cubiertos 200.000. Protege cuentas y depósitos, y actúa cuando el banco cae.",
+      "dato": "100.000 €",
+      "paraTi": "Cuenta por persona y banco, no por cuenta: dos cuentas tuyas en el mismo banco suman. Un fraude con tu tarjeta es otra cosa: eso se reclama al banco, no a este fondo.",
+      "fuente": "Banco de España",
+      "url": "https://clientebancario.bde.es/pcb/es/blog/esta_seguro_nuestro_dinero.html?facet=app&mode=light"
+    },
+    {
+      "categoria": "EE. UU.",
+      "emoji": "🇺🇸",
+      "color": "#10B981",
+      "titulo": "Nueva York frena los grandes centros de datos de la IA",
+      "texto": "El estado no dará permisos durante un año a los de 20 megavatios o más. En enero votará cambios: el freno sería desde 36 megavatios, lo que gastan unos 22.000 hogares, y pagarían al menos 1 M$ por megavatio a los vecinos.",
+      "dato": "1 año",
+      "paraTi": "No cambia nada en tu móvil ni en la IA que usas. Pero muestra un debate que también existe en Europa: quién paga la luz y el agua que necesitan estos centros.",
+      "fuente": "The Next Web",
+      "url": "https://thenextweb.com/news/new-york-data-centre-freeze-law-hochul-36-megawatts"
+    },
+    {
+      "categoria": "Europa",
+      "emoji": "🇪🇺",
+      "color": "#6366F1",
+      "titulo": "Fútbol en Boxing Day: de día libre a negocio millonario",
+      "texto": "La Premier programó siete partidos para ayer. Sus derechos de televisión en Reino Unido valen 6.700 millones de libras por cuatro temporadas. Amazon también lo probó: en 2019 batió ese día su récord de altas de Prime en el país.",
+      "dato": "6.700 M£",
+      "valores": [
+        "Amazon"
+      ],
+      "paraTi": "Si pagas por ver fútbol, parte de tu cuota acaba en estos derechos. Por eso los paquetes con fútbol suelen ser los más caros.",
+      "fuente": "Valora Analitik",
+      "url": "https://www.valoraanalitik.com/el-boxing-day-paso-de-ser-un-dia-libre-a-un-negocio-millonario-para-el-futbol-ingles/"
+    },
+    {
+      "categoria": "Agenda",
+      "emoji": "📅",
+      "color": "#8B5CF6",
+      "titulo": "Última semana del año: el IPC, la Fed y las uvas",
+      "texto": "El miércoles a las 9:00 sale la inflación de España: Funcas espera un 3,9%, frente al 4% de noviembre. A las 20:00, las actas de la Fed. El jueves a las 2:30, el pulso de las fábricas chinas, y Madrid cierra a las 14:00.",
+      "dato": "30 dic, 9:00",
+      "valores": [
+        "IBEX 35",
+        "S&P 500"
+      ],
+      "paraTi": "El IPC dice cuánto se encarece tu vida. Muchos convenios y algunos alquileres lo usan de referencia para sus subidas, así que puede acabar notándose en tu sueldo o en tu renta.",
+      "fuente": "Baremus",
+      "url": "https://www.baremus.com/noticias/ipc-adelantado-diciembre-2026-30-diciembre-cierre-del-ano-que-esperar/"
+    },
+    {
+      "categoria": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "titulo": "Idea: Coinbase, tras el robo de Navidad",
+      "texto": "Por qué es interesante: el lunes vuelve a cotizar y se verá cómo reacciona. Tenía 8.600 M$ en caja en septiembre; lo robado sería en torno a un 1%. Riesgo: la cifra no está confirmada, y un fallo de seguridad daña la confianza.",
+      "aviso": true,
+      "valores": [
+        "Coinbase"
+      ],
+      "fuente": "Trending Topics",
+      "url": "https://www.trendingtopics.eu/coinbase-exploit-80-million-dollars-christmas/"
+    },
+    {
+      "categoria": "Ideas",
+      "emoji": "💡",
+      "color": "#F59E0B",
+      "titulo": "Idea: los coches chinos, con menos beneficios",
+      "texto": "Por qué es interesante: el sector gana un 28,5% menos en 2026 y conviene mirar qué marcas aguantan mejor, como BYD. Riesgo: es un dato de todo el sector, no de cada empresa, y la demanda en China sigue floja.",
+      "aviso": true,
+      "valores": [
+        "BYD"
+      ],
+      "fuente": "Free Malaysia Today (Reuters)",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/27/china-s-industrial-profit-growth-slows-to-3-month-low-in-november"
+    }
+  ],
+  "fuentes": [
+    {
+      "nombre": "The Next Web: Canadá pide guardar algo de efectivo y faltan billetes",
+      "url": "https://thenextweb.com/news/canadian-banks-cash-shortage-cyberattack-warning"
+    },
+    {
+      "nombre": "Free Malaysia Today (Reuters): China gana menos: sus fábricas de coches pierden fuelle",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/27/china-s-industrial-profit-growth-slows-to-3-month-low-in-november"
+    },
+    {
+      "nombre": "Trending Topics: Roban a Coinbase el día de Navidad por un fallo informático",
+      "url": "https://www.trendingtopics.eu/coinbase-exploit-80-million-dollars-christmas/"
+    },
+    {
+      "nombre": "Demócrata: Enero sube el móvil y la fibra: hasta 7 € más al mes",
+      "url": "https://www.democrata.es/economia/todo-sube-precios-2027/"
+    },
+    {
+      "nombre": "World Today Journal: El gas baja seis semanas seguidas en Europa",
+      "url": "https://world-today-journal.com/european-natural-gas-falls-lowest-since-august-sixth-straight/"
+    },
+    {
+      "nombre": "Infobae: Seis de cada diez inquilinos pagan el alquiler con apuros",
+      "url": "https://www.infobae.com/espana/2026/12/26/alquiler-en-2026-la-crisis-habitacional-no-da-tregua-y-seis-de-cada-diez-inquilinos-ya-tienen-dificultades-para-pagar-la-renta/"
+    },
+    {
+      "nombre": "Banco de España: Un concepto: el fondo que protege tus ahorros",
+      "url": "https://clientebancario.bde.es/pcb/es/blog/esta_seguro_nuestro_dinero.html?facet=app&mode=light"
+    },
+    {
+      "nombre": "The Next Web: Nueva York frena los grandes centros de datos de la IA",
+      "url": "https://thenextweb.com/news/new-york-data-centre-freeze-law-hochul-36-megawatts"
+    },
+    {
+      "nombre": "Valora Analitik: Fútbol en Boxing Day: de día libre a negocio millonario",
+      "url": "https://www.valoraanalitik.com/el-boxing-day-paso-de-ser-un-dia-libre-a-un-negocio-millonario-para-el-futbol-ingles/"
+    },
+    {
+      "nombre": "Baremus: Última semana del año: el IPC, la Fed y las uvas",
+      "url": "https://www.baremus.com/noticias/ipc-adelantado-diciembre-2026-30-diciembre-cierre-del-ano-que-esperar/"
+    },
+    {
+      "nombre": "BNN Bloomberg: demanda de billetes pequeños en Canadá",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/23/warnings-of-cyber-disruptions-spur-demand-for-small-bills-at-canadian-atms/"
+    },
+    {
+      "nombre": "crypto.news: comunicado de Coinbase",
+      "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft"
+    },
+    {
+      "nombre": "OCU: nuevas tarifas de telecomunicaciones",
+      "url": "https://www.ocu.org/tecnologia/internet-telefonia/noticias/nuevas-tarifas-telecomunicaciones"
+    },
+    {
+      "nombre": "BBN Times: bitcoin, 26 dic",
+      "url": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-slips-back-to-49-000-as-extreme-fear-outlasts-the-christmas-rally"
+    },
+    {
+      "nombre": "OilPrice: llegadas récord de gas a Europa",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Crash-5-On-Record-LNG-Influx.html"
+    },
+    {
+      "nombre": "Yahoo News: aranceles a los coches de Canadá",
+      "url": "https://www.yahoo.com/news/politics/articles/trump-faces-latest-deadline-canada-120000833.html"
+    },
+    {
+      "nombre": "ESdiario: rebaja fiscal de los carburantes en enero",
+      "url": "https://www.esdiario.com/nacional/261222/206293/sanchez-impone-decreto-obligacion-gasolineras-conductores-encontraran-volver-navidad.html"
+    },
+    {
+      "nombre": "Trading Economics: la semana que viene",
+      "url": "https://tradingeconomics.com/articles/12242026175241.htm"
+    },
+    {
+      "nombre": "Investrade: calendario de EE. UU.",
+      "url": "https://investrade.com/weekly-event-calendar-12-27-2026-12-31-2026/"
+    },
+    {
+      "nombre": "Finance Calendar: PMI de China",
+      "url": "https://www.financecalendar.com/event/china-official-pmi-december-2026/"
+    }
+  ]
+}

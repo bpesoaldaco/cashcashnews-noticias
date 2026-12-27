@@ -1,6 +1,12 @@
 {
   "dias": [
     {
+      "fecha": "2026-12-27",
+      "fechaTexto": "Domingo 27 dic 2026",
+      "titular": "Canadá pide guardar algo de efectivo y faltan billetes",
+      "noticias": 12
+    },
+    {
       "fecha": "2026-12-26",
       "fechaTexto": "Sábado 26 dic 2026",
       "titular": "Wall Street suma dos semanas al alza, pero sin los chips",
